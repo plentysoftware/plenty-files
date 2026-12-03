@@ -63,6 +63,7 @@ class MimeTypesActivity : SimpleActivity(), ItemOperationsListener {
                 DOCUMENTS -> R.string.documents
                 ARCHIVES -> R.string.archives
                 OTHERS -> R.string.others
+                APKS -> R.string.f_cat_apps
                 else -> {
                     toast(R.string.unknown_error_occurred)
                     finish()
@@ -330,6 +331,12 @@ class MimeTypesActivity : SimpleActivity(), ItemOperationsListener {
 
                         ARCHIVES -> {
                             if (archiveMimeTypes.contains(fullMimetype)) {
+                                fileDirItems.add(FileDirItem(path, name, false, 0, size, lastModified))
+                            }
+                        }
+
+                        APKS -> {
+                            if (fullMimetype == APK_MIME || name.endsWith(".apk", true)) {
                                 fileDirItems.add(FileDirItem(path, name, false, 0, size, lastModified))
                             }
                         }

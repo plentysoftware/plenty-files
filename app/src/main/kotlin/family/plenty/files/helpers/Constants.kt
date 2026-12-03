@@ -39,6 +39,8 @@ const val AUDIO = "audio"
 const val DOCUMENTS = "documents"
 const val ARCHIVES = "archives"
 const val OTHERS = "others"
+const val APKS = "apks"
+const val APK_MIME = "application/vnd.android.package-archive"
 const val SHOW_MIMETYPE = "show_mimetype"
 
 const val VOLUME_NAME = "volume_name"
@@ -51,6 +53,14 @@ val extraDocumentMimeTypes = arrayListOf(
     "application/msword",
     "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "application/vnd.ms-excel",
+    "application/vnd.ms-powerpoint",
+    "application/vnd.oasis.opendocument.text",
+    "application/vnd.oasis.opendocument.spreadsheet",
+    "application/vnd.oasis.opendocument.presentation",
+    "application/rtf",
+    "application/epub+zip",
     "application/javascript"
 )
 
