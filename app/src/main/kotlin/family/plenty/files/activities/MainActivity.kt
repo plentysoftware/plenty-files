@@ -171,8 +171,8 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
             if (inFolder) items.refreshFragment()
             clean?.takeIf { tab == CLEAN }?.refresh()
             scan?.takeIf { tab == SCAN }?.refresh()
-            share?.takeIf { tab == SHARE }?.refresh()
-        }
+        } else if (tab == BROWSE && !inFolder) home.draw()
+        share?.takeIf { tab == SHARE }?.refresh()
     }
 
     override fun onPause() {
@@ -244,7 +244,7 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
             else -> {
                 if (inFolder) items.visibility = View.VISIBLE else {
                     home.visibility = View.VISIBLE
-                    if (hasStoragePermission()) home.refresh()
+                    home.refresh()
                 }
             }
         }
@@ -262,6 +262,8 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
         val bar = PlentyTopBar(this)
         top = bar
         topHolder.addView(bar)
+        // a bar made after the first layout needs the status bar height again
+        bar.post { androidx.core.view.ViewCompat.requestApplyInsets(bar) }
         val settings = { _: View -> openSettings() }
         when {
             tab == BROWSE && inFolder -> {
@@ -503,6 +505,10 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
     override fun openSafeFolder() {
         family.plenty.files.safe.SafeFolder.open(this)
     }
+
+    override fun hasAccess() = hasStoragePermission()
+
+    override fun askAccess() = askForAccess()
 
     override fun openBin() {
         family.plenty.bin.PlentyBin.open(this)

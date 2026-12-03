@@ -40,6 +40,8 @@ class BrowseHome(private val activity: Activity, private val actions: Actions) :
         fun addCloud()
         /** Clouds, shares and folders from other apps, each as a row (drawn by whoever keeps them). */
         fun cloudRows(): List<View>
+        fun hasAccess(): Boolean
+        fun askAccess()
     }
 
     private val column = LinearLayout(activity).apply {
@@ -78,6 +80,7 @@ class BrowseHome(private val activity: Activity, private val actions: Actions) :
 
     fun draw() {
         column.removeAllViews()
+        if (!actions.hasAccess()) column.addView(accessCard(), FilesUi.lp(top = dp(8)))
         column.addView(FilesUi.heading(activity, activity.getString(R.string.f_categories)))
         column.addView(categories())
         column.addView(FilesUi.heading(activity, activity.getString(R.string.f_collections)))
@@ -86,6 +89,19 @@ class BrowseHome(private val activity: Activity, private val actions: Actions) :
         if (places.isNotEmpty()) column.addView(placeTiles())
         val clouds = actions.cloudRows()
         if (clouds.isNotEmpty()) column.addView(FilesUi.cardOf(activity, clouds), FilesUi.lp(top = dp(10)))
+    }
+
+    /** Without All files access there's little to show: say so, with the button to allow it. */
+    private fun accessCard(): View {
+        val card = LinearLayout(activity).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(18), dp(16), dp(18), dp(16))
+        }
+        PlentyUi.card(card, 22)
+        card.addView(PlentyUi.text(activity, activity.getString(R.string.f_access_title), 1.1f, bold = true))
+        card.addView(PlentyUi.text(activity, activity.getString(R.string.f_access_needed), 0.9f).apply { setPadding(0, dp(4), 0, dp(12)) })
+        card.addView(FilesUi.button(activity, activity.getString(R.string.f_access_grant), R.drawable.f_ic_folder, true) { actions.askAccess() })
+        return card
     }
 
     // ------------------------------------------------------------------ categories
