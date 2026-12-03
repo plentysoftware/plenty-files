@@ -48,7 +48,7 @@ class PdfMarkActivity : FilesBaseActivity(), MarkView.Listener {
 
     private lateinit var file: File
     private lateinit var out: File
-    private var page = 0
+    private var pageIndex = 0
     private var pageCount = 1
     private lateinit var marks: MarkView
     private lateinit var image: ImageView
@@ -66,7 +66,7 @@ class PdfMarkActivity : FilesBaseActivity(), MarkView.Listener {
         super.onCreate(savedInstanceState)
         file = File(intent.getStringExtra(EXTRA_FILE) ?: return finish())
         out = File(intent.getStringExtra(EXTRA_OUT) ?: return finish())
-        page = intent.getIntExtra(EXTRA_PAGE, 0)
+        pageIndex = intent.getIntExtra(EXTRA_PAGE, 0)
         setupPage(null, scrolling = false)
         column.setPadding(0, 0, 0, 0)
 
@@ -99,8 +99,8 @@ class PdfMarkActivity : FilesBaseActivity(), MarkView.Listener {
             val result = try {
                 PdfDoc.render(file) { r ->
                     pageCount = r.pageCount
-                    page = page.coerceIn(0, r.pageCount - 1)
-                    PdfDoc.pageBitmap(r, page, width)
+                    pageIndex = pageIndex.coerceIn(0, r.pageCount - 1)
+                    PdfDoc.pageBitmap(r, pageIndex, width)
                 }
             } catch (_: Exception) {
                 null
@@ -135,7 +135,7 @@ class PdfMarkActivity : FilesBaseActivity(), MarkView.Listener {
     }
 
     private fun drawTop() {
-        top.setTitle(getString(R.string.pdf_page_of, page + 1, pageCount))
+        top.setTitle(getString(R.string.pdf_page_of, pageIndex + 1, pageCount))
         top.clearActions()
         if (marks.marks.isNotEmpty()) top.addAction(R.drawable.f_ic_undo, getString(R.string.pdf_undo)) { marks.undo() }
         top.addAction(R.drawable.f_ic_tick, getString(R.string.pdf_done)) { done() }
@@ -252,7 +252,7 @@ class PdfMarkActivity : FilesBaseActivity(), MarkView.Listener {
             setPadding(dp(24), dp(4), dp(24), 0)
             addView(field, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
         }
-        val b = android.app.AlertDialog.Builder(this).setTitle(R.string.pdf_text).setView(box)
+        val b = androidx.appcompat.app.AlertDialog.Builder(this).setTitle(R.string.pdf_text).setView(box)
             .setPositiveButton(R.string.ok) { _, _ -> field.text.toString().trimEnd().takeIf { it.isNotBlank() }?.let(onText) }
             .setNegativeButton(R.string.cancel, null)
         if (onRemove != null) b.setNeutralButton(R.string.pdf_remove) { _, _ -> onRemove() }
@@ -288,7 +288,7 @@ class PdfMarkActivity : FilesBaseActivity(), MarkView.Listener {
         val list = ArrayList(marks.marks)
         ensureBackgroundThread {
             val ok = try {
-                PdfDoc.drawMarks(this, file, page, list, out)
+                PdfDoc.drawMarks(this, file, pageIndex, list, out)
                 out.length() > 0
             } catch (_: Exception) {
                 false
