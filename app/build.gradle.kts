@@ -14,7 +14,7 @@ base {
 }
 
 android {
-    namespace = "family.plenty.files"
+    namespace = "org.plentysoftware.files"
     compileSdk = libs.versions.app.build.compileSDKVersion.get().toInt()
 
     defaultConfig {

@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/d-plenty/plenty-files/releases"><img alt="Testing version" src="https://img.shields.io/github/v/release/d-plenty/plenty-files?include_prereleases&label=testing&color=ffcd00"></a>
+  <a href="https://github.com/plentysoftware/plenty-files/releases"><img alt="Testing version" src="https://img.shields.io/github/v/release/plentysoftware/plenty-files?include_prereleases&label=testing&color=ffcd00"></a>
   <img alt="Android 8.0 or newer" src="https://img.shields.io/badge/Android-8.0%2B-0B6E4F">
   <img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-0F1F3A">
   <img alt="No account, no ads, no tracking" src="https://img.shields.io/badge/no%20account%20·%20no%20ads%20·%20no%20tracking-grey">
 </p>
 
 <p align="center">
-  <a href="https://github.com/d-plenty/plenty-files/releases/latest"><img alt="Download the APK from GitHub" src="docs/badge-download-apk.svg" height="54"></a>
-  <a href="https://d-plenty.github.io/plenty-fdroid/files/#install"><img alt="Get it on F-Droid from the Plenty Apps repo" src="docs/badge-fdroid.svg" height="54"></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/d-plenty/plenty-files"><img alt="Get it on Obtainium" src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" height="62"></a>
+  <a href="https://github.com/plentysoftware/plenty-files/releases/latest"><img alt="Download the APK from GitHub" src="docs/badge-download-apk.svg" height="54"></a>
+  <a href="https://apps.plentysoftware.org/files/#install"><img alt="Get it on F-Droid from the Plenty Apps repo" src="docs/badge-fdroid.svg" height="54"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/plentysoftware/plenty-files"><img alt="Get it on Obtainium" src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" height="62"></a>
 </p>
 
 <p align="center">
@@ -57,12 +57,12 @@ Coming soon: Google Drive, OneDrive and Dropbox sign-in, Proton Drive, sending t
 
 | | |
 |---|---|
-| **F-Droid** (recommended) | Add the Plenty Apps repo: on your phone, open [https://d-plenty.github.io/plenty-fdroid/files/](https://d-plenty.github.io/plenty-fdroid/files/) and tap **Add the Plenty Apps repo**, or in F-Droid go to Settings → Repositories → + and paste the link below. Then search for Plenty Files. |
-| **Obtainium** | [Add Plenty Files to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/d-plenty/plenty-files), or add `https://github.com/d-plenty/plenty-files`. |
-| **APK** | Download it from [Releases](https://github.com/d-plenty/plenty-files/releases/latest). |
+| **F-Droid** (recommended) | Add the Plenty Apps repo: on your phone, open [https://apps.plentysoftware.org/files/](https://apps.plentysoftware.org/files/) and tap **Add the Plenty Apps repo**, or in F-Droid go to Settings → Repositories → + and paste the link below. Then search for Plenty Files. |
+| **Obtainium** | [Add Plenty Files to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/plentysoftware/plenty-files), or add `https://github.com/plentysoftware/plenty-files`. |
+| **APK** | Download it from [Releases](https://github.com/plentysoftware/plenty-files/releases/latest). |
 
 ```
-https://d-plenty.github.io/plenty-fdroid/repo?fingerprint=DA44D65827E471D60B6237021C0DF362D208F990466E1C71A360FDCD469E2A87
+https://apps.plentysoftware.org/repo?fingerprint=DA44D65827E471D60B6237021C0DF362D208F990466E1C71A360FDCD469E2A87
 ```
 
 Every Plenty app is signed with the same key, so all three give you exactly the same app. To check you have the
@@ -74,7 +74,7 @@ real thing (SHA-256):
 ## Build
 
 ```
-git clone --recurse-submodules https://github.com/d-plenty/plenty-files
+git clone --recurse-submodules https://github.com/plentysoftware/plenty-files
 cd plenty-files
 ./gradlew :app:assembleFossDebug
 ```
@@ -89,14 +89,14 @@ No ads, no account, no analytics, no tracking. Your files stay on your phone and
 
 ## Part of Plenty Apps
 
-<p align="center"><a href="https://d-plenty.github.io/plenty-fdroid/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/plenty-apps-logo.svg" width="300" alt="Plenty Apps"></a></p>
+<p align="center"><a href="https://apps.plentysoftware.org/"><img src="https://apps.plentysoftware.org/brand/plenty-apps-logo.svg" width="300" alt="Plenty Apps"></a></p>
 
 <p align="center">A family of free, open-source, local-first Android apps. Private by design, open for anyone to
 check, and built to keep working for years without anyone's cloud.</p>
 
-<p align="center"><a href="https://d-plenty.github.io/plenty-fdroid/talk/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/talk.svg" width="52" alt="Plenty Talk" title="Plenty Talk"></a> <a href="https://d-plenty.github.io/plenty-fdroid/phone/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/phone.svg" width="52" alt="Plenty Phone" title="Plenty Phone"></a> <a href="https://d-plenty.github.io/plenty-fdroid/messages/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/messages.svg" width="52" alt="Plenty Messages" title="Plenty Messages"></a> <a href="https://d-plenty.github.io/plenty-fdroid/contacts/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/contacts.svg" width="52" alt="Plenty Contacts" title="Plenty Contacts"></a> <a href="https://d-plenty.github.io/plenty-fdroid/calendar/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/calendar.svg" width="52" alt="Plenty Calendar" title="Plenty Calendar"></a> <a href="https://d-plenty.github.io/plenty-fdroid/notes/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/notes.svg" width="52" alt="Plenty Notes" title="Plenty Notes"></a> <a href="https://d-plenty.github.io/plenty-fdroid/to-do/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/to-do.svg" width="52" alt="Plenty To Do" title="Plenty To Do"></a> <a href="https://d-plenty.github.io/plenty-fdroid/clock/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/clock.svg" width="52" alt="Plenty Clock" title="Plenty Clock"></a> <a href="https://d-plenty.github.io/plenty-fdroid/calculator/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/calculator.svg" width="52" alt="Plenty Calculator" title="Plenty Calculator"></a> <a href="https://d-plenty.github.io/plenty-fdroid/voice-recorder/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/voice-recorder.svg" width="52" alt="Plenty Voice Recorder" title="Plenty Voice Recorder"></a> <a href="https://d-plenty.github.io/plenty-fdroid/wallet/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/wallet.svg" width="52" alt="Plenty Wallet" title="Plenty Wallet"></a> <a href="https://d-plenty.github.io/plenty-fdroid/maps/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/maps.svg" width="52" alt="Plenty Maps" title="Plenty Maps"></a> <a href="https://d-plenty.github.io/plenty-fdroid/connect/"><img src="https://d-plenty.github.io/plenty-fdroid/brand/icons/connect.svg" width="52" alt="Plenty Connect" title="Plenty Connect"></a></p>
+<p align="center"><a href="https://apps.plentysoftware.org/talk/"><img src="https://apps.plentysoftware.org/brand/icons/talk.svg" width="52" alt="Plenty Talk" title="Plenty Talk"></a> <a href="https://apps.plentysoftware.org/phone/"><img src="https://apps.plentysoftware.org/brand/icons/phone.svg" width="52" alt="Plenty Phone" title="Plenty Phone"></a> <a href="https://apps.plentysoftware.org/messages/"><img src="https://apps.plentysoftware.org/brand/icons/messages.svg" width="52" alt="Plenty Messages" title="Plenty Messages"></a> <a href="https://apps.plentysoftware.org/contacts/"><img src="https://apps.plentysoftware.org/brand/icons/contacts.svg" width="52" alt="Plenty Contacts" title="Plenty Contacts"></a> <a href="https://apps.plentysoftware.org/calendar/"><img src="https://apps.plentysoftware.org/brand/icons/calendar.svg" width="52" alt="Plenty Calendar" title="Plenty Calendar"></a> <a href="https://apps.plentysoftware.org/notes/"><img src="https://apps.plentysoftware.org/brand/icons/notes.svg" width="52" alt="Plenty Notes" title="Plenty Notes"></a> <a href="https://apps.plentysoftware.org/to-do/"><img src="https://apps.plentysoftware.org/brand/icons/to-do.svg" width="52" alt="Plenty To Do" title="Plenty To Do"></a> <a href="https://apps.plentysoftware.org/clock/"><img src="https://apps.plentysoftware.org/brand/icons/clock.svg" width="52" alt="Plenty Clock" title="Plenty Clock"></a> <a href="https://apps.plentysoftware.org/calculator/"><img src="https://apps.plentysoftware.org/brand/icons/calculator.svg" width="52" alt="Plenty Calculator" title="Plenty Calculator"></a> <a href="https://apps.plentysoftware.org/voice-recorder/"><img src="https://apps.plentysoftware.org/brand/icons/voice-recorder.svg" width="52" alt="Plenty Voice Recorder" title="Plenty Voice Recorder"></a> <a href="https://apps.plentysoftware.org/wallet/"><img src="https://apps.plentysoftware.org/brand/icons/wallet.svg" width="52" alt="Plenty Wallet" title="Plenty Wallet"></a> <a href="https://apps.plentysoftware.org/maps/"><img src="https://apps.plentysoftware.org/brand/icons/maps.svg" width="52" alt="Plenty Maps" title="Plenty Maps"></a> <a href="https://apps.plentysoftware.org/connect/"><img src="https://apps.plentysoftware.org/brand/icons/connect.svg" width="52" alt="Plenty Connect" title="Plenty Connect"></a></p>
 
-<p align="center"><a href="https://d-plenty.github.io/plenty-fdroid/">See all the apps</a> · <a href="https://github.com/d-plenty/plenty-apps">The shared code</a></p>
+<p align="center"><a href="https://apps.plentysoftware.org/">See all the apps</a> · <a href="https://github.com/plentysoftware/plenty-apps">The shared code</a></p>
 
 ## Licence
 

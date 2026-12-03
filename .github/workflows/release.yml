@@ -1,6 +1,6 @@
 name: Release
 # Tag a version (git tag v0.1.0 && git push origin v0.1.0) to build a signed APK, publish it as a GitHub
-# release (Obtainium reads these). The Plenty F-Droid repo (d-plenty/plenty-fdroid) picks it up within the hour.
+# release (Obtainium reads these). The Plenty F-Droid repo (plentysoftware/plenty-fdroid) picks it up within the hour.
 # Needs these repository secrets: PLENTY_KEYSTORE_B64, PLENTY_KEYSTORE_PASSWORD, PLENTY_KEY_ALIAS (the app key,
 # shared by all Plenty apps).
 # Run it by hand (Actions > Release > Run workflow) to release the version in gradle.properties if it isn't yet.

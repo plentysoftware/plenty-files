@@ -40,7 +40,7 @@
             android:layout_height="match_parent"
             android:fillViewport="true">
 
-            <family.plenty.files.views.GestureEditText
+            <org.plentysoftware.files.views.GestureEditText
                 android:id="@+id/read_text_view"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

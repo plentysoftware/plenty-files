@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<family.plenty.files.fragments.RecentsFragment xmlns:android="http://schemas.android.com/apk/res/android"
+<org.plentysoftware.files.fragments.RecentsFragment xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/recents_fragment"
@@ -22,7 +22,7 @@
         android:visibility="gone"
         tools:visibility="visible" />
 
-    <family.plenty.files.views.MySwipeRefreshLayout
+    <org.plentysoftware.files.views.MySwipeRefreshLayout
         android:id="@+id/recents_swipe_refresh"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
@@ -37,5 +37,5 @@
             android:scrollbars="none"
             app:layoutManager="org.fossify.commons.views.MyGridLayoutManager" />
 
-    </family.plenty.files.views.MySwipeRefreshLayout>
-</family.plenty.files.fragments.RecentsFragment>
+    </org.plentysoftware.files.views.MySwipeRefreshLayout>
+</org.plentysoftware.files.fragments.RecentsFragment>
