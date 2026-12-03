@@ -180,6 +180,7 @@ class ItemsAdapter(
             findItem(R.id.cab_open_as).isVisible = isOneFileSelected()
             findItem(R.id.cab_set_as).isVisible = isOneFileSelected()
             findItem(R.id.cab_create_shortcut).isVisible = isOneItemSelected()
+            findItem(R.id.cab_safe).isVisible = !isPickMultipleIntent && getSelectedFileDirItems().none { family.plenty.files.safe.SafeFolder.isInside(activity, it.path) }
 
             checkHideBtnVisibility(this)
         }
@@ -204,6 +205,7 @@ class ItemsAdapter(
             R.id.cab_open_as -> openAs()
             R.id.cab_copy_to -> copyMoveTo(true)
             R.id.cab_move_to -> tryMoveFiles()
+            R.id.cab_safe -> moveToSafe()
             R.id.cab_compress -> compressSelection()
             R.id.cab_decompress -> decompressSelection()
             R.id.cab_select_all -> selectAll()
@@ -497,6 +499,16 @@ class ItemsAdapter(
 
         RadioGroupDialog(activity, items) {
             activity.tryOpenPathIntent(getFirstSelectedItemPath(), false, it as Int)
+        }
+    }
+
+    /** Moves the picked files into the safe folder (after your fingerprint or screen lock). */
+    private fun moveToSafe() {
+        val files = getSelectedFileDirItems().map { java.io.File(it.path) }.filter { !activity.isPathOnOTG(it.path) }
+        if (files.isEmpty()) return
+        family.plenty.files.safe.SafeFolder.moveIn(activity, files) {
+            listener?.refreshFragment()
+            finishActMode()
         }
     }
 
@@ -916,10 +928,9 @@ class ItemsAdapter(
                 resources.getQuantityString(R.plurals.delete_items, itemsCnt, itemsCnt)
             }
 
-            val question = String.format(resources.getString(R.string.deletion_confirmation), items)
-            ConfirmationDialog(activity, question) {
-                deleteFiles()
-            }
+            val question = resources.getString(R.string.f_move_to_bin_question, items)
+            family.plenty.ui.PlentyDialogs.show(activity, resources.getString(R.string.f_move_to_bin), question,
+                resources.getString(R.string.f_move_to_bin), { deleteFiles() }, resources.getString(R.string.cancel))
         }
     }
 

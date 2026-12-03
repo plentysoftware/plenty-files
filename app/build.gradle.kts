@@ -98,7 +98,18 @@ dependencies {
     implementation(libs.gestureviews)
     implementation(libs.autofittextview)
     implementation(libs.zip4j)
+    implementation(libs.pdfbox.android)
     implementation(libs.zxing.core)
     implementation(libs.zxing.embedded) { isTransitive = false }
+    implementation(libs.okhttp)
+    implementation(libs.smbj)
+    implementation(libs.sshj)
+    implementation(libs.commons.net)
+    implementation(libs.camera.core)
+    implementation(libs.camera.camera2)
+    implementation(libs.camera.lifecycle)
+    implementation(libs.camera.view)
+    implementation(libs.exifinterface)
+    implementation(libs.bcpkix)
     testImplementation(libs.junit)
 }

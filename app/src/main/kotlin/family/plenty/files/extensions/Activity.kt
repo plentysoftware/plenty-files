@@ -37,6 +37,11 @@ fun Activity.tryOpenPathIntent(path: String, forceChooser: Boolean, openAsType: 
             launchActivityIntent(this)
         }
     } else {
+        // Plenty: documents open in Plenty Files' own viewer and editor (PDFs, text, Markdown) unless turned off
+        if (!forceChooser && openAsType == OPEN_AS_DEFAULT && family.plenty.files.open.Opener.open(this, File(path), null) != null) {
+            if (finishActivity) finish()
+            return
+        }
         openPath(path, forceChooser, openAsType)
 
         if (finishActivity) {

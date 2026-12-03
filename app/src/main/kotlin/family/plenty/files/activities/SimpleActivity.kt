@@ -43,38 +43,36 @@ open class SimpleActivity : BaseSimpleActivity() {
         }
     }
 
+    /**
+     * Asks for All files access (Android 11+) or storage (older). The caller explains why first; refusing never
+     * closes the app, it just carries on without it.
+     */
     @SuppressLint("InlinedApi")
     fun handleStoragePermission(callback: (granted: Boolean) -> Unit) {
         actionOnPermission = null
         if (hasStoragePermission()) {
             callback(true)
-        } else {
-            if (isRPlus()) {
-                ConfirmationAdvancedDialog(this, "", R.string.access_storage_prompt, R.string.ok, 0, false) { success ->
-                    if (success) {
-                        isAskingPermissions = true
-                        actionOnPermission = callback
-                        try {
-                            val intent = Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION)
-                            intent.addCategory("android.intent.category.DEFAULT")
-                            intent.data = Uri.parse("package:$packageName")
-                            startActivityForResult(intent, MANAGE_STORAGE_RC)
-                        } catch (e: android.content.ActivityNotFoundException) {
-                            showErrorToast(e)
-                            val intent = Intent()
-                            intent.action = Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION
-                            startActivityForResult(intent, MANAGE_STORAGE_RC)
-                        } catch (e: SecurityException) {
-                            showErrorToast(e)
-                            finish()
-                        }
-                    } else {
-                        finish()
-                    }
+            return
+        }
+        if (isRPlus()) {
+            isAskingPermissions = true
+            actionOnPermission = callback
+            try {
+                val intent = Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION)
+                intent.addCategory("android.intent.category.DEFAULT")
+                intent.data = Uri.parse("package:$packageName")
+                startActivityForResult(intent, MANAGE_STORAGE_RC)
+            } catch (e: Exception) {
+                try {
+                    startActivityForResult(Intent(Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION), MANAGE_STORAGE_RC)
+                } catch (e2: Exception) {
+                    isAskingPermissions = false
+                    actionOnPermission = null
+                    callback(false)
                 }
-            } else {
-                handlePermission(PERMISSION_WRITE_STORAGE, callback)
             }
+        } else {
+            handlePermission(PERMISSION_WRITE_STORAGE, callback)
         }
     }
 }

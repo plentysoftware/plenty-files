@@ -64,6 +64,23 @@ abstract class MyViewPagerFragment<BINDING : MyViewPagerFragment.InnerBinding>(c
 
         if (context!!.isPathOnRoot(firstPath)) {
             RootHelpers(activity!!).deleteFiles(files)
+        } else if (!context!!.isPathOnOTG(firstPath)) {
+            // Plenty: into the recycle bin first (30 days), deleted for good only if it can't go there
+            val act = activity!!
+            org.fossify.commons.helpers.ensureBackgroundThread {
+                val failed = family.plenty.files.storage.FileBin.moveToBin(act, files.map { java.io.File(it.path) })
+                act.runOnUiThread {
+                    family.plenty.files.storage.FileBin.tell(act)
+                    if (failed.isNotEmpty()) {
+                        val left = files.filter { f -> failed.any { it.absolutePath == f.path } } as java.util.ArrayList<FileDirItem>
+                        family.plenty.ui.PlentyDialogs.show(act, act.getString(R.string.f_cant_bin_title), act.getString(R.string.f_cant_bin_body),
+                            act.getString(R.string.f_delete_for_good), {
+                                act.deleteFiles(left, hasFolder) { ok -> if (!ok) act.runOnUiThread { act.toast(R.string.unknown_error_occurred) } }
+                            }, act.getString(R.string.cancel)) 
+                    }
+                    refreshFragment()
+                }
+            }
         } else {
             (activity as SimpleActivity).deleteFiles(files, hasFolder) {
                 if (!it) {

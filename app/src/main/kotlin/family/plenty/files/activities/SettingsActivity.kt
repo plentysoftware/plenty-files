@@ -1,275 +1,293 @@
 package family.plenty.files.activities
 
+import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
-import org.fossify.commons.dialogs.ChangeDateTimeFormatDialog
-import org.fossify.commons.dialogs.ConfirmationDialog
-import org.fossify.commons.dialogs.RadioGroupDialog
-import org.fossify.commons.dialogs.SecurityDialog
-import org.fossify.commons.extensions.*
-import org.fossify.commons.helpers.*
-import org.fossify.commons.models.RadioItem
+import family.plenty.files.BuildConfig
 import family.plenty.files.R
-import family.plenty.files.databinding.ActivitySettingsBinding
-import family.plenty.files.dialogs.ManageVisibleTabsDialog
+import family.plenty.files.clean.Cleaner
+import family.plenty.files.clouds.AccountFormActivity
+import family.plenty.files.clouds.AddCloudActivity
+import family.plenty.files.clouds.Clouds
+import family.plenty.files.clouds.RemoteActivity
 import family.plenty.files.extensions.config
 import family.plenty.files.helpers.RootHelpers
-import java.util.Locale
-import kotlin.system.exitProcess
+import family.plenty.files.open.Opener
+import family.plenty.files.scan.ScanImage
+import family.plenty.files.scan.ScanSettings
+import family.plenty.files.share.ShareSettings
+import family.plenty.files.sync.FilesSync
+import family.plenty.settings.ConnectPage
+import family.plenty.settings.PlentySettingsScreen
+import family.plenty.settings.SettingsPage
+import family.plenty.settings.SettingsRow
+import family.plenty.settings.SettingsSection
+import family.plenty.settings.SharedPages
+import family.plenty.ui.PlentyChoice
+import family.plenty.ui.PlentyDialogs
+import family.plenty.ui.ask
+import family.plenty.ui.choose
+import org.fossify.commons.dialogs.FilePickerDialog
+import org.fossify.commons.extensions.humanizePath
+import org.fossify.commons.extensions.toast
 
+/** Plenty Files' settings: its own pages first, then the pages every Plenty app has, in the same layout. */
 class SettingsActivity : SimpleActivity() {
-    private val binding by viewBinding(ActivitySettingsBinding::inflate)
+    private lateinit var screen: PlentySettingsScreen
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(binding.root)
-        binding.apply {
-            setupEdgeToEdge(padBottomSystem = listOf(settingsNestedScrollview))
-            setupMaterialScrollListener(binding.settingsNestedScrollview, binding.settingsAppbar)
+        screen = PlentySettingsScreen(this, ::page) { row ->
+            FilesSync.changed(this)
+            if (SharedPages.changesLook(row, this)) recreate()
         }
+        screen.onCreate()
     }
 
     override fun onResume() {
         super.onResume()
-        setupTopAppBar(binding.settingsAppbar, NavigationIcon.Arrow)
-
-        setupCustomizeColors()
-        setupUseEnglish()
-        setupLanguage()
-        setupManageFavorites()
-        setupManageShownTabs()
-        setupChangeDateTimeFormat()
-        setupFontSize()
-        setupShowHidden()
-        setupEnablePullToRefresh()
-        setupPressBackTwice()
-        setupHiddenItemPasswordProtection()
-        setupAppPasswordProtection()
-        setupFileDeletionPasswordProtection()
-        setupKeepLastModified()
-        setupDeleteConfirmation()
-        setupEnableRootAccess()
-        updateTextColors(binding.settingsNestedScrollview)
-
-        binding.apply {
-            arrayOf(
-                settingsColorCustomizationSectionLabel,
-                settingsGeneralSettingsLabel,
-                settingsVisibilityLabel,
-                settingsScrollingLabel,
-                settingsFileOperationsLabel,
-                settingsSecurityLabel
-            ).forEach {
-                it.setTextColor(getProperPrimaryColor())
-            }
-        }
+        screen.onResume()
     }
 
-    private fun setupCustomizeColors() {
-        binding.settingsColorCustomizationHolder.setOnClickListener {
-            startCustomizationActivity()
-        }
-    }
+    private fun s(id: Int) = getString(id)
 
-    private fun setupUseEnglish() {
-        binding.apply {
-            settingsUseEnglishHolder.beVisibleIf((config.wasUseEnglishToggled || Locale.getDefault().language != "en") && !isTiramisuPlus())
-            settingsUseEnglish.isChecked = config.useEnglish
-            settingsUseEnglishHolder.setOnClickListener {
-                settingsUseEnglish.toggle()
-                config.useEnglish = settingsUseEnglish.isChecked
-                exitProcess(0)
-            }
-        }
-    }
-
-    private fun setupLanguage() {
-        binding.apply {
-            settingsLanguage.text = Locale.getDefault().displayLanguage
-            settingsLanguageHolder.beVisibleIf(isTiramisuPlus())
-            settingsLanguageHolder.setOnClickListener {
-                launchChangeAppLanguageIntent()
-            }
-        }
-    }
-
-    private fun setupManageFavorites() {
-        binding.settingsManageFavoritesHolder.setOnClickListener {
-            startActivity(Intent(this, FavoritesActivity::class.java))
-        }
-    }
-
-    private fun setupManageShownTabs() {
-        binding.settingsManageTabsHolder.setOnClickListener {
-            ManageVisibleTabsDialog(this)
-        }
-    }
-
-    private fun setupChangeDateTimeFormat() {
-        binding.settingsChangeDateTimeFormatHolder.setOnClickListener {
-            ChangeDateTimeFormatDialog(this) {}
-        }
-    }
-
-    private fun setupFontSize() {
-        binding.settingsFontSize.text = getFontSizeText()
-        binding.settingsFontSizeHolder.setOnClickListener {
-            val items = arrayListOf(
-                RadioItem(FONT_SIZE_SMALL, getString(R.string.small)),
-                RadioItem(FONT_SIZE_MEDIUM, getString(R.string.medium)),
-                RadioItem(FONT_SIZE_LARGE, getString(R.string.large)),
-                RadioItem(FONT_SIZE_EXTRA_LARGE, getString(R.string.extra_large))
-            )
-
-            RadioGroupDialog(this@SettingsActivity, items, config.fontSize) {
-                config.fontSize = it as Int
-                binding.settingsFontSize.text = getFontSizeText()
-            }
-        }
-    }
-
-    private fun setupShowHidden() {
-        binding.settingsShowHidden.isChecked = config.showHidden
-        binding.settingsShowHiddenHolder.setOnClickListener {
-            if (config.showHidden) {
-                toggleShowHidden()
-            } else {
-                handleHiddenFolderPasswordProtection {
-                    toggleShowHidden()
-                }
-            }
-        }
-    }
-
-    private fun toggleShowHidden() {
-        binding.settingsShowHidden.toggle()
-        config.showHidden = binding.settingsShowHidden.isChecked
-    }
-
-    private fun setupEnablePullToRefresh() {
-        binding.apply {
-            settingsEnablePullToRefresh.isChecked = config.enablePullToRefresh
-            settingsEnablePullToRefreshHolder.setOnClickListener {
-                settingsEnablePullToRefresh.toggle()
-                config.enablePullToRefresh = settingsEnablePullToRefresh.isChecked
-            }
-        }
-    }
-
-    private fun setupPressBackTwice() {
-        binding.apply {
-            settingsPressBackTwice.isChecked = config.pressBackTwice
-            settingsPressBackTwiceHolder.setOnClickListener {
-                settingsPressBackTwice.toggle()
-                config.pressBackTwice = settingsPressBackTwice.isChecked
-            }
-        }
-    }
-
-    private fun setupHiddenItemPasswordProtection() {
-        binding.settingsPasswordProtection.isChecked = config.isHiddenPasswordProtectionOn
-        binding.settingsPasswordProtectionHolder.setOnClickListener {
-            val tabToShow = if (config.isHiddenPasswordProtectionOn) config.hiddenProtectionType else SHOW_ALL_TABS
-            SecurityDialog(this, config.hiddenPasswordHash, tabToShow) { hash, type, success ->
-                if (success) {
-                    val hasPasswordProtection = config.isHiddenPasswordProtectionOn
-                    binding.settingsPasswordProtection.isChecked = !hasPasswordProtection
-                    config.isHiddenPasswordProtectionOn = !hasPasswordProtection
-                    config.hiddenPasswordHash = if (hasPasswordProtection) "" else hash
-                    config.hiddenProtectionType = type
-
-                    if (config.isHiddenPasswordProtectionOn) {
-                        val confirmationTextId = if (config.hiddenProtectionType == PROTECTION_FINGERPRINT)
-                            R.string.fingerprint_setup_successfully else R.string.protection_setup_successfully
-                        ConfirmationDialog(this, "", confirmationTextId, R.string.ok, 0) { }
+    private fun page(id: String): SettingsPage? = when (id) {
+        PlentySettingsScreen.MAIN -> main()
+        ACCOUNTS -> accounts()
+        BROWSING -> browsing()
+        CLEAN -> clean()
+        SCANNER -> scanner()
+        SHARING -> sharing()
+        SAFE -> safe()
+        SOON -> soon()
+        ABOUT -> about()
+        ConnectPage.ID -> ConnectPage.page(
+            activity = this,
+            kinds = listOf(FilesSync.SETTINGS to s(R.string.f_sync_kind)),
+            syncNow = {
+                toast(org.fossify.commons.R.string.plenty_connect_syncing)
+                FilesSync.maybeSync(this, force = true) { problem ->
+                    runOnUiThread {
+                        toast(problem ?: s(org.fossify.commons.R.string.plenty_connect_sync_done))
+                        if (!isDestroyed) screen.draw()
                     }
                 }
-            }
-        }
+            },
+            redraw = { screen.draw() },
+        )
+        else -> SharedPages.shared(this, id) { screen.draw() }
     }
 
-    private fun setupAppPasswordProtection() {
-        binding.settingsAppPasswordProtection.isChecked = config.isAppPasswordProtectionOn
-        binding.settingsAppPasswordProtectionHolder.setOnClickListener {
-            val tabToShow = if (config.isAppPasswordProtectionOn) config.appProtectionType else SHOW_ALL_TABS
-            SecurityDialog(this, config.appPasswordHash, tabToShow) { hash, type, success ->
-                if (success) {
-                    val hasPasswordProtection = config.isAppPasswordProtectionOn
-                    binding.settingsAppPasswordProtection.isChecked = !hasPasswordProtection
-                    config.isAppPasswordProtectionOn = !hasPasswordProtection
-                    config.appPasswordHash = if (hasPasswordProtection) "" else hash
-                    config.appProtectionType = type
+    private fun main(): SettingsPage {
+        SharedPages.issuesUrl = "$REPO/issues"
+        return SharedPages.main(
+            context = this,
+            icon = R.drawable.f_ic_folder,
+            description = s(R.string.fs_desc),
+            appSections = listOf(
+                SettingsSection(s(R.string.fs_files), listOf(
+                    SettingsRow.Page(s(R.string.fs_accounts), R.drawable.f_ic_cloud, ACCOUNTS, summary = {
+                        Clouds.all(this).take(3).joinToString(", ") { it.name }.ifEmpty { null }
+                    }),
+                    SettingsRow.Page(s(R.string.fs_browsing), R.drawable.f_ic_folder, BROWSING),
+                    SettingsRow.Page(s(R.string.fs_clean), R.drawable.f_ic_clean, CLEAN),
+                    SettingsRow.Page(s(R.string.fs_scanner), R.drawable.f_ic_scan, SCANNER),
+                    SettingsRow.Page(s(R.string.fs_sharing), R.drawable.f_ic_share, SHARING, summary = { ShareSettings.name(this) }),
+                    SettingsRow.Page(s(R.string.fs_safe), R.drawable.f_ic_lock, SAFE),
+                )),
+                SettingsSection(s(R.string.f_coming_soon), listOf(
+                    SettingsRow.Page(s(R.string.f_coming_soon), R.drawable.f_ic_star, SOON, summary = { s(R.string.fs_soon_summary) }),
+                )),
+            ),
+            helpUrl = "$REPO#readme",
+            aboutPage = ABOUT,
+        )
+    }
 
-                    if (config.isAppPasswordProtectionOn) {
-                        val confirmationTextId = if (config.appProtectionType == PROTECTION_FINGERPRINT)
-                            R.string.fingerprint_setup_successfully else R.string.protection_setup_successfully
-                        ConfirmationDialog(this, "", confirmationTextId, R.string.ok, 0) { }
-                    }
+    // ------------------------------------------------------------------ Accounts and clouds
+
+    private fun accounts(): SettingsPage {
+        val rows = ArrayList<SettingsRow>()
+        Clouds.all(this).forEach { a ->
+            rows += SettingsRow.Action(a.name, value = { s(a.type.label) }, icon = R.drawable.f_ic_cloud) { act ->
+                PlentyDialogs.choose(act, a.name, null, listOf(
+                    PlentyChoice(s(R.string.fs_cloud_open)) { RemoteActivity.open(act, a.id) },
+                    PlentyChoice(s(R.string.fs_cloud_edit)) { AccountFormActivity.edit(act, a.id) },
+                    PlentyChoice(s(R.string.fs_cloud_remove), s(R.string.fs_cloud_remove_info), danger = true) {
+                        Clouds.remove(this, a.id)
+                        FilesSync.changed(this)
+                        screen.draw()
+                    },
+                ))
+            }
+        }
+        rows += SettingsRow.Action(s(R.string.f_add_cloud), icon = R.drawable.f_ic_cloud_add) { it.startActivity(Intent(it, AddCloudActivity::class.java)) }
+        return SettingsPage(ACCOUNTS, s(R.string.fs_accounts), R.drawable.f_ic_cloud, s(R.string.fs_accounts_desc), listOf(
+            SettingsSection(null, rows),
+            SettingsSection(null, listOf(SettingsRow.Note(s(R.string.fs_accounts_note)))),
+        ))
+    }
+
+    // ------------------------------------------------------------------ Browsing
+
+    private fun browsing() = SettingsPage(BROWSING, s(R.string.fs_browsing), R.drawable.f_ic_folder, s(R.string.fs_browsing_desc), listOf(
+        SettingsSection(s(R.string.fs_in_folders), listOf(
+            SettingsRow.Toggle(s(R.string.fs_show_hidden), s(R.string.fs_show_hidden_info), get = { config.showHidden }, set = { config.showHidden = it }),
+            SettingsRow.Action(s(R.string.fs_home_folder), s(R.string.fs_home_folder_info), value = { humanizePath(config.homeFolder) }) {
+                FilePickerDialog(this, config.homeFolder, pickFile = false, showFAB = true) { path ->
+                    config.homeFolder = path
+                    screen.draw()
                 }
-            }
-        }
-    }
-
-    private fun setupFileDeletionPasswordProtection() {
-        binding.settingsFileDeletionPasswordProtection.isChecked = config.isDeletePasswordProtectionOn
-        binding.settingsFileDeletionPasswordProtectionHolder.setOnClickListener {
-            val tabToShow = if (config.isDeletePasswordProtectionOn) config.deleteProtectionType else SHOW_ALL_TABS
-            SecurityDialog(this, config.deletePasswordHash, tabToShow) { hash, type, success ->
-                if (success) {
-                    val hasPasswordProtection = config.isDeletePasswordProtectionOn
-                    binding.settingsFileDeletionPasswordProtection.isChecked = !hasPasswordProtection
-                    config.isDeletePasswordProtectionOn = !hasPasswordProtection
-                    config.deletePasswordHash = if (hasPasswordProtection) "" else hash
-                    config.deleteProtectionType = type
-
-                    if (config.isDeletePasswordProtectionOn) {
-                        val confirmationTextId = if (config.deleteProtectionType == PROTECTION_FINGERPRINT)
-                            R.string.fingerprint_setup_successfully else R.string.protection_setup_successfully
-                        ConfirmationDialog(this, "", confirmationTextId, R.string.ok, 0) { }
-                    }
+            },
+            SettingsRow.Toggle(s(R.string.fs_back_twice), null, get = { config.pressBackTwice }, set = { config.pressBackTwice = it }),
+        )),
+        SettingsSection(s(R.string.fs_opening), listOf(
+            SettingsRow.Toggle(s(R.string.fs_open_as), s(R.string.fs_open_as_info), get = { Opener.enabled(this) }, set = { Opener.setEnabled(this, it) }),
+            SettingsRow.Action(s(R.string.fs_default_apps), s(R.string.fs_default_apps_info)) { a ->
+                try {
+                    a.startActivity(Intent(android.provider.Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS))
+                } catch (_: Exception) {
+                    a.startActivity(Intent(android.provider.Settings.ACTION_SETTINGS))
                 }
-            }
-        }
-    }
-
-    private fun setupKeepLastModified() {
-        binding.apply {
-            settingsKeepLastModified.isChecked = config.keepLastModified
-            settingsKeepLastModifiedHolder.setOnClickListener {
-                settingsKeepLastModified.toggle()
-                config.keepLastModified = settingsKeepLastModified.isChecked
-            }
-        }
-    }
-
-    private fun setupDeleteConfirmation() {
-        binding.apply {
-            settingsSkipDeleteConfirmation.isChecked = config.skipDeleteConfirmation
-            settingsSkipDeleteConfirmationHolder.setOnClickListener {
-                settingsSkipDeleteConfirmation.toggle()
-                config.skipDeleteConfirmation = settingsSkipDeleteConfirmation.isChecked
-            }
-        }
-    }
-
-    private fun setupEnableRootAccess() {
-        binding.apply {
-            settingsEnableRootAccessHolder.beVisibleIf(config.isRootAvailable)
-            settingsEnableRootAccess.isChecked = config.enableRootAccess
-            settingsEnableRootAccessHolder.setOnClickListener {
-                if (!config.enableRootAccess) {
-                    RootHelpers(this@SettingsActivity).askRootIfNeeded {
-                        toggleRootAccess(it)
-                    }
-                } else {
-                    toggleRootAccess(false)
+            },
+        )),
+        SettingsSection(s(R.string.fs_advanced), listOf(
+            SettingsRow.Toggle(s(R.string.fs_root), s(R.string.fs_root_info), get = { config.enableRootAccess }, set = { on ->
+                if (!on) config.enableRootAccess = false
+                else RootHelpers(this).askRootIfNeeded { ok ->
+                    config.enableRootAccess = ok
+                    runOnUiThread { screen.draw() }
                 }
-            }
-        }
+            }, visible = { config.isRootAvailable }),
+        )),
+    ))
+
+    // ------------------------------------------------------------------ Clean-up
+
+    private fun clean() = SettingsPage(CLEAN, s(R.string.fs_clean), R.drawable.f_ic_clean, s(R.string.fs_clean_desc), listOf(
+        SettingsSection(null, listOf(
+            SettingsRow.Choice(s(R.string.fs_clean_large_size), s(R.string.fs_clean_large_info),
+                options = { listOf(50, 100, 250, 500, 1000).map { it to if (it >= 1000) "1 GB" else "$it MB" } },
+                get = { Cleaner.largeMb(this) }, set = { Cleaner.prefs(this).edit().putInt("plenty_files_large_mb", it).apply() }),
+            SettingsRow.Choice(s(R.string.fs_clean_old_screens), s(R.string.fs_clean_old_screens_info),
+                options = { listOf(7, 30, 90, 365).map { it to getString(R.string.fs_days, it) } },
+                get = { Cleaner.screenshotDays(this) }, set = { Cleaner.prefs(this).edit().putInt("plenty_files_screens_days", it).apply() }),
+            SettingsRow.Choice(s(R.string.fs_clean_old_downloads), s(R.string.fs_clean_old_downloads_info),
+                options = { listOf(30, 90, 180, 365).map { it to getString(R.string.fs_days, it) } },
+                get = { Cleaner.downloadDays(this) }, set = { Cleaner.prefs(this).edit().putInt("plenty_files_downloads_days", it).apply() }),
+        )),
+        SettingsSection(null, listOf(SettingsRow.Note(s(R.string.fs_clean_promise)))),
+    ))
+
+    // ------------------------------------------------------------------ Scanner
+
+    private fun scanner() = SettingsPage(SCANNER, s(R.string.fs_scanner), R.drawable.f_ic_scan, s(R.string.fs_scanner_desc), listOf(
+        SettingsSection(s(R.string.fs_scan_taking), listOf(
+            SettingsRow.Toggle(s(R.string.fs_scan_auto), s(R.string.fs_scan_auto_info), get = { ScanSettings.autoCapture(this) }, set = { ScanSettings.setAutoCapture(this, it) }),
+            SettingsRow.Choice(s(R.string.fs_scan_look), null,
+                options = {
+                    listOf(ScanImage.Look.AUTO to s(R.string.s_look_auto), ScanImage.Look.COLOUR to s(R.string.s_look_colour),
+                        ScanImage.Look.GREY to s(R.string.s_look_grey), ScanImage.Look.BLACK_WHITE to s(R.string.s_look_bw))
+                },
+                get = { ScanSettings.look(this) }, set = { ScanSettings.setLook(this, it) }),
+        )),
+        SettingsSection(s(R.string.fs_scan_saving), listOf(
+            SettingsRow.Choice(s(R.string.fs_scan_format), null,
+                options = { listOf("pdf" to "PDF", "jpg" to "JPEG") },
+                get = { ScanSettings.format(this) }, set = { ScanSettings.setFormat(this, it) }),
+            SettingsRow.Choice(s(R.string.fs_scan_page), s(R.string.fs_scan_page_info),
+                options = { listOf("a4" to "A4", "letter" to "US Letter", "fit" to s(R.string.fs_scan_page_fit)) },
+                get = { ScanSettings.pageSize(this) }, set = { ScanSettings.setPageSize(this, it) }),
+            SettingsRow.Action(s(R.string.fs_scan_folder), value = { humanizePath(ScanSettings.folder(this).absolutePath) }) {
+                FilePickerDialog(this, ScanSettings.folder(this).absolutePath, pickFile = false, showFAB = true) { path ->
+                    ScanSettings.setFolder(this, java.io.File(path))
+                    screen.draw()
+                }
+            },
+        )),
+    ))
+
+    // ------------------------------------------------------------------ Sharing
+
+    private fun sharing() = SettingsPage(SHARING, s(R.string.fs_sharing), R.drawable.f_ic_share, s(R.string.fs_sharing_desc), listOf(
+        SettingsSection(null, listOf(
+            SettingsRow.Action(s(R.string.fs_device_name), s(R.string.fs_device_name_info), value = { ShareSettings.name(this) }) { a ->
+                PlentyDialogs.ask(a, s(R.string.fs_device_name), s(R.string.fs_device_name), ShareSettings.name(this)) {
+                    ShareSettings.setName(this, it)
+                    FilesSync.changed(this)
+                    screen.draw()
+                }
+            },
+            SettingsRow.Toggle(s(R.string.fs_visible), s(R.string.fs_visible_info), get = { ShareSettings.visible(this) }, set = { ShareSettings.setVisible(this, it) }),
+            SettingsRow.Toggle(s(R.string.fs_localsend), s(R.string.fs_localsend_info), get = { ShareSettings.localSend(this) }, set = { ShareSettings.setLocalSend(this, it) }),
+            SettingsRow.Action(s(R.string.fs_save_received), value = { humanizePath(ShareSettings.receiveFolder(this).absolutePath) }) {
+                FilePickerDialog(this, ShareSettings.receiveFolder(this).absolutePath, pickFile = false, showFAB = true) { path ->
+                    ShareSettings.setReceiveFolder(this, java.io.File(path))
+                    screen.draw()
+                }
+            },
+        )),
+        SettingsSection(null, listOf(SettingsRow.Note(s(R.string.fs_sharing_note)))),
+    ))
+
+    // ------------------------------------------------------------------ Safe folder
+
+    private fun safe() = SettingsPage(SAFE, s(R.string.fs_safe), R.drawable.f_ic_lock, s(R.string.fs_safe_desc), listOf(
+        SettingsSection(null, listOf(
+            SettingsRow.Note(s(R.string.fs_safe_note)),
+            SettingsRow.Action(s(R.string.fs_safe_open), icon = R.drawable.f_ic_lock) { a ->
+                a.startActivity(Intent(a, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_SAFE, true)
+                    .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))
+            },
+        )),
+    ))
+
+    // ------------------------------------------------------------------ Coming soon
+
+    private fun soon() = SettingsPage(SOON, s(R.string.f_coming_soon), R.drawable.f_ic_star, s(R.string.fs_soon_desc), listOf(
+        SettingsSection(s(R.string.fs_soon_clouds), listOf(
+            soonRow(R.string.f_soon_big_clouds, R.string.f_soon_big_clouds_info),
+            soonRow(R.string.f_soon_proton, R.string.f_soon_proton_info),
+        )),
+        SettingsSection(s(R.string.fs_soon_more), listOf(
+            soonRow(R.string.f_soon_server_send, R.string.f_soon_server_send_info),
+            soonRow(R.string.f_soon_sync, R.string.f_soon_sync_info),
+            soonRow(R.string.f_soon_vault, R.string.f_soon_vault_info),
+            soonRow(R.string.fs_scan_text, R.string.fs_scan_text_info),
+            soonRow(R.string.fs_soon_wifi, R.string.fs_soon_wifi_info),
+            soonRow(R.string.fs_soon_plenty, R.string.fs_soon_plenty_info),
+        )),
+    ))
+
+    private fun soonRow(title: Int, info: Int) = SettingsRow.Action(s(title), s(info), value = { s(R.string.f_soon) }) { a ->
+        PlentyDialogs.show(a, s(title), s(info), s(org.fossify.commons.R.string.ok), {})
     }
 
-    private fun toggleRootAccess(enable: Boolean) {
-        binding.settingsEnableRootAccess.isChecked = enable
-        config.enableRootAccess = enable
+    // ------------------------------------------------------------------ About
+
+    private fun about() = SettingsPage(
+        ABOUT, s(org.fossify.commons.R.string.plenty_about), org.fossify.commons.R.drawable.plenty_ic_about, s(R.string.fs_about_desc), listOf(
+            SettingsSection(null, listOf(
+                SettingsRow.Action(s(R.string.fs_version), value = { BuildConfig.VERSION_NAME }) {},
+                SettingsRow.Action(s(R.string.fs_licence), value = { "GPL-3.0" }) { SharedPages.openLink(it, "$REPO/blob/main/LICENSE") },
+                SettingsRow.Action(s(R.string.fs_source), value = { REPO.removePrefix("https://") }) { SharedPages.openLink(it, REPO) },
+            )),
+            SettingsSection(s(R.string.fs_thanks), listOf(SettingsRow.Note(s(R.string.fs_thanks_text)))),
+            SettingsSection(null, listOf(SettingsRow.Note(s(R.string.fs_privacy)))),
+        )
+    )
+
+    companion object {
+        const val ACCOUNTS = "accounts"
+        const val BROWSING = "browsing"
+        const val CLEAN = "clean"
+        const val SCANNER = "scanner"
+        const val SHARING = "sharing"
+        const val SAFE = "safe"
+        const val SOON = "soon"
+        const val ABOUT = "about"
+        private const val REPO = "https://github.com/d-plenty/plenty-files"
+
+        fun open(activity: Activity) = activity.startActivity(Intent(activity, SettingsActivity::class.java))
     }
 }

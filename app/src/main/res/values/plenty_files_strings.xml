@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tabs -->
+    <string name="f_tab_clean">Clean</string>
+    <string name="f_tab_browse">Browse</string>
+    <string name="f_tab_scan">Scan</string>
+    <string name="f_tab_share">Share</string>
+    <string name="f_files">Files</string>
+
+    <!-- Browse -->
+    <string name="f_search_hint">Search this phone</string>
+    <string name="f_search_in">Search in %s</string>
+    <string name="f_categories">Categories</string>
+    <string name="f_collections">Collections</string>
+    <string name="f_storage_and_clouds">Storage and clouds</string>
+    <string name="f_add">Add</string>
+    <string name="f_cat_downloads">Downloads</string>
+    <string name="f_cat_images">Images</string>
+    <string name="f_cat_videos">Videos</string>
+    <string name="f_cat_audio">Audio</string>
+    <string name="f_cat_documents">Documents</string>
+    <string name="f_cat_apps">Apps</string>
+    <string name="f_cat_archives">Zip files</string>
+    <string name="f_cat_other">Other</string>
+    <string name="f_favourites">Favourites</string>
+    <string name="f_safe_folder">Safe folder</string>
+    <string name="f_bin">Bin</string>
+    <string name="f_safe_unlock">Unlock to see what\'s inside</string>
+    <string name="f_safe_needs_lock">The safe folder needs a screen lock (PIN, pattern, password or fingerprint) on this phone first. Set one in Android\'s settings, under Security.</string>
+    <string name="f_safe_moved">Moved %d to the safe folder</string>
+    <string name="f_safe_move">Move to safe folder</string>
+    <string name="f_sync_kind">Settings and saved clouds</string>
+    <string name="f_this_phone">This phone</string>
+    <string name="f_sd_card">SD card</string>
+    <string name="f_usb_drive">USB drive</string>
+    <string name="f_free">%s free</string>
+    <string name="f_used_of">%1$s of %2$s used</string>
+    <string name="f_eject">Eject safely</string>
+    <string name="f_eject_how">Android lets you eject a card or drive from its storage settings. Opening them now.</string>
+    <string name="f_no_favourites">No favourites yet. In any folder, tap ⋮ then Add to favourites.</string>
+    <string name="f_add_favourite">Add to favourites</string>
+    <string name="f_remove_favourite">Remove from favourites</string>
+    <string name="f_other_apps_folder">A folder from another app</string>
+    <string name="f_other_apps_folder_info">Google Drive, OneDrive, Dropbox and others show up here when their app is on your phone.</string>
+    <string name="f_add_cloud">Add a cloud or share</string>
+    <string name="f_remove_place">Remove from Plenty Files</string>
+    <string name="f_remove_place_sure">Remove %s from Plenty Files? Nothing is deleted: the files stay where they are.</string>
+    <string name="f_folder_options">Folder options</string>
+    <string name="f_sort">Sort</string>
+    <string name="f_view">View</string>
+    <string name="f_new">New</string>
+    <string name="f_show_hidden">Show hidden files</string>
+    <string name="f_hide_hidden">Hide hidden files</string>
+    <string name="f_open_in_browse">Open in Browse</string>
+    <string name="f_settings">Settings</string>
+
+    <!-- First open -->
+    <string name="f_privacy_note_title">Files stay where you put them</string>
+    <string name="f_privacy_note">On this phone or in the clouds you add. Plenty Files never copies them anywhere else, and Plenty Connect only keeps your settings.</string>
+    <string name="f_access_title">See all your files</string>
+    <string name="f_access_body">To be a full file manager, Plenty Files needs Android\'s \"All files access\". It\'s only used on this phone: nothing is sent anywhere.\n\nOn the next screen, turn on Allow access to manage all files.</string>
+    <string name="f_access_go">Continue</string>
+    <string name="f_access_later">Not now</string>
+    <string name="f_access_needed">Plenty Files can\'t see your files without this. You can turn it on any time in Settings.</string>
+    <string name="f_access_grant">Allow access</string>
+
+    <!-- Clean -->
+    <string name="f_clean_summary">%1$s of %2$s used</string>
+    <string name="f_clean_can_free">You can free up about %s without losing anything.</string>
+    <string name="f_clean_nothing">Nothing to clean right now. Nice and tidy.</string>
+    <string name="f_clean_looking">Looking through your files…</string>
+    <string name="f_storage_map">See storage map</string>
+    <string name="f_clean_review">Review</string>
+    <string name="f_clean_junk">Junk files</string>
+    <string name="f_clean_junk_body">%s of thumbnails, leftover temp files and empty folders.</string>
+    <string name="f_clean_cache">App caches</string>
+    <string name="f_clean_cache_body">Apps rebuild these when needed. Android asks you to confirm.</string>
+    <string name="f_clean_duplicates">Duplicate files</string>
+    <string name="f_clean_duplicates_body">%1$d files saved more than once (%2$s). One copy of each is always kept.</string>
+    <string name="f_clean_large">Large files</string>
+    <string name="f_clean_large_body">%1$d files over 100 MB you haven\'t opened in 3 months (%2$s).</string>
+    <string name="f_clean_screenshots">Old screenshots</string>
+    <string name="f_clean_screenshots_body">%1$d screenshots older than 30 days (%2$s).</string>
+    <string name="f_clean_downloads">Old downloads</string>
+    <string name="f_clean_downloads_body">%1$d downloads older than 90 days (%2$s).</string>
+    <string name="f_clean_apks">Installed app files</string>
+    <string name="f_clean_apks_body">%1$d .apk files for apps that are already installed (%2$s).</string>
+    <string name="f_clean_note">Nothing is deleted until you\'ve checked the list. Anything removed goes to the bin for 30 days.</string>
+    <string name="f_clean_pick_title">%s</string>
+    <string name="f_clean_selected">%1$d chosen · %2$s</string>
+    <string name="f_clean_move_to_bin">Move to bin</string>
+    <string name="f_clean_select_all">Choose all</string>
+    <string name="f_clean_select_none">Choose none</string>
+    <string name="f_clean_done">Moved %1$d files to the bin (%2$s).</string>
+    <string name="f_clean_keep_one">Leave at least one copy of each file unticked, so it isn\'t lost.</string>
+    <string name="f_dup_group">%d copies</string>
+    <string name="f_storage_map_title">Storage map</string>
+    <string name="f_used_of_total">used of %s</string>
+    <string name="f_cat_system">System (Android)</string>
+    <string name="f_cat_free">Free</string>
+    <string name="f_free_up">Free up space</string>
+
+    <!-- Scan -->
+    <string name="f_scan_title">Scan a document</string>
+    <string name="f_scan_body">Point your camera at a page. Plenty Files finds its edges, straightens it and cleans it up.</string>
+    <string name="f_scan_start">Start scanning</string>
+    <string name="f_scan_from_photos">From your photos</string>
+    <string name="f_scan_recent">Recent scans</string>
+    <string name="f_scan_none">Your scans will show up here.</string>
+
+    <!-- Scanner -->
+    <string name="s_camera_needed">The scanner needs the camera. You can still scan from your photos.</string>
+    <string name="s_no_camera">The camera couldn\'t start.</string>
+    <string name="s_flash_auto">Flash: auto</string>
+    <string name="s_flash_on">Flash: on</string>
+    <string name="s_flash_off">Flash: off</string>
+    <string name="s_auto_capture">Auto capture</string>
+    <string name="s_looking">Looking for the page…</string>
+    <string name="s_found">Page found · hold still</string>
+    <string name="s_mode_document">Document</string>
+    <string name="s_mode_receipt">Receipt</string>
+    <string name="s_mode_id">ID card</string>
+    <string name="s_mode_book">Book</string>
+    <string name="s_selected">Selected</string>
+    <string name="s_take_photo">Take photo</string>
+    <string name="s_review">Review and save</string>
+    <plurals name="s_pages">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+    <string name="s_discard_title">Throw away this scan?</string>
+    <string name="s_discard_body">The pages you\'ve taken haven\'t been saved yet.</string>
+    <string name="s_discard_body_save">It hasn\'t been saved yet.</string>
+    <string name="s_discard">Throw away</string>
+    <string name="s_keep_editing">Keep editing</string>
+    <string name="s_save_title">Save scan</string>
+    <string name="s_default_name">Scan %s</string>
+    <string name="s_page_n">Page %d</string>
+    <string name="s_add_page">Add page</string>
+    <string name="s_corners">Corners</string>
+    <string name="s_rotate">Rotate</string>
+    <string name="s_remove">Remove</string>
+    <string name="s_look_auto">Auto</string>
+    <string name="s_look_colour">Colour</string>
+    <string name="s_look_grey">Grey</string>
+    <string name="s_look_bw">B&amp;W</string>
+    <string name="s_save">Save</string>
+    <string name="s_saving">Saving…</string>
+    <string name="s_done">Done</string>
+    <string name="s_whole_photo">Whole photo</string>
+    <string name="s_corners_help">Drag each corner onto the corner of the page.</string>
+    <string name="s_to_documents">Documents › Scans</string>
+    <string name="s_to_downloads">Download › Scans</string>
+
+    <!-- Share -->
+    <string name="f_share_send">Send</string>
+    <string name="f_share_receive">Receive</string>
+    <string name="f_share_other_ways">Other ways to send</string>
+    <string name="f_share_qr">QR code</string>
+    <string name="f_share_qr_body">Scan the code on their Receive screen</string>
+    <string name="f_share_bt">Bluetooth</string>
+    <string name="f_share_bt_body">For small files when there\'s no Wi-Fi</string>
+    <string name="f_share_apps">Other apps</string>
+    <string name="f_share_apps_body">Signal, email or any app on your phone</string>
+    <string name="f_share_pick">Choose what to send</string>
+    <string name="sh_nearby">Nearby on your Wi-Fi</string>
+    <string name="sh_nearby_none">Phones and computers with Plenty Files or LocalSend open on this Wi-Fi show up here.</string>
+    <string name="sh_localsend">LocalSend</string>
+    <string name="sh_visible_as">Phones nearby see this phone as \"%s\". Change it in Settings, Sharing.</string>
+    <string name="sh_choose_files">Choose files to send</string>
+    <string name="sh_send_to">Send %s to</string>
+    <string name="sh_sending">Sending to %s…</string>
+    <string name="sh_sent">Sent to %s</string>
+    <string name="sh_declined">%s said no.</string>
+    <string name="sh_busy">%s is busy with another transfer.</string>
+    <string name="sh_failed">Couldn\'t send: %s</string>
+    <string name="sh_scan_their_code">Scan their code</string>
+    <string name="sh_not_a_code">That isn\'t a Plenty Files code.</string>
+    <string name="sh_receive_title">Ready to receive</string>
+    <string name="sh_receive_body">Phones and computers on this Wi-Fi can send to \"%s\" while this screen is open. You\'re asked before anything arrives.</string>
+    <string name="sh_receive_code">Or scan this with Plenty Files on the other phone</string>
+    <string name="sh_no_wifi">Connect to Wi-Fi to send and receive nearby.</string>
+    <string name="sh_accept_title">%s wants to send you</string>
+    <string name="sh_accept">Accept</string>
+    <string name="sh_decline">Decline</string>
+    <string name="sh_received">Received %s</string>
+    <string name="sh_saved_in">Saved in %s</string>
+    <string name="sh_open_folder">Open the folder</string>
+    <string name="sh_bluetooth_missing">Bluetooth sharing isn\'t available, so pick it from the list.</string>
+    <string name="sh_from_app">Send nearby</string>
+
+
+    <!-- Deleting -->
+    <string name="f_move_to_bin">Move to bin</string>
+    <string name="f_move_to_bin_question">Move %s to the bin? You can put it back for 30 days.</string>
+    <string name="f_cant_bin_title">Can\'t go in the bin</string>
+    <string name="f_cant_bin_body">Some of these are on a drive Plenty Files can\'t keep a bin on. Delete them for good instead? This can\'t be undone.</string>
+    <string name="f_delete_for_good">Delete for good</string>
+
+    <!-- Clouds -->
+    <string name="c_nextcloud">Nextcloud</string>
+    <string name="c_opencloud">OpenCloud</string>
+    <string name="c_owncloud">ownCloud</string>
+    <string name="c_seafile">Seafile</string>
+    <string name="c_smb">SMB share</string>
+    <string name="c_webdav">WebDAV</string>
+    <string name="c_sftp">SFTP</string>
+    <string name="c_ftp">FTP</string>
+    <string name="c_s3">S3 storage</string>
+    <string name="c_group_self_hosted">Self-hosted</string>
+    <string name="c_group_online">Online clouds</string>
+    <string name="c_group_network">Home network and servers</string>
+    <string name="c_group_other">Something else</string>
+    <string name="c_add_title">Add a cloud or share</string>
+    <string name="c_add_desc">Browse it like a folder on this phone. Your files stay where they are.</string>
+    <string name="c_search">Search services</string>
+    <string name="c_own_service">Your own service</string>
+    <string name="c_own_service_info">Anything that speaks WebDAV, SMB, SFTP, FTP or S3: pick the one it uses.</string>
+    <string name="c_rclone">rclone import</string>
+    <string name="c_rclone_info">Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).</string>
+    <string name="c_note">Sign-ins are encrypted on this phone. With Plenty Connect, your saved clouds (not their passwords) go to your server too, so a new phone is set up in one scan. Your files never do.</string>
+    <string name="c_google_drive">Google Drive</string>
+    <string name="c_onedrive">OneDrive</string>
+    <string name="c_dropbox">Dropbox</string>
+    <string name="c_proton">Proton Drive</string>
+    <string name="c_via_app_title">%s through its app</string>
+    <string name="c_via_app_body">Signing in to %1$s straight from Plenty Files is coming soon. For now, if the %1$s app is on your phone, pick its folder on the next screen and Plenty Files can open it.</string>
+    <string name="c_pick_folder">Pick a folder</string>
+    <string name="c_added">%s added</string>
+    <string name="c_name">Name</string>
+    <string name="c_address">Server address</string>
+    <string name="c_address_hint_web">https://cloud.example.com</string>
+    <string name="c_address_hint_host">192.168.1.10 or nas.local</string>
+    <string name="c_user">Username</string>
+    <string name="c_password">Password</string>
+    <string name="c_app_password">App password</string>
+    <string name="c_app_password_info">Nextcloud, OpenCloud and ownCloud let you make a password just for this app (Settings, Security). That way your main password stays private and you can take the app\'s access away any time.</string>
+    <string name="c_share">Share name</string>
+    <string name="c_share_hint">e.g. media</string>
+    <string name="c_folder">Start in folder</string>
+    <string name="c_port">Port</string>
+    <string name="c_bucket">Bucket</string>
+    <string name="c_region">Region</string>
+    <string name="c_access_key">Access key</string>
+    <string name="c_secret_key">Secret key</string>
+    <string name="c_secure_ftp">Use FTPS (encrypted)</string>
+    <string name="c_test_and_save">Check and save</string>
+    <string name="c_checking">Checking…</string>
+    <string name="c_cant_connect">Couldn\'t connect: %s</string>
+    <string name="c_plain_http">That address isn\'t encrypted (http). Plenty Files only uses http for addresses on your own network. Use https, or a local address like 192.168.x.x.</string>
+    <string name="c_fill_in">Fill in %s.</string>
+    <string name="c_empty_folder">This folder is empty.</string>
+    <string name="c_loading">Loading…</string>
+    <string name="c_upload">Upload from this phone</string>
+    <string name="c_new_folder">New folder</string>
+    <string name="c_download">Save to this phone</string>
+    <string name="c_saved_to">Saved to %s</string>
+    <string name="c_uploaded">Uploaded %d</string>
+    <string name="c_open_failed">Couldn\'t open it: %s</string>
+    <string name="c_delete_sure">Delete %1$s from %2$s? It doesn\'t go in this phone\'s bin.</string>
+    <string name="c_rename">Rename</string>
+    <string name="c_needs_password">Type the password for %s again (passwords never sync between phones).</string>
+    <string name="c_fingerprint_new">This server\'s key is new to Plenty Files:
+
+%s
+
+Check it matches the server before you trust it.</string>
+    <string name="c_fingerprint_changed">The server\'s key has CHANGED since last time. This can mean someone is pretending to be your server. Only carry on if you changed it yourself.
+
+New key:
+%s</string>
+    <string name="c_trust">Trust it</string>
+    <string name="f_try_again">Try again</string>
+    <string name="c_rclone_none">No WebDAV, SMB, SFTP, FTP or S3 remotes were found in that file.</string>
+    <string name="c_rclone_added">Added %d. Open each one to type its password.</string>
+
+    <!-- Coming soon -->
+    <string name="f_coming_soon">Coming soon</string>
+    <string name="f_soon">Soon</string>
+    <string name="f_soon_big_clouds">Google Drive, OneDrive and Dropbox sign-in</string>
+    <string name="f_soon_big_clouds_info">Signing in to these straight from Plenty Files needs Plenty Files registered with Google, Microsoft and Dropbox first. Until then, their folders open through \"A folder from another app\" when their app is on your phone.</string>
+    <string name="f_soon_proton">Proton Drive</string>
+    <string name="f_soon_proton_info">Proton Drive doesn\'t have an open way for other apps to sign in yet.</string>
+    <string name="f_soon_server_send">Send through Plenty Connect</string>
+    <string name="f_soon_server_send_info">Send full-quality files, end-to-end encrypted, to someone on your Plenty Connect server, even when you\'re not home. The file is wiped from the server once it arrives.</string>
+    <string name="f_soon_sync">Folder sync</string>
+    <string name="f_soon_sync_info">Keep a folder on this phone and a cloud folder the same, both ways.</string>
+    <string name="f_soon_vault">Encrypted cloud folders</string>
+    <string name="f_soon_vault_info">Keep files encrypted inside any cloud, so only your phone can read them.</string>
+
+    <!-- Settings -->
+    <string name="fs_desc">How Plenty Files looks and works, your clouds, the scanner and your data.</string>
+    <string name="fs_files">Files and clouds</string>
+    <string name="fs_browsing">Browsing</string>
+    <string name="fs_browsing_desc">What you see in folders and how files open.</string>
+    <string name="fs_show_hidden">Show hidden files</string>
+    <string name="fs_show_hidden_info">Files and folders whose names start with a dot. Most are settings other apps keep.</string>
+    <string name="fs_pull_refresh">Pull down to refresh</string>
+    <string name="fs_back_twice">Press back twice to leave</string>
+    <string name="fs_root">Root access</string>
+    <string name="fs_root_info">On a rooted phone, lets Plenty Files open system folders. Only turn this on if you know what it does.</string>
+    <string name="fs_home_folder">Home folder</string>
+    <string name="fs_home_folder_info">Where This phone opens.</string>
+    <string name="fs_open_as">Open documents in Plenty Files</string>
+    <string name="fs_open_as_info">PDFs, text and Markdown files open in Plenty Files\' own viewer and editor. Turn off to pick another app each time.</string>
+    <string name="fs_clean">Clean-up</string>
+    <string name="fs_clean_desc">What Clean looks for.</string>
+    <string name="fs_clean_large_size">Large file size</string>
+    <string name="fs_clean_old_screens">Old screenshots after</string>
+    <string name="fs_clean_old_downloads">Old downloads after</string>
+    <string name="fs_days">%d days</string>
+    <string name="fs_scanner">Scanner</string>
+    <string name="fs_scanner_desc">How scans are saved.</string>
+    <string name="fs_scan_folder">Save scans to</string>
+    <string name="fs_scan_format">Save as</string>
+    <string name="fs_scan_look">Look</string>
+    <string name="fs_scan_text">Searchable text</string>
+    <string name="fs_scan_text_info">Reads the words in your scans, on the phone, so you can search inside the PDFs. Needs a one-time download of about 20 MB.</string>
+    <string name="fs_sharing">Sharing</string>
+    <string name="fs_sharing_desc">Sending to phones nearby.</string>
+    <string name="fs_device_name">This phone\'s name</string>
+    <string name="fs_device_name_info">What phones nearby see when you send or receive.</string>
+    <string name="fs_visible">Visible to phones nearby</string>
+    <string name="fs_visible_info">Lets other phones on the same Wi-Fi see this phone in their list. You\'re always asked before anything arrives.</string>
+    <string name="fs_localsend">Work with LocalSend</string>
+    <string name="fs_localsend_info">Plenty Files can send to and receive from the LocalSend app on phones and computers.</string>
+    <string name="fs_save_received">Save received files to</string>
+    <string name="fs_accounts">Accounts and clouds</string>
+    <string name="fs_accounts_desc">Your clouds and network shares. Sign-ins are encrypted on this phone.</string>
+    <string name="fs_about_desc">Plenty Files, its licence and the code.</string>
+    <string name="fs_version">Version</string>
+    <string name="fs_licence">Licence</string>
+    <string name="fs_source">Source code</string>
+    <string name="fs_privacy">No ads, no analytics, no tracking. Your files never leave your phone unless you send them somewhere: a cloud you added, or a phone you share with. Built on Fossify File Manager.</string>
+    <string name="fs_added">%d added</string>
+    <plurals name="f_n_files">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+</resources>

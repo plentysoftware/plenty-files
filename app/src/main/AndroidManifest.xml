@@ -177,6 +177,77 @@
             android:parentActivityName=".activities.MainActivity" />
 
         <activity
+            android:name=".clouds.AddCloudActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".clouds.AccountFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".clouds.RemoteActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".clean.CleanReviewActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".clean.StorageMapActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".scan.ScanActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize" />
+
+        <activity
+            android:name=".scan.ScanSaveActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".share.SendActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter android:label="@string/sh_from_app">
+                <action android:name="android.intent.action.SEND" />
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".share.ReceiveActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".pdf.PdfActivity"
+            android:exported="true"
+            android:label="@string/pdf_tools"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <action android:name="android.intent.action.EDIT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/pdf" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".pdf.PdfMarkActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".pdf.PdfPagesActivity"
+            android:exported="false" />
+
+        <activity
             android:name="org.fossify.commons.activities.AboutActivity"
             android:configChanges="orientation|screenSize"
             android:exported="false"
