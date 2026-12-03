@@ -85,6 +85,13 @@ android {
     }
 }
 
+// Two libraries each bring Bouncy Castle (the 1.72 "jdk15to18" build and the newer "jdk18on" one): keep the newer.
+configurations.all {
+    exclude(group = "org.bouncycastle", module = "bcprov-jdk15to18")
+    exclude(group = "org.bouncycastle", module = "bcpkix-jdk15to18")
+    exclude(group = "org.bouncycastle", module = "bcutil-jdk15to18")
+}
+
 dependencies {
     implementation(libs.fossify.commons)
     implementation(libs.kotlinx.serialization.json)
