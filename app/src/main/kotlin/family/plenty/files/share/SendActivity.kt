@@ -65,7 +65,7 @@ class SendActivity : FilesBaseActivity() {
         intent.getParcelableArrayListExtra<Uri>(URIS)?.let { incoming.addAll(it) }
         if (intent.action == Intent.ACTION_SEND) (intent.getParcelableExtra<Uri>(Intent.EXTRA_STREAM))?.let { incoming.add(it) }
         if (intent.action == Intent.ACTION_SEND_MULTIPLE) intent.getParcelableArrayListExtra<Uri>(Intent.EXTRA_STREAM)?.let { incoming.addAll(it) }
-        Nearby.start(this) { runOnUiThread { if (!isDestroyed && !busy) draw() } }
+        Nearby.start(this, "send") { runOnUiThread { if (!isDestroyed && !busy) draw() } }
         if (incoming.isNotEmpty()) got(incoming) else if (savedInstanceState == null) {
             try {
                 pickFiles.launch(arrayOf("*/*"))
@@ -122,6 +122,11 @@ class SendActivity : FilesBaseActivity() {
             FilesUi.row(this, FilesUi.tile(this, R.drawable.f_ic_bluetooth, FilesUi.ink(this, "blue"), 38, 20), getString(R.string.f_share_bt), getString(R.string.f_share_bt_body), FilesUi.chevron(this)) { bluetooth() },
             FilesUi.row(this, FilesUi.tile(this, R.drawable.f_ic_apps_share, FilesUi.ink(this, "purple"), 38, 20), getString(R.string.f_share_apps), getString(R.string.f_share_apps_body), FilesUi.chevron(this)) { apps() },
         )))
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        Nearby.stop("send")
     }
 
     private fun shareIntent(): Intent {

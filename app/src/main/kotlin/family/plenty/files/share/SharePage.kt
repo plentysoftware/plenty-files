@@ -32,9 +32,12 @@ class SharePage(private val activity: Activity) : ScrollView(activity) {
 
     private fun dp(v: Int) = PlentyUi.dp(activity, v)
 
+    /** The tab went away: stop listening for phones nearby. */
+    fun hidden() = Nearby.stop("share-tab")
+
     fun refresh() {
         draw()
-        Nearby.start(activity) { activity.runOnUiThread { if (!activity.isDestroyed) draw() } }
+        Nearby.start(activity, "share-tab") { activity.runOnUiThread { if (!activity.isDestroyed) draw() } }
     }
 
     private fun draw() {

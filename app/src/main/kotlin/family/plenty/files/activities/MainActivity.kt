@@ -171,12 +171,15 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
             if (inFolder) items.refreshFragment()
             clean?.takeIf { tab == CLEAN }?.refresh()
             scan?.takeIf { tab == SCAN }?.refresh()
+            share?.takeIf { tab == SHARE }?.refresh()
         }
     }
 
     override fun onPause() {
         super.onPause()
         if (inFolder) items.finishActMode()
+        // nothing listens for phones nearby while Plenty Files is in the background
+        share?.hidden()
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -231,6 +234,7 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
 
     private fun showTab(id: String) {
         if (tab == BROWSE && id != BROWSE && inFolder) items.finishActMode()
+        if (tab == SHARE && id != SHARE) share?.hidden()
         tab = id
         for (i in 0 until content.childCount) content.getChildAt(i).visibility = View.GONE
         when (id) {

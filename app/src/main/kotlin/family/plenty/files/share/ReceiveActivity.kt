@@ -42,10 +42,10 @@ class ReceiveActivity : FilesBaseActivity(), LocalSend.Listener {
     override fun onResume() {
         super.onResume()
         LocalSend.listener = this
+        Nearby.start(this, "receive") {}
         org.fossify.commons.helpers.ensureBackgroundThread {
             try {
                 LocalSend.ensureServer(this)
-                LocalSend.discover(this)
             } catch (_: Exception) {
             }
             runOnUiThread { if (!isDestroyed) draw() }
@@ -56,6 +56,7 @@ class ReceiveActivity : FilesBaseActivity(), LocalSend.Listener {
         super.onPause()
         // nothing comes in once you've left this screen
         if (LocalSend.listener === this) LocalSend.listener = null
+        Nearby.stop("receive")
     }
 
     private fun draw() {

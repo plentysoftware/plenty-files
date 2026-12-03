@@ -246,6 +246,8 @@ object LocalSend {
     var listener: Listener? = null
 
     private val sessions = ConcurrentHashMap<String, Incoming>()
+    private val used: MutableSet<String> = ConcurrentHashMap.newKeySet()
+    private val asking = java.util.concurrent.atomic.AtomicBoolean(false)
 
     /** Starts the encrypted server (answers phones nearby; files only come in while [listener] is set). */
     @Synchronized
@@ -344,7 +346,10 @@ object LocalSend {
         val req = parse(input) ?: return respond(out, 400)
         val from = sock.inetAddress?.hostAddress ?: ""
         when {
-            req.path == "$API/info" && req.method == "GET" -> respond(out, 200, info(c, withPort = false).toString())
+            req.path == "$API/info" && req.method == "GET" -> {
+                if (!ShareSettings.visible(c) && listener == null) return respond(out, 403)
+                respond(out, 200, info(c, withPort = false).toString())
+            }
             req.path == "$API/register" && req.method == "POST" -> {
                 val body = String(readAll(req.body, 64 * 1024))
                 try {
@@ -369,7 +374,14 @@ object LocalSend {
                 }.toList()
                 if (files.isEmpty()) return respond(out, 204)
                 val session = Incoming(UUID.randomUUID().toString(), sender, files)
-                if (!l.ask(session)) return respond(out, 403)
+                // one question on screen at a time: anyone else sending meanwhile is told this phone is busy
+                if (!asking.compareAndSet(false, true)) return respond(out, 409)
+                val yes = try {
+                    l.ask(session)
+                } finally {
+                    asking.set(false)
+                }
+                if (!yes) return respond(out, 403)
                 sessions[session.sessionId] = session
                 val tokens = JSONObject()
                 files.forEach { tokens.put(it.id, it.token) }
@@ -378,7 +390,7 @@ object LocalSend {
             req.path == "$API/upload" && req.method == "POST" -> {
                 val session = sessions[req.query["sessionId"]] ?: return respond(out, 403)
                 val f = session.files.firstOrNull { it.id == req.query["fileId"] } ?: return respond(out, 403)
-                if (f.token != req.query["token"]) return respond(out, 403)
+                if (f.token != req.query["token"] || !used.add(f.token)) return respond(out, 403)
                 val l = listener ?: return respond(out, 403)
                 val dir = ShareSettings.receiveFolder(c).apply { mkdirs() }
                 var target = File(dir, f.name)
@@ -394,6 +406,8 @@ object LocalSend {
                         while (true) {
                             val r = req.body.read(buf)
                             if (r < 0) break
+                            // never more than the sender said it would send
+                            if (f.size > 0 && done + r > f.size) throw java.io.IOException("too large")
                             o.write(buf, 0, r)
                             md.update(buf, 0, r)
                             done += r
@@ -508,21 +522,37 @@ object LocalSend {
         override fun getAcceptedIssuers(): Array<X509Certificate> = emptyArray()
     })
 
-    private fun clientSocket(c: Context, host: String, port: Int, https: Boolean): Socket {
+    /**
+     * The connection to a peer. When we know the peer's fingerprint (from the Wi-Fi announcement or its QR code),
+     * its certificate must match it, so nothing else on the network can pretend to be that phone.
+     */
+    private fun clientSocket(c: Context, host: String, port: Int, https: Boolean, expect: String? = null): Socket {
         val raw = Socket()
         raw.connect(InetSocketAddress(host, port), 8000)
         raw.soTimeout = 60_000
         if (!https) return raw
         val ctx = SSLContext.getInstance("TLS").apply { init(null, trustAll, SecureRandom()) }
-        return (ctx.socketFactory.createSocket(raw, host, port, true) as SSLSocket).apply { startHandshake() }
+        val s = (ctx.socketFactory.createSocket(raw, host, port, true) as SSLSocket).apply { startHandshake() }
+        if (expect != null && expect.length == 64) {
+            val cert = s.session.peerCertificates.firstOrNull()
+            val got = cert?.let { MessageDigest.getInstance("SHA-256").digest(it.encoded).joinToString("") { b -> "%02X".format(b) } }
+            if (got == null || !got.equals(expect, true)) {
+                try {
+                    s.close()
+                } catch (_: Exception) {
+                }
+                throw java.io.IOException("not the phone it says it is")
+            }
+        }
+        return s
     }
 
     /** One request; the body is streamed from [body]. Returns the status and the answer's body. */
-    private fun request(c: Context, host: String, port: Int, https: Boolean, method: String, path: String, body: ByteArray?, type: String): Pair<Int, ByteArray> =
-        stream(c, host, port, https, method, path, body?.size?.toLong() ?: 0, type, body?.let { { o: OutputStream -> o.write(it) } })
+    private fun request(c: Context, host: String, port: Int, https: Boolean, method: String, path: String, body: ByteArray?, type: String, expect: String? = null): Pair<Int, ByteArray> =
+        stream(c, host, port, https, method, path, body?.size?.toLong() ?: 0, type, expect, body?.let { { o: OutputStream -> o.write(it) } })
 
-    private fun stream(c: Context, host: String, port: Int, https: Boolean, method: String, path: String, length: Long, type: String, write: ((OutputStream) -> Unit)?): Pair<Int, ByteArray> {
-        clientSocket(c, host, port, https).use { s ->
+    private fun stream(c: Context, host: String, port: Int, https: Boolean, method: String, path: String, length: Long, type: String, expect: String?, write: ((OutputStream) -> Unit)?): Pair<Int, ByteArray> {
+        clientSocket(c, host, port, https, expect).use { s ->
             val o = s.getOutputStream()
             o.write("$method $path HTTP/1.1\r\nHost: $host:$port\r\nContent-Type: $type\r\nContent-Length: $length\r\nConnection: close\r\n\r\n".toByteArray())
             write?.invoke(o)
@@ -560,7 +590,7 @@ object LocalSend {
             }
             val body = JSONObject().put("info", info(c)).put("files", meta).toString().toByteArray()
             val q = if (pin != null) "?pin=$pin" else ""
-            val (code, answer) = request(c, peer.host, peer.port, peer.https, "POST", "$API/prepare-upload$q", body, "application/json")
+            val (code, answer) = request(c, peer.host, peer.port, peer.https, "POST", "$API/prepare-upload$q", body, "application/json", peer.fingerprint)
             when (code) {
                 200 -> Unit
                 204 -> return null
@@ -575,7 +605,7 @@ object LocalSend {
             files.forEachIndexed { i, f ->
                 val token = tokens.optString("f$i").ifEmpty { return@forEachIndexed }
                 val path = "$API/upload?sessionId=${enc(session)}&fileId=f$i&token=${enc(token)}"
-                val (up, _) = stream(c, peer.host, peer.port, peer.https, "POST", path, f.size, "application/octet-stream") { out ->
+                val (up, _) = stream(c, peer.host, peer.port, peer.https, "POST", path, f.size, "application/octet-stream", peer.fingerprint) { out ->
                     f.open().use { input ->
                         val buf = ByteArray(256 * 1024)
                         var sent = 0L
