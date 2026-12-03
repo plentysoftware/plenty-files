@@ -1,0 +1,3 @@
+[submodule "plenty-apps"]
+	path = plenty-apps
+	url = https://github.com/d-plenty/plenty-apps

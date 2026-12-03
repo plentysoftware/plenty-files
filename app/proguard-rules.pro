@@ -1,0 +1,4 @@
+-keep class family.plenty.files.** { *; }
+-dontnote android.net.http.*
+-dontnote org.apache.http.**
+-dontwarn org.fossify.**
