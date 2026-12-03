@@ -99,6 +99,7 @@ object Clouds {
         list.removeAll { it.id == a.id }
         list.add(a)
         if (secret != null) Secrets.put(c, a.id, secret)
+        org.plentysoftware.files.sync.FilesSync.added(c, a.id)
         save(c)
     }
 
@@ -107,6 +108,8 @@ object Clouds {
         val a = list.firstOrNull { it.id == id }
         list.removeAll { it.id == id }
         Secrets.remove(c, id)
+        // remembered as removed, so your other phones (through Plenty Connect) remove it too
+        if (a != null && a.type != CloudType.SAF) org.plentysoftware.files.sync.FilesSync.removed(c, id)
         if (a?.type == CloudType.SAF) try {
             c.contentResolver.releasePersistableUriPermission(Uri.parse(a.address), Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION)
         } catch (_: Exception) {
@@ -114,18 +117,17 @@ object Clouds {
         save(c)
     }
 
-    /** Accounts as they came from another phone (Plenty Connect): added without passwords, which you type again. */
-    fun merge(c: Context, incoming: List<CloudAccount>) {
+    /**
+     * Your clouds as they are after taking in your other phones' (Plenty Connect, [org.plentysoftware.files.sync.FilesSync]):
+     * this phone's folders from other apps stay as they are, and nothing is sent back from here.
+     */
+    fun replaceFromSync(c: Context, merged: List<CloudAccount>) {
         load(c)
-        var changed = false
-        for (a in incoming) {
-            if (a.type == CloudType.SAF) continue // another phone's app folders mean nothing here
-            if (list.none { it.id == a.id }) {
-                list.add(a)
-                changed = true
-            }
-        }
-        if (changed) c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, JSONArray(list.map { it.toJson() }).toString()).apply()
+        val keep = list.filter { it.type == CloudType.SAF }
+        val next = (keep + merged.filter { it.type != CloudType.SAF }).distinctBy { it.id }
+        if (next == list) return
+        list = next.toMutableList()
+        c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, JSONArray(list.map { it.toJson() }).toString()).apply()
     }
 
     /** Opens the source for an account (network ones can take a moment: call off the main thread). */

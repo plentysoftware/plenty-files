@@ -119,4 +119,6 @@ dependencies {
     implementation(libs.exifinterface)
     implementation(libs.bcpkix)
     testImplementation(libs.junit)
+    // the real org.json for unit tests (Android's own is only stubs off the phone)
+    testImplementation(libs.orgjson)
 }

@@ -45,6 +45,8 @@ import org.fossify.commons.extensions.getMimeType
 import org.fossify.commons.extensions.getProperBackgroundColor
 import org.fossify.commons.extensions.getProperTextColor
 import org.fossify.commons.extensions.getRealPathFromURI
+import org.plentysoftware.files.safe.SafeFolder
+import org.plentysoftware.files.security.Inbound
 import org.fossify.commons.extensions.getStorageDirectories
 import org.fossify.commons.extensions.handleHiddenFolderPasswordProtection
 import org.fossify.commons.extensions.hasOTGConnected
@@ -76,6 +78,7 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
     companion object {
         private const val BACK_PRESS_TIMEOUT = 5000L
         private const val PICKED_PATH = "picked_path"
+        private const val SAFE_UNLOCKED_AT = "safe_unlocked_at"
         private const val TAB = "tab"
         const val CLEAN = "clean"
         const val BROWSE = "browse"
@@ -84,6 +87,8 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
         const val EXTRA_TAB = "plenty_files_tab"
         const val EXTRA_OPEN_PATH = "plenty_files_open_path"
         const val EXTRA_OPEN_SAFE = "plenty_files_open_safe"
+        /** Opening a file from the safe folder in another app and coming straight back doesn't ask again. */
+        private const val SAFE_RELOCK_MS = 2 * 60 * 1000L
     }
 
     private lateinit var root: FrameLayout
@@ -103,6 +108,9 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
     private var wasBackJustPressed = false
     private var askedAccess = false
     private var searchText = ""
+    /** Unlocked with the fingerprint or screen lock; locks again when Plenty Files has been away a while. */
+    private var safeUnlocked = false
+    private var stoppedAt = 0L
 
     private val isPicker: Boolean
         get() = intent?.action in setOf(RingtoneManager.ACTION_RINGTONE_PICKER, Intent.ACTION_GET_CONTENT, Intent.ACTION_PICK, Intent.ACTION_CREATE_DOCUMENT)
@@ -132,7 +140,7 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
         } else if (intent?.action == Intent.ACTION_VIEW && intent.data != null) {
             whenAllowed { openFromIntent(intent) }
         } else {
-            intent?.getStringExtra(EXTRA_OPEN_PATH)?.let { p -> whenAllowed { openPath(p) } }
+            intent?.getStringExtra(EXTRA_OPEN_PATH)?.let { p -> whenAllowed { openAsked(p, intent) } }
             if (intent?.getBooleanExtra(EXTRA_OPEN_SAFE, false) == true) openSafeFolder()
         }
     }
@@ -141,7 +149,7 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
         super.onNewIntent(intent)
         setIntent(intent)
         intent.getStringExtra(EXTRA_TAB)?.let { selectTab(it) }
-        intent.getStringExtra(EXTRA_OPEN_PATH)?.let { p -> whenAllowed { openPath(p) } }
+        intent.getStringExtra(EXTRA_OPEN_PATH)?.let { p -> whenAllowed { openAsked(p, intent) } }
         if (intent.getBooleanExtra(EXTRA_OPEN_SAFE, false)) {
             selectTab(BROWSE)
             openSafeFolder()
@@ -175,6 +183,20 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
         share?.takeIf { tab == SHARE }?.refresh()
     }
 
+    override fun onStop() {
+        super.onStop()
+        stoppedAt = System.currentTimeMillis()
+    }
+
+    override fun onRestart() {
+        super.onRestart()
+        // back after a while: the safe folder locks again, and what was showing from it is put away
+        if (safeUnlocked && System.currentTimeMillis() - stoppedAt > SAFE_RELOCK_MS) {
+            safeUnlocked = false
+            if (inFolder && SafeFolder.isInside(this, items.currentPath)) goHome()
+        }
+    }
+
     override fun onPause() {
         super.onPause()
         if (inFolder) items.finishActMode()
@@ -186,10 +208,14 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
         super.onSaveInstanceState(outState)
         outState.putString(TAB, tab)
         if (inFolder) outState.putString(PICKED_PATH, items.currentPath)
+        // turning the phone doesn't lock the safe folder again; being away a while (or the app being closed) does
+        if (safeUnlocked) outState.putLong(SAFE_UNLOCKED_AT, android.os.SystemClock.elapsedRealtime())
     }
 
     override fun onRestoreInstanceState(savedInstanceState: Bundle) {
         super.onRestoreInstanceState(savedInstanceState)
+        val at = savedInstanceState.getLong(SAFE_UNLOCKED_AT, 0L)
+        safeUnlocked = at > 0 && android.os.SystemClock.elapsedRealtime() - at in 0..SAFE_RELOCK_MS
         savedInstanceState.getString(PICKED_PATH)?.takeIf { it.isNotEmpty() }?.let { p -> root.post { openPath(p, true) } }
     }
 
@@ -326,6 +352,18 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
 
     /** Opens a folder (or the folder a file is in) in Browse. */
     fun openPath(path: String, forceRefresh: Boolean = false) {
+        // the safe folder (and anything in it: a favourite, the home folder, a shortcut) opens only once unlocked
+        if (SafeFolder.isInside(this, path) && !safeUnlocked) {
+            if (isPicker) {
+                toast(R.string.f_safe_not_in_picker)
+                return
+            }
+            SafeFolder.unlock(this) {
+                safeUnlocked = true
+                openPath(path, forceRefresh)
+            }
+            return
+        }
         var newPath = path
         val file = File(path)
         if (config.OTGPath.isNotEmpty() && config.OTGPath == path.trimEnd('/')) {
@@ -361,8 +399,26 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
             openPath(config.homeFolder)
             return
         }
+        if (!Inbound.allowedPath(this, i, path) || Inbound.isPrivateUri(this, data) && !Inbound.isOwn(this, i)) {
+            refusePrivate(path)
+            return
+        }
         openPath(path)
         if (!File(path).isDirectory) tryOpenPathIntent(path, false, finishActivity = true)
+    }
+
+    /** Opens a folder asked for in a request: another app's request can't open Plenty Files' own storage. */
+    private fun openAsked(path: String, i: Intent?) {
+        if (Inbound.allowedPath(this, i, path)) openPath(path) else refusePrivate(path)
+    }
+
+    /** Another app asked to open something in Plenty Files' own storage: only the safe folder, and only once unlocked. */
+    private fun refusePrivate(path: String) {
+        if (SafeFolder.isInside(this, path) && !isPicker) openSafeFolder()
+        else {
+            toast(R.string.f_private_refused)
+            openPath(config.homeFolder)
+        }
     }
 
     /** Called by the folder view whenever it shows a folder: the title follows along. */
@@ -503,7 +559,12 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
     }
 
     override fun openSafeFolder() {
-        org.plentysoftware.files.safe.SafeFolder.open(this)
+        // when another app is picking a file, the safe folder stays shut: what's in it never leaves through a picker
+        if (isPicker) {
+            toast(R.string.f_safe_not_in_picker)
+            return
+        }
+        SafeFolder.open(this)
     }
 
     override fun hasAccess() = hasStoragePermission()

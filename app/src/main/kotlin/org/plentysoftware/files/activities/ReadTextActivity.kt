@@ -78,6 +78,12 @@ class ReadTextActivity : SimpleActivity() {
             finish()
             return
         }
+        // another app can't have Plenty Files show or change its own private files (the safe folder, its settings)
+        if (!org.plentysoftware.files.security.Inbound.allowed(this, intent, uri)) {
+            toast(R.string.f_private_refused)
+            finish()
+            return
+        }
 
         val filename = getFilenameFromUri(uri)
         if (filename.isNotEmpty()) {
@@ -171,7 +177,8 @@ class ReadTextActivity : SimpleActivity() {
 
     private fun updateFilePath() {
         if (filePath.isEmpty()) {
-            filePath = getRealPathFromURI(intent.data!!) ?: ""
+            // the path another app's link claims: never trusted to be one of Plenty Files' own files
+            filePath = getRealPathFromURI(intent.data!!)?.takeIf { org.plentysoftware.files.security.Inbound.allowedPath(this, intent, it) } ?: ""
         }
     }
 

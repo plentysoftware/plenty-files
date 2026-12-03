@@ -1,5 +1,6 @@
 package org.plentysoftware.files.activities
 
+import org.plentysoftware.files.security.Inbound
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -33,7 +34,18 @@ class SaveAsActivity : SimpleActivity() {
     }
 
     private fun saveAsDialog() {
-        if (intent.action == Intent.ACTION_SEND && intent.extras?.containsKey(Intent.EXTRA_STREAM) == true) {
+        val incoming = try {
+            intent.getParcelableExtra<Uri>(Intent.EXTRA_STREAM)
+        } catch (_: Exception) {
+            null // a malformed share from another app
+        }
+        // another app can't have Plenty Files copy its own private files (the safe folder, its settings) out
+        if (incoming != null && Inbound.isPrivateUri(this, incoming) && !Inbound.isOwn(this, intent)) {
+            toast(R.string.f_private_refused)
+            finish()
+            return
+        }
+        if (intent.action == Intent.ACTION_SEND && incoming != null) {
             FilePickerDialog(this, pickFile = false, showHidden = config.shouldShowHidden(), showFAB = true, showFavoritesButton = true) {
                 val destination = it
                 handleSAFDialog(destination) {
@@ -49,7 +61,7 @@ class SaveAsActivity : SimpleActivity() {
                                 }
                             }
 
-                            val source = intent.getParcelableExtra<Uri>(Intent.EXTRA_STREAM)!!
+                            val source = incoming
                             val originalFilename = getFilenameFromContentUri(source)
                                 ?: source.toString().getFilenameFromPath()
                             val filename = sanitizeFilename(originalFilename)

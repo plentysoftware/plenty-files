@@ -1,5 +1,6 @@
 package org.plentysoftware.files.share
 
+import org.plentysoftware.files.security.Inbound
 import android.app.Activity
 import android.content.Intent
 import android.net.Uri
@@ -35,10 +36,10 @@ class SendActivity : FilesBaseActivity() {
 
         /** Picks files to send, then sends them to [target] (a peer's fingerprint, or one of the ways above). */
         fun pick(activity: Activity, target: String? = null) =
-            activity.startActivity(Intent(activity, SendActivity::class.java).putExtra(TARGET, target))
+            activity.startActivity(org.plentysoftware.files.security.Inbound.mark(activity, Intent(activity, SendActivity::class.java).putExtra(TARGET, target)))
 
         fun send(activity: Activity, uris: List<Uri>) =
-            activity.startActivity(Intent(activity, SendActivity::class.java).putParcelableArrayListExtra(URIS, ArrayList(uris)))
+            activity.startActivity(org.plentysoftware.files.security.Inbound.mark(activity, Intent(activity, SendActivity::class.java).putParcelableArrayListExtra(URIS, ArrayList(uris))))
     }
 
     private class Picked(val uri: Uri, val name: String, val size: Long, val mime: String)
@@ -60,11 +61,27 @@ class SendActivity : FilesBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setupPage(getString(R.string.f_share_send))
-        target = intent.getStringExtra(TARGET)
+        // only Plenty Files itself can say who to send to: another app's Share always stops here for you to pick
+        val own = Inbound.isOwn(this, intent)
+        target = if (own) intent.getStringExtra(TARGET) else null
         val incoming = ArrayList<Uri>()
-        intent.getParcelableArrayListExtra<Uri>(URIS)?.let { incoming.addAll(it) }
-        if (intent.action == Intent.ACTION_SEND) (intent.getParcelableExtra<Uri>(Intent.EXTRA_STREAM))?.let { incoming.add(it) }
-        if (intent.action == Intent.ACTION_SEND_MULTIPLE) intent.getParcelableArrayListExtra<Uri>(Intent.EXTRA_STREAM)?.let { incoming.addAll(it) }
+        try {
+            if (own) intent.getParcelableArrayListExtra<Uri>(URIS)?.let { incoming.addAll(it) }
+            if (intent.action == Intent.ACTION_SEND) (intent.getParcelableExtra<Uri>(Intent.EXTRA_STREAM))?.let { incoming.add(it) }
+            if (intent.action == Intent.ACTION_SEND_MULTIPLE) intent.getParcelableArrayListExtra<Uri>(Intent.EXTRA_STREAM)?.let { incoming.addAll(it) }
+        } catch (_: Exception) {
+            // a malformed share from another app
+        }
+        // another app can't have Plenty Files send its own private files (the safe folder, its settings)
+        val refused = if (own) 0 else incoming.count { Inbound.isPrivateUri(this, it) }
+        if (refused > 0) {
+            incoming.removeAll { Inbound.isPrivateUri(this, it) }
+            toast(R.string.f_private_refused)
+            if (incoming.isEmpty()) {
+                finish()
+                return
+            }
+        }
         Nearby.start(this, "send") { runOnUiThread { if (!isDestroyed && !busy) draw() } }
         if (incoming.isNotEmpty()) got(incoming) else if (savedInstanceState == null) {
             try {

@@ -58,6 +58,12 @@ class DecompressActivity : SimpleActivity() {
             toast(R.string.unknown_error_occurred)
             return
         }
+        // another app can't have Plenty Files open (or unpack into) its own private storage
+        if (!org.plentysoftware.files.security.Inbound.allowed(this, intent, uri)) {
+            toast(R.string.f_private_refused)
+            finish()
+            return
+        }
 
         password = savedInstanceState?.getString(PASSWORD, null)
 
@@ -127,7 +133,9 @@ class DecompressActivity : SimpleActivity() {
     }
 
     private fun decompressFiles() {
-        val defaultFolder = getRealPathFromURI(uri!!) ?: internalStoragePath
+        // where the zip is (as its app says): never Plenty Files' own storage when another app sent it
+        val defaultFolder = getRealPathFromURI(uri!!)?.takeIf { org.plentysoftware.files.security.Inbound.allowedPath(this, intent, it) }
+            ?: internalStoragePath
         FilePickerDialog(
             activity = this,
             currPath = defaultFolder,
@@ -173,7 +181,9 @@ class DecompressActivity : SimpleActivity() {
 
                     val outputFile = File(newPath)
 
-                    val isVulnerableForZipPathTraversal = !outputFile.canonicalPath.startsWith(parent)
+                    // a "zip slip" entry (../ in its name) would land outside the folder: skipped
+                    val isVulnerableForZipPathTraversal = org.plentysoftware.files.security.ZipPaths.isBadName(entry.fileName) ||
+                        !org.plentysoftware.files.security.ZipPaths.isInside(parent, outputFile.path)
                     if (isVulnerableForZipPathTraversal) {
                         continue
                     }

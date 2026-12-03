@@ -97,11 +97,11 @@ class ReceiveActivity : FilesBaseActivity(), LocalSend.Listener {
         log.addView(FilesUi.heading(this, getString(R.string.sh_saved_in, ShareSettings.receiveFolder(this).name)))
         log.addView(FilesUi.cardOf(this, got.takeLast(20).reversed().map { f ->
             FilesUi.row(this, FilesUi.tile(this, R.drawable.f_ic_document, FilesUi.ink(this, "green"), 38, 20), f.name, f.length().formatSize(), FilesUi.chevron(this)) {
-                startActivity(Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, f.absolutePath))
+                startActivity(org.plentysoftware.files.security.Inbound.mark(this, Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, f.absolutePath)))
             }
         }))
         log.addView(FilesUi.button(this, getString(R.string.sh_open_folder), R.drawable.f_ic_folder, false) {
-            startActivity(Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, ShareSettings.receiveFolder(this).absolutePath))
+            startActivity(org.plentysoftware.files.security.Inbound.mark(this, Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, ShareSettings.receiveFolder(this).absolutePath)))
         }, FilesUi.lp(top = dp(10)))
     }
 

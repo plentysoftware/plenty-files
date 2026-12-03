@@ -93,12 +93,13 @@ class SettingsActivity : SimpleActivity() {
                     SettingsRow.Page(s(R.string.fs_clean), R.drawable.f_ic_clean, CLEAN),
                     SettingsRow.Page(s(R.string.fs_scanner), R.drawable.f_ic_scan, SCANNER),
                     SettingsRow.Page(s(R.string.fs_sharing), R.drawable.f_ic_share, SHARING, summary = { ShareSettings.name(this) }),
-                    SettingsRow.Page(s(R.string.fs_safe), R.drawable.f_ic_lock, SAFE),
                 )),
                 SettingsSection(s(R.string.f_coming_soon), listOf(
                     SettingsRow.Page(s(R.string.f_coming_soon), R.drawable.f_ic_star, SOON, summary = { s(R.string.fs_soon_summary) }),
                 )),
             ),
+            // the safe folder sits with the rest of Privacy and security, as in every Plenty app
+            privacyRows = listOf(SettingsRow.Page(s(R.string.fs_safe), R.drawable.f_ic_lock, SAFE)),
             helpUrl = "$REPO#readme",
             aboutPage = ABOUT,
         )

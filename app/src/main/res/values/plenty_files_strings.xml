@@ -27,6 +27,8 @@
     <string name="f_bin">Bin</string>
     <string name="f_safe_unlock">Unlock to see what\'s inside</string>
     <string name="f_safe_needs_lock">The safe folder needs a screen lock (PIN, pattern, password or fingerprint) on this phone first. Set one in Android\'s settings, under Security.</string>
+    <string name="f_safe_not_in_picker">The safe folder stays locked while another app is choosing a file. Move the file out of the safe folder first if you want to share it.</string>
+    <string name="f_private_refused">Plenty Files keeps its own files private, so it won\'t open that for another app.</string>
     <string name="f_safe_moved">Moved %d to the safe folder</string>
     <string name="f_safe_move">Move to safe folder</string>
     <string name="f_sync_kind">Settings and saved clouds</string>

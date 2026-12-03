@@ -9,6 +9,8 @@ class SplashActivity : BaseSplashActivity() {
             Intent(this, MainActivity::class.java).apply {
                 action = Intent.ACTION_VIEW
                 data = intent.data
+                // Splash isn't open to other apps: only the home-screen shortcuts Plenty Files made come through here
+                org.plentysoftware.files.security.Inbound.mark(this@SplashActivity, this)
                 startActivity(this)
             }
         } else {

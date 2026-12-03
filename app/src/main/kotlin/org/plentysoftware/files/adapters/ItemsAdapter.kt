@@ -742,6 +742,13 @@ class ItemsAdapter(
                     while (entry != null) {
                         val parentPath = path.getParentPath()
                         val newPath = "$parentPath/$newFolderName/${entry.fileName.trimEnd('/')}"
+                        // a "zip slip" entry (../ in its name) would land, or overwrite, outside the new folder: skipped
+                        if (org.plentysoftware.files.security.ZipPaths.isBadName(entry.fileName) ||
+                            !org.plentysoftware.files.security.ZipPaths.isInside("$parentPath/$newFolderName", newPath)
+                        ) {
+                            entry = zipInputStream.nextEntry
+                            continue
+                        }
 
                         val resolution = getConflictResolution(conflictResolutions, newPath)
                         val doesPathExist = activity.getDoesFilePathExist(newPath)

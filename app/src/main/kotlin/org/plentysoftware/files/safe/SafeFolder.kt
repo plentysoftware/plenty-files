@@ -20,11 +20,18 @@ import java.io.File
 object SafeFolder {
     fun dir(c: Context) = File(c.filesDir, "Safe folder").apply { mkdirs() }
 
-    fun isInside(c: Context, path: String) = path.startsWith(dir(c).absolutePath)
+    /** Is [path] in the safe folder (after following ../ and links, so a way round it isn't one)? */
+    fun isInside(c: Context, path: String): Boolean {
+        val root = dir(c)
+        return listOf(root.absolutePath, try { root.canonicalPath } catch (_: Exception) { root.absolutePath }).any { r ->
+            val p = try { File(path).canonicalPath } catch (_: Exception) { path }
+            p == r || p.startsWith("$r/") || path == r || path.startsWith("$r/")
+        }
+    }
 
     /** Asks for the fingerprint or screen lock, then opens the safe folder in Browse. */
     fun open(activity: MainActivity) {
-        unlock(activity) { activity.openPath(dir(activity).absolutePath) }
+        activity.openPath(dir(activity).absolutePath) // asks for the fingerprint or screen lock first
     }
 
     fun unlock(activity: FragmentActivity, then: () -> Unit) {

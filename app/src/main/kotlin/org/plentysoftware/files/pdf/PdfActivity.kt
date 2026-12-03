@@ -1,5 +1,6 @@
 package org.plentysoftware.files.pdf
 
+import org.plentysoftware.files.security.Inbound
 import android.app.Activity
 import android.content.Intent
 import android.graphics.Bitmap
@@ -123,15 +124,24 @@ class PdfActivity : FilesBaseActivity() {
         dir = File(cacheDir, "pdf/" + UUID.randomUUID()).apply { mkdirs() }
         work = File(dir, "work-0.pdf")
         buildBody()
-        val path = intent.getStringExtra(EXTRA_PATH)
+        val path = try {
+            intent.getStringExtra(EXTRA_PATH)
+        } catch (_: Exception) {
+            null
+        }
         val uri = intent.data
+        // another app can't have Plenty Files open or change its own private files (the safe folder, its settings)
+        if (!Inbound.allowedPath(this, intent, path) || !Inbound.allowed(this, intent, uri)) {
+            toast(R.string.f_private_refused)
+            return finish()
+        }
         if (path != null) original = File(path)
         else if (uri != null) {
             if (uri.scheme == "file") original = File(uri.path ?: "")
             else {
                 originalUri = uri
                 try {
-                    getRealPathFromURI(uri)?.let { File(it) }?.takeIf { it.canRead() }?.let { original = it }
+                    getRealPathFromURI(uri)?.takeIf { Inbound.allowedPath(this, intent, it) }?.let { File(it) }?.takeIf { it.canRead() }?.let { original = it }
                 } catch (_: Exception) {
                 }
             }
@@ -545,7 +555,7 @@ class PdfActivity : FilesBaseActivity() {
         PlentyDialogs.show(this, getString(R.string.pdf_made_title),
             if (files.size == 1) getString(R.string.pdf_made_one, files[0].name, folder.name) else getString(R.string.pdf_made_many, files.size, folder.name),
             getString(R.string.sh_open_folder), {
-                startActivity(Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, folder.absolutePath))
+                startActivity(org.plentysoftware.files.security.Inbound.mark(this, Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, folder.absolutePath)))
             }, getString(R.string.ok))
     }
 

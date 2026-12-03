@@ -42,7 +42,7 @@ object Opener {
             else -> return null
         }
         return try {
-            activity.startActivity(intent)
+            activity.startActivity(org.plentysoftware.files.security.Inbound.mark(activity, intent))
         } catch (_: Exception) {
             null
         }
