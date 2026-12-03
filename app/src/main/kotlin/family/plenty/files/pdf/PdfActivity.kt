@@ -137,7 +137,7 @@ class PdfActivity : FilesBaseActivity() {
             }
         }
         if (original == null && originalUri == null) return finish()
-        displayName = original?.name ?: queryName(originalUri!!) ?: displayName
+        displayName = (original?.name ?: queryName(originalUri!!) ?: displayName).replace('/', '_').trim().ifEmpty { "Document.pdf" }
         top.setTitle(displayName)
         ensureBackgroundThread {
             val ok = try {
@@ -686,8 +686,14 @@ class PdfActivity : FilesBaseActivity() {
         return out
     }
 
+    /** Shared copies live a little longer than this screen (the other app may still be reading), then go. */
+    private fun shareDir() = File(cacheDir, "pdf-share").apply {
+        mkdirs()
+        listFiles()?.filter { System.currentTimeMillis() - it.lastModified() > 24 * 3600_000L }?.forEach { it.deleteRecursively() }
+    }
+
     private fun shareUri(f: File): Uri {
-        val named = File(dir, "share/$displayName").apply { parentFile?.mkdirs() }
+        val named = File(shareDir(), UUID.randomUUID().toString() + "/" + displayName).apply { parentFile?.mkdirs() }
         f.copyTo(named, overwrite = true)
         return FileProvider.getUriForFile(this, "$packageName.provider", named)
     }
