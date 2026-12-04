@@ -47,8 +47,8 @@ The bottom bar has four tabs: **Clean**, **Browse**, **Scan** and **Share**.
 - **Text and Markdown**: open and edit text, Markdown, JSON and other plain-text files. Zip files in and out (with passwords), tucked away in the menu.
 - **Clean**: a storage map, then clean-up you check first: junk, duplicates, large files, old screenshots and downloads, installed APKs and app caches. Nothing is ticked that you might want, and everything goes to the bin for 30 days.
 - **Share**: send to phones and computers nearby over Wi-Fi (works with the LocalSend app), by QR code, by Bluetooth or with any app. Receiving asks you first, every time.
-- **Safe folder**: files only Plenty Files can see, behind your fingerprint or screen lock.
-- **Plenty Connect**: your settings and saved clouds (never their passwords) follow you to your other phones through your own server. Your files are never sent to it.
+- **Safe folder**: files only Plenty Files can see, behind your fingerprint or screen lock. It asks every time, however it's opened (a favourite, a shortcut, another app), locks again when you've been away a couple of minutes, and stays shut while another app is choosing a file.
+- **Plenty Connect**: your settings and saved clouds (never their passwords) follow you to your other phones through your own server. Your files are never sent to it, and nor is anything about one phone (its folders, root access, its name for nearby sharing). A reinstall or a new phone gets your clouds back, and a cloud you remove is removed on your other phones too.
 - **Make it yours**, **Accessibility**, **App lock** and **Hide from screenshots**, the same as every Plenty app.
 
 Coming soon: Google Drive, OneDrive and Dropbox sign-in, Proton Drive, sending through Plenty Connect, folder sync, encrypted cloud folders, searchable text in scans, a Wi-Fi file server and sending straight into other Plenty apps.

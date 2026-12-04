@@ -10,6 +10,12 @@ object ShareSettings {
     private fun prefs(c: Context) = c.getSharedPreferences("Prefs", Context.MODE_PRIVATE)
 
     fun name(c: Context): String = prefs(c).getString("plenty_files_share_name", null)?.takeIf { it.isNotBlank() }
+        // the name you gave the phone in Android's settings (About phone), else its model
+        ?: try {
+            android.provider.Settings.Global.getString(c.contentResolver, android.provider.Settings.Global.DEVICE_NAME)
+        } catch (_: Exception) {
+            null
+        }?.trim()?.takeIf { it.isNotEmpty() }?.take(40)
         ?: (Build.MODEL ?: "Phone").trim()
 
     fun setName(c: Context, n: String) = prefs(c).edit().putString("plenty_files_share_name", n.trim().take(40)).apply()

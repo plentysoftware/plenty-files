@@ -27,7 +27,22 @@ anyone) can check it against the code.
 - **Clean never deletes on its own.** You see every file first, nothing you might want is ticked, and everything you
   clean, delete or replace (including a PDF you save over) goes to the recycle bin for 30 days.
 - **The safe folder** lives in the app's private storage, which other apps, the gallery and a computer plugged in
-  by USB can't see. It opens after your fingerprint, face or screen lock.
+  by USB can't see. It opens after your fingerprint, face or screen lock, however it's opened (from Browse, a
+  favourite, a home-screen shortcut or another app's request), and locks again after two minutes away. While
+  another app is choosing a file through Plenty Files, the safe folder stays shut. Files deleted in it are deleted
+  for good rather than put in the bin, which lives in shared storage.
+- **Other apps can't use Plenty Files to reach its own files.** Plenty Files can read its own private storage, so
+  links that other apps hand it (open this, edit this, save this, send this, unzip this) are checked: anything that
+  leads into Plenty Files' own storage, by a file link, its own content link or a ../ trick, is refused. Only
+  Plenty Files itself can open those, with a secret no other app knows. Another app's Share always stops for you to
+  choose who it goes to.
+- **Zips stay in their folder.** Unzipping skips any entry whose name would put it outside the folder it's
+  unpacked into (a "zip slip"), so a zip can't write or overwrite anything elsewhere.
+- **Plenty Connect gets your setup, nothing more.** One private record: your settings and your clouds' names,
+  addresses, usernames and folders. Never passwords (a password typed into an address, like
+  https://sam:secret@…, is taken out before sending), never files, and nothing about one phone: its storage and
+  folder paths, root access, its name for nearby sharing. It takes in what's on the server before sending, so a
+  reinstall can't send an empty list over your clouds.
 - **Signatures** you keep for signing PDFs are stored only in the app's private storage.
 - **PDF changes happen on the phone.** Editing works on a private copy; the original isn't touched until you save,
   and the working copies are deleted when you close the PDF.
