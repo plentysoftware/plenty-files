@@ -36,6 +36,12 @@ exifinterface = { module = "androidx.exifinterface:exifinterface", version = "1.
 bcpkix = { module = "org.bouncycastle:bcpkix-jdk18on", version = "1.78.1" }
 junit = { module = "junit:junit", version = "4.13.2" }
 orgjson = { module = "org.json:json", version = "20240303" }
+media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version = "1.5.1" }
+media3-ui = { module = "androidx.media3:media3-ui", version = "1.5.1" }
+libarchive = { module = "me.zhanghai.android.libarchive:library", version = "1.1.0" }
+tesseract = { module = "cz.adaptech.tesseract4android:tesseract4android", version = "4.9.0" }
+commonmark = { module = "org.commonmark:commonmark", version = "0.24.0" }
+commonmark-tables = { module = "org.commonmark:commonmark-ext-gfm-tables", version = "0.24.0" }
 
 [plugins]
 android = { id = "com.android.application", version.ref = "gradlePlugins-agp" }
