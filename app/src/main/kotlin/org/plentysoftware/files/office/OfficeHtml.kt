@@ -184,7 +184,7 @@ object OfficeHtml {
         for (e in kids(p)) when (local(e)) {
             "r" -> run(e, ctx, sb)
             "hyperlink" -> {
-                val target = attr(e, "id")?.let { ctx.rels[it] }
+                val target = Xml.rid(e)?.let { ctx.rels[it] }
                 val anchor = attr(e, "anchor")
                 val href = when {
                     target != null && (target.startsWith("http://") || target.startsWith("https://") || target.startsWith("mailto:")) -> target
@@ -243,7 +243,7 @@ object OfficeHtml {
             "sym" -> inner.append("&#x").append(attr(e, "char")?.takeLast(4) ?: "25A1").append(';')
             "drawing", "pict", "object" -> {
                 val ids = all(e, "blip").mapNotNull { attr(it, "embed") ?: attr(it, "link") } +
-                    all(e, "imagedata").mapNotNull { attr(it, "id") }
+                    all(e, "imagedata").mapNotNull { Xml.rid(it) }
                 for (id in ids) {
                     val path = ctx.rels[id] ?: continue
                     val data = Xml.picture(ctx.pkg, path, ctx.budget)
@@ -292,7 +292,7 @@ object OfficeHtml {
         for ((index, sh) in sheets.withIndex()) {
             if (attr(sh, "state") == "hidden" || attr(sh, "state") == "veryHidden") continue
             val name = attr(sh, "name") ?: "Sheet ${index + 1}"
-            val path = attr(sh, "id")?.let { rels[it] } ?: continue
+            val path = Xml.rid(sh)?.let { rels[it] } ?: continue
             val doc = pkg.xml(path) ?: continue
             names.add(name)
             sb.append("<h2 id=\"s").append(names.size).append("\" class=\"sheet\">").append(esc(name)).append("</h2>")
@@ -471,7 +471,7 @@ object OfficeHtml {
         var n = 0
         for (sid in ids) {
             if (attr(sid, "show") == "0") continue
-            val path = attr(sid, "id")?.let { rels[it] } ?: continue
+            val path = Xml.rid(sid)?.let { rels[it] } ?: continue
             val slide = pkg.xml(path) ?: continue
             if (attr(slide.documentElement, "show") == "0") continue
             val tree = kid(slide.documentElement, "cSld")?.let { kid(it, "spTree") } ?: continue

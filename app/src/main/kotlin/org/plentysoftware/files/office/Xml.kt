@@ -141,6 +141,16 @@ object Xml {
         return null
     }
 
+    /** The r:id of an element (its link to another part), not any other attribute that's also called "id". */
+    fun rid(e: Element): String? {
+        val a = e.attributes
+        for (i in 0 until a.length) {
+            val n = a.item(i)
+            if (local(n) == "id" && (n.namespaceURI?.contains("relationships") == true || n.nodeName.startsWith("r:"))) return n.nodeValue
+        }
+        return null
+    }
+
     fun esc(s: String): String {
         val sb = StringBuilder(s.length + 16)
         for (ch in s) when (ch) {

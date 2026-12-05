@@ -141,7 +141,8 @@ class OfficeTest {
     }
 
     @Test fun rtfAndCsv() {
-        val r = OfficeHtml.rtf("""{\rtf1\ansi{\fonttbl{\f0 Arial;}}{\colortbl;\red0\green0\blue0;}\f0 Hello \b world\b0\par Caf\'e9 荤?\par}""")
+        val src = "{\\rtf1\\ansi{\\fonttbl{\\f0 Arial;}}{\\colortbl;\\red0\\green0\\blue0;}\\f0 Hello \\b world\\b0\\par Caf\\'e9 \\u8364?\\par}"
+        val r = OfficeHtml.rtf(src)
         assertTrue(r.text, r.text.contains("Hello world"))
         assertTrue(r.text, r.text.contains("Café €"))
         assertFalse(r.text.contains("Arial"))

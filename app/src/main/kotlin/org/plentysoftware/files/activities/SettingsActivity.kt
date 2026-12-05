@@ -196,8 +196,9 @@ class SettingsActivity : SimpleActivity() {
         )),
         SettingsSection(s(R.string.fs_scan_saving), listOf(
             SettingsRow.Choice(s(R.string.fs_scan_format), null,
-                options = { listOf("pdf" to "PDF", "jpg" to "JPEG") },
+                options = { listOf("pdf" to s(R.string.s_as_pdf), "jpg" to s(R.string.s_as_jpg), "png" to s(R.string.s_as_png)) },
                 get = { ScanSettings.format(this) }, set = { ScanSettings.setFormat(this, it) }),
+            SettingsRow.Toggle(s(R.string.s_text_layer), s(R.string.s_text_layer_info), get = { ScanSettings.selectable(this) }, set = { ScanSettings.setSelectable(this, it) }),
             SettingsRow.Choice(s(R.string.fs_scan_page), s(R.string.fs_scan_page_info),
                 options = { listOf("a4" to "A4", "letter" to "US Letter", "fit" to s(R.string.fs_scan_page_fit)) },
                 get = { ScanSettings.pageSize(this) }, set = { ScanSettings.setPageSize(this, it) }),
@@ -253,10 +254,8 @@ class SettingsActivity : SimpleActivity() {
             soonRow(R.string.f_soon_proton, R.string.f_soon_proton_info),
         )),
         SettingsSection(s(R.string.fs_soon_more), listOf(
-            soonRow(R.string.f_soon_server_send, R.string.f_soon_server_send_info),
             soonRow(R.string.f_soon_sync, R.string.f_soon_sync_info),
             soonRow(R.string.f_soon_vault, R.string.f_soon_vault_info),
-            soonRow(R.string.fs_scan_text, R.string.fs_scan_text_info),
             soonRow(R.string.fs_soon_wifi, R.string.fs_soon_wifi_info),
             soonRow(R.string.fs_soon_plenty, R.string.fs_soon_plenty_info),
         )),

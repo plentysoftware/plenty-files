@@ -178,4 +178,40 @@
     <string name="df_limits">Some things always stay with Android\'s own Files app: the Files button in your phone\'s settings, and "download finished" notices. No app can change those.</string>
     <string name="df_sample_name">Plenty Files sample</string>
     <string name="df_sample_text">This sample shows which app opens these files. You can delete it.</string>
+    <!-- Send through Plenty Connect -->
+    <string name="ps_title">Send through Plenty Connect</string>
+    <string name="ps_row_info">Full quality, sealed so only their phones can open it, even when you\'re not home</string>
+    <string name="ps_intro">Send files to someone on your Plenty Connect server. They\'re sealed on this phone, so only that person\'s phones can open them: your server can\'t. They wait on the server until picked up, for 7 days at most.</string>
+    <string name="ps_join_first">Join your Plenty Connect server first</string>
+    <string name="ps_join_first_info">Settings › Plenty Connect › scan the QR code</string>
+    <string name="ps_needs_update">Your server needs an update</string>
+    <string name="ps_needs_update_info">Sending through Plenty Connect needs Plenty Connect 0.17.0 or newer on your server. Once it\'s updated, this works by itself.</string>
+    <string name="ps_cant_reach">Couldn\'t reach your Plenty Connect server. Check you\'re online and try again.</string>
+    <string name="ps_waiting">Waiting for you</string>
+    <string name="ps_nothing_waiting">Nothing\'s waiting for you.</string>
+    <string name="ps_from">From %1$s · %2$s</string>
+    <string name="ps_save">Save to this phone</string>
+    <string name="ps_save_info">Into Download › Plenty Files, then it\'s taken off the server</string>
+    <string name="ps_decline">Turn it down</string>
+    <string name="ps_receiving">Getting it…</string>
+    <string name="ps_receive_failed">Couldn\'t get it. Try again in a moment.</string>
+    <string name="ps_too_big_now">Files bigger than %s can\'t be picked up on this version yet. It\'ll stay waiting for you.</string>
+    <string name="ps_folder_from">From %s</string>
+    <string name="ps_saved_title">Saved</string>
+    <string name="ps_saved">%1$s is in Download › Plenty Files › %2$s.</string>
+    <string name="ps_send_files">Send files</string>
+    <plurals name="ps_send_n_to">
+        <item quantity="one">Send %d file to</item>
+        <item quantity="other">Send %d files to</item>
+    </plurals>
+    <string name="ps_nobody">Nobody else on your server has Plenty Files yet.</string>
+    <string name="ps_no_files_app">Needs Plenty Files</string>
+    <string name="ps_no_files_app_info">%s needs Plenty Files on their phone, joined to your Plenty Connect server, to receive files.</string>
+    <string name="ps_sealing">Sealing…</string>
+    <string name="ps_sending_n">Sending %1$d of %2$d… %3$d%%</string>
+    <plurals name="ps_sent">
+        <item quantity="one">%1$d file sent to %2$s.</item>
+        <item quantity="other">%1$d files sent to %2$s.</item>
+    </plurals>
+    <string name="ps_some_failed">Some didn\'t go: %s</string>
 </resources>

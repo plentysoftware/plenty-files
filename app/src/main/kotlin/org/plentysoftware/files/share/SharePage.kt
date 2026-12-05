@@ -71,8 +71,8 @@ class SharePage(private val activity: Activity) : ScrollView(activity) {
             FilesUi.row(activity, FilesUi.tile(activity, R.drawable.f_ic_apps_share, FilesUi.ink(activity, "purple"), 38, 20), activity.getString(R.string.f_share_apps), activity.getString(R.string.f_share_apps_body), FilesUi.chevron(activity)) {
                 SendActivity.pick(activity, SendActivity.APPS)
             },
-            FilesUi.row(activity, FilesUi.tile(activity, R.drawable.f_ic_lock, FilesUi.ink(activity, "grey"), 38, 20), activity.getString(R.string.f_soon_server_send), activity.getString(R.string.f_coming_soon), null) {
-                PlentyDialogs.show(activity, activity.getString(R.string.f_soon_server_send), activity.getString(R.string.f_soon_server_send_info), activity.getString(R.string.ok), {})
+            FilesUi.row(activity, FilesUi.tile(activity, R.drawable.f_ic_lock, FilesUi.ink(activity, "green"), 38, 20), activity.getString(R.string.ps_title), activity.getString(R.string.ps_row_info), FilesUi.chevron(activity)) {
+                activity.startActivity(android.content.Intent(activity, ServerSendActivity::class.java))
             },
         )
         column.addView(FilesUi.cardOf(activity, rows))
