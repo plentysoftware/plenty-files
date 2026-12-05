@@ -49,6 +49,8 @@ import kotlin.math.abs
  */
 class ScanActivity : SimpleActivity() {
     companion object {
+        /** About a second and a half of the page holding still before Auto capture takes it. */
+        private const val STEADY = 14
         const val FROM_PHOTOS = "from_photos"
         const val ADDING = "adding"
     }
@@ -66,6 +68,9 @@ class ScanActivity : SimpleActivity() {
     private var lastQuad: ScanImage.Quad? = null
     private var lastShot = 0L
     private var taking = false
+    /** After Auto capture takes a page it waits for a new page (or the page to move away) before taking another. */
+    private var armed = true
+    private var shotQuad: ScanImage.Quad? = null
 
     private val askCamera = registerForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
         if (ok) startCamera() else {
@@ -134,20 +139,31 @@ class ScanActivity : SimpleActivity() {
             toast(flashBtn.contentDescription.toString())
         }
         top.addView(flashBtn)
-        val auto = PlentyUi.text(this, getString(R.string.s_auto_capture), 0.82f, on, bold = true).apply {
+        // Auto capture is a clear On/Off switch: filled with a tick when it's on, outlined when it's off.
+        val auto = PlentyUi.text(this, "", 0.82f, on, bold = true).apply {
             gravity = Gravity.CENTER
             minHeight = dp(40)
-            setPadding(dp(12), 0, dp(12), 0)
+            setPadding(dp(14), 0, dp(14), 0)
             isClickable = true
             isFocusable = true
             fun paint() {
-                background = PlentyUi.rounded(this@ScanActivity, if (ScanSettings.autoCapture(this@ScanActivity)) (on and 0x00FFFFFF) or 0x40000000 else 0, 20)
-                alpha = if (ScanSettings.autoCapture(this@ScanActivity)) 1f else 0.6f
+                val isOn = ScanSettings.autoCapture(this@ScanActivity)
+                text = getString(if (isOn) R.string.s_auto_on else R.string.s_auto_off)
+                setTextColor(if (isOn) bar else on)
+                background = if (isOn) PlentyUi.rounded(this@ScanActivity, on, 20)
+                else PlentyUi.rounded(this@ScanActivity, 0, 20).apply { setStroke(dp(2), (on and 0x00FFFFFF) or 0x99000000.toInt()) }
+                ViewCompat.setStateDescription(this, getString(if (isOn) R.string.s_on else R.string.s_off))
+                contentDescription = getString(R.string.s_auto_capture)
             }
             paint()
             setOnClickListener {
-                ScanSettings.setAutoCapture(this@ScanActivity, !ScanSettings.autoCapture(this@ScanActivity))
+                val now = !ScanSettings.autoCapture(this@ScanActivity)
+                ScanSettings.setAutoCapture(this@ScanActivity, now)
                 paint()
+                armed = true
+                stable = 0
+                hintFor(lastQuad != null)
+                toast(if (now) R.string.s_auto_on_note else R.string.s_auto_off_note)
             }
         }
         top.addView(auto)
@@ -305,17 +321,42 @@ class ScanActivity : SimpleActivity() {
     /** A page was looked for in the latest frame (corners in a [w]×[h] picture, or null). */
     private fun found(q: ScanImage.Quad?, w: Int, h: Int) {
         outline.show(q, w, h)
-        hint.text = getString(if (q == null) R.string.s_looking else R.string.s_found)
         if (q == null) {
             stable = 0
             lastQuad = null
+            armed = true
+            outline.progress(0f)
+            hintFor(false)
             return
         }
         val prev = lastQuad
-        val still = prev != null && q.p.indices.all { i -> abs(q.p[i].x - prev.p[i].x) < w * 0.02f && abs(q.p[i].y - prev.p[i].y) < h * 0.02f }
+        val still = prev != null && close(q, prev, w, h, 0.02f)
         stable = if (still) stable + 1 else 0
         lastQuad = q
-        if (ScanSettings.autoCapture(this) && stable >= 8 && System.currentTimeMillis() - lastShot > 3000) take()
+        // a different page (or the same one moved well away) can be taken again
+        if (!armed && shotQuad != null && !close(q, shotQuad!!, w, h, 0.12f)) armed = true
+        val auto = ScanSettings.autoCapture(this)
+        outline.progress(if (auto && armed) (stable / STEADY.toFloat()).coerceAtMost(1f) else 0f)
+        hintFor(true)
+        if (auto && armed && stable >= STEADY && System.currentTimeMillis() - lastShot > 2500) {
+            armed = false
+            shotQuad = q
+            take()
+        }
+    }
+
+    private fun close(a: ScanImage.Quad, b: ScanImage.Quad, w: Int, h: Int, by: Float) =
+        a.p.indices.all { i -> abs(a.p[i].x - b.p[i].x) < w * by && abs(a.p[i].y - b.p[i].y) < h * by }
+
+    /** What the chip over the camera says, so you always know whether it'll take the picture itself. */
+    private fun hintFor(found: Boolean) {
+        val auto = ScanSettings.autoCapture(this)
+        hint.text = getString(when {
+            !found -> R.string.s_looking
+            !auto -> R.string.s_found_tap
+            armed -> R.string.s_found
+            else -> R.string.s_taken_next
+        })
     }
 
     private fun take() {
@@ -405,6 +446,16 @@ class ScanActivity : SimpleActivity() {
             invalidate()
         }
 
+        private var done = 0f
+        private val ring = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = PlentyUi.dp(c, 5).toFloat(); color = Color.WHITE; strokeCap = Paint.Cap.ROUND }
+
+        /** How close Auto capture is to taking the picture (0 hides it): a ring that fills in the middle. */
+        fun progress(f: Float) {
+            if (f == done) return
+            done = f
+            invalidate()
+        }
+
         fun flash() {
             flashAt = System.currentTimeMillis()
             invalidate()
@@ -432,6 +483,13 @@ class ScanActivity : SimpleActivity() {
             pts.forEach { (x, y) ->
                 canvas.drawCircle(x, y, r, dot)
                 canvas.drawCircle(x, y, r, line)
+            }
+            if (done > 0f) {
+                val cx = pts.map { it.first }.average().toFloat()
+                val cy = pts.map { it.second }.average().toFloat()
+                val rr = PlentyUi.dp(context, 26).toFloat()
+                canvas.drawCircle(cx, cy, rr, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0x6615120D })
+                canvas.drawArc(cx - rr, cy - rr, cx + rr, cy + rr, -90f, 360f * done, false, ring)
             }
         }
     }

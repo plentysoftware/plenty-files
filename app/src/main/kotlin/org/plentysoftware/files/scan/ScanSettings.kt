@@ -22,7 +22,7 @@ object ScanSettings {
 
     fun setLook(c: Context, l: ScanImage.Look) = prefs(c).edit().putString("plenty_files_scan_look", l.name).apply()
 
-    fun autoCapture(c: Context) = prefs(c).getBoolean("plenty_files_scan_auto", true)
+    fun autoCapture(c: Context) = prefs(c).getBoolean("plenty_files_scan_auto", false)
     fun setAutoCapture(c: Context, on: Boolean) = prefs(c).edit().putBoolean("plenty_files_scan_auto", on).apply()
 
     /** Page size for PDFs: "a4", "letter" or "fit" (the scan's own shape). */

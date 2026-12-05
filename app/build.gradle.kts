@@ -24,6 +24,9 @@ android {
         versionName = project.property("VERSION_NAME").toString()
         versionCode = project.property("VERSION_CODE").toString().toInt()
         vectorDrawables.useSupportLibrary = true
+        // Phones (64- and 32-bit ARM) and the 64-bit emulator the checks run on. Leaving out 32-bit Intel keeps the
+        // text recognition and archive code from making the app much bigger for phones that don't exist.
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
 
     signingConfigs {

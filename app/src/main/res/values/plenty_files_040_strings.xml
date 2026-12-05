@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plenty Files 0.4.0: the viewers, tools, text, file info and the bin. -->
+<resources>
+    <!-- PDF viewer: bottom bar and sheets -->
+    <string name="pdf_tools_tab">Tools</string>
+    <string name="pdf_group_mark">Mark it up</string>
+    <string name="pdf_group_text">Text</string>
+    <string name="pdf_group_pages">Pages</string>
+    <string name="pdf_select_text">Select text</string>
+    <string name="pdf_find">Find</string>
+    <string name="pdf_find_hint">Words to find</string>
+    <string name="pdf_find_none">\"%s\" isn\'t in this document.</string>
+    <plurals name="pdf_find_n">
+        <item quantity="one">Found %1$d time: \"%2$s\"</item>
+        <item quantity="other">Found %1$d times: \"%2$s\"</item>
+    </plurals>
+    <string name="pdf_text_on_page">Text on page %d</string>
+    <string name="c_file_info">File info</string>
+
+    <!-- Select text -->
+    <string name="ts_reading">Reading the text…</string>
+    <string name="ts_copy_all">Copy all</string>
+    <string name="ts_copied">Copied</string>
+    <string name="ts_none">No text found here. If it\'s a photo of a page, try a clearer, straighter scan.</string>
+    <string name="ts_from_picture">Read from the picture on this phone. Check names and numbers before you rely on them. Press and hold to select part of it.</string>
+    <string name="ts_select_hint">Press and hold to select part of it, or copy all of it.</string>
+
+    <!-- File info -->
+    <string name="fi_type">Type</string>
+    <string name="fi_items">Inside</string>
+    <plurals name="fi_n_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="fi_size">Size</string>
+    <string name="fi_where">Where it is</string>
+    <string name="fi_changed">Last changed</string>
+    <string name="fi_hash">Checksum (SHA-256)</string>
+    <string name="fi_hash_tap">Tap to work it out. Use it to check a download is the real file.</string>
+    <string name="fi_hash_working">Working it out…</string>
+    <string name="fi_hash_failed">Couldn\'t read the file</string>
+    <string name="fi_app">App</string>
+    <string name="fi_package">Package</string>
+    <string name="fi_version">Version</string>
+    <string name="fi_installed">On this phone now</string>
+    <string name="fi_not_installed">Not installed</string>
+    <string name="fi_needs_android">Needs</string>
+    <string name="fi_permissions">Asks for</string>
+    <string name="fi_no_permissions">Nothing</string>
+
+    <!-- Kinds of file -->
+    <string name="k_pdf">PDF document</string>
+    <string name="k_markdown">Markdown text</string>
+    <string name="k_text">Text file</string>
+    <string name="k_data">Data file</string>
+    <string name="k_code">Code</string>
+    <string name="k_subtitles">Subtitles</string>
+    <string name="k_table">Table</string>
+    <string name="k_web">Web page</string>
+    <string name="k_word">Word document</string>
+    <string name="k_excel">Excel spreadsheet</string>
+    <string name="k_powerpoint">PowerPoint slides</string>
+    <string name="k_odt">Text document</string>
+    <string name="k_ods">Spreadsheet</string>
+    <string name="k_odp">Slides</string>
+    <string name="k_rtf">Rich text</string>
+    <string name="k_epub">E-book</string>
+    <string name="k_image">Picture</string>
+    <string name="k_audio">Audio</string>
+    <string name="k_video">Video</string>
+    <string name="k_zip">Zip</string>
+    <string name="k_archive">Archive</string>
+    <string name="k_apk">Android app</string>
+    <string name="k_calendar">Calendar event</string>
+    <string name="k_contact">Contact card</string>
+    <string name="k_pass">Pass or ticket</string>
+    <string name="k_word_old">Old Word document</string>
+    <string name="k_excel_old">Old Excel spreadsheet</string>
+    <string name="k_powerpoint_old">Old PowerPoint slides</string>
+    <string name="k_unknown_plain">File</string>
+    <string name="k_unknown">.%s file</string>
+
+    <!-- Document viewer -->
+    <string name="dv_document">Document</string>
+    <string name="dv_read_only">%s · read only</string>
+    <string name="dv_open_link">Open this link?</string>
+    <string name="dv_open">Open</string>
+    <string name="dv_contents">Contents</string>
+    <string name="dv_back">Back</string>
+    <string name="dv_next">Next</string>
+    <string name="dv_slides">Slides</string>
+    <string name="dv_sheets">Sheets</string>
+    <string name="dv_too_big">This file is too big to show here</string>
+    <string name="dv_cant_read">Plenty Files can\'t show this file</string>
+    <string name="dv_try_other">It may be damaged or saved in a way Plenty Files doesn\'t read. Try More › Open with another app.</string>
+    <string name="dv_note_view">A reading view: the words, tables and pictures are all here, but the layout and fonts may look different. To change it, use More › Open with another app.</string>
+    <string name="dv_note_pictures">%d pictures or charts couldn\'t be shown here.</string>
+    <string name="dv_note_cut">A sheet is long, so only its first %,d rows are shown.</string>
+    <string name="dv_first_chapter">This is the start of the book</string>
+    <string name="dv_last_chapter">That\'s the end of the book</string>
+    <string name="dv_chapter_of">%1$s · %2$d of %3$d</string>
+    <string name="dv_next_chapter">Next: %s ›</string>
+    <string name="dv_reading_now">Showing now</string>
+    <string name="dv_none">None</string>
+    <string name="dv_previous_match">Previous</string>
+    <string name="dv_next_match">Next</string>
+    <string name="dv_close_find">Close find</string>
+    <string name="dv_no_app">No app on this phone can open it</string>
+    <string name="dv_print">Print or save as PDF</string>
+    <string name="dv_text_size">Text size</string>
+    <string name="k_drawing">Drawing</string>
+
+    <!-- Apps (APK) -->
+    <string name="ap_install">Install</string>
+
+    <!-- Handing over to the other Plenty apps -->
+    <string name="ho_calendar">Plenty Calendar</string>
+    <string name="ho_contacts">Plenty Contacts</string>
+    <string name="ho_talk">Plenty Talk</string>
+    <string name="ho_phone">Plenty Phone</string>
+    <string name="ho_wallet">Plenty Wallet</string>
+    <string name="ho_gallery">Gallery</string>
+    <string name="ho_edit_gallery">Edit</string>
+    <string name="ho_music">Music</string>
+
+    <!-- Pictures, songs and videos -->
+    <string name="mv_open_with">Open with</string>
+    <string name="mv_cant_show">Plenty Files can\'t show this picture</string>
+    <string name="mv_cant_play">This can\'t be played here. Try Open with.</string>
+
+    <!-- Archives -->
+    <string name="ar_extract_all">Take it all out</string>
+    <string name="ar_locked">This archive is locked</string>
+    <string name="ar_locked_body">Type its password to look inside.</string>
+    <string name="ar_locked_short">locked</string>
+    <string name="ar_cant_read">Plenty Files can\'t open this archive</string>
+    <string name="ar_summary">%1$d files · %2$s</string>
+    <string name="ar_up">Back a folder</string>
+    <string name="ar_more_files">And %d more files</string>
+    <string name="ar_no_space">Not enough space on this phone</string>
+    <string name="ar_no_space_body">Taking everything out needs about %s free. Make some room (Clean can help), then try again.</string>
+    <plurals name="ar_made">
+        <item quantity="one">%1$d file taken out into the folder \"%2$s\".</item>
+        <item quantity="other">%1$d files taken out into the folder \"%2$s\".</item>
+    </plurals>
+    <string name="ar_refused">%d things were left out to keep your phone safe (links, or paths that pointed outside the folder).</string>
+    <string name="ar_stopped">It stopped part way: %s</string>
+</resources>

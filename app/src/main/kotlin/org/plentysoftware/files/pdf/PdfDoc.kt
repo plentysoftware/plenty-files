@@ -72,6 +72,63 @@ object PdfDoc {
         false
     }
 
+    // ------------------------------------------------------------------ the text in a PDF
+
+    /** The text on page [index] (from 0), as PDF text; empty for a page that's only a picture (a scan). */
+    fun pageText(c: Context, file: File, index: Int): String = load(c, file).use { d ->
+        if (index !in 0 until d.numberOfPages) return ""
+        com.tom_roush.pdfbox.text.PDFTextStripper().apply {
+            startPage = index + 1
+            endPage = index + 1
+            sortByPosition = true
+        }.getText(d).trim()
+    }
+
+    /** Every page's text, at most [maxChars] in all (for search inside documents). */
+    fun allText(c: Context, file: File, maxChars: Int): String = load(c, file).use { d ->
+        val strip = com.tom_roush.pdfbox.text.PDFTextStripper().apply { sortByPosition = true }
+        val sb = StringBuilder()
+        for (i in 1..d.numberOfPages) {
+            strip.startPage = i
+            strip.endPage = i
+            sb.append(strip.getText(d)).append('\n')
+            if (sb.length >= maxChars) break
+        }
+        if (sb.length > maxChars) sb.setLength(maxChars)
+        sb.toString()
+    }
+
+    data class Hit(val page: Int, val snippet: String)
+
+    /** Where [query] appears (any case), page by page, with a bit of the text around it. */
+    fun find(c: Context, file: File, query: String): List<Hit> = load(c, file).use { d ->
+        val strip = com.tom_roush.pdfbox.text.PDFTextStripper().apply { sortByPosition = true }
+        val hits = ArrayList<Hit>()
+        for (i in 1..d.numberOfPages) {
+            strip.startPage = i
+            strip.endPage = i
+            hits.addAll(snippets(strip.getText(d), query).map { Hit(i - 1, it) })
+            if (hits.size >= 200) break
+        }
+        hits
+    }
+
+    /** Bits of [text] around each place [query] is found (whitespace tidied), for showing a search result. */
+    fun snippets(text: String, query: String, around: Int = 40, max: Int = 20): List<String> {
+        val flat = text.replace(Regex("\\s+"), " ")
+        val out = ArrayList<String>()
+        var from = 0
+        while (out.size < max) {
+            val at = flat.indexOf(query, from, ignoreCase = true)
+            if (at < 0) break
+            val a = (at - around).coerceAtLeast(0)
+            val b = (at + query.length + around).coerceAtMost(flat.length)
+            out.add((if (a > 0) "…" else "") + flat.substring(a, b).trim() + (if (b < flat.length) "…" else ""))
+            from = at + query.length
+        }
+        return out
+    }
+
     // ------------------------------------------------------------------ marks drawn onto a page
 
     /** Something drawn on a page. Positions are fractions (0–1) of the page as it's shown, top-left first. */

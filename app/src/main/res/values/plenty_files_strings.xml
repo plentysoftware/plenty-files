@@ -118,7 +118,15 @@
     <string name="s_flash_off">Flash: off</string>
     <string name="s_auto_capture">Auto capture</string>
     <string name="s_looking">Looking for the page…</string>
-    <string name="s_found">Page found · hold still</string>
+    <string name="s_found">Page found · hold still and it takes itself</string>
+    <string name="s_found_tap">Page found · tap the button to take it</string>
+    <string name="s_taken_next">Taken · move to the next page</string>
+    <string name="s_auto_on">Auto · On</string>
+    <string name="s_auto_off">Auto · Off</string>
+    <string name="s_on">On</string>
+    <string name="s_off">Off</string>
+    <string name="s_auto_on_note">Auto capture is on: hold the page still and it takes it for you</string>
+    <string name="s_auto_off_note">Auto capture is off: tap the round button to take each page</string>
     <string name="s_mode_document">Document</string>
     <string name="s_mode_receipt">Receipt</string>
     <string name="s_mode_id">ID card</string>

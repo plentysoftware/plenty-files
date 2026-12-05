@@ -35,7 +35,9 @@ import org.plentysoftware.files.R
 import org.plentysoftware.files.activities.FilesBaseActivity
 import org.plentysoftware.files.activities.MainActivity
 import org.plentysoftware.files.storage.FileBin
+import org.plentysoftware.files.ui.FilesBars
 import org.plentysoftware.files.ui.FilesUi
+import org.plentysoftware.files.ui.TextSheet
 import org.plentysoftware.theme.PlentyTheme
 import org.plentysoftware.ui.PlentyChoice
 import org.plentysoftware.ui.PlentyDialogs
@@ -75,7 +77,7 @@ class PdfActivity : FilesBaseActivity() {
 
     private lateinit var list: RecyclerView
     private lateinit var counter: TextView
-    private lateinit var tools: View
+    private lateinit var actions: FilesBars.ActionBar
     private var renderer: PdfRenderer? = null
     private var rendererFd: ParcelFileDescriptor? = null
     private var pages = 0
@@ -209,7 +211,7 @@ class PdfActivity : FilesBaseActivity() {
             layoutManager = LinearLayoutManager(this@PdfActivity)
             setBackgroundColor(PlentyTheme.mix(getProperBackgroundColor(), Color.GRAY, 0.12f))
             clipToPadding = false
-            setPadding(dp(10), dp(10), dp(10), dp(96))
+            setPadding(dp(10), dp(10), dp(10), dp(16))
             adapter = Pages()
             addOnScrollListener(object : RecyclerView.OnScrollListener() {
                 override fun onScrolled(rv: RecyclerView, dx: Int, dy: Int) = showCounter()
@@ -223,54 +225,96 @@ class PdfActivity : FilesBaseActivity() {
         frame.addView(counter, FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP or Gravity.END).apply {
             setMargins(0, dp(12), dp(16), 0)
         })
-        tools = toolStrip()
-        frame.addView(tools, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM).apply {
-            setMargins(dp(12), 0, dp(12), dp(12))
-        })
-        column.addView(frame, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
+        column.addView(frame, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
+        actions = FilesBars.ActionBar(this)
+        addBottomBar(actions)
+        drawBottom()
     }
 
-    private fun toolStrip(): View {
-        val row = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            setPadding(dp(6), dp(6), dp(6), dp(6))
+    /** The bottom bar: Share, Tools, More, and a filled Save as soon as something has changed. */
+    private fun drawBottom() {
+        val list = ArrayList<FilesBars.Action>()
+        list.add(FilesBars.Action("share", R.drawable.f_ic_share, getString(R.string.f_tab_share)) { share() })
+        list.add(FilesBars.Action("tools", R.drawable.f_ic_tools, getString(R.string.pdf_tools_tab)) { toolsSheet() })
+        list.add(FilesBars.Action("more", R.drawable.f_ic_more, getString(R.string.pdf_more)) { moreTools() })
+        if (dirty) list.add(FilesBars.Action("save", R.drawable.f_ic_save, getString(R.string.pdf_save), primary = true) { save() })
+        actions.set(list)
+    }
+
+    /** Tools: everything that marks up or changes the document, as big tiles. */
+    private fun toolsSheet() {
+        FilesBars.ToolSheet.show(this, getString(R.string.pdf_tools_tab), listOf(
+            FilesBars.Group(getString(R.string.pdf_group_mark), listOf(
+                FilesBars.Tool(R.drawable.f_ic_draw, getString(R.string.pdf_draw)) { markOn(PdfMarkActivity.DRAW) },
+                FilesBars.Tool(R.drawable.f_ic_highlight, getString(R.string.pdf_highlight)) { markOn(PdfMarkActivity.HIGHLIGHT) },
+                FilesBars.Tool(R.drawable.f_ic_text, getString(R.string.pdf_text)) { markOn(PdfMarkActivity.TEXT) },
+                FilesBars.Tool(R.drawable.f_ic_sign, getString(R.string.pdf_sign)) { markOn(PdfMarkActivity.SIGN) },
+                FilesBars.Tool(R.drawable.f_ic_form, getString(R.string.pdf_form)) { fillForm() },
+            )),
+            FilesBars.Group(getString(R.string.pdf_group_text), listOf(
+                FilesBars.Tool(R.drawable.f_ic_text_select, getString(R.string.pdf_select_text)) { selectText() },
+                FilesBars.Tool(R.drawable.f_ic_search, getString(R.string.pdf_find)) { find() },
+            )),
+            FilesBars.Group(getString(R.string.pdf_group_pages), listOf(
+                FilesBars.Tool(R.drawable.f_ic_reorder, getString(R.string.pdf_pages)) { arrange() },
+                FilesBars.Tool(R.drawable.f_ic_rotate, getString(R.string.pdf_rotate_page)) { quickArrange { all -> all.map { PdfDoc.Pick(it, if (it == visiblePage()) 90 else 0) } } },
+                FilesBars.Tool(R.drawable.f_ic_merge, getString(R.string.pdf_merge)) { pickToMerge.launch(arrayOf("application/pdf")) },
+                FilesBars.Tool(R.drawable.f_ic_split, getString(R.string.pdf_split)) { split() },
+            )),
+        ))
+    }
+
+    /** The page you're looking at (a page that's mostly scrolled past isn't). */
+    private fun visiblePage(): Int {
+        val lm = list.layoutManager as LinearLayoutManager
+        val page = lm.findFirstVisibleItemPosition().coerceAtLeast(0)
+        val v = lm.findViewByPosition(page)
+        return if (v != null && v.bottom < list.height / 3 && page + 1 < pages) page + 1 else page
+    }
+
+    /** The text on the page you're looking at, to select and copy. A scanned page with no text is read first. */
+    private fun selectText() {
+        val page = visiblePage()
+        TextSheet.show(this, getString(R.string.pdf_text_on_page, page + 1)) { done ->
+            val text = try {
+                PdfDoc.pageText(this, work, page)
+            } catch (_: Exception) {
+                ""
+            }
+            if (text.isNotBlank()) return@show done(text, false)
+            val bmp = render(page, 2000)
+            done(if (bmp == null) "" else org.plentysoftware.files.scan.ScanText.read(this, bmp).text, true)
         }
-        fun tool(icon: Int, label: Int, onClick: () -> Unit) = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            gravity = Gravity.CENTER
-            setPadding(dp(12), dp(6), dp(12), dp(6))
-            background = FilesUi.ripple(this@PdfActivity)
-            isClickable = true
-            contentDescription = getString(label)
-            setOnClickListener { onClick() }
-            addView(ImageView(this@PdfActivity).apply {
-                setImageResource(icon)
-                setColorFilter(PlentyTheme.readableAccent(FilesUi.accent(this@PdfActivity), PlentyUi.cardColor(this@PdfActivity), false))
-            }, LinearLayout.LayoutParams(dp(24), dp(24)))
-            addView(PlentyUi.text(this@PdfActivity, getString(label), 0.72f).apply { gravity = Gravity.CENTER; setPadding(0, dp(3), 0, 0) })
+    }
+
+    /** Find words in the document; tapping a result jumps to its page. */
+    private fun find() {
+        PlentyDialogs.ask(this, getString(R.string.pdf_find), getString(R.string.pdf_find_hint)) { query ->
+            val q = query.trim()
+            if (q.isEmpty()) return@ask
+            val wait = progressDialog()
+            ensureBackgroundThread {
+                val hits = try {
+                    PdfDoc.find(this, work, q)
+                } catch (_: Exception) {
+                    emptyList()
+                }
+                runOnUiThread {
+                    wait.dismiss()
+                    if (hits.isEmpty()) return@runOnUiThread PlentyDialogs.show(this, getString(R.string.pdf_find), getString(R.string.pdf_find_none, q), getString(R.string.ok), {})
+                    PlentyDialogs.choose(this, resources.getQuantityString(R.plurals.pdf_find_n, hits.size, hits.size, q), null, hits.take(60).map { h ->
+                        PlentyChoice(getString(R.string.pdf_page_n, h.page + 1), h.snippet) { (list.layoutManager as LinearLayoutManager).scrollToPositionWithOffset(h.page, 0) }
+                    })
+                }
+            }
         }
-        row.addView(tool(R.drawable.f_ic_draw, R.string.pdf_draw) { markOn(PdfMarkActivity.DRAW) })
-        row.addView(tool(R.drawable.f_ic_highlight, R.string.pdf_highlight) { markOn(PdfMarkActivity.HIGHLIGHT) })
-        row.addView(tool(R.drawable.f_ic_text, R.string.pdf_text) { markOn(PdfMarkActivity.TEXT) })
-        row.addView(tool(R.drawable.f_ic_sign, R.string.pdf_sign) { markOn(PdfMarkActivity.SIGN) })
-        row.addView(tool(R.drawable.f_ic_form, R.string.pdf_form) { fillForm() })
-        row.addView(tool(R.drawable.f_ic_reorder, R.string.pdf_pages) { arrange() })
-        row.addView(tool(R.drawable.f_ic_more, R.string.pdf_more) { moreTools() })
-        val scroller = HorizontalScrollView(this).apply {
-            isHorizontalScrollBarEnabled = false
-            addView(row)
-        }
-        PlentyUi.card(scroller, 22)
-        scroller.elevation = dp(6).toFloat()
-        return scroller
     }
 
     private fun drawTop() {
         top.clearActions()
         if (history.isNotEmpty()) top.addAction(R.drawable.f_ic_undo, getString(R.string.pdf_undo)) { undo() }
-        top.addAction(R.drawable.f_ic_share, getString(R.string.c_share)) { share() }
-        if (dirty) top.addAction(R.drawable.f_ic_tick, getString(R.string.pdf_save)) { save() }
         top.setSubtitle(if (dirty) getString(R.string.pdf_unsaved) else null)
+        if (::actions.isInitialized) drawBottom()
     }
 
     private fun showCounter() {
@@ -416,11 +460,7 @@ class PdfActivity : FilesBaseActivity() {
     private fun fresh() = File(dir, "out-${System.nanoTime()}.pdf")
 
     private fun markOn(tool: String) {
-        val lm = list.layoutManager as LinearLayoutManager
-        val page = lm.findFirstVisibleItemPosition().coerceAtLeast(0)
-        // a page that's mostly scrolled past isn't the one you're looking at
-        val v = lm.findViewByPosition(page)
-        val chosen = if (v != null && v.bottom < list.height / 3 && page + 1 < pages) page + 1 else page
+        val chosen = visiblePage()
         markPage.launch(Intent(this, PdfMarkActivity::class.java)
             .putExtra(PdfMarkActivity.EXTRA_FILE, work.absolutePath)
             .putExtra(PdfMarkActivity.EXTRA_PAGE, chosen)
@@ -510,16 +550,25 @@ class PdfActivity : FilesBaseActivity() {
         }
     }
 
+    /** More: things that make a new file or take the document elsewhere. */
     private fun moreTools() {
-        PlentyDialogs.choose(this, getString(R.string.pdf_tools), null, listOf(
-            PlentyChoice(getString(R.string.pdf_merge), getString(R.string.pdf_merge_body)) { pickToMerge.launch(arrayOf("application/pdf")) },
-            PlentyChoice(getString(R.string.pdf_split), getString(R.string.pdf_split_body)) { split() },
-            PlentyChoice(getString(R.string.pdf_pages), getString(R.string.pdf_pages_body)) { arrange() },
-            PlentyChoice(getString(R.string.pdf_shrink), getString(R.string.pdf_shrink_body)) { shrink() },
-            PlentyChoice(getString(R.string.pdf_password), getString(if (lockPassword == null) R.string.pdf_password_body else R.string.pdf_password_remove_body)) { password() },
-            PlentyChoice(getString(R.string.pdf_images), getString(R.string.pdf_images_body)) { images() },
-            PlentyChoice(getString(R.string.pdf_print), null) { print() },
-            PlentyChoice(getString(R.string.pdf_open_with), null) { openWith() },
+        val saveGroup = ArrayList<FilesBars.Tool>()
+        if (dirty) saveGroup.add(FilesBars.Tool(R.drawable.f_ic_save, getString(R.string.pdf_save)) { save() })
+        saveGroup.add(FilesBars.Tool(R.drawable.f_ic_copy, getString(R.string.pdf_save_copy)) {
+            val file = original
+            if (file?.parentFile?.canWrite() == true) saveNextTo(file, null) else saveCopy.launch("${base()} (edited).pdf")
+        })
+        FilesBars.ToolSheet.show(this, getString(R.string.pdf_more), listOf(
+            FilesBars.Group(null, saveGroup + listOf(
+                FilesBars.Tool(R.drawable.f_ic_shrink, getString(R.string.pdf_shrink)) { shrink() },
+                FilesBars.Tool(R.drawable.f_ic_lock, getString(if (lockPassword == null) R.string.pdf_password else R.string.pdf_unlock)) { password() },
+                FilesBars.Tool(R.drawable.f_ic_image, getString(R.string.pdf_images)) { images() },
+                FilesBars.Tool(R.drawable.f_ic_print, getString(R.string.pdf_print)) { print() },
+                FilesBars.Tool(R.drawable.f_ic_open_with, getString(R.string.pdf_open_with)) { openWith() },
+                FilesBars.Tool(R.drawable.f_ic_info, getString(R.string.c_file_info)) {
+                    org.plentysoftware.files.open.FileInfo.show(this, original, originalUri, displayName, work.length())
+                },
+            )),
         ))
     }
 

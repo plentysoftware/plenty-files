@@ -52,6 +52,22 @@ open class FilesBaseActivity : SimpleActivity() {
         root.setBackgroundColor(getProperBackgroundColor())
     }
 
+    /**
+     * Puts an app-coloured bar (Share, Tools, More…) under the page. The bar makes room for Android's own buttons
+     * itself, so the page then only moves up for the keyboard.
+     */
+    fun addBottomBar(bar: android.view.View) {
+        val root = top.parent as LinearLayout
+        root.addView(bar, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
+        androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(page) { v, insets ->
+            // the keyboard covers the bar too, so the page only needs to move up by what's left over
+            val ime = insets.getInsets(androidx.core.view.WindowInsetsCompat.Type.ime()).bottom
+            v.setPadding(0, 0, 0, if (ime == 0) 0 else (ime - bar.height).coerceAtLeast(0))
+            insets
+        }
+        androidx.core.view.ViewCompat.requestApplyInsets(page)
+    }
+
     override fun onResume() {
         super.onResume()
         if (::top.isInitialized) {
