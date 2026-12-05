@@ -52,6 +52,7 @@ BASE = "org.plentysoftware.files"
 
 
 def shot(name):
+    unstick()
     counter[0] += 1
     safe = re.sub(r"[^a-zA-Z0-9]+", "-", name).strip("-").lower()[:60]
     path = os.path.join(SHOTS, f"{counter[0]:03d}-{safe}.png")
@@ -72,7 +73,27 @@ def dump():
     return None
 
 
+def unstick():
+    """The emulator's own launcher sometimes stops answering and covers the screen: say Wait and carry on."""
+    for _ in range(3):
+        root = dump()
+        if root is None:
+            return
+        texts = [(n.get("text") or "") for n in root.iter("node")]
+        if not any("isn't responding" in t or "isn’t responding" in t for t in texts):
+            return
+        for n in root.iter("node"):
+            if (n.get("text") or "") == "Wait":
+                m = re.findall(r"\d+", n.get("bounds", ""))
+                if len(m) == 4:
+                    x1, y1, x2, y2 = map(int, m)
+                    shell(f"input tap {(x1 + x2) // 2} {(y1 + y2) // 2}")
+                break
+        time.sleep(1.5)
+
+
 def find(label):
+    unstick()
     root = dump()
     if root is None:
         return None
@@ -234,6 +255,8 @@ def walk(mode):
 def main():
     adb("install", "-r", "-g", APK, timeout=300)
     shell(f"appops set {PKG} MANAGE_EXTERNAL_STORAGE allow")
+    # the home screen app isn't needed and keeps freezing on the test phone
+    shell("pm disable-user --user 0 com.google.android.apps.nexuslauncher")
     shell("settings put global window_animation_scale 0; settings put global transition_animation_scale 0; settings put global animator_duration_scale 0")
     shell(f"mkdir -p '{DEST}'")
     for n in os.listdir(SAMPLES):

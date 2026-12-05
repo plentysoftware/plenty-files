@@ -235,9 +235,11 @@ class DocViewerActivity : FilesBaseActivity() {
             } catch (e: Xml.TooBig) {
                 failed(getString(R.string.dv_too_big))
             } catch (e: OfficeHtml.Unsupported) {
-                failed(getString(R.string.dv_cant_read))
-            } catch (e: Exception) {
-                failed(getString(R.string.dv_cant_read))
+                failed(getString(R.string.dv_cant_read) + if (org.plentysoftware.files.BuildConfig.DEBUG) "\nUnsupported: ${e.message}" else "")
+            } catch (e: Throwable) {
+                android.util.Log.w("PlentyFiles", "reading view couldn't read $name", e)
+                // debug builds say why, so the screen check can show it
+                failed(getString(R.string.dv_cant_read) + if (org.plentysoftware.files.BuildConfig.DEBUG) "\n" + e.toString().take(300) else "")
             }
             runOnUiThread {
                 if (isDestroyed) return@runOnUiThread

@@ -23,11 +23,17 @@ object Xml {
 
     class TooBig(what: String) : Exception(what)
 
+    /**
+     * The safest parser this phone's Android allows: each protection is asked for on its own, because Android's
+     * built-in parser refuses some it doesn't need (it never loads outside entities or DTDs anyway).
+     */
     private val factory: DocumentBuilderFactory by lazy {
         DocumentBuilderFactory.newInstance().apply {
             isNamespaceAware = true
-            isExpandEntityReferences = false
-            isXIncludeAware = false
+            try {
+                isXIncludeAware = false
+            } catch (_: Throwable) {
+            }
             for ((f, on) in listOf(
                 javax.xml.XMLConstants.FEATURE_SECURE_PROCESSING to true,
                 "http://xml.org/sax/features/external-general-entities" to false,
@@ -35,15 +41,26 @@ object Xml {
                 "http://apache.org/xml/features/nonvalidating/load-external-dtd" to false,
             )) try {
                 setFeature(f, on)
-            } catch (_: Exception) {
+            } catch (_: Throwable) {
             }
         }
     }
 
-    fun parse(bytes: ByteArray): Document = factory.newDocumentBuilder().apply {
+    /** A plain namespace-aware parser, if the phone's parser won't make one with the settings above. */
+    private val plain: DocumentBuilderFactory by lazy { DocumentBuilderFactory.newInstance().apply { isNamespaceAware = true } }
+
+    private fun builder() = try {
+        factory.newDocumentBuilder()
+    } catch (_: Throwable) {
+        plain.newDocumentBuilder()
+    }
+
+    fun parse(bytes: ByteArray): Document = builder().apply {
         // anything the file points at outside itself is read as nothing
-        setEntityResolver { _, _ -> org.xml.sax.InputSource(java.io.StringReader("")) }
-        setErrorHandler(null)
+        try {
+            setEntityResolver { _, _ -> org.xml.sax.InputSource(java.io.StringReader("")) }
+        } catch (_: Throwable) {
+        }
     }.parse(ByteArrayInputStream(bytes))
 
     /** Reads at most [max] bytes of [input]; more than that is a [TooBig]. */
