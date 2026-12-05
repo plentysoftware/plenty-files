@@ -85,6 +85,18 @@ class ScanActivity : SimpleActivity() {
         super.onCreate(savedInstanceState)
         if (!intent.getBooleanExtra(ADDING, false) && savedInstanceState == null) ScanSession.clear(this)
         build()
+        // Debug builds only: the screen check hands over sample pages so it can look at Save scan without a camera
+        if (org.plentysoftware.files.BuildConfig.DEBUG && savedInstanceState == null) intent.getStringExtra("plenty_screens_pages")?.let { list ->
+            ensureBackgroundThread {
+                list.split(',').map { File(it) }.filter { it.isFile }.forEach { src ->
+                    val f = File(ScanSession.dir(this), "page-${System.nanoTime()}.jpg")
+                    src.copyTo(f, overwrite = true)
+                    ScanSession.add(this, f, lookFor(ScanSession.mode))
+                }
+                runOnUiThread { review() }
+            }
+            return
+        }
         if (intent.getBooleanExtra(FROM_PHOTOS, false) && savedInstanceState == null) {
             pickPhotos.launch("image/*")
         }

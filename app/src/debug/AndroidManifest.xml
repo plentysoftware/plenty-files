@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: lets the screen check open these screens directly. Release builds keep them private. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <activity android:name="org.plentysoftware.files.scan.ScanActivity" android:exported="true" tools:replace="android:exported" />
+        <activity android:name="org.plentysoftware.files.open.DefaultsActivity" android:exported="true" tools:replace="android:exported" />
+    </application>
+</manifest>

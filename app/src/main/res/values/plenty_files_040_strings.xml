@@ -95,7 +95,7 @@
     <string name="dv_try_other">It may be damaged or saved in a way Plenty Files doesn\'t read. Try More › Open with another app.</string>
     <string name="dv_note_view">A reading view: the words, tables and pictures are all here, but the layout and fonts may look different. To change it, use More › Open with another app.</string>
     <string name="dv_note_pictures">%d pictures or charts couldn\'t be shown here.</string>
-    <string name="dv_note_cut">A sheet is long, so only its first %,d rows are shown.</string>
+    <string name="dv_note_cut">A sheet is long, so only its first %d rows are shown.</string>
     <string name="dv_first_chapter">This is the start of the book</string>
     <string name="dv_last_chapter">That\'s the end of the book</string>
     <string name="dv_chapter_of">%1$s · %2$d of %3$d</string>
@@ -170,21 +170,10 @@
     <string name="df_other">Opens in %s</string>
     <string name="df_set">Set</string>
     <string name="df_how_title">%s: open in Plenty Files</string>
-    <string name="df_how_body">A sample file opens next and Android asks which app to use.
-
-1. Tap Plenty Files.
-2. Tap Always.
-
-That's it: those files open in Plenty Files from now on.</string>
+    <string name="df_how_body">A sample file opens next and Android asks which app to use.\n\n1. Tap Plenty Files.\n2. Tap Always.\n\nThat\'s it: those files open in Plenty Files from now on.</string>
     <string name="df_go">Show me</string>
     <string name="df_clear_title">%s opens these now</string>
-    <string name="df_clear_body">To switch, first stop %1$s opening %2$s files:
-
-1. Tap Open settings.
-2. Tap Open by default (or Set as default).
-3. Tap Clear defaults.
-
-Then come back here and tap Set again.</string>
+    <string name="df_clear_body">To switch, first stop %1$s opening %2$s files:\n\n1. Tap Open settings.\n2. Tap Open by default (or Set as default).\n3. Tap Clear defaults.\n\nThen come back here and tap Set again.</string>
     <string name="df_open_settings">Open settings</string>
     <string name="df_limits">Some things always stay with Android\'s own Files app: the Files button in your phone\'s settings, and "download finished" notices. No app can change those.</string>
     <string name="df_sample_name">Plenty Files sample</string>
