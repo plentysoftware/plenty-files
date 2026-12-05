@@ -43,6 +43,24 @@ anyone) can check it against the code.
   https://sam:secret@…, is taken out before sending), never files, and nothing about one phone: its storage and
   folder paths, root access, its name for nearby sharing. It takes in what's on the server before sending, so a
   reinstall can't send an empty list over your clouds.
+- **Archives stay in their folder too.** Taking things out of 7z, RAR, tar and other archives refuses any path
+  that would land outside the new folder, never follows or makes links, and stops before the phone runs out of
+  space, whatever the archive claims about its sizes.
+- **Documents are shown, never run.** Word, Excel, PowerPoint, OpenDocument, RTF, CSV, Markdown and EPUB files are
+  turned into a plain page on the phone: no scripts, no outside addresses (nothing loads from the internet), and
+  outside references inside the file's XML are ignored. E-books are cleaned down to text, headings, lists, tables
+  and pictures; links in them only open after you say yes. Saved web pages open with scripts off. Each part read
+  from a file is size-capped, so a "zip bomb" can't fill the memory.
+- **Text in scans is read on the phone.** The words are read with Tesseract and its small English model, which is
+  inside the app; nothing is downloaded or sent.
+- **Search inside documents stays on the phone.** The words from your documents are kept in the app's private
+  storage (never copies of the files). It skips hidden folders, other apps' private data, the bin and the safe
+  folder. Turning it off deletes the list.
+- **Sending through Plenty Connect is sealed end to end.** Each phone has its own inbox key (P-256); its private
+  half never leaves the phone and is kept encrypted by the Android key store. A file is sealed on your phone with
+  a new random key (AES-256-GCM, in pieces that can't be reordered, dropped or cut short), its name is sealed too,
+  and the key is sealed for each of the other person's phones (ECDH, HKDF-SHA256, AES-256-GCM). Your server only
+  holds sealed bytes and their size, and deletes them once picked up or after 7 days.
 - **Signatures** you keep for signing PDFs are stored only in the app's private storage.
 - **PDF changes happen on the phone.** Editing works on a private copy; the original isn't touched until you save,
   and the working copies are deleted when you close the PDF.

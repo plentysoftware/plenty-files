@@ -52,6 +52,11 @@ class SendActivity : FilesBaseActivity() {
         if (uris.isEmpty()) finish() else got(uris)
     }
 
+    /** Plenty Files' own Browse to pick from (Android's picker if that can't open). */
+    private val pickOwn = registerForActivityResult(org.plentysoftware.files.ui.OwnPicker()) { uris ->
+        if (uris.isEmpty()) finish() else got(uris)
+    }
+
     private val scanCode = registerForActivityResult(ScanContract()) { r ->
         val text = r.contents ?: return@registerForActivityResult
         val peer = LocalSend.peerFromCode(text)
@@ -85,7 +90,11 @@ class SendActivity : FilesBaseActivity() {
         Nearby.start(this, "send") { runOnUiThread { if (!isDestroyed && !busy) draw() } }
         if (incoming.isNotEmpty()) got(incoming) else if (savedInstanceState == null) {
             try {
-                pickFiles.launch(arrayOf("*/*"))
+                try {
+                    pickOwn.launch(Unit)
+                } catch (_: Exception) {
+                    pickFiles.launch(arrayOf("*/*"))
+                }
             } catch (_: Exception) {
                 finish()
             }

@@ -48,6 +48,14 @@ class ServerSendActivity : FilesBaseActivity() {
         }
     }
 
+    private val pickOwn = registerForActivityResult(org.plentysoftware.files.ui.OwnPicker()) { uris ->
+        if (uris.isNotEmpty()) {
+            picked.clear()
+            picked.addAll(uris)
+            choosePerson()
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setupPage(getString(R.string.ps_title))
@@ -58,7 +66,11 @@ class ServerSendActivity : FilesBaseActivity() {
         val actions = FilesBars.ActionBar(this)
         addBottomBar(actions)
         actions.set(listOf(FilesBars.Action("send", R.drawable.f_ic_send, getString(R.string.ps_send_files), primary = true) {
-            if (picked.isNotEmpty()) choosePerson() else pickFiles.launch(arrayOf("*/*"))
+            if (picked.isNotEmpty()) choosePerson() else try {
+                pickOwn.launch(Unit)
+            } catch (_: Exception) {
+                pickFiles.launch(arrayOf("*/*"))
+            }
         }))
         load()
     }
