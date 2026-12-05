@@ -83,7 +83,7 @@ class SharePage(private val activity: Activity) : ScrollView(activity) {
 
     private fun bigButton(label: Int, icon: Int, filled: Boolean, onClick: () -> Unit): LinearLayout {
         val accent = PlentyTheme.buttonColor(activity)
-        val fg = if (filled) PlentyTheme.onColor(accent) else PlentyTheme.textAccent(activity)
+        val fg = if (filled) PlentyTheme.onColor(accent) else FilesUi.onCardAccent(activity)
         val b = LinearLayout(activity).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER

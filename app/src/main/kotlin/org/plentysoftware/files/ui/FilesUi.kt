@@ -181,4 +181,7 @@ object FilesUi {
         LinearLayout.LayoutParams(if (widthMatch) ViewGroup.LayoutParams.MATCH_PARENT else ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = top }
 
     fun accent(c: Context) = c.getProperPrimaryColor()
+
+    /** The accent colour made readable on a card, in light and dark (and stronger with High contrast). */
+    fun onCardAccent(c: Context) = PlentyTheme.readableAccent(PlentyTheme.buttonColor(c), PlentyUi.cardColor(c), PlentyTheme.highContrast(c))
 }

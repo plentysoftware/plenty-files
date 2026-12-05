@@ -104,7 +104,7 @@ object FilesBars {
 
     /** One tool, icon over its name, in an outlined rounded box. The name wraps instead of being cut off. */
     fun toolButton(c: Context, icon: Int, label: String, danger: Boolean = false, onClick: () -> Unit): View {
-        val ink = if (danger) FilesUi.ink(c, "red") else PlentyTheme.textAccent(c)
+        val ink = if (danger) FilesUi.ink(c, "red") else FilesUi.onCardAccent(c)
         return LinearLayout(c).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
@@ -195,7 +195,7 @@ object FilesBars {
         }
 
         private fun tile(c: Context, t: Tool, onClick: () -> Unit): View {
-            val ink = if (t.danger) FilesUi.ink(c, "red") else PlentyTheme.textAccent(c)
+            val ink = if (t.danger) FilesUi.ink(c, "red") else FilesUi.onCardAccent(c)
             val v = LinearLayout(c).apply {
                 orientation = LinearLayout.VERTICAL
                 gravity = Gravity.CENTER_HORIZONTAL

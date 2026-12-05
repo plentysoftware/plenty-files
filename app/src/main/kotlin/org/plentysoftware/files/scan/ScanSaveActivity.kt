@@ -190,7 +190,7 @@ class ScanSaveActivity : FilesBaseActivity() {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
             setPadding(dp(4), dp(4), dp(4), dp(4))
-            background = PlentyUi.rounded(this@ScanSaveActivity, 0, 10).apply { setStroke(dp(2), PlentyTheme.textAccent(this@ScanSaveActivity), dp(6).toFloat(), dp(4).toFloat()) }
+            background = PlentyUi.rounded(this@ScanSaveActivity, 0, 10).apply { setStroke(dp(2), FilesUi.onCardAccent(this@ScanSaveActivity), dp(6).toFloat(), dp(4).toFloat()) }
             isClickable = true
             isFocusable = true
             contentDescription = getString(R.string.s_add_page)
@@ -200,9 +200,9 @@ class ScanSaveActivity : FilesBaseActivity() {
             }
             addView(ImageView(this@ScanSaveActivity).apply {
                 setImageResource(R.drawable.f_ic_plus)
-                imageTintList = android.content.res.ColorStateList.valueOf(PlentyTheme.textAccent(this@ScanSaveActivity))
+                imageTintList = android.content.res.ColorStateList.valueOf(FilesUi.onCardAccent(this@ScanSaveActivity))
             }, LinearLayout.LayoutParams(dp(24), dp(24)))
-            addView(PlentyUi.text(this@ScanSaveActivity, getString(R.string.s_add_page), 0.75f, PlentyTheme.textAccent(this@ScanSaveActivity), bold = true).apply {
+            addView(PlentyUi.text(this@ScanSaveActivity, getString(R.string.s_add_page), 0.75f, FilesUi.onCardAccent(this@ScanSaveActivity), bold = true).apply {
                 gravity = Gravity.CENTER
                 maxLines = 2
                 setPadding(0, dp(4), 0, 0)

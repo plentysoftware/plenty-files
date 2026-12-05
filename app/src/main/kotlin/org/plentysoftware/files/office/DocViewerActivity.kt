@@ -269,7 +269,7 @@ class DocViewerActivity : FilesBaseActivity() {
         val fg = getProperTextColor()
         val card = PlentyUi.cardColor(this)
         val line = PlentyTheme.mix(fg, bg, 0.82f)
-        val accent = PlentyTheme.textAccent(this)
+        val accent = FilesUi.onCardAccent(this)
         val muted = FilesUi.muted(this)
         val dark = PlentyTheme.isDark(this)
         val shown = ArrayList<String>()

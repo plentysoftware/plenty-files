@@ -154,7 +154,7 @@
     <string name="s_as_jpg">Picture (JPG)</string>
     <string name="s_as_png">Picture (PNG)</string>
     <string name="s_text_layer">Make the text selectable</string>
-    <string name="s_text_layer_info">Reads the words on each page (on this phone) so you can select, copy and search them later. Saving takes a little longer.</string>
+    <string name="s_text_layer_info">Reads the words on each page, on this phone, so you can copy and search them.</string>
     <string name="s_saving_page">Saving page %1$d of %2$d…</string>
     <!-- Search inside documents -->
     <string name="ix_setting">Search inside documents</string>
