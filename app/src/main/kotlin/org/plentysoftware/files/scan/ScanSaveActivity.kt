@@ -4,7 +4,6 @@ import android.app.Dialog
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Color
-import android.graphics.pdf.PdfDocument
 import android.net.Uri
 import android.os.Bundle
 import android.text.InputType
@@ -16,13 +15,16 @@ import android.widget.FrameLayout
 import android.widget.HorizontalScrollView
 import android.widget.ImageView
 import android.widget.LinearLayout
+import android.widget.TextView
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.FileProvider
+import androidx.core.view.ViewCompat
 import androidx.documentfile.provider.DocumentFile
 import org.plentysoftware.files.R
 import org.plentysoftware.files.activities.FilesBaseActivity
 import org.plentysoftware.files.clouds.CloudType
 import org.plentysoftware.files.clouds.Clouds
+import org.plentysoftware.files.ui.FilesBars
 import org.plentysoftware.files.ui.FilesUi
 import org.plentysoftware.theme.PlentyTheme
 import org.plentysoftware.ui.PlentyChoice
@@ -109,11 +111,57 @@ class ScanSaveActivity : FilesBaseActivity() {
         }
     }
 
+    private lateinit var actions: FilesBars.ActionBar
+
     private fun draw() {
         column.removeAllViews()
-        top.setSubtitle(resources.getQuantityString(R.plurals.s_pages, ScanSession.pages.size, ScanSession.pages.size))
-        // the pages
-        val strip = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.BOTTOM }
+        if (!::actions.isInitialized) {
+            actions = FilesBars.ActionBar(this)
+            addBottomBar(actions)
+            actions.set(listOf(
+                FilesBars.Action("share", R.drawable.f_ic_share, getString(R.string.f_tab_share)) { share() },
+                FilesBars.Action("save", R.drawable.f_ic_save, getString(R.string.s_save), primary = true) { save() },
+            ))
+        }
+        val n = ScanSession.pages.size
+        selected = selected.coerceIn(0, (n - 1).coerceAtLeast(0))
+        top.setSubtitle(resources.getQuantityString(R.plurals.s_pages, n, n))
+
+        // the chosen page, big, so you can see what you're saving (tap to zoom in)
+        val current = ScanSession.pages.getOrNull(selected)
+        val big = FrameLayout(this).apply {
+            background = PlentyUi.rounded(this@ScanSaveActivity, PlentyTheme.mix(getProperTextColor(), PlentyUi.cardColor(this@ScanSaveActivity), 0.92f), 20)
+            setPadding(dp(14), dp(14), dp(14), dp(14))
+        }
+        val bigImg = ImageView(this).apply {
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            contentDescription = getString(R.string.s_page_n, selected + 1)
+            setOnClickListener { current?.let { zoom(it) } }
+        }
+        current?.let { p -> thumb(p) { bigImg.setImageBitmap(it) } }
+        big.addView(bigImg, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
+        big.addView(PlentyUi.text(this, getString(R.string.s_page_of, selected + 1, n), 0.8f, Color.WHITE, bold = true).apply {
+            background = PlentyUi.rounded(this@ScanSaveActivity, 0xAA000000.toInt(), 12)
+            setPadding(dp(10), dp(4), dp(10), dp(4))
+        }, FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP or Gravity.END))
+        column.addView(big, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (resources.displayMetrics.heightPixels * 0.38f).toInt()))
+
+        // what to do to the chosen page: icons over their names, never cut off
+        column.addView(FilesBars.toolRow(this, listOf(
+            FilesBars.toolButton(this, R.drawable.f_ic_corners, getString(R.string.s_crop)) { editCorners() },
+            FilesBars.toolButton(this, R.drawable.f_ic_rotate, getString(R.string.s_rotate)) {
+                val p = ScanSession.pages.getOrNull(selected) ?: return@toolButton
+                p.turns = (p.turns + 1) % 4
+                thumbs.remove(p)
+                draw()
+            },
+            FilesBars.toolButton(this, R.drawable.f_ic_text_select, getString(R.string.pdf_select_text)) { pageText() },
+            FilesBars.toolButton(this, R.drawable.f_ic_bin, getString(R.string.s_remove), danger = true) { removePage() },
+        )), FilesUi.lp(top = dp(12)))
+
+        // all the pages, small, with Add page at the end
+        column.addView(PlentyUi.text(this, getString(R.string.s_pages_heading), 0.9f, PlentyTheme.textAccent(this), bold = true).apply { setPadding(dp(6), dp(18), dp(6), dp(8)) })
+        val strip = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.TOP }
         ScanSession.pages.forEachIndexed { i, p ->
             val holder = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
@@ -121,6 +169,7 @@ class ScanSaveActivity : FilesBaseActivity() {
                 isClickable = true
                 isFocusable = true
                 contentDescription = getString(R.string.s_page_n, i + 1)
+                ViewCompat.setStateDescription(this, if (i == selected) getString(R.string.s_selected) else null)
                 setOnClickListener {
                     selected = i
                     draw()
@@ -128,19 +177,19 @@ class ScanSaveActivity : FilesBaseActivity() {
             }
             val img = ImageView(this).apply {
                 scaleType = ImageView.ScaleType.FIT_CENTER
-                setBackgroundColor(Color.WHITE)
                 val ring = if (i == selected) PlentyTheme.buttonColor(this@ScanSaveActivity) else PlentyTheme.mix(getProperTextColor(), PlentyUi.cardColor(this@ScanSaveActivity), 0.8f)
                 background = PlentyUi.rounded(this@ScanSaveActivity, Color.WHITE, 10, stroke = ring)
-                setPadding(dp(3), dp(3), dp(3), dp(3))
+                setPadding(dp(if (i == selected) 4 else 2), dp(if (i == selected) 4 else 2), dp(if (i == selected) 4 else 2), dp(if (i == selected) 4 else 2))
             }
             thumb(p) { img.setImageBitmap(it) }
-            holder.addView(img, LinearLayout.LayoutParams(dp(104), dp(146)))
-            holder.addView(PlentyUi.text(this, getString(R.string.s_page_n, i + 1), 0.78f, bold = i == selected).apply { setPadding(0, dp(6), 0, 0) })
-            strip.addView(holder, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginEnd = dp(12) })
+            holder.addView(img, LinearLayout.LayoutParams(dp(66), dp(90)))
+            holder.addView(PlentyUi.text(this, (i + 1).toString(), 0.8f, bold = i == selected).apply { setPadding(0, dp(4), 0, 0) })
+            strip.addView(holder, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginEnd = dp(10) })
         }
         val add = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
+            setPadding(dp(4), dp(4), dp(4), dp(4))
             background = PlentyUi.rounded(this@ScanSaveActivity, 0, 10).apply { setStroke(dp(2), PlentyTheme.textAccent(this@ScanSaveActivity), dp(6).toFloat(), dp(4).toFloat()) }
             isClickable = true
             isFocusable = true
@@ -152,63 +201,95 @@ class ScanSaveActivity : FilesBaseActivity() {
             addView(ImageView(this@ScanSaveActivity).apply {
                 setImageResource(R.drawable.f_ic_plus)
                 imageTintList = android.content.res.ColorStateList.valueOf(PlentyTheme.textAccent(this@ScanSaveActivity))
-            }, LinearLayout.LayoutParams(dp(26), dp(26)))
-            addView(PlentyUi.text(this@ScanSaveActivity, getString(R.string.s_add_page), 0.82f, PlentyTheme.textAccent(this@ScanSaveActivity), bold = true).apply { setPadding(0, dp(6), 0, 0) })
+            }, LinearLayout.LayoutParams(dp(24), dp(24)))
+            addView(PlentyUi.text(this@ScanSaveActivity, getString(R.string.s_add_page), 0.75f, PlentyTheme.textAccent(this@ScanSaveActivity), bold = true).apply {
+                gravity = Gravity.CENTER
+                maxLines = 2
+                setPadding(0, dp(4), 0, 0)
+            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
         }
-        strip.addView(add, LinearLayout.LayoutParams(dp(104), dp(146)).apply { bottomMargin = dp(24) })
+        strip.addView(add, LinearLayout.LayoutParams(dp(74), dp(90)))
         column.addView(HorizontalScrollView(this).apply { isHorizontalScrollBarEnabled = false; addView(strip) })
 
-        // what to do to the chosen page
-        val tools = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        tools.addView(FilesUi.button(this, getString(R.string.s_corners), R.drawable.f_ic_corners, false) { editCorners() }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        tools.addView(FilesUi.button(this, getString(R.string.s_rotate), R.drawable.f_ic_rotate, false) {
-            val p = ScanSession.pages.getOrNull(selected) ?: return@button
-            p.turns = (p.turns + 1) % 4
-            thumbs.remove(p)
-            draw()
-        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f).apply { marginStart = dp(8) })
-        tools.addView(FilesUi.button(this, getString(R.string.s_remove), R.drawable.f_ic_bin, false) { removePage() }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f).apply { marginStart = dp(8) })
-        column.addView(tools, FilesUi.lp(top = dp(14)))
-
-        // look
+        // look: chips that are only as wide as their words, scrolling sideways if they don't all fit
         column.addView(PlentyUi.text(this, getString(R.string.fs_scan_look), 0.9f, PlentyTheme.textAccent(this), bold = true).apply { setPadding(dp(6), dp(18), dp(6), dp(8)) })
         val looks = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        val current = ScanSession.pages.getOrNull(selected)?.look
+        val look = current?.look
         listOf(ScanImage.Look.AUTO to R.string.s_look_auto, ScanImage.Look.COLOUR to R.string.s_look_colour, ScanImage.Look.GREY to R.string.s_look_grey,
-            ScanImage.Look.BLACK_WHITE to R.string.s_look_bw).forEachIndexed { i, (look, label) ->
-            looks.addView(chip(getString(label), look == current) {
-                // a look applies to every page (that's what people expect); each page can still be changed after
-                ScanSession.pages.forEach { it.look = look }
+            ScanImage.Look.BLACK_WHITE to R.string.s_look_bw).forEachIndexed { i, (l, label) ->
+            looks.addView(chip(getString(label), l == look) {
+                // a look applies to every page (that's what people expect)
+                ScanSession.pages.forEach { it.look = l }
                 thumbs.clear()
-                ScanSettings.setLook(this, look)
+                ScanSettings.setLook(this, l)
                 draw()
-            }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f).apply { if (i > 0) marginStart = dp(8) })
+            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { if (i > 0) marginStart = dp(8) })
         }
-        column.addView(looks)
+        column.addView(HorizontalScrollView(this).apply { isHorizontalScrollBarEnabled = false; addView(looks) })
 
-        // name, format, where
+        // name (a full-width box), what to save it as, readable text, and where it goes
         (name.parent as? ViewGroup)?.removeView(name)
-        val nameRow = FilesUi.row(this, null, getString(R.string.c_name), null, name, null)
-        (name.layoutParams as? LinearLayout.LayoutParams)?.let { }
-        name.layoutParams = LinearLayout.LayoutParams(dp(190), ViewGroup.LayoutParams.WRAP_CONTENT)
+        name.gravity = Gravity.START or Gravity.CENTER_VERTICAL
+        FilesBars.fieldBox(this, name)
+        val nameRow = FilesBars.labelled(this, getString(R.string.c_name), name)
         val formats = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        listOf("pdf" to "PDF", "jpg" to "JPG", "png" to "PNG").forEach { (id, label) ->
-            formats.addView(chip(label, format == id, small = true) {
+        listOf("pdf" to R.string.s_as_pdf, "jpg" to R.string.s_as_jpg, "png" to R.string.s_as_png).forEachIndexed { i, (id, label) ->
+            formats.addView(chip(getString(label), format == id, small = true) {
                 format = id
                 ScanSettings.setFormat(this, id)
                 draw()
-            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(6) })
+            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { if (i > 0) marginStart = dp(8) })
         }
-        val formatRow = FilesUi.row(this, null, getString(R.string.fs_scan_format), null, formats, null)
-        val whereLabel = PlentyUi.text(this, targetLabel(), 0.85f, PlentyTheme.textAccent(this), bold = true).apply { maxLines = 1 }
-        val whereRow = FilesUi.row(this, null, getString(R.string.fs_scan_folder), null, whereLabel) { pickTarget() }
-        column.addView(FilesUi.cardOf(this, listOf(nameRow, formatRow, whereRow)), FilesUi.lp(top = dp(18)))
+        val formatRow = FilesBars.labelled(this, getString(R.string.s_save_as), HorizontalScrollView(this).apply { isHorizontalScrollBarEnabled = false; addView(formats) })
+        val rows = arrayListOf<View>(nameRow, formatRow)
+        if (format == "pdf") {
+            val sw = androidx.appcompat.widget.SwitchCompat(this).apply {
+                isChecked = ScanSettings.selectable(this@ScanSaveActivity)
+                setOnCheckedChangeListener { _, on -> ScanSettings.setSelectable(this@ScanSaveActivity, on) }
+                importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+            }
+            lateinit var textRow: LinearLayout
+            textRow = FilesUi.row(this, null, getString(R.string.s_text_layer), getString(R.string.s_text_layer_info), sw) { sw.toggle() }
+            textRow.accessibilityDelegate = object : View.AccessibilityDelegate() {
+                override fun onInitializeAccessibilityNodeInfo(host: View, info: android.view.accessibility.AccessibilityNodeInfo) {
+                    super.onInitializeAccessibilityNodeInfo(host, info)
+                    info.className = "android.widget.Switch"
+                    info.isCheckable = true
+                    info.isChecked = sw.isChecked
+                }
+            }
+            rows.add(textRow)
+        }
+        val whereLabel = PlentyUi.text(this, targetLabel(), 0.85f, FilesUi.muted(this)).apply {
+            maxLines = 2
+            ellipsize = android.text.TextUtils.TruncateAt.MIDDLE
+        }
+        val whereRow = FilesUi.row(this, FilesUi.accentTile(this, R.drawable.f_ic_folder), getString(R.string.fs_scan_folder), null, FilesUi.chevron(this)) { pickTarget() }
+        (whereRow.getChildAt(1) as LinearLayout).addView(whereLabel)
+        rows.add(whereRow)
+        column.addView(FilesUi.cardOf(this, rows), FilesUi.lp(top = dp(18)))
+    }
 
-        // share or save
-        val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        buttons.addView(FilesUi.button(this, getString(R.string.f_tab_share), R.drawable.f_ic_share, false) { share() }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        buttons.addView(FilesUi.button(this, getString(R.string.s_save), R.drawable.f_ic_tick, true) { save() }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.4f).apply { marginStart = dp(10) })
-        column.addView(buttons, FilesUi.lp(top = dp(22)))
+    /** The chosen page, full screen, to zoom into. */
+    private fun zoom(p: ScanSession.Page) {
+        val view = com.alexvasilkov.gestures.views.GestureImageView(this).apply { setBackgroundColor(Color.BLACK) }
+        view.controller.settings.setMaxZoom(6f).setDoubleTapZoom(3f)
+        val d = Dialog(this, android.R.style.Theme_Black_NoTitleBar_Fullscreen)
+        d.setContentView(view)
+        d.show()
+        ensureBackgroundThread {
+            val b = ScanSession.finished(p) ?: return@ensureBackgroundThread
+            runOnUiThread { if (d.isShowing) view.setImageBitmap(b) }
+        }
+    }
+
+    /** The words on the chosen page, to copy. */
+    private fun pageText() {
+        val p = ScanSession.pages.getOrNull(selected) ?: return
+        org.plentysoftware.files.ui.TextSheet.show(this, getString(R.string.pdf_text_on_page, selected + 1)) { done ->
+            val b = ScanSession.finished(p)
+            done(if (b == null) "" else ScanText.read(this, b).text, true)
+        }
     }
 
     private fun chip(text: String, on: Boolean, small: Boolean = false, onClick: () -> Unit): View {
@@ -307,24 +388,19 @@ class ScanSaveActivity : FilesBaseActivity() {
         val out = ArrayList<File>()
         if (format == "pdf") {
             val f = free(base, "pdf")
-            val doc = PdfDocument()
+            val selectable = ScanSettings.selectable(this)
             try {
-                ScanSession.pages.forEachIndexed { i, p ->
-                    val bmp = ScanSession.finished(p) ?: return@forEachIndexed
-                    val (pw, ph) = pageSize(bmp)
-                    val page = doc.startPage(PdfDocument.PageInfo.Builder(pw, ph, i + 1).create())
-                    val k = minOf(pw.toFloat() / bmp.width, ph.toFloat() / bmp.height)
-                    val w = bmp.width * k
-                    val h = bmp.height * k
-                    page.canvas.drawColor(Color.WHITE)
-                    page.canvas.drawBitmap(bmp, null, android.graphics.RectF((pw - w) / 2, (ph - h) / 2, (pw + w) / 2, (ph + h) / 2),
-                        android.graphics.Paint(android.graphics.Paint.FILTER_BITMAP_FLAG))
-                    doc.finishPage(page)
-                    bmp.recycle()
-                }
-                FileOutputStream(f).use { doc.writeTo(it) }
-            } finally {
-                doc.close()
+                ScanPdf.write(this, ScanSession.pages.map { p ->
+                    {
+                        ScanSession.finished(p)?.let { bmp ->
+                            val (pw, ph) = pageSize(bmp)
+                            ScanPdf.Page(bmp, pw, ph, p.look == ScanImage.Look.BLACK_WHITE)
+                        }
+                    }
+                }, f, selectable) { i -> runOnUiThread { progress?.let { it.text = getString(R.string.s_saving_page, i + 1, ScanSession.pages.size) } } }
+            } catch (e: Exception) {
+                f.delete()
+                throw e
             }
             out.add(f)
         } else {
@@ -352,8 +428,23 @@ class ScanSaveActivity : FilesBaseActivity() {
         }
     }
 
+    private var progress: TextView? = null
+
+    /** A small "Saving…" box that says which page it's on (reading the words takes a moment per page). */
+    private fun busy(): android.app.AlertDialog {
+        val box = LinearLayout(this).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(24), dp(20), dp(24), dp(20))
+            addView(android.widget.ProgressBar(this@ScanSaveActivity), LinearLayout.LayoutParams(dp(36), dp(36)))
+            val t = PlentyUi.text(this@ScanSaveActivity, getString(R.string.s_saving)).apply { setPadding(dp(16), 0, 0, 0) }
+            progress = t
+            addView(t, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        }
+        return android.app.AlertDialog.Builder(this).setView(box).setCancelable(false).show()
+    }
+
     private fun save() {
-        toast(R.string.s_saving)
+        val wait = busy()
         val t = target
         ensureBackgroundThread {
             val problem = try {
@@ -389,6 +480,8 @@ class ScanSaveActivity : FilesBaseActivity() {
                 e.message ?: e.javaClass.simpleName
             }
             runOnUiThread {
+                wait.dismiss()
+                progress = null
                 if (problem != null) {
                     PlentyDialogs.show(this, getString(R.string.s_save), getString(R.string.c_open_failed, problem), getString(R.string.ok), {})
                 } else {
@@ -407,7 +500,7 @@ class ScanSaveActivity : FilesBaseActivity() {
     }
 
     private fun share() {
-        toast(R.string.s_saving)
+        val wait = busy()
         ensureBackgroundThread {
             val tmp = File(cacheDir, "scan-share").apply { deleteRecursively(); mkdirs() }
             val made = try {
@@ -416,6 +509,8 @@ class ScanSaveActivity : FilesBaseActivity() {
                 emptyList()
             }
             runOnUiThread {
+                wait.dismiss()
+                progress = null
                 if (made.isEmpty()) return@runOnUiThread
                 val uris = ArrayList(made.map { FileProvider.getUriForFile(this, "$packageName.provider", it) })
                 val i = if (uris.size == 1) Intent(Intent.ACTION_SEND).putExtra(Intent.EXTRA_STREAM, uris[0])

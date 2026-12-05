@@ -145,4 +145,48 @@
     </plurals>
     <string name="ar_refused">%d things were left out to keep your phone safe (links, or paths that pointed outside the folder).</string>
     <string name="ar_stopped">It stopped part way: %s</string>
+    <!-- Save scan -->
+    <string name="s_page_of">Page %1$d of %2$d</string>
+    <string name="s_crop">Crop</string>
+    <string name="s_pages_heading">All pages</string>
+    <string name="s_save_as">Save as</string>
+    <string name="s_as_pdf">PDF</string>
+    <string name="s_as_jpg">Picture (JPG)</string>
+    <string name="s_as_png">Picture (PNG)</string>
+    <string name="s_text_layer">Make the text selectable</string>
+    <string name="s_text_layer_info">Reads the words on each page (on this phone) so you can select, copy and search them later. Saving takes a little longer.</string>
+    <string name="s_saving_page">Saving page %1$d of %2$d…</string>
+    <!-- Search inside documents -->
+    <string name="ix_setting">Search inside documents</string>
+    <string name="ix_setting_info">Search also finds PDFs, Word, Excel, PowerPoint, text and e-books by the words in them. Plenty Files keeps a list of those words on this phone (usually a few MB, never copies of your files) and updates it now and then in the background. Turning it off deletes the list.</string>
+    <string name="ix_found_inside">Found inside documents (%d)</string>
+
+    <!-- Make Plenty Files your default -->
+    <string name="df_title">Make Plenty Files your default</string>
+    <string name="df_row_info">Open PDFs, documents, pictures and more in Plenty Files</string>
+    <string name="df_intro">Choose which kinds of files open in Plenty Files when you tap them anywhere on your phone. Android only lets you set this yourself, so each Set shows you the one step.</string>
+    <string name="df_is_us">Opens in Plenty Files</string>
+    <string name="df_asks">Android asks each time</string>
+    <string name="df_other">Opens in %s</string>
+    <string name="df_set">Set</string>
+    <string name="df_how_title">%s: open in Plenty Files</string>
+    <string name="df_how_body">A sample file opens next and Android asks which app to use.
+
+1. Tap Plenty Files.
+2. Tap Always.
+
+That's it: those files open in Plenty Files from now on.</string>
+    <string name="df_go">Show me</string>
+    <string name="df_clear_title">%s opens these now</string>
+    <string name="df_clear_body">To switch, first stop %1$s opening %2$s files:
+
+1. Tap Open settings.
+2. Tap Open by default (or Set as default).
+3. Tap Clear defaults.
+
+Then come back here and tap Set again.</string>
+    <string name="df_open_settings">Open settings</string>
+    <string name="df_limits">Some things always stay with Android\'s own Files app: the Files button in your phone\'s settings, and "download finished" notices. No app can change those.</string>
+    <string name="df_sample_name">Plenty Files sample</string>
+    <string name="df_sample_text">This sample shows which app opens these files. You can delete it.</string>
 </resources>

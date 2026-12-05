@@ -165,14 +165,15 @@ object FilesUi {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER
             minimumHeight = dp(c, if (PlentyTheme.bigTouch(c)) 60 else 52)
-            setPadding(dp(c, 18), dp(c, 10), dp(c, 18), dp(c, 10))
+            setPadding(dp(c, 14), dp(c, 10), dp(c, 14), dp(c, 10))
             background = if (filled) PlentyUi.rounded(c, accent, 26) else PlentyUi.rounded(c, 0, 26).apply { setStroke(dp(c, 2), fg) }
             isClickable = true
             isFocusable = true
             contentDescription = text
             setOnClickListener { onClick() }
             if (icon != null) addView(ImageView(c).apply { setImageResource(icon); imageTintList = ColorStateList.valueOf(fg); importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO }, LinearLayout.LayoutParams(dp(c, 20), dp(c, 20)).apply { marginEnd = dp(c, 8) })
-            addView(PlentyUi.text(c, text, 1f, fg, bold = true))
+            // a long word on a narrow button wraps onto a second line rather than being cut off
+            addView(PlentyUi.text(c, text, 1f, fg, bold = true).apply { gravity = Gravity.CENTER; maxLines = 2 })
         }
     }
 

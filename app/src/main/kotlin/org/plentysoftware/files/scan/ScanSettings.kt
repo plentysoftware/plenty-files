@@ -22,6 +22,10 @@ object ScanSettings {
 
     fun setLook(c: Context, l: ScanImage.Look) = prefs(c).edit().putString("plenty_files_scan_look", l.name).apply()
 
+    /** Read the words on each page and lay them under the picture, so the PDF's text can be selected and searched. */
+    fun selectable(c: Context) = prefs(c).getBoolean("plenty_files_scan_text", true)
+    fun setSelectable(c: Context, on: Boolean) = prefs(c).edit().putBoolean("plenty_files_scan_text", on).apply()
+
     fun autoCapture(c: Context) = prefs(c).getBoolean("plenty_files_scan_auto", false)
     fun setAutoCapture(c: Context, on: Boolean) = prefs(c).edit().putBoolean("plenty_files_scan_auto", on).apply()
 

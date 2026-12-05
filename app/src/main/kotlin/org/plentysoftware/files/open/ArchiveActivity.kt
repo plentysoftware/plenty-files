@@ -225,17 +225,7 @@ class ArchiveActivity : FilesBaseActivity() {
 
     // ------------------------------------------------------------------ taking things out
 
-    /** Where [entryPath] goes inside [dest], or null if it would land outside it. */
-    fun safeTarget(dest: File, entryPath: String): File? {
-        val clean = entryPath.replace('\\', '/').split('/').filter { it.isNotEmpty() && it != "." }
-        if (clean.isEmpty() || clean.any { it == ".." }) return null
-        val f = File(dest, clean.joinToString("/"))
-        return try {
-            if (f.canonicalPath.startsWith(dest.canonicalPath + File.separator)) f else null
-        } catch (_: Exception) {
-            null
-        }
-    }
+    private fun safeTarget(dest: File, entryPath: String): File? = org.plentysoftware.files.security.ZipPaths.target(dest, entryPath)
 
     /** Copies one entry out to [target]; false if it couldn't. */
     private fun extractOne(wanted: String, target: File): Boolean {
@@ -299,7 +289,8 @@ class ArchiveActivity : FilesBaseActivity() {
         val dest = destination()
         val need = entries.sumOf { it.size }
         if (need > (dest.parentFile?.usableSpace ?: 0L) - 100L * 1024 * 1024) {
-            return PlentyDialogs.show(this, getString(R.string.ar_extract_all), getString(R.string.ar_no_space_body, need.formatSize()), getString(R.string.ok), {})
+            PlentyDialogs.show(this, getString(R.string.ar_extract_all), getString(R.string.ar_no_space_body, need.formatSize()), getString(R.string.ok), {})
+            return
         }
         val wait = busy()
         ensureBackgroundThread {

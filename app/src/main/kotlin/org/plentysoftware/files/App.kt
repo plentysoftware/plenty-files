@@ -17,5 +17,7 @@ class App : FossifyApp() {
         ensureBackgroundThread { FileBin.sweep(this) }
         // Plenty Connect keeps only Plenty Files' settings and saved clouds (never files), so a new phone is set up in one scan
         org.plentysoftware.files.sync.FilesSync.register(this)
+        // search inside documents: the list of words is brought up to date now and then in the background
+        org.plentysoftware.files.storage.DocIndex.schedule(this)
     }
 }

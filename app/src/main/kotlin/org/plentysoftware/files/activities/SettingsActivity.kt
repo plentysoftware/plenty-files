@@ -1,5 +1,7 @@
 package org.plentysoftware.files.activities
 
+import org.plentysoftware.files.storage.DocIndex
+
 import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
@@ -141,15 +143,15 @@ class SettingsActivity : SimpleActivity() {
                 }
             },
             SettingsRow.Toggle(s(R.string.fs_back_twice), null, get = { config.pressBackTwice }, set = { config.pressBackTwice = it }),
+            SettingsRow.Toggle(s(R.string.ix_setting), s(R.string.ix_setting_info), get = { DocIndex.enabled(this) }, set = { on ->
+                DocIndex.setEnabled(this, on)
+                screen.draw()
+            }),
         )),
         SettingsSection(s(R.string.fs_opening), listOf(
             SettingsRow.Toggle(s(R.string.fs_open_as), s(R.string.fs_open_as_info), get = { Opener.enabled(this) }, set = { Opener.setEnabled(this, it) }),
-            SettingsRow.Action(s(R.string.fs_default_apps), s(R.string.fs_default_apps_info)) { a ->
-                try {
-                    a.startActivity(Intent(android.provider.Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS))
-                } catch (_: Exception) {
-                    a.startActivity(Intent(android.provider.Settings.ACTION_SETTINGS))
-                }
+            SettingsRow.Action(s(R.string.df_title), s(R.string.df_row_info)) { a ->
+                a.startActivity(Intent(a, org.plentysoftware.files.open.DefaultsActivity::class.java))
             },
         )),
         SettingsSection(s(R.string.fs_advanced), listOf(

@@ -301,7 +301,10 @@ class PdfActivity : FilesBaseActivity() {
                 }
                 runOnUiThread {
                     wait.dismiss()
-                    if (hits.isEmpty()) return@runOnUiThread PlentyDialogs.show(this, getString(R.string.pdf_find), getString(R.string.pdf_find_none, q), getString(R.string.ok), {})
+                    if (hits.isEmpty()) {
+                        PlentyDialogs.show(this, getString(R.string.pdf_find), getString(R.string.pdf_find_none, q), getString(R.string.ok), {})
+                        return@runOnUiThread
+                    }
                     PlentyDialogs.choose(this, resources.getQuantityString(R.plurals.pdf_find_n, hits.size, hits.size, q), null, hits.take(60).map { h ->
                         PlentyChoice(getString(R.string.pdf_page_n, h.page + 1), h.snippet) { (list.layoutManager as LinearLayoutManager).scrollToPositionWithOffset(h.page, 0) }
                     })

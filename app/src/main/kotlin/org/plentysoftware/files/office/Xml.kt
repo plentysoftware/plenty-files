@@ -166,6 +166,7 @@ object Xml {
 
     /** A picture inside the zip as a data: address, or null if it's missing, too big or a kind we can't show. */
     fun picture(pkg: Package, path: String, budget: LongArray): String? {
+        if (budget[0] < 0) return null // pictures not wanted (only the words)
         val mime = mimeOfPicture(path) ?: return null
         val b = try {
             pkg.bytes(path, MAX_PICTURE)

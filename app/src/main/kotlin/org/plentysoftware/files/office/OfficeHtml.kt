@@ -30,11 +30,12 @@ object OfficeHtml {
 
     class Unsupported(msg: String) : Exception(msg)
 
-    fun convert(file: File, ext: String): Result = when (ext.lowercase()) {
-        "docx", "docm", "dotx" -> Xml.Package(file).use { docx(it) }
+    /** [pictures] off leaves pictures out (search inside documents only wants the words). */
+    fun convert(file: File, ext: String, pictures: Boolean = true): Result = when (ext.lowercase()) {
+        "docx", "docm", "dotx" -> Xml.Package(file).use { docx(it, pictures) }
         "xlsx", "xlsm", "xltx" -> Xml.Package(file).use { xlsx(it) }
-        "pptx", "pptm", "ppsx" -> Xml.Package(file).use { pptx(it) }
-        "odt", "ott", "ods", "ots", "odp", "otp" -> Xml.Package(file).use { odf(it) }
+        "pptx", "pptm", "ppsx" -> Xml.Package(file).use { pptx(it, pictures) }
+        "odt", "ott", "ods", "ots", "odp", "otp" -> Xml.Package(file).use { odf(it, pictures) }
         "rtf" -> rtf(file.readBytes().let { if (it.size > Xml.MAX_PART) throw Xml.TooBig("rtf") else String(it, Charsets.ISO_8859_1) })
         "csv" -> csv(readText(file), ',')
         "tsv" -> csv(readText(file), '\t')
@@ -60,10 +61,10 @@ object OfficeHtml {
         val text = StringBuilder()
     }
 
-    fun docx(pkg: Xml.Package): Result {
+    fun docx(pkg: Xml.Package, pictures: Boolean = true): Result {
         val main = "word/document.xml"
         val doc = pkg.xml(main) ?: throw Unsupported("docx")
-        val ctx = DocxCtx(pkg, Xml.rels(pkg, main), longArrayOf(PICTURE_BUDGET), docxStyles(pkg), docxNumbering(pkg))
+        val ctx = DocxCtx(pkg, Xml.rels(pkg, main), longArrayOf(if (pictures) PICTURE_BUDGET else -1), docxStyles(pkg), docxNumbering(pkg))
         val body = kid(doc.documentElement, "body") ?: throw Unsupported("docx")
         val sb = StringBuilder()
         blocks(body, ctx, sb)
@@ -458,12 +459,12 @@ object OfficeHtml {
 
     // ================================================================== PowerPoint (.pptx)
 
-    fun pptx(pkg: Xml.Package): Result {
+    fun pptx(pkg: Xml.Package, pictures: Boolean = true): Result {
         val presPart = "ppt/presentation.xml"
         val pres = pkg.xml(presPart) ?: throw Unsupported("pptx")
         val rels = Xml.rels(pkg, presPart)
         val ids = kid(pres.documentElement, "sldIdLst")?.let { kids(it, "sldId") } ?: emptyList()
-        val budget = longArrayOf(PICTURE_BUDGET)
+        val budget = longArrayOf(if (pictures) PICTURE_BUDGET else -1)
         val sb = StringBuilder()
         val text = StringBuilder()
         var missing = 0
@@ -557,10 +558,10 @@ object OfficeHtml {
 
     // ================================================================== OpenDocument (.odt, .ods, .odp)
 
-    fun odf(pkg: Xml.Package): Result {
+    fun odf(pkg: Xml.Package, pictures: Boolean = true): Result {
         val doc = pkg.xml("content.xml") ?: throw Unsupported("odf")
         val body = kid(doc.documentElement, "body") ?: throw Unsupported("odf")
-        val budget = longArrayOf(PICTURE_BUDGET)
+        val budget = longArrayOf(if (pictures) PICTURE_BUDGET else -1)
         val sb = StringBuilder()
         val text = StringBuilder()
         val notes = ArrayList<String>()
@@ -672,17 +673,17 @@ object OfficeHtml {
                             if (i > 0) inner.append("<br>")
                             inlineOf(p, inner)
                         }
-                        repeat(crep.coerceAtMost(MAX_COLS - cells.size + 1).coerceAtLeast(0)) { cells.add(inner.toString()) }
-                        if (cells.size > MAX_COLS) {
-                            cut = true
-                            break
-                        }
+                        val room = MAX_COLS - cells.size
+                        // empty padding out to the sheet's edge isn't "cut short"; real content past the limit is
+                        if (crep > room && inner.isNotBlank()) cut = true
+                        repeat(crep.coerceAtMost(room).coerceAtLeast(0)) { cells.add(inner.toString()) }
+                        if (cells.size >= MAX_COLS) break
                     }
                     while (cells.isNotEmpty() && cells.last().isBlank()) cells.removeAt(cells.size - 1)
                     val times = if (cells.isEmpty()) rep.coerceAtMost(1) else rep.coerceAtMost(MAX_ROWS)
                     repeat(times) { rows.add(Row(cells)) }
                     if (rows.size > MAX_ROWS) {
-                        cut = true
+                        if (cells.isNotEmpty()) cut = true
                         return
                     }
                 }

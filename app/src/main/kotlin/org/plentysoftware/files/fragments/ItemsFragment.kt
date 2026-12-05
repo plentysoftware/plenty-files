@@ -358,6 +358,19 @@ class ItemsFragment(context: Context, attributeSet: AttributeSet) : MyViewPagerF
                             }
                         }
 
+                        // documents with the words in them (not just in their names), from search inside documents
+                        val ctx = context
+                        if (ctx != null) {
+                            val already = files.map { it.mPath }.toHashSet()
+                            val inside = org.plentysoftware.files.storage.DocIndex.find(ctx, text, currentPath).filter { it.absolutePath !in already }
+                            if (lastSearchedText != text) return@ensureBackgroundThread
+                            if (inside.isNotEmpty()) {
+                                listItems.add(ListItem(currentPath, ctx.getString(R.string.ix_found_inside, inside.size), false, 0, 0, 0, true, false))
+                                val bySize = ctx.config.getFolderSorting(currentPath) and SORT_BY_SIZE != 0
+                                inside.forEach { f -> getListItemFromFile(f, bySize, HashMap(), false)?.let { listItems.add(it) } }
+                            }
+                        }
+
                         activity?.runOnUiThread {
                             getRecyclerAdapter()?.updateItems(listItems, text)
                             itemsFastscroller.beVisibleIf(listItems.isNotEmpty())

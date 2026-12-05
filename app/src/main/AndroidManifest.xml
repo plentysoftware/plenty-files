@@ -304,6 +304,10 @@
         </activity>
 
         <activity
+            android:name=".open.DefaultsActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".pdf.PdfMarkActivity"
             android:exported="false"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
