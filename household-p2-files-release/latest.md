@@ -1,9 +1,9 @@
 # household-p2-files-release: success
 
-- commit: 659a98f3df012b2ebf1b7dc55172f0e0c6486d10
+- commit: ac7263afe3e838f57c6510ebc0077f2769ac2969
 - ref: p2-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47625974419
-- time: 2026-12-06T08:28:06Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47630388288
+- time: 2026-12-06T09:54:41Z
 
 ## Errors
 ```
@@ -83,13 +83,13 @@ w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/
 > Task :app:mergeFossReleaseJavaResource
 > Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:minifyFossReleaseWithR8
-> Task :app:compileFossReleaseArtProfile
 > Task :app:convertShrunkResourcesToBinaryFossRelease
+> Task :app:compileFossReleaseArtProfile
 > Task :app:optimizeFossReleaseResources
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796544682703.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796549913876.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -99,7 +99,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 13s
+BUILD SUCCESSFUL in 4m 26s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-files/plenty-files/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:q7chxFfK9JU_44o6voJEf7QLvU7REVrCF6UnWSEogq5TEEeKzQ", "dev_4_zabEDm.", "removed", null], ["s1:Vt8lIG70faJo-dU92Z2s4A6fbfyrLbQq5r2w8jDxNnwofKpIe6Q", "dev_BiieN_L0.", "on", null], ["s1:1e3KBnmXsTl5sCWkRYvlO6ovH_cN4PUqxAFxoZcRpggiZ2vkqNBBQCfHA3LAtyGKHJJYRw-z", "dev_3jqVxKtR.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- uninstalled and installed again: {"devices": [["s1:q7chxFfK9JU_44o6voJEf7QLvU7REVrCF6UnWSEogq5TEEeKzQ", "dev_4_zabEDm.", "removed", null], ["s1:Vt8lIG70faJo-dU92Z2s4A6fbfyrLbQq5r2w8jDxNnwofKpIe6Q", "dev_BiieN_L0.", "on", null], ["s1:1e3KBnmXsTl5sCWkRYvlO6ovH_cN4PUqxAFxoZcRpggiZ2vkqNBBQCfHA3LAtyGKHJJYRw-z", "dev_3jqVxKtR.", "removed", "dev_7HjbWcvcivq1"], ["s1:1e3KBnmXsTl5sCWkRYvlO6ovH_cN4PUqxAFxoZcRpggiZ2vkqNBBQCfHA3LAtyGKHJJYRw-z", "dev_7HjbWcvc.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- left and joined again: {"devices": [["s1:q7chxFfK9JU_44o6voJEf7QLvU7REVrCF6UnWSEogq5TEEeKzQ", "dev_4_zabEDm.", "removed", null], ["s1:Vt8lIG70faJo-dU92Z2s4A6fbfyrLbQq5r2w8jDxNnwofKpIe6Q", "dev_BiieN_L0.", "on", null], ["s1:1e3KBnmXsTl5sCWkRYvlO6ovH_cN4PUqxAFxoZcRpggiZ2vkqNBBQCfHA3LAtyGKHJJYRw-z", "dev_3jqVxKtR.", "removed", "dev_7HjbWcvcivq1"], ["s1:1e3KBnmXsTl5sCWkRYvlO6ovH_cN4PUqxAFxoZcRpggiZ2vkqNBBQCfHA3LAtyGKHJJYRw-z", "dev_7HjbWcvc.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:7_qEBKT6KhhOUJo8aiUnrK-VFRyK_vbaTZy0MvmjsW4k_0sXQA", "dev_zHzWmBW1.", "removed", null], ["s1:eNRuKcJm5DRGOPnlKcfzXUmUhXigTMXRDz3lvRWphKFSKmfsT0M", "dev_i-uidZQs.", "on", null], ["s1:385is-2-t-81fPL3Qn-wgChQJa-MbgHyQ9RvR-VOFV29DSQ6doSet-Q04bfLXwjLEO2JJN9n", "dev_7DuQn2N5.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:7_qEBKT6KhhOUJo8aiUnrK-VFRyK_vbaTZy0MvmjsW4k_0sXQA", "dev_zHzWmBW1.", "removed", null], ["s1:eNRuKcJm5DRGOPnlKcfzXUmUhXigTMXRDz3lvRWphKFSKmfsT0M", "dev_i-uidZQs.", "on", null], ["s1:385is-2-t-81fPL3Qn-wgChQJa-MbgHyQ9RvR-VOFV29DSQ6doSet-Q04bfLXwjLEO2JJN9n", "dev_7DuQn2N5.", "removed", "dev_N7BS6EZ2jWqA"], ["s1:385is-2-t-81fPL3Qn-wgChQJa-MbgHyQ9RvR-VOFV29DSQ6doSet-Q04bfLXwjLEO2JJN9n", "dev_N7BS6EZ2.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:7_qEBKT6KhhOUJo8aiUnrK-VFRyK_vbaTZy0MvmjsW4k_0sXQA", "dev_zHzWmBW1.", "removed", null], ["s1:eNRuKcJm5DRGOPnlKcfzXUmUhXigTMXRDz3lvRWphKFSKmfsT0M", "dev_i-uidZQs.", "on", null], ["s1:385is-2-t-81fPL3Qn-wgChQJa-MbgHyQ9RvR-VOFV29DSQ6doSet-Q04bfLXwjLEO2JJN9n", "dev_7DuQn2N5.", "removed", "dev_N7BS6EZ2jWqA"], ["s1:385is-2-t-81fPL3Qn-wgChQJa-MbgHyQ9RvR-VOFV29DSQ6doSet-Q04bfLXwjLEO2JJN9n", "dev_N7BS6EZ2.", "on", null]], "records": {"settings": {"(other)": 1}}}
 0 problems
 ```
