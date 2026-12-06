@@ -1,9 +1,9 @@
 # screens-p2-files-dim-dark: success
 
-- commit: a5358b7d95e8ef8c2b8a990153bbec6822d61376
+- commit: 659a98f3df012b2ebf1b7dc55172f0e0c6486d10
 - ref: p2-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47616503858
-- time: 2026-12-06T07:09:44Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47625974489
+- time: 2026-12-06T08:23:11Z
 
 ## Errors
 ```
@@ -36,6 +36,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
+> Task :app:compileFossDebugKotlin
 > Task :app:mergeLibDexFossDebug
 
 > Task :app:compileFossDebugKotlin
@@ -68,7 +69,6 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:74:29 'fun <T : Parcelable!> getParcelableArrayListExtra(p0: String!): ArrayList<T!>?' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:75:62 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:76:70 'fun <T : Parcelable!> getParcelableArrayListExtra(p0: String!): ArrayList<T!>?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/ServerSendActivity.kt:259:68 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
@@ -78,7 +78,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796538476187.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796544308490.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
 
@@ -88,7 +88,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 23s
+BUILD SUCCESSFUL in 3m 6s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-files/plenty-files/.screens/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
