@@ -50,66 +50,55 @@ light: main screen: Downloads, 0 B > Internal (changed)
 ![light: main screen: Downloads, 0 B > Download (changed)](shots/011-light-main-screen-downloads-0-b-download-changed.png)  
 light: main screen: Downloads, 0 B > Download (changed)
 
-![light: main screen: Images, 0 B](shots/012-light-main-screen-images-0-b.png)  
-light: main screen: Images, 0 B
-
-- light: main screen: opened Images, 0 B
-
-![light: main screen: Images, 0 B > Sort by (changed)](shots/013-light-main-screen-images-0-b-sort-by-changed.png)  
-light: main screen: Images, 0 B > Sort by (changed)
-
-![light: main screen: Images, 0 B > More options (changed)](shots/014-light-main-screen-images-0-b-more-options-changed.png)  
-light: main screen: Images, 0 B > More options (changed)
-
-![light: tab Clean, tab 1 of 4](shots/015-light-tab-clean-tab-1-of-4.png)  
+![light: tab Clean, tab 1 of 4](shots/012-light-tab-clean-tab-1-of-4.png)  
 light: tab Clean, tab 1 of 4
 
-![light: tab Clean, tab 1 of 4: App caches, Apps rebuild these when needed. Android asks you to confirm.](shots/016-light-tab-clean-tab-1-of-4-app-caches-apps-rebuild-these-whe.png)  
+![light: tab Clean, tab 1 of 4: App caches, Apps rebuild these when needed. Android asks you to confirm.](shots/013-light-tab-clean-tab-1-of-4-app-caches-apps-rebuild-these-whe.png)  
 light: tab Clean, tab 1 of 4: App caches, Apps rebuild these when needed. Android asks you to confirm.
 
 - light: tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
 
-![light: tab Browse, tab 2 of 4](shots/017-light-tab-browse-tab-2-of-4.png)  
+![light: tab Browse, tab 2 of 4](shots/014-light-tab-browse-tab-2-of-4.png)  
 light: tab Browse, tab 2 of 4
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B](shots/018-light-tab-browse-tab-2-of-4-downloads-0-b.png)  
+![light: tab Browse, tab 2 of 4: Downloads, 0 B](shots/015-light-tab-browse-tab-2-of-4-downloads-0-b.png)  
 light: tab Browse, tab 2 of 4: Downloads, 0 B
 
 - light: tab Browse, tab 2 of 4: opened Downloads, 0 B
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)](shots/019-light-tab-browse-tab-2-of-4-downloads-0-b-sort-changed.png)  
+![light: tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)](shots/016-light-tab-browse-tab-2-of-4-downloads-0-b-sort-changed.png)  
 light: tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)](shots/020-light-tab-browse-tab-2-of-4-downloads-0-b-view-changed.png)  
+![light: tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)](shots/017-light-tab-browse-tab-2-of-4-downloads-0-b-view-changed.png)  
 light: tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)](shots/021-light-tab-browse-tab-2-of-4-downloads-0-b-folder-options-cha.png)  
+![light: tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)](shots/018-light-tab-browse-tab-2-of-4-downloads-0-b-folder-options-cha.png)  
 light: tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Internal (changed)](shots/022-light-tab-browse-tab-2-of-4-downloads-0-b-internal-changed.png)  
+![light: tab Browse, tab 2 of 4: Downloads, 0 B > Internal (changed)](shots/019-light-tab-browse-tab-2-of-4-downloads-0-b-internal-changed.png)  
 light: tab Browse, tab 2 of 4: Downloads, 0 B > Internal (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Download (changed)](shots/023-light-tab-browse-tab-2-of-4-downloads-0-b-download-changed.png)  
+![light: tab Browse, tab 2 of 4: Downloads, 0 B > Download (changed)](shots/020-light-tab-browse-tab-2-of-4-downloads-0-b-download-changed.png)  
 light: tab Browse, tab 2 of 4: Downloads, 0 B > Download (changed)
 
-![light: tab Scan, tab 3 of 4](shots/024-light-tab-scan-tab-3-of-4.png)  
+![light: tab Scan, tab 3 of 4](shots/021-light-tab-scan-tab-3-of-4.png)  
 light: tab Scan, tab 3 of 4
 
-![light: tab Share, tab 4 of 4](shots/025-light-tab-share-tab-4-of-4.png)  
+![light: tab Share, tab 4 of 4](shots/022-light-tab-share-tab-4-of-4.png)  
 light: tab Share, tab 4 of 4
 
-![light: top bar Receive](shots/026-light-top-bar-receive.png)  
+![light: top bar Receive](shots/023-light-top-bar-receive.png)  
 light: top bar Receive
 
-![light: settings](shots/027-light-settings.png)  
+![light: settings](shots/024-light-settings.png)  
 light: settings
 
-![Settings > Plenty Connect](shots/028-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/025-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Plenty Connect > Sync now](shots/029-settings-plenty-connect-sync-now.png)  
+![Settings > Plenty Connect > Sync now](shots/026-settings-plenty-connect-sync-now.png)  
 Settings > Plenty Connect > Sync now
 
 - Settings > Plenty Connect > Sync now: opened a new screen or dialog
@@ -118,32 +107,35 @@ Settings > Plenty Connect > Sync now
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:Av1Hem9BQN3BLHFaMNBONneuxQDZF2RKFDFy4jyruZpzO2ccYA", "dev_yiU-Slhj.", "removed", null], ["s1:bGfdnjwfK6XH9fhiahch62c8DGLG4CRnUh5IQb2UTtt7BT6UgdU", "dev_rjQZSkgK.", "on", null], ["s1:EqUeVHcPt30YnYPJp3ArOwCKKBEYSGzS12Gfq-03zY2LxGYsfkJGtQdjUP2Esc2qZ6By__LX", "dev_1B5jl0WQ.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:Pt_4f3EsaIF9oTTg8xfXFcgcbJRz-4O809RNt4jSSpwn3otgIA", "dev_q-vsETGt.", "removed", null], ["s1:9_y454rOBNhUnNvatq-j7T3c_mI-MKYJlknT04oi429i06N6Wp0", "dev_Mf5Y3_VE.", "on", null], ["s1:0FSaMAHUbkvY-mxeT-cFNkQIVkqt_XRpgMcSUt1KRzBJomsUUFxFcxjk_zy4NhYxAXPXE3H0", "dev_pQVRlbFS.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: first open 1](shots/030-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/027-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/031-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/028-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/032-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/029-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/033-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/030-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["s1:Av1Hem9BQN3BLHFaMNBONneuxQDZF2RKFDFy4jyruZpzO2ccYA", "dev_yiU-Slhj.", "removed", null], ["s1:bGfdnjwfK6XH9fhiahch62c8DGLG4CRnUh5IQb2UTtt7BT6UgdU", "dev_rjQZSkgK.", "on", null], ["s1:EqUeVHcPt30YnYPJp3ArOwCKKBEYSGzS12Gfq-03zY2LxGYsfkJGtQdjUP2Esc2qZ6By__LX", "dev_1B5jl0WQ.", "removed", "dev_HrEZ5dN1ih4y"], ["s1:EqUeVHcPt30YnYPJp3ArOwCKKBEYSGzS12Gfq-03zY2LxGYsfkJGtQdjUP2Esc2qZ6By__LX", "dev_HrEZ5dN1.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:Pt_4f3EsaIF9oTTg8xfXFcgcbJRz-4O809RNt4jSSpwn3otgIA", "dev_q-vsETGt.", "removed", null], ["s1:9_y454rOBNhUnNvatq-j7T3c_mI-MKYJlknT04oi429i06N6Wp0", "dev_Mf5Y3_VE.", "on", null], ["s1:0FSaMAHUbkvY-mxeT-cFNkQIVkqt_XRpgMcSUt1KRzBJomsUUFxFcxjk_zy4NhYxAXPXE3H0", "dev_pQVRlbFS.", "removed", "dev_Bc0TFy9Xy7RF"], ["s1:0FSaMAHUbkvY-mxeT-cFNkQIVkqt_XRpgMcSUt1KRzBJomsUUFxFcxjk_zy4NhYxAXPXE3H0", "dev_Bc0TFy9X.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: main screen](shots/034-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/031-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/035-plenty-connect-page.png)  
+![Plenty Connect page](shots/032-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/036-left-plenty-connect.png)  
+![left Plenty Connect](shots/033-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["s1:Av1Hem9BQN3BLHFaMNBONneuxQDZF2RKFDFy4jyruZpzO2ccYA", "dev_yiU-Slhj.", "removed", null], ["s1:bGfdnjwfK6XH9fhiahch62c8DGLG4CRnUh5IQb2UTtt7BT6UgdU", "dev_rjQZSkgK.", "on", null], ["s1:EqUeVHcPt30YnYPJp3ArOwCKKBEYSGzS12Gfq-03zY2LxGYsfkJGtQdjUP2Esc2qZ6By__LX", "dev_1B5jl0WQ.", "removed", "dev_HrEZ5dN1ih4y"], ["s1:EqUeVHcPt30YnYPJp3ArOwCKKBEYSGzS12Gfq-03zY2LxGYsfkJGtQdjUP2Esc2qZ6By__LX", "dev_HrEZ5dN1.", "on", null]], "records": {"settings": {"(other)": 1}}}
+![join screen](shots/034-join-screen.png)  
+join screen
+
+- left and joined again: {"devices": [["s1:Pt_4f3EsaIF9oTTg8xfXFcgcbJRz-4O809RNt4jSSpwn3otgIA", "dev_q-vsETGt.", "removed", null], ["s1:9_y454rOBNhUnNvatq-j7T3c_mI-MKYJlknT04oi429i06N6Wp0", "dev_Mf5Y3_VE.", "on", null], ["s1:0FSaMAHUbkvY-mxeT-cFNkQIVkqt_XRpgMcSUt1KRzBJomsUUFxFcxjk_zy4NhYxAXPXE3H0", "dev_pQVRlbFS.", "removed", "dev_Bc0TFy9Xy7RF"], ["s1:0FSaMAHUbkvY-mxeT-cFNkQIVkqt_XRpgMcSUt1KRzBJomsUUFxFcxjk_zy4NhYxAXPXE3H0", "dev_Bc0TFy9X.", "on", null]], "records": {"settings": {"(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -161,5 +153,5 @@ left Plenty Connect
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.0 on port 8787, data in /tmp/household-qg2Gr0
+Plenty Connect 0.20.1 on port 8787, data in /tmp/household-CZ5q4N
 ```
