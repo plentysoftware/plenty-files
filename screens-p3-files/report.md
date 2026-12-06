@@ -806,10 +806,10 @@ Settings > Safe folder > Audio, 0 B
 
 - Settings > Safe folder > Audio, 0 B: opened a new screen
 
-![Settings > Safe folder > Documents, 12.6 kB](shots/166-settings-safe-folder-documents-12-6-kb.png)  
-Settings > Safe folder > Documents, 12.6 kB
+![Settings > Safe folder > Documents, 7.2 kB](shots/166-settings-safe-folder-documents-7-2-kb.png)  
+Settings > Safe folder > Documents, 7.2 kB
 
-- Settings > Safe folder > Documents, 12.6 kB: opened a new screen
+- Settings > Safe folder > Documents, 7.2 kB: opened a new screen
 
 ![Settings > Safe folder > Apps, 0 B](shots/167-settings-safe-folder-apps-0-b.png)  
 Settings > Safe folder > Apps, 0 B
