@@ -38,7 +38,7 @@ import org.plentysoftware.ui.PlentyChoice
 import org.plentysoftware.ui.PlentyDialogs
 import org.plentysoftware.ui.PlentyTopBar
 import org.plentysoftware.ui.choose
-import org.fossify.commons.dialogs.RadioGroupDialog
+import org.plentysoftware.files.ui.PlentyRadio
 import org.fossify.commons.extensions.appLockManager
 import org.fossify.commons.extensions.getFilePublicUri
 import org.fossify.commons.extensions.getMimeType
@@ -514,7 +514,7 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
         val choices = ArrayList<RadioItem>()
         for (i in 1..MAX_COLUMN_COUNT) choices.add(RadioItem(i, resources.getQuantityString(R.plurals.column_counts, i, i)))
         val current = config.fileColumnCnt
-        RadioGroupDialog(this, choices, current) {
+        PlentyRadio(this, choices, current) {
             val n = it as Int
             if (n != current) {
                 config.fileColumnCnt = n

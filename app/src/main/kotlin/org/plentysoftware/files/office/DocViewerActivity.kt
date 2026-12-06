@@ -237,7 +237,8 @@ class DocViewerActivity : FilesBaseActivity() {
             } catch (e: OfficeHtml.Unsupported) {
                 failed(getString(R.string.dv_cant_read) + if (org.plentysoftware.files.BuildConfig.DEBUG) "\nUnsupported: ${e.message}" else "")
             } catch (e: Throwable) {
-                android.util.Log.w("PlentyFiles", "reading view couldn't read $name", e)
+                // (never the file's name in the log: debug builds show the reason on screen instead)
+                if (org.plentysoftware.files.BuildConfig.DEBUG) android.util.Log.w("PlentyFiles", "reading view couldn't read a file", e)
                 // debug builds say why, so the screen check can show it
                 failed(getString(R.string.dv_cant_read) + if (org.plentysoftware.files.BuildConfig.DEBUG) "\n" + e.toString().take(300) else "")
             }
@@ -399,8 +400,9 @@ blockquote{border-left:4px solid ${hex(line)};margin:8px 0;padding:2px 12px;colo
             isSingleLine = true
             background = null
             setTextColor(getProperTextColor())
-            setHintTextColor(FilesUi.muted(this@DocViewerActivity))
+            contentDescription = getString(R.string.pdf_find_hint)
         }
+        PlentyUi.readableHint(field)
         val count = PlentyUi.text(this, "", 0.82f, FilesUi.muted(this)).apply { setPadding(dp(6), 0, dp(6), 0) }
         web.setFindListener { active, matches, done -> if (done) count.text = if (matches == 0) getString(R.string.dv_none) else "${active + 1} / $matches" }
         field.addTextChangedListener(object : android.text.TextWatcher {

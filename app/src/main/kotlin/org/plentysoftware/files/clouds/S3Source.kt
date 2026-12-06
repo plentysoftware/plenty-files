@@ -29,11 +29,13 @@ class S3Source(endpoint: String, private val bucket: String, private val accessK
     private val endpoint = endpoint.trim().trimEnd('/').let { if (it.startsWith("http")) it else "https://$it" }
     private val region = region.trim().ifEmpty { "us-east-1" }
     private val host = java.net.URI(this.endpoint).let { u -> u.host + if (u.port > 0) ":${u.port}" else "" }
-    private val client = OkHttpClient.Builder().connectTimeout(20, TimeUnit.SECONDS).readTimeout(60, TimeUnit.SECONDS).writeTimeout(60, TimeUnit.SECONDS).build()
+    // no redirects: a signed request is never sent on somewhere else (and never from https down to http)
+    private val client = OkHttpClient.Builder().dns(NetGuard.dnsFor(this.endpoint)).followRedirects(false).followSslRedirects(false)
+        .connectTimeout(20, TimeUnit.SECONDS).readTimeout(60, TimeUnit.SECONDS).writeTimeout(60, TimeUnit.SECONDS).build()
 
     init {
         if (bucket.isBlank()) throw SourceProblem("Type the bucket's name.")
-        if (!PlentyNet.safeToUse(this.endpoint)) throw SourceProblem("http is only for addresses on your own network")
+        NetGuard.checkUrl(this.endpoint)
     }
 
     override val root = ""

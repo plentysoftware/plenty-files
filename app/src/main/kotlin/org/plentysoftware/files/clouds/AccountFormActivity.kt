@@ -62,11 +62,13 @@ class AccountFormActivity : FilesBaseActivity() {
             isSingleLine = true
             minHeight = dp(52)
             setTextColor(getProperTextColor())
-            setHintTextColor(FilesUi.muted(this@AccountFormActivity))
             setPadding(dp(16), dp(10), dp(16), dp(10))
             background = PlentyUi.rounded(this@AccountFormActivity, PlentyUi.cardColor(this@AccountFormActivity), 16,
                 stroke = PlentyTheme.mix(getProperTextColor(), PlentyUi.cardColor(this@AccountFormActivity), 0.8f))
+            imeOptions = android.view.inputmethod.EditorInfo.IME_ACTION_NEXT
         }
+        // hint words readable on the card (4.5:1)
+        PlentyUi.readableHint(field)
         column.addView(field)
         if (info != null) column.addView(PlentyUi.text(this, getString(info), 0.8f, FilesUi.muted(this)).apply { setPadding(dp(6), dp(6), dp(6), 0) })
         fields[key] = field

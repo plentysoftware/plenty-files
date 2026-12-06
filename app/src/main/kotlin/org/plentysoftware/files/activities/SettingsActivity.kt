@@ -5,7 +5,6 @@ import org.plentysoftware.files.storage.DocIndex
 import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
-import org.plentysoftware.files.BuildConfig
 import org.plentysoftware.files.R
 import org.plentysoftware.files.clean.Cleaner
 import org.plentysoftware.files.clouds.AccountFormActivity
@@ -40,7 +39,9 @@ class SettingsActivity : SimpleActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         screen = PlentySettingsScreen(this, ::page) { row ->
+            // a changed setting goes to Plenty Connect and to your other phone (if paired) soon
             FilesSync.changed(this)
+            org.plentysoftware.sync.PlentySync.soon(this)
             if (SharedPages.changesLook(row, this)) recreate()
         }
         screen.onCreate()
@@ -62,21 +63,16 @@ class SettingsActivity : SimpleActivity() {
         SHARING -> sharing()
         SAFE -> safe()
         SOON -> soon()
-        ABOUT -> about()
+        // Plenty Connect keeps only Plenty Files' setup (settings and saved clouds), never files: said on the page.
+        // Sync now runs Plenty Files' registered sync and shows how it went on the page itself.
         ConnectPage.ID -> ConnectPage.page(
             activity = this,
             kinds = listOf(FilesSync.SETTINGS to s(R.string.f_sync_kind)),
-            syncNow = {
-                toast(org.fossify.commons.R.string.plenty_connect_syncing)
-                FilesSync.maybeSync(this, force = true) { problem ->
-                    runOnUiThread {
-                        toast(problem ?: s(org.fossify.commons.R.string.plenty_connect_sync_done))
-                        if (!isDestroyed) screen.draw()
-                    }
-                }
-            },
+            syncNow = {},
             redraw = { screen.draw() },
+            note = s(R.string.fs_connect_note),
         )
+        SharedPages.YOUR_DATA -> SharedPages.yourData(this, note = s(R.string.fs_data_note))
         else -> SharedPages.shared(this, id) { screen.draw() }
     }
 
@@ -86,26 +82,36 @@ class SettingsActivity : SimpleActivity() {
             context = this,
             icon = R.drawable.f_ic_folder,
             description = s(R.string.fs_desc),
+            // Plenty Files' own settings, each a page of its own (no words under the rows, like every Plenty app)
             appSections = listOf(
                 SettingsSection(s(R.string.fs_files), listOf(
-                    SettingsRow.Page(s(R.string.fs_accounts), R.drawable.f_ic_cloud, ACCOUNTS, summary = {
-                        Clouds.all(this).take(3).joinToString(", ") { it.name }.ifEmpty { null }
-                    }),
+                    SettingsRow.Page(s(R.string.fs_accounts), R.drawable.f_ic_cloud, ACCOUNTS),
                     SettingsRow.Page(s(R.string.fs_browsing), R.drawable.f_ic_folder, BROWSING),
                     SettingsRow.Page(s(R.string.fs_clean), R.drawable.f_ic_clean, CLEAN),
                     SettingsRow.Page(s(R.string.fs_scanner), R.drawable.f_ic_scan, SCANNER),
-                    SettingsRow.Page(s(R.string.fs_sharing), R.drawable.f_ic_share, SHARING, summary = { ShareSettings.name(this) }),
-                )),
-                SettingsSection(s(R.string.f_coming_soon), listOf(
-                    SettingsRow.Page(s(R.string.f_coming_soon), R.drawable.f_ic_star, SOON, summary = { s(R.string.fs_soon_summary) }),
+                    SettingsRow.Page(s(R.string.fs_sharing), R.drawable.f_ic_share, SHARING),
+                    SettingsRow.Page(s(R.string.f_coming_soon), R.drawable.f_ic_star, SOON),
                 )),
             ),
             // the safe folder sits with the rest of Privacy and security, as in every Plenty app
             privacyRows = listOf(SettingsRow.Page(s(R.string.fs_safe), R.drawable.f_ic_lock, SAFE)),
-            helpUrl = "$REPO#readme",
-            aboutPage = ABOUT,
+            // the one real advanced setting: root access, only on a phone that has root
+            advanced = if (config.isRootAvailable) listOf(SettingsSection(null, listOf(rootRow()))) else emptyList(),
+            helpUrl = "$REPO#help",
+            about = SharedPages.AboutInfo(
+                whatsNewUrl = "$REPO/releases",
+                credits = CREDITS,
+            ),
         )
     }
+
+    private fun rootRow() = SettingsRow.Toggle(s(R.string.fs_root), s(R.string.fs_root_info), get = { config.enableRootAccess }, set = { on ->
+        if (!on) config.enableRootAccess = false
+        else RootHelpers(this).askRootIfNeeded { ok ->
+            config.enableRootAccess = ok
+            runOnUiThread { screen.draw() }
+        }
+    })
 
     // ------------------------------------------------------------------ Accounts and clouds
 
@@ -153,15 +159,6 @@ class SettingsActivity : SimpleActivity() {
             SettingsRow.Action(s(R.string.df_title), s(R.string.df_row_info)) { a ->
                 a.startActivity(Intent(a, org.plentysoftware.files.open.DefaultsActivity::class.java))
             },
-        )),
-        SettingsSection(s(R.string.fs_advanced), listOf(
-            SettingsRow.Toggle(s(R.string.fs_root), s(R.string.fs_root_info), get = { config.enableRootAccess }, set = { on ->
-                if (!on) config.enableRootAccess = false
-                else RootHelpers(this).askRootIfNeeded { ok ->
-                    config.enableRootAccess = ok
-                    runOnUiThread { screen.draw() }
-                }
-            }, visible = { config.isRootAvailable }),
         )),
     ))
 
@@ -265,20 +262,6 @@ class SettingsActivity : SimpleActivity() {
         PlentyDialogs.show(a, s(title), s(info), s(org.fossify.commons.R.string.ok), {})
     }
 
-    // ------------------------------------------------------------------ About
-
-    private fun about() = SettingsPage(
-        ABOUT, s(org.fossify.commons.R.string.plenty_about), org.fossify.commons.R.drawable.plenty_ic_about, s(R.string.fs_about_desc), listOf(
-            SettingsSection(null, listOf(
-                SettingsRow.Action(s(R.string.fs_version), value = { BuildConfig.VERSION_NAME }) {},
-                SettingsRow.Action(s(R.string.fs_licence), value = { "GPL-3.0" }) { SharedPages.openLink(it, "$REPO/blob/main/LICENSE") },
-                SettingsRow.Action(s(R.string.fs_source), value = { REPO.removePrefix("https://") }) { SharedPages.openLink(it, REPO) },
-            )),
-            SettingsSection(s(R.string.fs_thanks), listOf(SettingsRow.Note(s(R.string.fs_thanks_text)))),
-            SettingsSection(null, listOf(SettingsRow.Note(s(R.string.fs_privacy)))),
-        )
-    )
-
     companion object {
         const val ACCOUNTS = "accounts"
         const val BROWSING = "browsing"
@@ -287,8 +270,24 @@ class SettingsActivity : SimpleActivity() {
         const val SHARING = "sharing"
         const val SAFE = "safe"
         const val SOON = "soon"
-        const val ABOUT = "about"
         private const val REPO = "https://github.com/plentysoftware/plenty-files"
+
+        /** The open-source projects Plenty Files is built with (after Fossify, which the About page always lists). */
+        private val CREDITS = listOf(
+            "LocalSend (its open sharing protocol)" to "https://github.com/localsend/protocol",
+            "PdfBox-Android" to "https://github.com/TomRoush/PdfBox-Android",
+            "smbj" to "https://github.com/hierynomus/smbj",
+            "SSHJ" to "https://github.com/hierynomus/sshj",
+            "Apache Commons Net" to "https://commons.apache.org/proper/commons-net/",
+            "OkHttp" to "https://square.github.io/okhttp/",
+            "Bouncy Castle" to "https://www.bouncycastle.org/",
+            "Zip4j" to "https://github.com/srikanth-lingala/zip4j",
+            "ZXing" to "https://github.com/zxing/zxing",
+            "AndroidX CameraX and Media3" to "https://developer.android.com/jetpack/androidx",
+            "Tesseract4Android" to "https://github.com/adaptech-cz/Tesseract4Android",
+            "libarchive-android" to "https://github.com/zhanghai/libarchive-android",
+            "commonmark-java" to "https://github.com/commonmark/commonmark-java",
+        )
 
         fun open(activity: Activity) = activity.startActivity(Intent(activity, SettingsActivity::class.java))
     }

@@ -510,14 +510,14 @@ class PdfActivity : FilesBaseActivity() {
         }
     }
 
-    private fun progressDialog(): android.app.AlertDialog {
+    private fun progressDialog(): androidx.appcompat.app.AlertDialog {
         val box = LinearLayout(this).apply {
             gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(24), dp(20), dp(24), dp(20))
             addView(ProgressBar(this@PdfActivity), LinearLayout.LayoutParams(dp(36), dp(36)))
             addView(PlentyUi.text(this@PdfActivity, getString(R.string.pdf_working)).apply { setPadding(dp(16), 0, 0, 0) })
         }
-        return android.app.AlertDialog.Builder(this).setView(box).setCancelable(false).show()
+        return org.plentysoftware.ui.PlentyAlertBuilder(this).setView(box).setCancelable(false).show()
     }
 
     private fun merge(uris: List<Uri>) {

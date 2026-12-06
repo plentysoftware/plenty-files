@@ -76,14 +76,16 @@ jobs:
           TAG: ${{ steps.version.outputs.tag }}
         run: |
           v="${TAG#v}"
-          # 0.x versions are testing releases: say so on the release page
+          # 0.x versions are beta releases (pre-release on GitHub until 1.0.0): say so on the release page
           if [ "${v%%.*}" = "0" ]; then
-            title="Plenty Files $v (testing)"
-            notes="Testing release: it may not have been tried on a phone yet. Please report anything wrong in Issues."
+            title="Plenty Files $v (beta)"
+            notes="Beta release: it works and is used every day, but expect the odd rough edge. Please report anything wrong (Settings › Send feedback, or Issues)."
           else
             title="Plenty Files $v"
             notes=""
           fi
           # a note for this release only (.github/release-note.md), when there is one
           if [ -f .github/release-note.md ]; then notes="$notes"$'\n\n'"$(cat .github/release-note.md)"; fi
-          gh release create "$TAG" out/*.apk --target "$GITHUB_SHA" --title "$title" --notes "$notes" --generate-notes
+          pre=""
+          if [ "${v%%.*}" = "0" ]; then pre="--prerelease"; fi
+          gh release create "$TAG" out/*.apk --target "$GITHUB_SHA" --title "$title" --notes "$notes" --generate-notes $pre

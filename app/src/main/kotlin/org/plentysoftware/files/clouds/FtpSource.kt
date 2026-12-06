@@ -16,7 +16,7 @@ class FtpSource(host: String, port: Int, user: String, password: String?, secure
     private val ftp: FTPClient = if (secure) FTPSClient(false) else FTPClient()
 
     init {
-        if (!secure && !PlentyNet.isLocal(host.trim())) throw SourceProblem("Plain FTP isn't encrypted, so it's only for servers on your own network. Turn on FTPS.")
+        if (!secure && !NetGuard.isLocalHost(host)) throw SourceProblem("Plain FTP isn't encrypted, so it's only for servers on your own network. Turn on FTPS.")
         try {
             ftp.connectTimeout = 20_000
             ftp.defaultTimeout = 60_000

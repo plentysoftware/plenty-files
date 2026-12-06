@@ -27,6 +27,7 @@ class WebDavSource(baseUrl: String, private val user: String, password: String?)
     private val base = baseUrl.trimEnd('/')
     private val auth = if (user.isNotEmpty()) Credentials.basic(user, password ?: "", Charsets.UTF_8) else null
     private val client = OkHttpClient.Builder()
+        .dns(NetGuard.dnsFor(base))
         .connectTimeout(20, TimeUnit.SECONDS)
         .readTimeout(60, TimeUnit.SECONDS)
         .writeTimeout(60, TimeUnit.SECONDS)
@@ -34,7 +35,8 @@ class WebDavSource(baseUrl: String, private val user: String, password: String?)
         .build()
 
     init {
-        if (!PlentyNet.safeToUse(base)) throw SourceProblem("http is only for addresses on your own network")
+        // http only to a server on your own network: the name is looked up, and every address must be at home
+        NetGuard.checkUrl(base)
     }
 
     override val root = "/"

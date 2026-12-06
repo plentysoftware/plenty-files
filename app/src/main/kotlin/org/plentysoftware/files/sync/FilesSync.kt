@@ -101,6 +101,8 @@ object FilesSync {
         ensureBackgroundThread {
             val problem = try {
                 if (Connect.sends(app, SETTINGS)) syncOnce(app)
+                // so people can send this phone files before Send through Plenty Connect was ever opened here
+                org.plentysoftware.files.share.ParcelClient.publishQuietly(app)
                 Connect.setLastSync(app, System.currentTimeMillis())
                 null
             } catch (e: Exception) {
@@ -171,7 +173,7 @@ object FilesSync {
     private fun takeScannerChoices(c: Context, json: JSONObject) {
         val p = json.optJSONObject("Prefs") ?: return
         val edit = c.getSharedPreferences("Prefs", Context.MODE_PRIVATE).edit()
-        p.optString("plenty_files_scan_format").takeIf { it in setOf("pdf", "jpg") }?.let { edit.putString("plenty_files_scan_format", it) }
+        p.optString("plenty_files_scan_format").takeIf { it in setOf("pdf", "jpg", "png") }?.let { edit.putString("plenty_files_scan_format", it) }
         p.optString("plenty_files_scan_page").takeIf { it in setOf("a4", "letter", "fit") }?.let { edit.putString("plenty_files_scan_page", it) }
         p.optString("plenty_files_scan_look").takeIf { v -> org.plentysoftware.files.scan.ScanImage.Look.entries.any { it.name == v } }
             ?.let { edit.putString("plenty_files_scan_look", it) }
@@ -266,5 +268,6 @@ object FilesSync {
         // leaving keeps your clouds and settings on this phone; only what it knew about the server goes
         prefs(c).edit().clear().apply()
         ConnectPull(c, Connect.client(c), "files").reset()
+        org.plentysoftware.files.share.ParcelClient.forget(c)
     }
 }
