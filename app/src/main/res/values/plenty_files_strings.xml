@@ -353,6 +353,7 @@ New key:
         <item quantity="one">Added %1$d saved cloud. Type its password the first time you open it.</item>
         <item quantity="other">Added %1$d saved clouds. Type each one\'s password the first time you open it.</item>
     </plurals>
+    <string name="f_clouds_none_saved">No saved clouds yet</string>
     <string name="f_clouds_none_new">Your saved clouds were already on this phone.</string>
     <plurals name="f_clouds_saved">
         <item quantity="one">%1$d saved cloud, without its password</item>
