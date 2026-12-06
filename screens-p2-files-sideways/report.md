@@ -808,10 +808,10 @@ Settings > Safe folder > Add
 
 - Settings > Safe folder > Add: opened a new screen or dialog
 
-![Settings > Safe folder > This phone, 5 GB free](shots/160-settings-safe-folder-this-phone-5-gb-free.png)  
-Settings > Safe folder > This phone, 5 GB free
+![Settings > Safe folder > This phone, 4.9 GB free](shots/160-settings-safe-folder-this-phone-4-9-gb-free.png)  
+Settings > Safe folder > This phone, 4.9 GB free
 
-- Settings > Safe folder > This phone, 5 GB free: opened a new screen or dialog
+- Settings > Safe folder > This phone, 4.9 GB free: opened a new screen or dialog
 
 ![Settings > Safe folder > Add a cloud or share](shots/161-settings-safe-folder-add-a-cloud-or-share.png)  
 Settings > Safe folder > Add a cloud or share

@@ -1,9 +1,9 @@
 # screens-p2-files-sideways: success
 
-- commit: 659a98f3df012b2ebf1b7dc55172f0e0c6486d10
+- commit: ac7263afe3e838f57c6510ebc0077f2769ac2969
 - ref: p2-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47625974489
-- time: 2026-12-06T08:52:23Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47630388307
+- time: 2026-12-06T11:33:06Z
 
 ## Errors
 ```
@@ -99,7 +99,7 @@
 - Settings > Safe folder > Safe folder: opened a new screen or dialog
 - Settings > Safe folder > Bin: opened a new screen or dialog
 - Settings > Safe folder > Add: opened a new screen or dialog
-- Settings > Safe folder > This phone, 5 GB free: opened a new screen or dialog
+- Settings > Safe folder > This phone, 4.9 GB free: opened a new screen or dialog
 - Settings > Safe folder > Add a cloud or share: opened a new screen or dialog
 
 ## dark (true black)
