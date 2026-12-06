@@ -1,16 +1,15 @@
 # screens-p3-files-dim-dark: success
 
-- commit: 261d3a7c12c07dd2397c8f55541695f9b74bb77f
+- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47657034566
-- time: 2026-12-06T17:17:43Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108300
+- time: 2026-12-06T22:10:38Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
@@ -47,6 +46,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 > Task :app:mergeLibDexFossDebug
+
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/activities/MimeTypesActivity.kt:249:24 'static fun setOnActionExpandListener(p0: MenuItem!, p1: MenuItemCompat.OnActionExpandListener!): MenuItem!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/activities/MimeTypesActivity.kt:249:90 'interface OnActionExpandListener : Any' is deprecated. Deprecated in Java.
@@ -86,7 +86,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796576246323.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796588787601.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
 
@@ -96,7 +96,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m
+BUILD SUCCESSFUL in 2m 14s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: dim-dark, 1080x2400, text 1x
