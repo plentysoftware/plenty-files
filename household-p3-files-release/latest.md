@@ -1,101 +1,15 @@
 # household-p3-files-release: success
 
-- commit: 261d3a7c12c07dd2397c8f55541695f9b74bb77f
+- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47657034517
-- time: 2026-12-06T16:53:22Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108309
+- time: 2026-12-06T21:42:59Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Permissions: opened a new screen
-- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Notifications: opened a dialog
-- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Camera: opened a dialog
-- Settings > Permissions > All files, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About All files: opened a dialog
-- Settings > Permissions > App permissions: opened another app (com.android.settings)
-- Settings > Permissions > About App permissions: opened a dialog
-- Settings > Make it yours: opened a new screen
-- Settings > Make it yours > Light or dark, Follow phone: opened a dialog
-- Settings > Make it yours > About Light or dark: opened a dialog
-- Settings > Make it yours > Style, Plenty: opened a dialog
-- Settings > Make it yours > About Style: opened a dialog
-- Settings > Make it yours > True black in dark mode: changed something on the page
-- Settings > Make it yours > About True black in dark mode: opened a dialog
-- Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
-- Settings > Make it yours > About Use the Plenty Apps colours: opened a dialog
-- Settings > Make it yours > Accent colour, Green #1E6B47: opened a dialog
-- Settings > Make it yours > About Accent colour: opened a dialog
-- Settings > Make it yours > Theme colour, Orange #8A5A14: opened a dialog
-- Settings > Make it yours > About Theme colour: opened a dialog
-- Settings > Make it yours > Corners, Round: opened a dialog
-- Settings > Make it yours > About Corners: opened a dialog
-- Settings > Make it yours > Spacing, Normal: opened a dialog
-- Settings > Make it yours > About Spacing: opened a dialog
-- Settings > Make it yours > Names under the tabs, Always: opened a dialog
-- Settings > Make it yours > About Names under the tabs: opened a dialog
-- Settings > Accessibility: opened a new screen
-- Settings > Accessibility > Bold text: changed something on the page
-- Settings > Accessibility > About Bold text: opened a dialog
-- Settings > Accessibility > High contrast: changed something on the page
-- Settings > Accessibility > About High contrast: opened a dialog
-- Settings > Accessibility > Easier reading spacing: changed something on the page
-- Settings > Accessibility > About Easier reading spacing: opened a dialog
-- Settings > Accessibility > Show ticks on switches: changed something on the page
-- Settings > Accessibility > About Show ticks on switches: opened a dialog
-- Settings > Accessibility > Bigger buttons: changed something on the page
-- Settings > Accessibility > About Bigger buttons: opened a dialog
-- Settings > Accessibility > No swiping: changed something on the page
-- Settings > Accessibility > About No swiping: opened a dialog
-- Settings > Accessibility > Less motion: changed something on the page
-- Settings > Accessibility > About Less motion: opened a dialog
-- Settings > Accessibility > Messages stay longer: changed something on the page
-- Settings > Accessibility > About Messages stay longer: opened a dialog
-- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-- Settings > Language and region: opened a new screen
-- Settings > Language and region > Language, English: opened a dialog
-- Settings > Language and region > About Language: opened a dialog
-- Settings > Language and region > Region, As the phone: United States: opened a dialog
-- Settings > Language and region > About Region: opened a dialog
-- Settings > Language and region > Format: opened a new screen
-- Settings > Language and region > Format > Units, Region default: Imperial: opened a dialog
-- Settings > Language and region > Format > About Units: opened a dialog
-- Settings > Language and region > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-- Settings > Language and region > Format > About Temperature: opened a dialog
-- Settings > Language and region > Format > Currency, Region default: US Dollar (USD): opened a dialog
-- Settings > Language and region > Format > About Currency: opened a dialog
-- Settings > Language and region > Format > Date format, Region default: 12/06/2026: opened a dialog
-- Settings > Language and region > Format > About Date format: opened a dialog
-- Settings > Language and region > Format > Time format, Region default: 12-hour: opened a dialog
-- Settings > Language and region > Format > About Time format: opened a dialog
-- Settings > Language and region > Format > First day of the week, Region default: Sunday: opened a dialog
-- Settings > Language and region > Format > About First day of the week: opened a dialog
-- Settings > Format: opened a new screen
-- Settings > Format > Units, Region default: Imperial: opened a dialog
-- Settings > Format > About Units: opened a dialog
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-- Settings > Format > About Temperature: opened a dialog
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
-- Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/06/2026: opened a dialog
-- Settings > Format > About Date format: opened a dialog
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-- Settings > Format > About Time format: opened a dialog
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-- Settings > Format > About First day of the week: opened a dialog
-- Settings > Privacy and security: opened a new screen
-- Settings > Privacy and security > App lock, Off: opened a dialog
-- Settings > Privacy and security > About App lock: opened a dialog
-- Settings > Privacy and security > Hide from screenshots: changed something on the page
-- Settings > Privacy and security > About Hide from screenshots: opened a dialog
-- Settings > Safe folder: opened a new screen
-- Settings > Safe folder > Open the safe folder: opened a dialog
-- Settings > Safe folder > Settings: opened a new screen
-- Settings > Safe folder > Settings > Plenty Connect: opened a new screen
 - Settings > Safe folder > Settings > Other ways to sync: opened a new screen
 - Settings > Safe folder > Settings > Your data: opened a new screen
 - Settings > Safe folder > Settings > Recycle bin: opened a new screen
@@ -123,11 +37,97 @@
 - Settings > Safe folder > Downloads, 0 B > Download: **nothing happened**
 - Settings > Safe folder > Downloads, 0 B > Clean, tab 1 of 4: opened a new screen
 - Settings > Safe folder > Downloads, 0 B > Browse, tab 2 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Settings: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Images, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Documents, 7.4 kB: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Favourites: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > Safe folder: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > Bin: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Add: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > This phone, 4.9 GB free: opened a new screen
+- Settings > Safe folder > Images, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Search: opened a new screen
+- Settings > Safe folder > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Videos, 0 B > Search: opened a new screen
+- Settings > Safe folder > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Audio, 0 B > Search: opened a new screen
+- Settings > Safe folder > Documents, 7.4 kB: opened a new screen
+- Settings > Safe folder > Documents, 7.4 kB > Search: changed something on the page
+- Settings > Safe folder > Documents, 7.4 kB > Sort by: opened a dialog
+- Settings > Safe folder > Documents, 7.4 kB > ui.xml: opened a new screen
+- Settings > Safe folder > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Apps, 0 B > Search: opened a new screen
+- Settings > Safe folder > Favourites: opened a dialog
+- Settings > Safe folder > Safe folder: opened a dialog
+- Settings > Safe folder > Bin: opened a new screen
+- Settings > Safe folder > Add: opened a new screen
+- Settings > Safe folder > Add > Nextcloud: opened a new screen
+- Settings > Safe folder > Add > OpenCloud: opened a new screen
+- Settings > Safe folder > Add > ownCloud: opened a new screen
+- Settings > Safe folder > Add > Seafile: opened a new screen
+- Settings > Safe folder > Add > Google Drive: opened a dialog
+- Settings > Safe folder > Add > OneDrive: opened a dialog
+- Settings > Safe folder > Add > Dropbox: opened a dialog
+- Settings > Safe folder > Add > Proton Drive: opened a dialog
+- Settings > Safe folder > Add > SMB share: opened a new screen
+- Settings > Safe folder > Add > WebDAV: opened a new screen
+- Settings > Safe folder > Add > SFTP: opened a new screen
+- Settings > Safe folder > Add > FTP: opened a new screen
+- Settings > Safe folder > Add > Your own service: opened a dialog
+- Settings > Safe folder > Add > S3 storage: opened a new screen
+- Settings > Safe folder > Add > rclone import: opened a dialog
+- Settings > Safe folder > Add > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Google Drive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > OneDrive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > Dropbox: opened a dialog
+- Settings > Safe folder > Add a cloud or share > Proton Drive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
+- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Your own service: opened a dialog
+- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
+- Settings > Safe folder > Add a cloud or share > rclone import: opened a dialog
+- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > See storage map: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > Review: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Browse, tab 2 of 4: changed something on the page
+- Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > Start scanning: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > From your photos: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Send: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Receive: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > QR code, Scan the code on their Receive screen: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Bluetooth, For small files when there's no Wi-Fi: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Other apps, Signal, email or any app on your phone: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Browse, tab 2 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Share, tab 4 of 4: changed something on the page
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:9UXjitor_kioebzxVKzIZC1Wyr7BnVRORAT2jO7pHAdj3p3wnw", "dev_QniVsC_Y.", "removed", null], ["s1:LOHYNMWuMzufsyjfiWA6uNER8FciV1z_-bnrfHzKoqknUNNXArU", "dev_x5ZZaC9W.", "on", null], ["s1:vRmvrwxy0tobPNGXDDdx4HAUjVq-dra1f66zd-mXxLm0wZqy8PzLXpWWa5USTuPbdAS2fonf", "dev_qp5DZct9.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- uninstalled and installed again: {"devices": [["s1:9UXjitor_kioebzxVKzIZC1Wyr7BnVRORAT2jO7pHAdj3p3wnw", "dev_QniVsC_Y.", "removed", null], ["s1:LOHYNMWuMzufsyjfiWA6uNER8FciV1z_-bnrfHzKoqknUNNXArU", "dev_x5ZZaC9W.", "on", null], ["s1:vRmvrwxy0tobPNGXDDdx4HAUjVq-dra1f66zd-mXxLm0wZqy8PzLXpWWa5USTuPbdAS2fonf", "dev_qp5DZct9.", "removed", "dev_i2wJ8rVX9pxf"], ["s1:vRmvrwxy0tobPNGXDDdx4HAUjVq-dra1f66zd-mXxLm0wZqy8PzLXpWWa5USTuPbdAS2fonf", "dev_i2wJ8rVX.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- left and joined again: {"devices": [["s1:9UXjitor_kioebzxVKzIZC1Wyr7BnVRORAT2jO7pHAdj3p3wnw", "dev_QniVsC_Y.", "removed", null], ["s1:LOHYNMWuMzufsyjfiWA6uNER8FciV1z_-bnrfHzKoqknUNNXArU", "dev_x5ZZaC9W.", "on", null], ["s1:vRmvrwxy0tobPNGXDDdx4HAUjVq-dra1f66zd-mXxLm0wZqy8PzLXpWWa5USTuPbdAS2fonf", "dev_qp5DZct9.", "removed", "dev_i2wJ8rVX9pxf"], ["s1:vRmvrwxy0tobPNGXDDdx4HAUjVq-dra1f66zd-mXxLm0wZqy8PzLXpWWa5USTuPbdAS2fonf", "dev_i2wJ8rVX.", "on", null]], "records": {"settings": {"(other)": 1}}}
-11 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:utGGobcboORhwtktK-HT4l8ppRj8l3vCC7lOtKEVd0nZSVMojw", "dev_bTaL-xWt.", "removed", null], ["s1:sgLE28vS-y7rPOV9qZdAgm8svHS_addbWEGtUh91xV8XCtuR3SM", "dev_joFWM-rW.", "on", null], ["s1:EiZjgPuJjLCC0YcdPShIEq75hNsqoARGsEBD6RT4hkPRzPLhHasS7JCK5IKsa_BBThAXThJY", "dev_HNUqsgf6.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:utGGobcboORhwtktK-HT4l8ppRj8l3vCC7lOtKEVd0nZSVMojw", "dev_bTaL-xWt.", "removed", null], ["s1:sgLE28vS-y7rPOV9qZdAgm8svHS_addbWEGtUh91xV8XCtuR3SM", "dev_joFWM-rW.", "on", null], ["s1:EiZjgPuJjLCC0YcdPShIEq75hNsqoARGsEBD6RT4hkPRzPLhHasS7JCK5IKsa_BBThAXThJY", "dev_HNUqsgf6.", "removed", "dev_Evb4IhzcTM1o"], ["s1:EiZjgPuJjLCC0YcdPShIEq75hNsqoARGsEBD6RT4hkPRzPLhHasS7JCK5IKsa_BBThAXThJY", "dev_Evb4Ihzc.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:utGGobcboORhwtktK-HT4l8ppRj8l3vCC7lOtKEVd0nZSVMojw", "dev_bTaL-xWt.", "removed", null], ["s1:sgLE28vS-y7rPOV9qZdAgm8svHS_addbWEGtUh91xV8XCtuR3SM", "dev_joFWM-rW.", "on", null], ["s1:EiZjgPuJjLCC0YcdPShIEq75hNsqoARGsEBD6RT4hkPRzPLhHasS7JCK5IKsa_BBThAXThJY", "dev_HNUqsgf6.", "removed", "dev_Evb4IhzcTM1o"], ["s1:EiZjgPuJjLCC0YcdPShIEq75hNsqoARGsEBD6RT4hkPRzPLhHasS7JCK5IKsa_BBThAXThJY", "dev_Evb4Ihzc.", "on", null]], "records": {"settings": {"(other)": 1}}}
+16 problems
 ```
