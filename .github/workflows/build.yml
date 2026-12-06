@@ -28,7 +28,7 @@ jobs:
           path: app/build/outputs/apk/foss/debug/*.apk
       # the result, errors included, on the ci-results branch (the round's work branches: build-<branch>/latest.md)
       - name: Save the report
-        if: always() && github.event_name == 'push' && (startsWith(github.ref_name, 'p1-') || startsWith(github.ref_name, 'p2-'))
+        if: always() && github.event_name == 'push' && (startsWith(github.ref_name, 'p1-') || startsWith(github.ref_name, 'p2-') || startsWith(github.ref_name, 'p3-'))
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |

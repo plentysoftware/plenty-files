@@ -20,6 +20,8 @@ class App : FossifyApp() {
         // search inside documents: the list of words is brought up to date now and then in the background
         org.plentysoftware.files.storage.DocIndex.schedule(this)
         settingsFile()
+        // Your data's Export and Move to a new phone: your saved clouds too (never their passwords, never files)
+        org.plentysoftware.share.PlentyData.app = org.plentysoftware.files.data.FilesData
         // Sync with your other phone, or through a folder: Plenty Files' settings only (never files)
         org.plentysoftware.sync.PlentySync.register(this, org.plentysoftware.sync.PlentySync.settingsSource())
         // Settings › Permissions: what each one is for, in Plenty Files' words
@@ -35,7 +37,7 @@ class App : FossifyApp() {
      * Plenty Files keeps all its own settings in the shared settings file ("Prefs"). Each is listed with its default,
      * so settings files, Move your data and phone sync give a new phone every one of them, not only the ones it
      * already has. Settings about this phone (its folders, its name for nearby sharing, how many columns fit its
-     * screen) are protected: a file from another phone never changes them.
+     * screen) are this phone's own: never in a settings file, Move or phone sync, and never taken from one.
      */
     private fun settingsFile() {
         val file = org.plentysoftware.settings.PlentySettingsFile
@@ -69,11 +71,12 @@ class App : FossifyApp() {
             "plenty_files_scan_page" to { v: String -> v in setOf("a4", "letter", "fit") },
             "plenty_files_scan_look" to { v: String -> org.plentysoftware.files.scan.ScanImage.Look.entries.any { it.name == v } },
         )
-        // this phone's own: never changed by a file from another phone
-        listOf(
+        // this phone's own: never in a settings file, Move or phone sync, and never taken from one
+        file.phoneOnly(
+            main,
             org.plentysoftware.files.helpers.HOME_FOLDER, "plenty_files_scan_folder", "plenty_files_share_folder", "plenty_files_share_name",
             org.plentysoftware.files.helpers.FILE_COLUMN_CNT, org.plentysoftware.files.helpers.FILE_LANDSCAPE_COLUMN_CNT,
             org.plentysoftware.files.helpers.TEMPORARILY_SHOW_HIDDEN, "plenty_files_search_inside_at",
-        ).forEach { file.protect(main, it) }
+        )
     }
 }

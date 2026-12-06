@@ -260,6 +260,10 @@ object FilesSync {
             val r = results?.firstOrNull()?.jsonObject
             if (r?.get("ok")?.jsonPrimitive?.booleanOrNull == true) {
                 p.edit().putBoolean("dirty", false).putLong("rev", r["rev"]?.jsonPrimitive?.longOrNull ?: 0).apply()
+            } else {
+                // not kept (your space is full, say): the server's reason in plain words on the Plenty Connect page; it
+                // goes again next time
+                r?.let { org.plentysoftware.connect.ConnectProblem.of(it, recordId(c), SETTINGS, "") }?.let { throw IllegalStateException(it.words) }
             }
         }
     }
