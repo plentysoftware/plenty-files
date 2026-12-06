@@ -477,26 +477,19 @@ class MainActivity : SimpleActivity(), BrowseHome.Actions {
     private fun folderMenu(anchor: View) {
         val path = items.currentPath
         val favourite = config.favorites.contains(path)
-        val menu = PopupMenu(this, anchor, Gravity.END)
-        menu.menu.add(0, 1, 0, getString(if (favourite) R.string.f_remove_favourite else R.string.f_add_favourite))
-        menu.menu.add(0, 2, 1, getString(if (config.shouldShowHidden()) R.string.f_hide_hidden else R.string.f_show_hidden))
-        if (config.getFolderViewType(path) == VIEW_TYPE_GRID) menu.menu.add(0, 3, 2, getString(R.string.column_count))
-        if (path != config.homeFolder) menu.menu.add(0, 4, 3, getString(R.string.set_as_home_folder))
-        menu.menu.add(0, 5, 4, getString(R.string.f_settings))
-        menu.setOnMenuItemClickListener {
-            when (it.itemId) {
-                1 -> if (favourite) config.removeFavorite(path) else config.addFavorite(path)
-                2 -> tryToggleShowHidden()
-                3 -> changeColumnCount()
-                4 -> {
-                    config.homeFolder = path
-                    toast(R.string.home_folder_updated)
-                }
-                5 -> openSettings()
-            }
-            true
-        }
-        menu.show()
+        // the shared ⋮ menu: a rounded card in the card colour with the page's text, in light and dark
+        org.plentysoftware.ui.PlentyMenu.show(anchor, listOfNotNull(
+            org.plentysoftware.ui.PlentyListItem(getString(if (favourite) R.string.f_remove_favourite else R.string.f_add_favourite)) {
+                if (favourite) config.removeFavorite(path) else config.addFavorite(path)
+            },
+            org.plentysoftware.ui.PlentyListItem(getString(if (config.shouldShowHidden()) R.string.f_hide_hidden else R.string.f_show_hidden)) { tryToggleShowHidden() },
+            if (config.getFolderViewType(path) == VIEW_TYPE_GRID) org.plentysoftware.ui.PlentyListItem(getString(R.string.column_count)) { changeColumnCount() } else null,
+            if (path != config.homeFolder) org.plentysoftware.ui.PlentyListItem(getString(R.string.set_as_home_folder)) {
+                config.homeFolder = path
+                toast(R.string.home_folder_updated)
+            } else null,
+            org.plentysoftware.ui.PlentyListItem(getString(R.string.f_settings)) { openSettings() },
+        ))
     }
 
     private fun showSortingDialog() {

@@ -321,23 +321,13 @@ class RemoteActivity : FilesBaseActivity() {
     }
 
     private fun menu(anchor: View, item: RemoteItem) {
-        val m = PopupMenu(this, anchor, Gravity.END)
-        if (!item.isFolder) {
-            m.menu.add(0, 1, 0, getString(R.string.c_download))
-            m.menu.add(0, 2, 1, getString(R.string.f_tab_share))
-        }
-        m.menu.add(0, 3, 2, getString(R.string.c_rename))
-        m.menu.add(0, 4, 3, getString(R.string.f_delete_for_good))
-        m.setOnMenuItemClickListener {
-            when (it.itemId) {
-                1 -> saveToPhone(item)
-                2 -> share(item)
-                3 -> rename(item)
-                4 -> delete(item)
-            }
-            true
-        }
-        m.show()
+        // the shared ⋮ menu (deleting from a cloud is for good: in red, last)
+        org.plentysoftware.ui.PlentyMenu.show(anchor, listOfNotNull(
+            if (!item.isFolder) org.plentysoftware.ui.PlentyListItem(getString(R.string.c_download)) { saveToPhone(item) } else null,
+            if (!item.isFolder) org.plentysoftware.ui.PlentyListItem(getString(R.string.f_tab_share)) { share(item) } else null,
+            org.plentysoftware.ui.PlentyListItem(getString(R.string.c_rename)) { rename(item) },
+            org.plentysoftware.ui.PlentyListItem(getString(R.string.f_delete_for_good), danger = true) { delete(item) },
+        ))
     }
 
     private inner class Rows : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
