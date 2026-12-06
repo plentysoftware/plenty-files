@@ -256,7 +256,7 @@ class ServerSendActivity : FilesBaseActivity() {
             runOnUiThread {
                 wait.dismiss()
                 picked.clear()
-                val msg = if (sent == 0 && problem != null) problem!!
+                val msg = if (sent == 0 && problem != null) problem
                 else resources.getQuantityString(R.plurals.ps_sent, sent, sent, to.name) + (problem?.let { "\n\n" + getString(R.string.ps_some_failed, it) } ?: "")
                 PlentyDialogs.show(this, getString(R.string.ps_title), msg, getString(R.string.ok), {})
             }

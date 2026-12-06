@@ -236,6 +236,7 @@
         <activity
             android:name=".pdf.PdfActivity"
             android:exported="true"
+            android:windowSoftInputMode="adjustResize"
             android:label="@string/pdf_tools"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize">
             <intent-filter>
@@ -252,6 +253,7 @@
         <activity
             android:name=".office.DocViewerActivity"
             android:exported="true"
+            android:windowSoftInputMode="adjustResize"
             android:label="@string/app_launcher_name"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize">
             <intent-filter>
