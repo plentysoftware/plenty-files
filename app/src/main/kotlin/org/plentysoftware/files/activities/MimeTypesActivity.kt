@@ -9,7 +9,7 @@ import android.view.MenuItem
 import androidx.appcompat.widget.SearchView
 import androidx.core.view.MenuItemCompat
 import androidx.recyclerview.widget.GridLayoutManager
-import org.fossify.commons.dialogs.RadioGroupDialog
+import org.plentysoftware.files.ui.PlentyRadio
 import org.fossify.commons.extensions.*
 import org.fossify.commons.helpers.NavigationIcon
 import org.fossify.commons.helpers.VIEW_TYPE_GRID
@@ -194,7 +194,7 @@ class MimeTypesActivity : SimpleActivity(), ItemOperationsListener {
         }
 
         val currentColumnCount = config.fileColumnCnt
-        RadioGroupDialog(this, items, config.fileColumnCnt) {
+        PlentyRadio(this, items, config.fileColumnCnt) {
             val newColumnCount = it as Int
             if (currentColumnCount != newColumnCount) {
                 config.fileColumnCnt = newColumnCount

@@ -83,7 +83,7 @@ object Signatures {
             dialog?.dismiss()
             draw(activity, onPick)
         }, FilesUi.lp(top = dp(10)))
-        dialog = AlertDialog.Builder(activity).setTitle(R.string.pdf_sign).setView(ScrollView(activity).apply { addView(list) })
+        dialog = org.plentysoftware.ui.PlentyAlertBuilder(activity).setTitle(R.string.pdf_sign).setView(ScrollView(activity).apply { addView(list) })
             .setNegativeButton(R.string.cancel, null).showPlenty(activity)
     }
 
@@ -127,7 +127,7 @@ object Signatures {
         options.addView(clear)
         box.addView(options)
         box.addView(keepBox)
-        AlertDialog.Builder(activity).setTitle(R.string.pdf_signature_new).setView(box)
+        org.plentysoftware.ui.PlentyAlertBuilder(activity).setTitle(R.string.pdf_signature_new).setView(box)
             .setPositiveButton(R.string.pdf_use) { _, _ ->
                 val bmp = pad.result() ?: return@setPositiveButton
                 if (keep) try {

@@ -352,7 +352,7 @@ class ArchiveActivity : FilesBaseActivity() {
         }
     }
 
-    private fun busy(): android.app.AlertDialog {
+    private fun busy(): androidx.appcompat.app.AlertDialog {
         val box = LinearLayout(this).apply {
             gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(24), dp(20), dp(24), dp(20))
@@ -360,7 +360,7 @@ class ArchiveActivity : FilesBaseActivity() {
             addView(PlentyUi.text(this@ArchiveActivity, getString(R.string.pdf_working)).apply { setPadding(dp(16), 0, 0, 0) },
                 LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         }
-        return android.app.AlertDialog.Builder(this).setView(box).setCancelable(false).show()
+        return org.plentysoftware.ui.PlentyAlertBuilder(this).setView(box).setCancelable(false).show()
     }
 
     override fun onDestroy() {

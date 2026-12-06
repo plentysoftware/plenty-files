@@ -22,12 +22,14 @@ import java.util.concurrent.TimeUnit
  * Paths are inside the share, with "/" between folders ("Photos/2026").
  */
 class SmbSource(host: String, port: Int, user: String, password: String?, shareName: String) : Source {
+    /** A share out on the internet must be encrypted (SMB 3); one at home may be plain, as most home shares are. */
+    private val away = !NetGuard.isLocalHost(host)
     private val client = SMBClient(
         SmbConfig.builder()
             .withTimeout(30, TimeUnit.SECONDS)
             .withSoTimeout(60, TimeUnit.SECONDS)
-            .withEncryptData(false)
-            .withSigningRequired(false)
+            .withEncryptData(away)
+            .withSigningRequired(away)
             .build()
     )
     private val connection: Connection

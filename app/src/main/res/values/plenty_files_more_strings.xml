@@ -149,4 +149,11 @@
         <item quantity="one">%d PDF</item>
         <item quantity="other">%d PDFs</item>
     </plurals>
+    <!-- 0.20.0: Settings in the family layout -->
+    <string name="fs_connect_note">Plenty Files never keeps your files on Plenty Connect. Only its setup goes there: your settings and the clouds you added (their addresses and usernames, never passwords), so a new phone gets the same Plenty Files. Files you send to someone wait on the server, sealed so it can\'t open them, until they\'re picked up.</string>
+    <string name="fs_data_note">Your files are in your phone\'s own folders, so copying those folders copies your files. What\'s exported or moved from here is Plenty Files\' own: its settings. Clouds you added come back on a new phone through Plenty Connect (you type each password again).</string>
+    <string name="fs_why_all_files">To show, open, copy, move and tidy up every file on your phone, as a file manager does.</string>
+    <string name="fs_why_camera">For the document scanner. Only used while you\'re scanning.</string>
+    <string name="fs_why_notifications">Shows how a long copy or move is going.</string>
+    <string name="fs_why_storage">To show and change the files on your phone (older Android versions).</string>
 </resources>

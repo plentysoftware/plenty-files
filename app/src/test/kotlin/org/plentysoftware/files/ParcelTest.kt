@@ -63,4 +63,34 @@ class ParcelTest {
         assertEquals("Holiday photos.zip", Parcel.openName(fileKey, name))
         assertTrue("names can't climb out of the folder", !Parcel.openName(fileKey, Parcel.sealName(fileKey, "../../x")).contains('/'))
     }
+
+    @Test fun hashIsWhatTheServerChecks() {
+        // Plenty Connect checks the upload against a base64url SHA-256 of the sealed bytes (43 characters, no padding)
+        val sealed = ByteArrayOutputStream()
+        val sha = Parcel.sealStream(Parcel.newFileKey(), bytes(100_000).inputStream(), sealed)
+        val expected = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(java.security.MessageDigest.getInstance("SHA-256").digest(sealed.toByteArray()))
+        assertEquals(expected, sha)
+        assertTrue(Regex("^[A-Za-z0-9_-]{43}$").matches(sha))
+    }
+
+    @Test fun namesAreSafeToSaveUnder() {
+        assertEquals("File", Parcel.safeName(".."))
+        assertEquals("File", Parcel.safeName("."))
+        assertEquals("File", Parcel.safeName("   "))
+        assertEquals("bashrc", Parcel.safeName(".bashrc"))
+        assertTrue(!Parcel.safeName("../../etc/passwd").contains('/'))
+        assertTrue(!Parcel.safeName("a\\b").contains('\\'))
+        assertTrue(Parcel.safeName("bad\u0000\u0007name.txt").none { it.code < 0x20 })
+        val long = Parcel.safeName("x".repeat(400) + ".pdf")
+        assertTrue(long.length <= Parcel.MAX_NAME)
+        assertTrue(long.endsWith(".pdf"))
+        assertEquals("Holiday photos.zip", Parcel.safeName("Holiday photos.zip"))
+    }
+
+    @Test fun parcelIds() {
+        assertTrue(org.plentysoftware.files.share.ParcelClient.isParcelId("pcl_ABCDEFGHijklmn_-"))
+        assertTrue(!org.plentysoftware.files.share.ParcelClient.isParcelId("pcl_short"))
+        assertTrue(!org.plentysoftware.files.share.ParcelClient.isParcelId("pcl_ABCDEFGHijklmn/."))
+        assertTrue(!org.plentysoftware.files.share.ParcelClient.isParcelId("../pcl_ABCDEFGHijklmn"))
+    }
 }

@@ -247,12 +247,15 @@ class PdfMarkActivity : FilesBaseActivity(), MarkView.Listener {
             minLines = 2
             setTextColor(getProperTextColor())
             inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE or android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+            contentDescription = getString(R.string.pdf_text_hint)
         }
+        // the dialog's own colour is behind the words
+        PlentyUi.readableHint(field, PlentyUi.cardColor(this))
         val box = LinearLayout(this).apply {
             setPadding(dp(24), dp(4), dp(24), 0)
             addView(field, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
         }
-        val b = androidx.appcompat.app.AlertDialog.Builder(this).setTitle(R.string.pdf_text).setView(box)
+        val b = org.plentysoftware.ui.PlentyAlertBuilder(this).setTitle(R.string.pdf_text).setView(box)
             .setPositiveButton(R.string.ok) { _, _ -> field.text.toString().trimEnd().takeIf { it.isNotBlank() }?.let(onText) }
             .setNegativeButton(R.string.cancel, null)
         if (onRemove != null) b.setNeutralButton(R.string.pdf_remove) { _, _ -> onRemove() }

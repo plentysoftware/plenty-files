@@ -431,7 +431,7 @@ class ScanSaveActivity : FilesBaseActivity() {
     private var progress: TextView? = null
 
     /** A small "Saving…" box that says which page it's on (reading the words takes a moment per page). */
-    private fun busy(): android.app.AlertDialog {
+    private fun busy(): androidx.appcompat.app.AlertDialog {
         val box = LinearLayout(this).apply {
             gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(24), dp(20), dp(24), dp(20))
@@ -440,7 +440,7 @@ class ScanSaveActivity : FilesBaseActivity() {
             progress = t
             addView(t, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         }
-        return android.app.AlertDialog.Builder(this).setView(box).setCancelable(false).show()
+        return org.plentysoftware.ui.PlentyAlertBuilder(this).setView(box).setCancelable(false).show()
     }
 
     private fun save() {

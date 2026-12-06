@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/plentysoftware/plenty-files/releases"><img alt="Testing version" src="https://img.shields.io/github/v/release/plentysoftware/plenty-files?include_prereleases&label=testing&color=ffcd00"></a>
+  <a href="https://github.com/plentysoftware/plenty-files/releases"><img alt="Beta version" src="https://img.shields.io/github/v/release/plentysoftware/plenty-files?include_prereleases&label=beta&color=ffcd00"></a>
   <img alt="Android 8.0 or newer" src="https://img.shields.io/badge/Android-8.0%2B-0B6E4F">
   <img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-0F1F3A">
   <img alt="No account, no ads, no tracking" src="https://img.shields.io/badge/no%20account%20·%20no%20ads%20·%20no%20tracking-grey">
@@ -35,7 +35,7 @@
 
 Plenty Files brings this phone, SD cards, USB drives and your own clouds (Nextcloud, OpenCloud, your NAS) together in one calm, private file manager. Scan documents, fill in and sign PDFs, edit text, free up space safely and send files to phones nearby. Your files never go anywhere you didn't send them.
 
-> **Testing.** Plenty Files is in testing (versions 0.x; the badge above shows the newest). It works, but expect rough edges, and keep copies of anything important. Releases marked "(testing)" may not have been tried on a phone yet.
+> **Beta.** Plenty Files is in beta (versions 0.x; the badge above shows the newest). It works and is used every day, but expect the odd rough edge, and keep copies of anything important.
 
 ## What it does
 
@@ -49,12 +49,12 @@ The bottom bar has four tabs: **Clean**, **Browse**, **Scan** and **Share**.
 - **Search inside documents**: search finds PDFs, Word, Excel, PowerPoint, text and e-books by the words in them, from a small list kept on the phone.
 - **Text and Markdown**: open and edit text, Markdown, JSON and other plain-text files. Zip files in and out (with passwords), tucked away in the menu.
 - **Clean**: a storage map, then clean-up you check first: junk, duplicates, large files, old screenshots and downloads, installed APKs and app caches. Nothing is ticked that you might want, and everything goes to the bin for 30 days.
-- **Share**: send to phones and computers nearby over Wi-Fi (works with the LocalSend app), by QR code, by Bluetooth or with any app. Receiving asks you first, every time. With Plenty Connect 0.17.0 or newer, send full-quality files to someone on your server even when you're not home, sealed on your phone so only their phones can open them.
+- **Share**: send to phones and computers nearby over Wi-Fi (works with the LocalSend app), by QR code, by Bluetooth or with any app. Receiving asks you first, every time. Through your Plenty Connect server, send full-quality files to someone in your household even when you're not home, sealed on your phone so only their phones can open them (up to 2 GB each to start; your server's admin can change that).
 - **Safe folder**: files only Plenty Files can see, behind your fingerprint or screen lock. It asks every time, however it's opened (a favourite, a shortcut, another app), locks again when you've been away a couple of minutes, and stays shut while another app is choosing a file.
-- **Plenty Connect**: your settings and saved clouds (never their passwords) follow you to your other phones through your own server. Your files are never sent to it, and nor is anything about one phone (its folders, root access, its name for nearby sharing). A reinstall or a new phone gets your clouds back, and a cloud you remove is removed on your other phones too.
+- **Plenty Connect**: your settings and saved clouds (never their passwords) follow you to your other phones through your own server. Your settings can also go straight to your other phone over Wi-Fi, or through a folder (Settings › Plenty Connect › Other ways to sync). Your files are never sent to it, and nor is anything about one phone (its folders, root access, its name for nearby sharing). A reinstall or a new phone gets your clouds back, and a cloud you remove is removed on your other phones too.
 - **Make it yours**, **Accessibility**, **App lock** and **Hide from screenshots**, the same as every Plenty app.
 
-Coming soon: Google Drive, OneDrive and Dropbox sign-in, Proton Drive, sending through Plenty Connect, folder sync, encrypted cloud folders, searchable text in scans, a Wi-Fi file server and sending straight into other Plenty apps.
+Coming soon: Google Drive, OneDrive and Dropbox sign-in, Proton Drive, folder sync, encrypted cloud folders, a Wi-Fi file server and sending straight into other Plenty apps.
 
 ## Install
 
@@ -128,6 +128,13 @@ Send to phones nearby over Wi-Fi (it works with LocalSend on computers too), by 
 
 </details>
 
+<details>
+<summary><b>How do I send a file to someone through Plenty Connect?</b></summary>
+
+Share › **Send through Plenty Connect**, pick the files, then the person. They're sealed on your phone so only that person's phones can open them (your server can't), and they wait on the server until picked up, for 7 days at most. The person opens the same page in Plenty Files to save them. Your server needs Plenty Connect 0.20.0 or newer: if it's older, the page says "Your Plenty Connect server needs an update".
+
+</details>
+
 ### Every Plenty app
 
 The same in every app, so you only learn it once. Also on [the help page](https://apps.plentysoftware.org/help/).
@@ -163,9 +170,9 @@ If you installed from the [Plenty F-Droid repo](https://apps.plentysoftware.org/
 </details>
 
 <details>
-<summary><b>Why is it called "testing"?</b></summary>
+<summary><b>Why is it called "beta"?</b></summary>
 
-Versions starting with 0 (like 0.9.0) are testing releases: they work, and people use them every day, but expect the odd rough edge and keep a backup of anything important. Version 1.0 means the app is finished and checked on real phones.
+Versions starting with 0 (like 0.20.0) are beta releases: they work, and people use them every day, but expect the odd rough edge and keep a backup of anything important. Version 1.0 means the app is finished and checked on real phones.
 
 </details>
 

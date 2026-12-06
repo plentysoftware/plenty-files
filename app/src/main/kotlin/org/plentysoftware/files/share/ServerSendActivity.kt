@@ -12,6 +12,7 @@ import android.widget.ProgressBar
 import android.widget.TextView
 import androidx.activity.result.contract.ActivityResultContracts
 import org.fossify.commons.extensions.formatSize
+import org.fossify.commons.extensions.humanizePath
 import org.fossify.commons.extensions.toast
 import org.fossify.commons.helpers.ensureBackgroundThread
 import org.plentysoftware.files.R
@@ -80,7 +81,7 @@ class ServerSendActivity : FilesBaseActivity() {
         body.addView(PlentyUi.text(this, getString(R.string.ps_intro), 0.92f, FilesUi.muted(this)).apply { setPadding(dp(6), 0, dp(6), dp(14)) })
         if (!ParcelClient.joined(this)) {
             body.addView(FilesUi.cardOf(this, listOf(FilesUi.row(this, FilesUi.accentTile(this, R.drawable.f_ic_nas), getString(R.string.ps_join_first), getString(R.string.ps_join_first_info), FilesUi.chevron(this)) {
-                startActivity(Intent(this, org.plentysoftware.files.activities.SettingsActivity::class.java))
+                org.plentysoftware.settings.PlentySettingsScreen.open(this, org.plentysoftware.files.activities.SettingsActivity::class.java, org.plentysoftware.settings.ConnectPage.ID)
             })))
             return
         }
@@ -88,6 +89,8 @@ class ServerSendActivity : FilesBaseActivity() {
         body.addView(spinner, LinearLayout.LayoutParams(dp(40), dp(40)).apply { gravity = Gravity.CENTER_HORIZONTAL; topMargin = dp(24) })
         ensureBackgroundThread {
             val result = try {
+                // what the server can do comes first: an older server needs an update (never a version compare)
+                ParcelClient.checkServer(this)
                 Result.success(ParcelClient.waiting(this))
             } catch (e: Exception) {
                 Result.failure(e)
@@ -97,8 +100,8 @@ class ServerSendActivity : FilesBaseActivity() {
                 body.removeView(spinner)
                 result.onFailure { e ->
                     body.addView(FilesUi.cardOf(this, listOf(FilesUi.row(this, FilesUi.accentTile(this, R.drawable.f_ic_info),
-                        getString(if (e is ParcelClient.NeedsUpdate) R.string.ps_needs_update else R.string.ps_cant_reach),
-                        if (e is ParcelClient.NeedsUpdate) getString(R.string.ps_needs_update_info) else e.message, null, null))))
+                        getString(if (e is ParcelClient.NeedsUpdate) R.string.ps_needs_update else R.string.ps_cant_reach_title),
+                        describe(e), null, null))))
                 }
                 result.onSuccess { list ->
                     body.addView(FilesUi.heading(this, getString(R.string.ps_waiting)))
@@ -128,30 +131,55 @@ class ServerSendActivity : FilesBaseActivity() {
         ))
     }
 
-    private fun downloads() = File(android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS), "Plenty Files")
-
     private fun save(w: ParcelClient.Waiting) {
-        if (w.size > ParcelClient.MAX_RECEIVE) {
-            PlentyDialogs.show(this, w.name, getString(R.string.ps_too_big_now, ParcelClient.MAX_RECEIVE.formatSize()), getString(R.string.ok), {})
-            return
-        }
-        val (wait, _) = busy(getString(R.string.ps_receiving))
+        val (wait, label) = busy(getString(R.string.ps_receiving))
+        // where Settings › Sharing says received files go (Download › Plenty Files to start), in a folder per sender
+        val dir = File(ShareSettings.receiveFolder(this), getString(R.string.ps_folder_from, org.plentysoftware.files.share.Parcel.safeName(w.fromName, "?")))
         ensureBackgroundThread {
-            val out = try {
-                ParcelClient.receive(this, w, File(downloads(), getString(R.string.ps_folder_from, w.fromName.replace('/', '_'))))
+            var shown = -1
+            val result = try {
+                Result.success(ParcelClient.receive(this, w, dir) { got, size ->
+                    val pct = if (size > 0) (got * 100 / size).toInt().coerceIn(0, 100) else 0
+                    // only when the number changes (the download reports every few KB)
+                    if (pct != shown) {
+                        shown = pct
+                        runOnUiThread { label.text = getString(R.string.ps_receiving_pct, pct) }
+                    }
+                })
             } catch (e: Exception) {
-                null
+                Result.failure(e)
             }
             runOnUiThread {
                 wait.dismiss()
-                if (out == null) return@runOnUiThread toast(R.string.ps_receive_failed)
-                android.media.MediaScannerConnection.scanFile(applicationContext, arrayOf(out.absolutePath), null, null)
-                PlentyDialogs.show(this, getString(R.string.ps_saved_title), getString(R.string.ps_saved, out.name, out.parentFile?.name ?: ""), getString(R.string.sh_open_folder), {
-                    startActivity(Inbound.mark(this, Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, out.parent)))
-                }, getString(R.string.ok))
+                if (isDestroyed) return@runOnUiThread
+                result.onFailure { e ->
+                    PlentyDialogs.show(this, w.name, getString(R.string.ps_receive_failed) + "\n\n" + describe(e), getString(R.string.ok), {})
+                }
+                result.onSuccess { out ->
+                    android.media.MediaScannerConnection.scanFile(applicationContext, arrayOf(out.absolutePath), null, null)
+                    PlentyDialogs.show(this, getString(R.string.ps_saved_title), getString(R.string.ps_saved, out.name, humanizePath(out.parent ?: "")), getString(R.string.sh_open_folder), {
+                        startActivity(Inbound.mark(this, Intent(this, MainActivity::class.java).putExtra(MainActivity.EXTRA_OPEN_PATH, out.parent)))
+                    }, getString(R.string.ok))
+                }
                 load()
             }
         }
+    }
+
+    /** What went wrong, in plain words: the server's own words when it refused, never a code. */
+    private fun describe(e: Throwable): String = when (e) {
+        is ParcelClient.NeedsUpdate -> getString(R.string.ps_needs_update_info)
+        is ParcelClient.Refused -> e.message ?: getString(R.string.ps_cant_reach)
+        is ParcelClient.NoRoom -> getString(R.string.ps_no_room, e.needed.formatSize())
+        is ParcelClient.NobodyCanReceive -> getString(R.string.ps_cant_reach)
+        is org.plentysoftware.connect.ConnectClient.ConnectException -> when (e.code) {
+            // the shared code's own words for these are already plain
+            "unreachable", "insecure", "not-joined", "box", "removed", "replaced", "too-big", "checksum" -> e.message ?: getString(R.string.ps_cant_reach)
+            else -> e.message?.takeIf { it.isNotBlank() && !it.startsWith("The server answered") } ?: getString(R.string.ps_cant_reach)
+        }
+        is java.io.IOException -> getString(R.string.ps_cant_reach)
+        // a damaged or changed file is refused while it's opened: nothing is saved
+        else -> getString(R.string.ps_damaged)
     }
 
     private fun nameOf(u: Uri): String = try {
@@ -164,6 +192,7 @@ class ServerSendActivity : FilesBaseActivity() {
         val (wait, _) = busy(getString(R.string.c_loading))
         ensureBackgroundThread {
             val people = try {
+                ParcelClient.checkServer(this)
                 Result.success(ParcelClient.people(this))
             } catch (e: Exception) {
                 Result.failure(e)
@@ -171,7 +200,7 @@ class ServerSendActivity : FilesBaseActivity() {
             runOnUiThread {
                 wait.dismiss()
                 people.onFailure { e ->
-                    PlentyDialogs.show(this, getString(R.string.ps_title), if (e is ParcelClient.NeedsUpdate) getString(R.string.ps_needs_update_info) else getString(R.string.ps_cant_reach), getString(R.string.ok), {})
+                    PlentyDialogs.show(this, getString(R.string.ps_title), describe(e), getString(R.string.ok), {})
                 }
                 people.onSuccess { list ->
                     if (list.isEmpty()) {
@@ -197,34 +226,44 @@ class ServerSendActivity : FilesBaseActivity() {
             var problem: String? = null
             for ((i, u) in uris.withIndex()) {
                 val name = nameOf(u)
-                // a private copy to seal from (another app's file may only be readable once)
-                val tmp = File(cacheDir, "parcel-in-${System.nanoTime()}")
-                try {
-                    contentResolver.openInputStream(u)?.use { input -> tmp.outputStream().use { input.copyTo(it) } } ?: throw java.io.FileNotFoundException(name)
-                    val total = tmp.length().coerceAtLeast(1)
-                    ParcelClient.send(this, tmp, name, to) { done ->
-                        runOnUiThread { label.text = getString(R.string.ps_sending_n, i + 1, uris.size, (done * 100 / total).toInt()) }
+                // how big it is, for the progress (sealed straight from the file: no copy of it is made)
+                val total = try {
+                    contentResolver.openAssetFileDescriptor(u, "r")?.use { it.length }
+                } catch (_: Exception) {
+                    null
+                }?.takeIf { it > 0 } ?: 1L
+                var shown = ""
+                fun show(text: String) {
+                    // only when the words change (sealing reports every 64 KB)
+                    if (text != shown) {
+                        shown = text
+                        runOnUiThread { label.text = text }
                     }
+                }
+                try {
+                    ParcelClient.send(this, { contentResolver.openInputStream(u) ?: throw java.io.FileNotFoundException(name) }, name, to,
+                        progress = { done -> show(getString(R.string.ps_sealing_n, i + 1, uris.size, (done * 100 / total).toInt().coerceIn(0, 100))) },
+                        uploading = { done, size -> show(getString(R.string.ps_sending_n, i + 1, uris.size, (done * 100 / size.coerceAtLeast(1)).toInt().coerceIn(0, 100))) },
+                    )
                     sent++
                 } catch (e: ParcelClient.NeedsUpdate) {
-                    problem = getString(R.string.ps_needs_update_info)
+                    problem = describe(e)
                     break
                 } catch (e: Exception) {
-                    problem = e.message ?: e.javaClass.simpleName
-                } finally {
-                    tmp.delete()
+                    problem = describe(e)
                 }
             }
             runOnUiThread {
                 wait.dismiss()
                 picked.clear()
-                val msg = resources.getQuantityString(R.plurals.ps_sent, sent, sent, to.name) + (problem?.let { "\n\n" + getString(R.string.ps_some_failed, it) } ?: "")
+                val msg = if (sent == 0 && problem != null) problem!!
+                else resources.getQuantityString(R.plurals.ps_sent, sent, sent, to.name) + (problem?.let { "\n\n" + getString(R.string.ps_some_failed, it) } ?: "")
                 PlentyDialogs.show(this, getString(R.string.ps_title), msg, getString(R.string.ok), {})
             }
         }
     }
 
-    private fun busy(text: String): Pair<android.app.AlertDialog, TextView> {
+    private fun busy(text: String): Pair<androidx.appcompat.app.AlertDialog, TextView> {
         val label = PlentyUi.text(this, text).apply { setPadding(dp(16), 0, 0, 0) }
         val box = LinearLayout(this).apply {
             gravity = Gravity.CENTER_VERTICAL
@@ -232,6 +271,6 @@ class ServerSendActivity : FilesBaseActivity() {
             addView(ProgressBar(this@ServerSendActivity), LinearLayout.LayoutParams(dp(36), dp(36)))
             addView(label, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         }
-        return android.app.AlertDialog.Builder(this).setView(box).setCancelable(false).show() to label
+        return org.plentysoftware.ui.PlentyAlertBuilder(this).setView(box).setCancelable(false).show() to label
     }
 }

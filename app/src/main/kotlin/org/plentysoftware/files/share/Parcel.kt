@@ -94,8 +94,24 @@ object Parcel {
     fun newFileKey(): ByteArray = ByteArray(32).also { random.nextBytes(it) }
 
     fun sealName(fileKey: ByteArray, name: String): String = b64u(seal(fileKey, name.toByteArray(), "name".toByteArray()))
-    fun openName(fileKey: ByteArray, sealed: String): String = String(open(fileKey, unb64u(sealed), "name".toByteArray()))
-        .replace('/', '_').replace('\\', '_').replace("\u0000", "").trim().ifEmpty { "File" }
+    fun openName(fileKey: ByteArray, sealed: String): String = safeName(String(open(fileKey, unb64u(sealed), "name".toByteArray())))
+
+    /**
+     * A name that's safe to save under in a folder, whatever the sender's phone said: no folder parts ("/", "\\"),
+     * no control characters, not "." or "..", not starting with a dot (a hidden file), and not too long.
+     */
+    fun safeName(name: String, fallback: String = "File"): String {
+        val clean = name.map { ch -> if (ch == '/' || ch == '\\' || ch.code < 0x20 || ch.code == 0x7f) '_' else ch }.joinToString("")
+            .trim().trimStart('.').trim()
+        if (clean.isEmpty()) return fallback
+        if (clean.length <= MAX_NAME) return clean
+        // keep the ending (".pdf") when cutting a long name short
+        val ext = clean.substringAfterLast('.', "").takeIf { it.isNotEmpty() && it.length <= 10 && it != clean }?.let { ".$it" } ?: ""
+        return clean.take(MAX_NAME - ext.length).trimEnd() + ext
+    }
+
+    /** The longest name a parcel is saved under (Android's own limit is 255 bytes). */
+    const val MAX_NAME = 120
 
     /** How big the sealed file will be, for a file of [size] bytes. */
     fun sealedSize(size: Long): Long {
@@ -103,7 +119,10 @@ object Parcel {
         return MAGIC.length + pieces * (4 + 12 + 16) + size
     }
 
-    /** Seals [input] into [output]; returns the sealed bytes' SHA-256 (hex). */
+    /**
+     * Seals [input] into [output]; returns the sealed bytes' SHA-256 as base64url (43 characters), the form Plenty
+     * Connect checks the upload against (POST /api/v1/parcels `sha256`, and X-Content-SHA256 on the body).
+     */
     fun sealStream(fileKey: ByteArray, input: InputStream, output: OutputStream, progress: (Long) -> Unit = {}): String {
         val md = MessageDigest.getInstance("SHA-256")
         fun put(b: ByteArray) {
@@ -131,7 +150,7 @@ object Parcel {
             next = ByteArray(PIECE)
         }
         output.flush()
-        return md.digest().joinToString("") { "%02x".format(it) }
+        return b64u(md.digest())
     }
 
     /** Opens a sealed file from [input] into [output]. Throws if anything was changed, reordered or cut off. */

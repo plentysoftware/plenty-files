@@ -78,7 +78,7 @@ object PdfFormDialog {
             minHeight = dp(48)
         }
         box.addView(flatten, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(12) })
-        AlertDialog.Builder(activity).setTitle(R.string.pdf_form).setView(ScrollView(activity).apply { addView(box) })
+        org.plentysoftware.ui.PlentyAlertBuilder(activity).setTitle(R.string.pdf_form).setView(ScrollView(activity).apply { addView(box) })
             .setPositiveButton(R.string.pdf_done) { _, _ -> if (values.isNotEmpty() || flatten.isChecked) onDone(values, flatten.isChecked) }
             .setNegativeButton(R.string.cancel, null)
             .showPlenty(activity)

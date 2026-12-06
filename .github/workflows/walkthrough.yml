@@ -5,7 +5,7 @@ name: Walkthrough
 on:
   workflow_dispatch:
   push:
-    branches: [main, 'files-*']
+    branches: [main, 'files-*', 'p2-*']
 concurrency:
   group: walkthrough-${{ github.ref }}
   cancel-in-progress: true
@@ -54,4 +54,6 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           [ -f out/report.md ] && cp out/report.md report.md
-          bash plenty-apps/tools/publish_ci_result.sh walkthrough "${{ job.status }}" build.log report.md out/shots
+          kind=walkthrough
+          if [ "${GITHUB_REF_NAME}" != "main" ]; then kind="walkthrough-$(echo "${GITHUB_REF_NAME}" | tr -c 'A-Za-z0-9._\n-' '-')"; fi
+          bash plenty-apps/tools/publish_ci_result.sh "$kind" "${{ job.status }}" build.log report.md out/shots

@@ -60,7 +60,17 @@ anyone) can check it against the code.
   half never leaves the phone and is kept encrypted by the Android key store. A file is sealed on your phone with
   a new random key (AES-256-GCM, in pieces that can't be reordered, dropped or cut short), its name is sealed too,
   and the key is sealed for each of the other person's phones (ECDH, HKDF-SHA256, AES-256-GCM). Your server only
-  holds sealed bytes and their size, and deletes them once picked up or after 7 days.
+  holds sealed bytes and their size, and deletes them once picked up or after 7 days. Picking up is streamed and
+  opened piece by piece, so nothing sealed is kept on the phone and the first changed piece stops it (nothing is
+  saved). A name that comes with a file is cleaned before it's used (no folder parts, no hidden names), and parcel
+  ids are checked before they go in an address.
+- **Plain connections only at home (0.20.0).** WebDAV, Nextcloud and the other http clouds, S3, plain FTP and SMB
+  without encryption are only used with servers on your own network (a private, link-local or Tailscale address):
+  a name is looked up and every address it has must be on your network, and the connection itself only goes to
+  an address that passed that check. Anything out on the internet must be https, FTPS or encrypted SMB 3. S3
+  requests are never sent on to another address.
+- **Settings that belong to one phone stay on it.** Its folders, its name for nearby sharing and how many columns
+  fit its screen are never taken from a settings file, Move your data or your other phone.
 - **Signatures** you keep for signing PDFs are stored only in the app's private storage.
 - **PDF changes happen on the phone.** Editing works on a private copy; the original isn't touched until you save,
   and the working copies are deleted when you close the PDF.
