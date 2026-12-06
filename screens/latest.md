@@ -1,87 +1,133 @@
-# screens: cancelled
+# screens: success
 
-- commit: b267ad51d045fa4b9879187ab5b2b93cc2301612
+- commit: ac7263afe3e838f57c6510ebc0077f2769ac2969
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47533523602
-- time: 2026-12-05T15:20:41Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47630388279
+- time: 2026-12-06T10:17:49Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-Daemon will be stopped at the end of the build 
-Type-safe project accessors is an incubating feature.
+- Settings > Coming soon > About Folder sync: opened a new screen or dialog
+- Settings > Coming soon > Encrypted cloud folders, Soon: opened a new screen or dialog
+- Settings > Coming soon > About Encrypted cloud folders: opened a new screen or dialog
+- Settings > Coming soon > Wi-Fi file server, Soon: opened a new screen or dialog
+- Settings > Coming soon > About Wi-Fi file server: opened a new screen or dialog
+- Settings > Coming soon > Send to Plenty apps, Soon: opened a new screen or dialog
+- Settings > Coming soon > About Send to Plenty apps: opened a new screen or dialog
+- Settings > Notifications: opened a new screen or dialog
+- Settings > Notifications > Notification settings: opened another app (com.android.settings)
+- Settings > Notifications > About Notification settings: opened a new screen or dialog
+- Settings > Permissions: opened a new screen or dialog
+- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Notifications: opened a new screen or dialog
+- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Camera: opened a new screen or dialog
+- Settings > Permissions > All files, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About All files: opened a new screen or dialog
+- Settings > Permissions > App permissions: opened another app (com.android.settings)
+- Settings > Permissions > About App permissions: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
+- Settings > Make it yours > About Light or dark: opened a new screen or dialog
+- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
+- Settings > Make it yours > About Style: opened a new screen or dialog
+- Settings > Make it yours > True black in dark mode: changed something on the page
+- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
+- Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
+- Settings > Make it yours > About Use the Plenty Apps colours: opened a new screen or dialog
+- Settings > Make it yours > Accent colour, Green #1E6B47: opened a new screen or dialog
+- Settings > Make it yours > About Accent colour: opened a new screen or dialog
+- Settings > Make it yours > Theme colour, Orange #8A5A14: opened a new screen or dialog
+- Settings > Make it yours > About Theme colour: opened a new screen or dialog
+- Settings > Make it yours > Corners, Round: opened a new screen or dialog
+- Settings > Make it yours > About Corners: opened a new screen or dialog
+- Settings > Make it yours > Spacing, Normal: opened a new screen or dialog
+- Settings > Make it yours > About Spacing: opened a new screen or dialog
+- Settings > Make it yours > Names under the tabs, Always: opened a new screen or dialog
+- Settings > Make it yours > About Names under the tabs: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Accessibility > Bold text: changed something on the page
+- Settings > Accessibility > About Bold text: opened a new screen or dialog
+- Settings > Accessibility > High contrast: changed something on the page
+- Settings > Accessibility > About High contrast: opened a new screen or dialog
+- Settings > Accessibility > Easier reading spacing: changed something on the page
+- Settings > Accessibility > About Easier reading spacing: opened a new screen or dialog
+- Settings > Accessibility > Show ticks on switches: changed something on the page
+- Settings > Accessibility > About Show ticks on switches: opened a new screen or dialog
+- Settings > Accessibility > Bigger buttons: changed something on the page
+- Settings > Accessibility > About Bigger buttons: opened a new screen or dialog
+- Settings > Accessibility > No swiping: changed something on the page
+- Settings > Accessibility > About No swiping: opened a new screen or dialog
+- Settings > Accessibility > Less motion: changed something on the page
+- Settings > Accessibility > About Less motion: opened a new screen or dialog
+- Settings > Accessibility > Messages stay longer: changed something on the page
+- Settings > Accessibility > About Messages stay longer: opened a new screen or dialog
+- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
+- Settings > Language and region: opened a new screen or dialog
+- Settings > Language and region > Language, English: opened a new screen or dialog
+- Settings > Language and region > About Language: opened a new screen or dialog
+- Settings > Language and region > Region, As the phone: United States: opened a new screen or dialog
+- Settings > Language and region > About Region: opened a new screen or dialog
+- Settings > Language and region > Format: opened a new screen or dialog
+- Settings > Format: opened a new screen or dialog
+- Settings > Format > Units, Region default: Imperial: opened a new screen or dialog
+- Settings > Format > About Units: opened a new screen or dialog
+- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a new screen or dialog
+- Settings > Format > About Temperature: opened a new screen or dialog
+- Settings > Format > Currency, Region default: US Dollar (USD): opened a new screen or dialog
+- Settings > Format > About Currency: opened a new screen or dialog
+- Settings > Format > Date format, Region default: 12/06/2026: opened a new screen or dialog
+- Settings > Format > About Date format: opened a new screen or dialog
+- Settings > Format > Time format, Region default: 12-hour: opened a new screen or dialog
+- Settings > Format > About Time format: opened a new screen or dialog
+- Settings > Format > First day of the week, Region default: Sunday: opened a new screen or dialog
+- Settings > Format > About First day of the week: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Privacy and security > App lock, Off: opened a new screen or dialog
+- Settings > Privacy and security > About App lock: opened a new screen or dialog
+- Settings > Privacy and security > Hide from screenshots: changed something on the page
+- Settings > Privacy and security > About Hide from screenshots: opened a new screen or dialog
+- Settings > Safe folder: opened a new screen or dialog
+- Settings > Safe folder > Open the safe folder: opened a new screen or dialog
+- Settings > Safe folder > Settings: opened a new screen or dialog
+- Settings > Safe folder > Search this phone: **nothing happened**
+- Settings > Safe folder > Downloads, 0 B: opened a new screen or dialog
+- Settings > Safe folder > Clean, tab 1 of 4: opened a new screen or dialog
+- Settings > Safe folder > Browse, tab 2 of 4: changed something on the page
+- Settings > Safe folder > Scan, tab 3 of 4: opened a new screen or dialog
+- Settings > Safe folder > Share, tab 4 of 4: opened a new screen or dialog
 
-> Configure project :app
-WARNING: The option setting 'android.enableJetifier=true' is deprecated.
-The current default is 'false'.
-It will be removed in version 10.0 of the Android Gradle plugin.
-Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+## dark (true black)
 
-> Configure project :plenty-apps:commons
-WARNING: The option setting 'android.enableJetifier=true' is deprecated.
-The current default is 'false'.
-It will be removed in version 10.0 of the Android Gradle plugin.
-Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+- dark (true black): main screen: opened Downloads, 0 B
+- dark (true black): main screen: opened Images, 0 B
+- dark (true black): tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
+- dark (true black): tab Browse, tab 2 of 4: opened Downloads, 0 B
+- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Other ways to sync: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
+- Settings > Recycle bin: opened a new screen or dialog
+- Settings > Accounts and clouds: opened a new screen or dialog
+- Settings > Browsing: opened a new screen or dialog
+- Settings > Clean-up: opened a new screen or dialog
+- Settings > Scanner: opened a new screen or dialog
+- Settings > Sharing: opened a new screen or dialog
+- Settings > Coming soon: opened a new screen or dialog
+- Settings > Notifications: opened a new screen or dialog
+- Settings > Permissions: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
+- Settings > Format: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Safe folder: opened a new screen or dialog
+- Settings > Help: opened another app (com.android.chrome)
+- Settings > About: opened a new screen or dialog
 
-> Task :plenty-apps:commons:preBuild UP-TO-DATE
-> Task :app:preBuild UP-TO-DATE
-> Task :plenty-apps:commons:preDebugBuild UP-TO-DATE
-> Task :app:preFossDebugBuild UP-TO-DATE
-> Task :app:mergeFossDebugNativeDebugMetadata NO-SOURCE
-> Task :plenty-apps:commons:generateDebugResources
+## The icon on the home screen
 
-> Task :app:dataBindingMergeDependencyArtifactsFossDebug
-WARNING: [Processor] Library '/home/runner/.gradle/caches/modules-2/files-2.1/androidx.media3/media3-ui/1.5.1/d3c8f8eee6b0ceb7a55c75e3c2c63948948f69d9/media3-ui-1.5.1.aar' contains references to both AndroidX and old support library. This seems like the library is partially migrated. Jetifier will try to rewrite the library anyway.
- Example of androidX reference: 'androidx/media3/ui/PlayerNotificationManager'
- Example of support library reference: 'android/support/v4/media/session/MediaSessionCompat$Token'
-
-> Task :plenty-apps:commons:packageDebugResources
-> Task :plenty-apps:commons:processDebugNavigationResources
-> Task :plenty-apps:commons:dataBindingMergeDependencyArtifactsDebug
-> Task :plenty-apps:commons:generateDebugAssets UP-TO-DATE
-> Task :plenty-apps:commons:javaPreCompileDebug
-> Task :plenty-apps:commons:mergeDebugAssets
-> Task :plenty-apps:commons:writeDebugAarMetadata
-> Task :plenty-apps:commons:extractDeepLinksDebug
-> Task :plenty-apps:commons:mapDebugSourceSetPaths
-> Task :plenty-apps:commons:mergeDebugJniLibFolders
-> Task :plenty-apps:commons:mergeDebugNativeLibs NO-SOURCE
-> Task :plenty-apps:commons:copyDebugJniLibsProjectOnly
-> Task :plenty-apps:commons:parseDebugLocalResources
-
-> Task :plenty-apps:commons:processDebugManifest
-/home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/AndroidManifest.xml:49:5-51:31 Warning:
-	uses-permission#android.permission.USE_BIOMETRIC was tagged at AndroidManifest.xml:49 to remove other declarations but no other declaration present
-/home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/AndroidManifest.xml:53:5-55:31 Warning:
-	uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION was tagged at AndroidManifest.xml:53 to remove other declarations but no other declaration present
-/home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/AndroidManifest.xml:58:5-60:31 Warning:
-	uses-permission#com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY was tagged at AndroidManifest.xml:58 to remove other declarations but no other declaration present
-/home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/AndroidManifest.xml:87:9-90:57 Warning:
-	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:87 to replace other declarations but no other declaration present
-
-> Task :plenty-apps:commons:compileDebugLibraryResources
-> Task :app:generateFossDebugResources
-> Task :plenty-apps:commons:dataBindingGenBaseClassesDebug
-> Task :plenty-apps:commons:generateDebugRFile
-> Task :app:generateFossDebugBuildConfig
-> Task :app:packageFossDebugResources
-> Task :app:processFossDebugNavigationResources
-> Task :app:parseFossDebugLocalResources
-> Task :app:mergeFossDebugResources
-> Task :app:javaPreCompileFossDebug
-> Task :app:generateFossDebugRFile
-> Task :app:dataBindingGenBaseClassesFossDebug
-> Task :app:generateFossDebugAssets UP-TO-DATE
-> Task :app:mergeFossDebugAssets
-> Task :app:compressFossDebugAssets
-> Task :app:generateFossDebugGlobalSynthetics
-> Task :app:desugarFossDebugFileDependencies
-> Task :app:checkFossDebugDuplicateClasses
-> Task :app:checkFossDebugAarMetadata
-> Task :plenty-apps:commons:kspDebugKotlin
-> Task :app:mergeExtDexFossDebug
-> Task :plenty-apps:commons:compileDebugKotlin
+1 problems
 ```
