@@ -2,11 +2,11 @@ name: Screens
 # Opens the app on an Android emulator and goes through first open, every tab, and every settings page and button, on
 # a phone (light and dark), with large text, a small phone, a tablet, sideways and dim dark (the shared workflow is in
 # plentysoftware/plenty-apps). Screenshots and a report go to the ci-results branch ("screens" and "screens-<variant>").
-# Runs on every push to main, or start it by hand.
+# Runs on every push to main and to the round's work branches (p2-..., p3-...), or start it by hand.
 on:
   workflow_dispatch:
   push:
-    branches: [main, 'p2-*']
+    branches: [main, 'p2-*', 'p3-*']
 concurrency:
   group: screens-${{ github.ref }}
   cancel-in-progress: true

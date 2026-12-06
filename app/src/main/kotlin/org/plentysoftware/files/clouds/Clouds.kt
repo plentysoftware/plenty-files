@@ -130,6 +130,22 @@ object Clouds {
         c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, JSONArray(list.map { it.toJson() }).toString()).apply()
     }
 
+    /**
+     * Clouds from a Plenty Files file (Your data's import, or Move to a new phone): each one this phone doesn't have
+     * is added, without its password (asked for the first time it's opened). Ones already here are left as they are.
+     * Returns how many were added. Call off the main thread.
+     */
+    fun takeIn(c: Context, incoming: List<CloudAccount>): Int {
+        load(c)
+        val have = list.map { it.id }.toSet()
+        val new = incoming.filter { it.type != CloudType.SAF && it.id !in have }.distinctBy { it.id }
+        if (new.isEmpty()) return 0
+        list.addAll(new)
+        new.forEach { org.plentysoftware.files.sync.FilesSync.added(c, it.id) }
+        save(c)
+        return new.size
+    }
+
     /** Opens the source for an account (network ones can take a moment: call off the main thread). */
     fun source(c: Context, a: CloudAccount): Source = when (a.type) {
         CloudType.SAF -> SafSource(c, Uri.parse(a.address))
