@@ -1,9 +1,9 @@
 # screens-p2-files-small-phone: success
 
-- commit: 659a98f3df012b2ebf1b7dc55172f0e0c6486d10
+- commit: ac7263afe3e838f57c6510ebc0077f2769ac2969
 - ref: p2-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47625974489
-- time: 2026-12-06T08:51:53Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47630388307
+- time: 2026-12-06T11:21:37Z
 
 ## Errors
 ```
