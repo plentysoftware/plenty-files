@@ -1,9 +1,9 @@
 # screens-p2-files-small-phone: success
 
-- commit: a5358b7d95e8ef8c2b8a990153bbec6822d61376
+- commit: 659a98f3df012b2ebf1b7dc55172f0e0c6486d10
 - ref: p2-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47616503858
-- time: 2026-12-06T08:03:44Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47625974489
+- time: 2026-12-06T08:51:53Z
 
 ## Errors
 ```
@@ -124,7 +124,7 @@
 - Settings > Format: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Safe folder: opened a new screen or dialog
-- Settings > Help: opened in the browser (already open)
+- Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen or dialog
 
 ## The icon on the home screen
