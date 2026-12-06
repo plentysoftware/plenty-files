@@ -1,15 +1,16 @@
 # build-p3-files: success
 
-- commit: 261d3a7c12c07dd2397c8f55541695f9b74bb77f
+- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47657034264
-- time: 2026-12-06T14:20:16Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108132
+- time: 2026-12-06T22:02:12Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
@@ -70,7 +71,6 @@ w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:bundleLibRuntimeToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 > Task :app:mergeLibDexFossDebug
-
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/activities/MimeTypesActivity.kt:249:24 'static fun setOnActionExpandListener(p0: MenuItem!, p1: MenuItemCompat.OnActionExpandListener!): MenuItem!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/activities/MimeTypesActivity.kt:249:90 'interface OnActionExpandListener : Any' is deprecated. Deprecated in Java.
@@ -117,7 +117,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796566653909.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796594326774.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 27s
+BUILD SUCCESSFUL in 2m 58s
 70 actionable tasks: 70 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
