@@ -804,10 +804,10 @@ Settings > Safe folder > Audio, 0 B
 
 - Settings > Safe folder > Audio, 0 B: opened a new screen
 
-![Settings > Safe folder > Documents, 7.5 kB](shots/166-settings-safe-folder-documents-7-5-kb.png)  
-Settings > Safe folder > Documents, 7.5 kB
+![Settings > Safe folder > Documents, 12.6 kB](shots/166-settings-safe-folder-documents-12-6-kb.png)  
+Settings > Safe folder > Documents, 12.6 kB
 
-- Settings > Safe folder > Documents, 7.5 kB: opened a new screen
+- Settings > Safe folder > Documents, 12.6 kB: opened a new screen
 
 ![Settings > Safe folder > Apps, 0 B](shots/167-settings-safe-folder-apps-0-b.png)  
 Settings > Safe folder > Apps, 0 B
@@ -834,10 +834,10 @@ Settings > Safe folder > Add
 
 - Settings > Safe folder > Add: opened a new screen
 
-![Settings > Safe folder > This phone, 5.2 GB free](shots/172-settings-safe-folder-this-phone-5-2-gb-free.png)  
-Settings > Safe folder > This phone, 5.2 GB free
+![Settings > Safe folder > This phone, 5 GB free](shots/172-settings-safe-folder-this-phone-5-gb-free.png)  
+Settings > Safe folder > This phone, 5 GB free
 
-- Settings > Safe folder > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
 
 ![Settings > Safe folder > Add a cloud or share](shots/173-settings-safe-folder-add-a-cloud-or-share.png)  
 Settings > Safe folder > Add a cloud or share

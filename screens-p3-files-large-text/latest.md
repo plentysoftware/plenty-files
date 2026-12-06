@@ -1,9 +1,9 @@
 # screens-p3-files-large-text: success
 
-- commit: 261d3a7c12c07dd2397c8f55541695f9b74bb77f
+- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47657034566
-- time: 2026-12-06T18:44:38Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108300
+- time: 2026-12-06T23:58:31Z
 
 ## Errors
 ```
@@ -87,13 +87,13 @@
 - Settings > Safe folder > Images, 0 B: opened a new screen
 - Settings > Safe folder > Videos, 0 B: opened a new screen
 - Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Documents, 7.5 kB: opened a new screen
+- Settings > Safe folder > Documents, 12.6 kB: opened a new screen
 - Settings > Safe folder > Apps, 0 B: opened a new screen
 - Settings > Safe folder > Favourites: opened a dialog
 - Settings > Safe folder > Safe folder: opened a dialog
 - Settings > Safe folder > Bin: opened a new screen
 - Settings > Safe folder > Add: opened a new screen
-- Settings > Safe folder > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
 - Settings > Safe folder > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
 - Settings > Safe folder > Browse, tab 2 of 4: **nothing happened**
