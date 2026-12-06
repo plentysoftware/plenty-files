@@ -1,9 +1,9 @@
 # screens-p2-files-sideways: success
 
-- commit: a5358b7d95e8ef8c2b8a990153bbec6822d61376
+- commit: 659a98f3df012b2ebf1b7dc55172f0e0c6486d10
 - ref: p2-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47616503858
-- time: 2026-12-06T07:55:00Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47625974489
+- time: 2026-12-06T08:52:23Z
 
 ## Errors
 ```
