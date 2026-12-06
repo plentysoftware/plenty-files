@@ -62,6 +62,7 @@ object FilesData : PlentyDataSource {
 
     override fun partLine(context: Context, part: String): String? {
         val n = Clouds.all(context).count { FilesSync.cleanCloud(it) != null }
+        if (n == 0) return context.getString(R.string.f_clouds_none_saved)
         return context.resources.getQuantityString(R.plurals.f_clouds_saved, n, n)
     }
 }
