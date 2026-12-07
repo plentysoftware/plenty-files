@@ -1,15 +1,25 @@
 # screens-dim-dark: success
 
-- commit: ac7263afe3e838f57c6510ebc0077f2769ac2969
+- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47630388279
-- time: 2026-12-06T09:44:32Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47791909504
+- time: 2026-12-07T09:54:01Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:253:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:266:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
@@ -18,15 +28,15 @@ w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/ma
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ConnectPage.kt:211:37 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsFile.kt:221:25 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
-w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:483:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:543:13 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ConnectPage.kt:218:37 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsFile.kt:247:25 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:489:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:574:13 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyEverything.kt:590:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyTransferActivity.kt:333:52 Condition is always 'true'.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:390:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:436:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
@@ -38,7 +48,6 @@ w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 > Task :app:mergeLibDexFossDebug
-
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/activities/MimeTypesActivity.kt:249:24 'static fun setOnActionExpandListener(p0: MenuItem!, p1: MenuItemCompat.OnActionExpandListener!): MenuItem!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/activities/MimeTypesActivity.kt:249:90 'interface OnActionExpandListener : Any' is deprecated. Deprecated in Java.
@@ -78,7 +87,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796548748391.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796636295371.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
 
@@ -88,44 +97,35 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 17s
+BUILD SUCCESSFUL in 3m 6s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-files/plenty-files/.screens/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-files/plenty-files/.screens/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-files/plenty-files/.screens/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-files/plenty-files/.screens/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-Screen: dim-dark, 1080x2400
+Screen: dim-dark, 1080x2400, text 1x
 
 ## dark (not true black)
 
 - dark (not true black): main screen: opened Downloads, 0 B
 - dark (not true black): tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
 - dark (not true black): tab Browse, tab 2 of 4: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Other ways to sync: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > Accounts and clouds: opened a new screen or dialog
-- Settings > Browsing: opened a new screen or dialog
-- Settings > Clean-up: opened a new screen or dialog
-- Settings > Scanner: opened a new screen or dialog
-- Settings > Sharing: opened a new screen or dialog
-- Settings > Coming soon: opened a new screen or dialog
-- Settings > Notifications: opened a new screen or dialog
-- Settings > Permissions: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Format: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Safe folder: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen
+- Settings > Other ways to sync: opened a new screen
+- Settings > Your data: opened a new screen
+- Settings > Recycle bin: opened a new screen
+- Settings > Accounts and clouds: opened a new screen
+- Settings > Browsing: opened a new screen
+- Settings > Clean-up: opened a new screen
+- Settings > Scanner: opened a new screen
+- Settings > Sharing: opened a new screen
+- Settings > Notifications: opened a new screen
+- Settings > Permissions: opened a new screen
+- Settings > Make it yours: opened a new screen
+- Settings > Accessibility: opened a new screen
+- Settings > Language and region: opened a new screen
+- Settings > Format: opened a new screen
+- Settings > Privacy and security: opened a new screen
+- Settings > Safe folder: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
+- Settings > About: opened a new screen
 
 ## The icon on the home screen
 

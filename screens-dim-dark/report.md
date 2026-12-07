@@ -3,7 +3,7 @@
 ## Problems
 
 None found.
-Screen: dim-dark, 1080x2400
+Screen: dim-dark, 1080x2400, text 1x
 
 
 ## dark (not true black)
@@ -90,103 +90,98 @@ dark (not true black): settings
 ![Settings > Plenty Connect](shots/025-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
-- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen
 
 ![Settings > Other ways to sync](shots/026-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
-- Settings > Other ways to sync: opened a new screen or dialog
+- Settings > Other ways to sync: opened a new screen
 
 ![Settings > Your data](shots/027-settings-your-data.png)  
 Settings > Your data
 
-- Settings > Your data: opened a new screen or dialog
+- Settings > Your data: opened a new screen
 
 ![Settings > Recycle bin](shots/028-settings-recycle-bin.png)  
 Settings > Recycle bin
 
-- Settings > Recycle bin: opened a new screen or dialog
+- Settings > Recycle bin: opened a new screen
 
 ![Settings > Accounts and clouds](shots/029-settings-accounts-and-clouds.png)  
 Settings > Accounts and clouds
 
-- Settings > Accounts and clouds: opened a new screen or dialog
+- Settings > Accounts and clouds: opened a new screen
 
 ![Settings > Browsing](shots/030-settings-browsing.png)  
 Settings > Browsing
 
-- Settings > Browsing: opened a new screen or dialog
+- Settings > Browsing: opened a new screen
 
 ![Settings > Clean-up](shots/031-settings-clean-up.png)  
 Settings > Clean-up
 
-- Settings > Clean-up: opened a new screen or dialog
+- Settings > Clean-up: opened a new screen
 
 ![Settings > Scanner](shots/032-settings-scanner.png)  
 Settings > Scanner
 
-- Settings > Scanner: opened a new screen or dialog
+- Settings > Scanner: opened a new screen
 
 ![Settings > Sharing](shots/033-settings-sharing.png)  
 Settings > Sharing
 
-- Settings > Sharing: opened a new screen or dialog
+- Settings > Sharing: opened a new screen
 
-![Settings > Coming soon](shots/034-settings-coming-soon.png)  
-Settings > Coming soon
-
-- Settings > Coming soon: opened a new screen or dialog
-
-![Settings > Notifications](shots/035-settings-notifications.png)  
+![Settings > Notifications](shots/034-settings-notifications.png)  
 Settings > Notifications
 
-- Settings > Notifications: opened a new screen or dialog
+- Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/036-settings-permissions.png)  
+![Settings > Permissions](shots/035-settings-permissions.png)  
 Settings > Permissions
 
-- Settings > Permissions: opened a new screen or dialog
+- Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/037-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
 Settings > Make it yours
 
-- Settings > Make it yours: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/038-settings-accessibility.png)  
+![Settings > Accessibility](shots/037-settings-accessibility.png)  
 Settings > Accessibility
 
-- Settings > Accessibility: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/039-settings-language-and-region.png)  
+![Settings > Language and region](shots/038-settings-language-and-region.png)  
 Settings > Language and region
 
-- Settings > Language and region: opened a new screen or dialog
+- Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/040-settings-format.png)  
+![Settings > Format](shots/039-settings-format.png)  
 Settings > Format
 
-- Settings > Format: opened a new screen or dialog
+- Settings > Format: opened a new screen
 
-![Settings > Privacy and security](shots/041-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/040-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
-- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen
 
-![Settings > Safe folder](shots/042-settings-safe-folder.png)  
+![Settings > Safe folder](shots/041-settings-safe-folder.png)  
 Settings > Safe folder
 
-- Settings > Safe folder: opened a new screen or dialog
+- Settings > Safe folder: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/043-settings-about.png)  
+![Settings > About](shots/042-settings-about.png)  
 Settings > About
 
-- Settings > About: opened a new screen or dialog
+- Settings > About: opened a new screen
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/044-app-drawer.png)  
+![app drawer](shots/043-app-drawer.png)  
 app drawer
