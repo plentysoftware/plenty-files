@@ -1,15 +1,36 @@
 # screens-p3-files-tablet: success
 
-- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
+- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108300
-- time: 2026-12-07T00:06:04Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47772175370
+- time: 2026-12-07T08:13:48Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Browsing > About Search inside documents: opened a dialog
+- Settings > Browsing > Open documents in Plenty Files: changed something on the page
+- Settings > Browsing > About Open documents in Plenty Files: opened a dialog
+- Settings > Browsing > Make Plenty Files your default: opened a new screen
+- Settings > Browsing > About Make Plenty Files your default: opened a dialog
+- Settings > Clean-up: opened a new screen
+- Settings > Clean-up > Large file size, 100 MB: opened a dialog
+- Settings > Clean-up > About Large file size: opened a dialog
+- Settings > Clean-up > Old screenshots after, 30 days: opened a dialog
+- Settings > Clean-up > About Old screenshots after: opened a dialog
+- Settings > Clean-up > Old downloads after, 90 days: opened a dialog
+- Settings > Clean-up > About Old downloads after: opened a dialog
+- Settings > Scanner: opened a new screen
+- Settings > Scanner > Take the picture by itself: changed something on the page
+- Settings > Scanner > About Take the picture by itself: opened a dialog
+- Settings > Scanner > Look, Auto: opened a dialog
+- Settings > Scanner > Save as, PDF: opened a dialog
+- Settings > Scanner > Page size, A4: opened a dialog
+- Settings > Scanner > About Page size: opened a dialog
+- Settings > Scanner > Save scans to, Internal/Documents/Scans: opened a dialog
+- Settings > Sharing: opened a new screen
 - Settings > Sharing > This phone's name, sdk_gphone64_x86_64: opened a dialog
 - Settings > Sharing > About This phone's name: opened a dialog
 - Settings > Sharing > Visible to phones nearby: changed something on the page
@@ -17,19 +38,6 @@
 - Settings > Sharing > Work with LocalSend: changed something on the page
 - Settings > Sharing > About Work with LocalSend: opened a dialog
 - Settings > Sharing > Save received files to, Internal/Download/Plenty Files: opened a dialog
-- Settings > Coming soon: opened a new screen
-- Settings > Coming soon > Google Drive, OneDrive and Dropbox sign-in, Soon: opened a dialog
-- Settings > Coming soon > About Google Drive, OneDrive and Dropbox sign-in: opened a dialog
-- Settings > Coming soon > Proton Drive, Soon: opened a dialog
-- Settings > Coming soon > About Proton Drive: opened a dialog
-- Settings > Coming soon > Folder sync, Soon: opened a dialog
-- Settings > Coming soon > About Folder sync: opened a dialog
-- Settings > Coming soon > Encrypted cloud folders, Soon: opened a dialog
-- Settings > Coming soon > About Encrypted cloud folders: opened a dialog
-- Settings > Coming soon > Wi-Fi file server, Soon: opened a dialog
-- Settings > Coming soon > About Wi-Fi file server: opened a dialog
-- Settings > Coming soon > Send to Plenty apps, Soon: opened a dialog
-- Settings > Coming soon > About Send to Plenty apps: opened a dialog
 - Settings > Notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 - Settings > Notifications > About Notification settings: opened a dialog
@@ -79,20 +87,13 @@
 - Settings > Accessibility > Messages stay longer: changed something on the page
 - Settings > Accessibility > About Messages stay longer: opened a dialog
 - Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-- Settings > Language and region: opened another app (com.android.chrome)
-- Settings > Format: opened a new screen
-- Settings > Format > Units, Region default: Imperial: opened a dialog
-- Settings > Format > About Units: opened a dialog
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-- Settings > Format > About Temperature: opened a dialog
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
-- Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/06/2026: opened a dialog
-- Settings > Format > About Date format: opened a dialog
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-- Settings > Format > About Time format: opened a dialog
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-- Settings > Format > About First day of the week: opened a dialog
+- Settings > Language and region: opened a new screen
+- Settings > Language and region > Language, English: opened a dialog
+- Settings > Language and region > About Language: opened a dialog
+- Settings > Language and region > Region, As the phone: United States: opened a dialog
+- Settings > Language and region > About Region: opened a dialog
+- Settings > Language and region > Format: opened a new screen
+- Settings > Format: opened another app (com.android.chrome)
 - Settings > Privacy and security: opened a new screen
 - Settings > Privacy and security > App lock, Off: opened a dialog
 - Settings > Privacy and security > About App lock: opened a dialog
@@ -115,13 +116,12 @@
 - Settings > Clean-up: opened a new screen
 - Settings > Scanner: opened a new screen
 - Settings > Sharing: opened a new screen
-- Settings > Coming soon: opened a new screen
 - Settings > Notifications: opened a new screen
 - Settings > Permissions: opened a new screen
 - Settings > Make it yours: opened a new screen
 - Settings > Accessibility: opened a new screen
-- Settings > Language and region: opened another app (com.android.chrome)
-- Settings > Format: opened a new screen
+- Settings > Language and region: opened a new screen
+- Settings > Format: opened another app (com.android.chrome)
 - Settings > Privacy and security: opened a new screen
 - Settings > Safe folder: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)

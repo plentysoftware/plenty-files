@@ -343,187 +343,122 @@ Settings > Sharing > Save received files to, Internal/Download/Plenty Files
 
 - Settings > Sharing > Save received files to, Internal/Download/Plenty Files: opened a dialog
 
-![Settings > Coming soon](shots/074-settings-coming-soon.png)  
-Settings > Coming soon
-
-- Settings > Coming soon: opened a new screen
-
-![Settings > Coming soon > Google Drive, OneDrive and Dropbox sign-in, Soon](shots/075-settings-coming-soon-google-drive-onedrive-and-dropbox-sign-.png)  
-Settings > Coming soon > Google Drive, OneDrive and Dropbox sign-in, Soon
-
-- Settings > Coming soon > Google Drive, OneDrive and Dropbox sign-in, Soon: opened a dialog
-
-![Settings > Coming soon > About Google Drive, OneDrive and Dropbox sign-in](shots/076-settings-coming-soon-about-google-drive-onedrive-and-dropbox.png)  
-Settings > Coming soon > About Google Drive, OneDrive and Dropbox sign-in
-
-- Settings > Coming soon > About Google Drive, OneDrive and Dropbox sign-in: opened a dialog
-
-![Settings > Coming soon > Proton Drive, Soon](shots/077-settings-coming-soon-proton-drive-soon.png)  
-Settings > Coming soon > Proton Drive, Soon
-
-- Settings > Coming soon > Proton Drive, Soon: opened a dialog
-
-![Settings > Coming soon > About Proton Drive](shots/078-settings-coming-soon-about-proton-drive.png)  
-Settings > Coming soon > About Proton Drive
-
-- Settings > Coming soon > About Proton Drive: opened a dialog
-
-![Settings > Coming soon > Folder sync, Soon](shots/079-settings-coming-soon-folder-sync-soon.png)  
-Settings > Coming soon > Folder sync, Soon
-
-- Settings > Coming soon > Folder sync, Soon: opened a dialog
-
-![Settings > Coming soon > About Folder sync](shots/080-settings-coming-soon-about-folder-sync.png)  
-Settings > Coming soon > About Folder sync
-
-- Settings > Coming soon > About Folder sync: opened a dialog
-
-![Settings > Coming soon > Encrypted cloud folders, Soon](shots/081-settings-coming-soon-encrypted-cloud-folders-soon.png)  
-Settings > Coming soon > Encrypted cloud folders, Soon
-
-- Settings > Coming soon > Encrypted cloud folders, Soon: opened a dialog
-
-![Settings > Coming soon > About Encrypted cloud folders](shots/082-settings-coming-soon-about-encrypted-cloud-folders.png)  
-Settings > Coming soon > About Encrypted cloud folders
-
-- Settings > Coming soon > About Encrypted cloud folders: opened a dialog
-
-![Settings > Coming soon > Wi-Fi file server, Soon](shots/083-settings-coming-soon-wi-fi-file-server-soon.png)  
-Settings > Coming soon > Wi-Fi file server, Soon
-
-- Settings > Coming soon > Wi-Fi file server, Soon: opened a dialog
-
-![Settings > Coming soon > About Wi-Fi file server](shots/084-settings-coming-soon-about-wi-fi-file-server.png)  
-Settings > Coming soon > About Wi-Fi file server
-
-- Settings > Coming soon > About Wi-Fi file server: opened a dialog
-
-![Settings > Coming soon > Send to Plenty apps, Soon](shots/085-settings-coming-soon-send-to-plenty-apps-soon.png)  
-Settings > Coming soon > Send to Plenty apps, Soon
-
-- Settings > Coming soon > Send to Plenty apps, Soon: opened a dialog
-
-![Settings > Coming soon > About Send to Plenty apps](shots/086-settings-coming-soon-about-send-to-plenty-apps.png)  
-Settings > Coming soon > About Send to Plenty apps
-
-- Settings > Coming soon > About Send to Plenty apps: opened a dialog
-
-![Settings > Notifications](shots/087-settings-notifications.png)  
+![Settings > Notifications](shots/074-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 
-![Settings > Notifications > About Notification settings](shots/088-settings-notifications-about-notification-settings.png)  
+![Settings > Notifications > About Notification settings](shots/075-settings-notifications-about-notification-settings.png)  
 Settings > Notifications > About Notification settings
 
 - Settings > Notifications > About Notification settings: opened a dialog
 
-![Settings > Permissions](shots/089-settings-permissions.png)  
+![Settings > Permissions](shots/076-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
 - Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
 
-![Settings > Permissions > About Notifications](shots/090-settings-permissions-about-notifications.png)  
+![Settings > Permissions > About Notifications](shots/077-settings-permissions-about-notifications.png)  
 Settings > Permissions > About Notifications
 
 - Settings > Permissions > About Notifications: opened a dialog
 
 - Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
 
-![Settings > Permissions > About Camera](shots/091-settings-permissions-about-camera.png)  
+![Settings > Permissions > About Camera](shots/078-settings-permissions-about-camera.png)  
 Settings > Permissions > About Camera
 
 - Settings > Permissions > About Camera: opened a dialog
 
 - Settings > Permissions > All files, Allowed: opened another app (com.android.settings)
 
-![Settings > Permissions > About All files](shots/092-settings-permissions-about-all-files.png)  
+![Settings > Permissions > About All files](shots/079-settings-permissions-about-all-files.png)  
 Settings > Permissions > About All files
 
 - Settings > Permissions > About All files: opened a dialog
 
 - Settings > Permissions > App permissions: opened another app (com.android.settings)
 
-![Settings > Permissions > About App permissions](shots/093-settings-permissions-about-app-permissions.png)  
+![Settings > Permissions > About App permissions](shots/080-settings-permissions-about-app-permissions.png)  
 Settings > Permissions > About App permissions
 
 - Settings > Permissions > About App permissions: opened a dialog
 
-![Settings > Make it yours](shots/094-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/081-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Make it yours > Light or dark, Follow phone](shots/095-settings-make-it-yours-light-or-dark-follow-phone.png)  
+![Settings > Make it yours > Light or dark, Follow phone](shots/082-settings-make-it-yours-light-or-dark-follow-phone.png)  
 Settings > Make it yours > Light or dark, Follow phone
 
 - Settings > Make it yours > Light or dark, Follow phone: opened a dialog
 
-![Settings > Make it yours > About Light or dark](shots/096-settings-make-it-yours-about-light-or-dark.png)  
+![Settings > Make it yours > About Light or dark](shots/083-settings-make-it-yours-about-light-or-dark.png)  
 Settings > Make it yours > About Light or dark
 
 - Settings > Make it yours > About Light or dark: opened a dialog
 
-![Settings > Make it yours > Style, Plenty](shots/097-settings-make-it-yours-style-plenty.png)  
+![Settings > Make it yours > Style, Plenty](shots/084-settings-make-it-yours-style-plenty.png)  
 Settings > Make it yours > Style, Plenty
 
 - Settings > Make it yours > Style, Plenty: opened a dialog
 
-![Settings > Make it yours > About Style](shots/098-settings-make-it-yours-about-style.png)  
+![Settings > Make it yours > About Style](shots/085-settings-make-it-yours-about-style.png)  
 Settings > Make it yours > About Style
 
 - Settings > Make it yours > About Style: opened a dialog
 
 - Settings > Make it yours > True black in dark mode: changed something on the page
 
-![Settings > Make it yours > True black in dark mode (changed)](shots/099-settings-make-it-yours-true-black-in-dark-mode-changed.png)  
+![Settings > Make it yours > True black in dark mode (changed)](shots/086-settings-make-it-yours-true-black-in-dark-mode-changed.png)  
 Settings > Make it yours > True black in dark mode (changed)
 
-![Settings > Make it yours > About True black in dark mode](shots/100-settings-make-it-yours-about-true-black-in-dark-mode.png)  
+![Settings > Make it yours > About True black in dark mode](shots/087-settings-make-it-yours-about-true-black-in-dark-mode.png)  
 Settings > Make it yours > About True black in dark mode
 
 - Settings > Make it yours > About True black in dark mode: opened a dialog
 
 - Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
 
-![Settings > Make it yours > Use the Plenty Apps colours (changed)](shots/101-settings-make-it-yours-use-the-plenty-apps-colours-changed.png)  
+![Settings > Make it yours > Use the Plenty Apps colours (changed)](shots/088-settings-make-it-yours-use-the-plenty-apps-colours-changed.png)  
 Settings > Make it yours > Use the Plenty Apps colours (changed)
 
-![Settings > Make it yours > About Use the Plenty Apps colours](shots/102-settings-make-it-yours-about-use-the-plenty-apps-colours.png)  
+![Settings > Make it yours > About Use the Plenty Apps colours](shots/089-settings-make-it-yours-about-use-the-plenty-apps-colours.png)  
 Settings > Make it yours > About Use the Plenty Apps colours
 
 - Settings > Make it yours > About Use the Plenty Apps colours: opened a dialog
 
-![Settings > Make it yours > Accent colour, Green #1E6B47](shots/103-settings-make-it-yours-accent-colour-green-1e6b47.png)  
+![Settings > Make it yours > Accent colour, Green #1E6B47](shots/090-settings-make-it-yours-accent-colour-green-1e6b47.png)  
 Settings > Make it yours > Accent colour, Green #1E6B47
 
 - Settings > Make it yours > Accent colour, Green #1E6B47: opened a dialog
 
-![Settings > Make it yours > About Accent colour](shots/104-settings-make-it-yours-about-accent-colour.png)  
+![Settings > Make it yours > About Accent colour](shots/091-settings-make-it-yours-about-accent-colour.png)  
 Settings > Make it yours > About Accent colour
 
 - Settings > Make it yours > About Accent colour: opened a dialog
 
-![Settings > Make it yours > Theme colour, Orange #8A5A14](shots/105-settings-make-it-yours-theme-colour-orange-8a5a14.png)  
+![Settings > Make it yours > Theme colour, Orange #8A5A14](shots/092-settings-make-it-yours-theme-colour-orange-8a5a14.png)  
 Settings > Make it yours > Theme colour, Orange #8A5A14
 
 - Settings > Make it yours > Theme colour, Orange #8A5A14: opened a dialog
 
-![Settings > Make it yours > About Theme colour](shots/106-settings-make-it-yours-about-theme-colour.png)  
+![Settings > Make it yours > About Theme colour](shots/093-settings-make-it-yours-about-theme-colour.png)  
 Settings > Make it yours > About Theme colour
 
 - Settings > Make it yours > About Theme colour: opened a dialog
 
-![Settings > Make it yours > Corners, Round](shots/107-settings-make-it-yours-corners-round.png)  
+![Settings > Make it yours > Corners, Round](shots/094-settings-make-it-yours-corners-round.png)  
 Settings > Make it yours > Corners, Round
 
 - Settings > Make it yours > Corners, Round: opened a dialog
 
-![Settings > Make it yours > About Corners](shots/108-settings-make-it-yours-about-corners.png)  
+![Settings > Make it yours > About Corners](shots/095-settings-make-it-yours-about-corners.png)  
 Settings > Make it yours > About Corners
 
 - Settings > Make it yours > About Corners: opened a dialog
@@ -534,196 +469,161 @@ Settings > Make it yours > About Corners
 
 - Settings > Make it yours > Names under the tabs, Always: **nothing happened**
 
-![Settings > Make it yours > About Names under the tabs](shots/109-settings-make-it-yours-about-names-under-the-tabs.png)  
+![Settings > Make it yours > About Names under the tabs](shots/096-settings-make-it-yours-about-names-under-the-tabs.png)  
 Settings > Make it yours > About Names under the tabs
 
 - Settings > Make it yours > About Names under the tabs: opened a dialog
 
-![Settings > Accessibility](shots/110-settings-accessibility.png)  
+![Settings > Accessibility](shots/097-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
 - Settings > Accessibility > Bold text: changed something on the page
 
-![Settings > Accessibility > Bold text (changed)](shots/111-settings-accessibility-bold-text-changed.png)  
+![Settings > Accessibility > Bold text (changed)](shots/098-settings-accessibility-bold-text-changed.png)  
 Settings > Accessibility > Bold text (changed)
 
-![Settings > Accessibility > About Bold text](shots/112-settings-accessibility-about-bold-text.png)  
+![Settings > Accessibility > About Bold text](shots/099-settings-accessibility-about-bold-text.png)  
 Settings > Accessibility > About Bold text
 
 - Settings > Accessibility > About Bold text: opened a dialog
 
 - Settings > Accessibility > High contrast: changed something on the page
 
-![Settings > Accessibility > High contrast (changed)](shots/113-settings-accessibility-high-contrast-changed.png)  
+![Settings > Accessibility > High contrast (changed)](shots/100-settings-accessibility-high-contrast-changed.png)  
 Settings > Accessibility > High contrast (changed)
 
-![Settings > Accessibility > About High contrast](shots/114-settings-accessibility-about-high-contrast.png)  
+![Settings > Accessibility > About High contrast](shots/101-settings-accessibility-about-high-contrast.png)  
 Settings > Accessibility > About High contrast
 
 - Settings > Accessibility > About High contrast: opened a dialog
 
 - Settings > Accessibility > Easier reading spacing: changed something on the page
 
-![Settings > Accessibility > Easier reading spacing (changed)](shots/115-settings-accessibility-easier-reading-spacing-changed.png)  
+![Settings > Accessibility > Easier reading spacing (changed)](shots/102-settings-accessibility-easier-reading-spacing-changed.png)  
 Settings > Accessibility > Easier reading spacing (changed)
 
-![Settings > Accessibility > About Easier reading spacing](shots/116-settings-accessibility-about-easier-reading-spacing.png)  
+![Settings > Accessibility > About Easier reading spacing](shots/103-settings-accessibility-about-easier-reading-spacing.png)  
 Settings > Accessibility > About Easier reading spacing
 
 - Settings > Accessibility > About Easier reading spacing: opened a dialog
 
 - Settings > Accessibility > Show ticks on switches: changed something on the page
 
-![Settings > Accessibility > Show ticks on switches (changed)](shots/117-settings-accessibility-show-ticks-on-switches-changed.png)  
+![Settings > Accessibility > Show ticks on switches (changed)](shots/104-settings-accessibility-show-ticks-on-switches-changed.png)  
 Settings > Accessibility > Show ticks on switches (changed)
 
-![Settings > Accessibility > About Show ticks on switches](shots/118-settings-accessibility-about-show-ticks-on-switches.png)  
+![Settings > Accessibility > About Show ticks on switches](shots/105-settings-accessibility-about-show-ticks-on-switches.png)  
 Settings > Accessibility > About Show ticks on switches
 
 - Settings > Accessibility > About Show ticks on switches: opened a dialog
 
 - Settings > Accessibility > Bigger buttons: changed something on the page
 
-![Settings > Accessibility > Bigger buttons (changed)](shots/119-settings-accessibility-bigger-buttons-changed.png)  
+![Settings > Accessibility > Bigger buttons (changed)](shots/106-settings-accessibility-bigger-buttons-changed.png)  
 Settings > Accessibility > Bigger buttons (changed)
 
-![Settings > Accessibility > About Bigger buttons](shots/120-settings-accessibility-about-bigger-buttons.png)  
+![Settings > Accessibility > About Bigger buttons](shots/107-settings-accessibility-about-bigger-buttons.png)  
 Settings > Accessibility > About Bigger buttons
 
 - Settings > Accessibility > About Bigger buttons: opened a dialog
 
 - Settings > Accessibility > No swiping: changed something on the page
 
-![Settings > Accessibility > No swiping (changed)](shots/121-settings-accessibility-no-swiping-changed.png)  
+![Settings > Accessibility > No swiping (changed)](shots/108-settings-accessibility-no-swiping-changed.png)  
 Settings > Accessibility > No swiping (changed)
 
-![Settings > Accessibility > About No swiping](shots/122-settings-accessibility-about-no-swiping.png)  
+![Settings > Accessibility > About No swiping](shots/109-settings-accessibility-about-no-swiping.png)  
 Settings > Accessibility > About No swiping
 
 - Settings > Accessibility > About No swiping: opened a dialog
 
 - Settings > Accessibility > Less motion: changed something on the page
 
-![Settings > Accessibility > Less motion (changed)](shots/123-settings-accessibility-less-motion-changed.png)  
+![Settings > Accessibility > Less motion (changed)](shots/110-settings-accessibility-less-motion-changed.png)  
 Settings > Accessibility > Less motion (changed)
 
-![Settings > Accessibility > About Less motion](shots/124-settings-accessibility-about-less-motion.png)  
+![Settings > Accessibility > About Less motion](shots/111-settings-accessibility-about-less-motion.png)  
 Settings > Accessibility > About Less motion
 
 - Settings > Accessibility > About Less motion: opened a dialog
 
 - Settings > Accessibility > Messages stay longer: changed something on the page
 
-![Settings > Accessibility > Messages stay longer (changed)](shots/125-settings-accessibility-messages-stay-longer-changed.png)  
+![Settings > Accessibility > Messages stay longer (changed)](shots/112-settings-accessibility-messages-stay-longer-changed.png)  
 Settings > Accessibility > Messages stay longer (changed)
 
-![Settings > Accessibility > About Messages stay longer](shots/126-settings-accessibility-about-messages-stay-longer.png)  
+![Settings > Accessibility > About Messages stay longer](shots/113-settings-accessibility-about-messages-stay-longer.png)  
 Settings > Accessibility > About Messages stay longer
 
 - Settings > Accessibility > About Messages stay longer: opened a dialog
 
 - Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
 
-- Settings > Language and region: opened another app (com.android.chrome)
+![Settings > Language and region](shots/114-settings-language-and-region.png)  
+Settings > Language and region
 
-![Settings > Format](shots/127-settings-format.png)  
-Settings > Format
+- Settings > Language and region: opened a new screen
 
-- Settings > Format: opened a new screen
+![Settings > Language and region > Language, English](shots/115-settings-language-and-region-language-english.png)  
+Settings > Language and region > Language, English
 
-![Settings > Format > Units, Region default: Imperial](shots/128-settings-format-units-region-default-imperial.png)  
-Settings > Format > Units, Region default: Imperial
+- Settings > Language and region > Language, English: opened a dialog
 
-- Settings > Format > Units, Region default: Imperial: opened a dialog
+![Settings > Language and region > About Language](shots/116-settings-language-and-region-about-language.png)  
+Settings > Language and region > About Language
 
-![Settings > Format > About Units](shots/129-settings-format-about-units.png)  
-Settings > Format > About Units
+- Settings > Language and region > About Language: opened a dialog
 
-- Settings > Format > About Units: opened a dialog
+![Settings > Language and region > Region, As the phone: United States](shots/117-settings-language-and-region-region-as-the-phone-united-stat.png)  
+Settings > Language and region > Region, As the phone: United States
 
-![Settings > Format > Temperature, Region default: Fahrenheit (°F)](shots/130-settings-format-temperature-region-default-fahrenheit-f.png)  
-Settings > Format > Temperature, Region default: Fahrenheit (°F)
+- Settings > Language and region > Region, As the phone: United States: opened a dialog
 
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
+![Settings > Language and region > About Region](shots/118-settings-language-and-region-about-region.png)  
+Settings > Language and region > About Region
 
-![Settings > Format > About Temperature](shots/131-settings-format-about-temperature.png)  
-Settings > Format > About Temperature
+- Settings > Language and region > About Region: opened a dialog
 
-- Settings > Format > About Temperature: opened a dialog
+![Settings > Language and region > Format](shots/119-settings-language-and-region-format.png)  
+Settings > Language and region > Format
 
-![Settings > Format > Currency, Region default: US Dollar (USD)](shots/132-settings-format-currency-region-default-us-dollar-usd.png)  
-Settings > Format > Currency, Region default: US Dollar (USD)
+- Settings > Language and region > Format: opened a new screen
 
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
+- Settings > Format: opened another app (com.android.chrome)
 
-![Settings > Format > About Currency](shots/133-settings-format-about-currency.png)  
-Settings > Format > About Currency
-
-- Settings > Format > About Currency: opened a dialog
-
-![Settings > Format > Date format, Region default: 12/06/2026](shots/134-settings-format-date-format-region-default-12-06-2026.png)  
-Settings > Format > Date format, Region default: 12/06/2026
-
-- Settings > Format > Date format, Region default: 12/06/2026: opened a dialog
-
-![Settings > Format > About Date format](shots/135-settings-format-about-date-format.png)  
-Settings > Format > About Date format
-
-- Settings > Format > About Date format: opened a dialog
-
-![Settings > Format > Time format, Region default: 12-hour](shots/136-settings-format-time-format-region-default-12-hour.png)  
-Settings > Format > Time format, Region default: 12-hour
-
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-
-![Settings > Format > About Time format](shots/137-settings-format-about-time-format.png)  
-Settings > Format > About Time format
-
-- Settings > Format > About Time format: opened a dialog
-
-![Settings > Format > First day of the week, Region default: Sunday](shots/138-settings-format-first-day-of-the-week-region-default-sunday.png)  
-Settings > Format > First day of the week, Region default: Sunday
-
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-
-![Settings > Format > About First day of the week](shots/139-settings-format-about-first-day-of-the-week.png)  
-Settings > Format > About First day of the week
-
-- Settings > Format > About First day of the week: opened a dialog
-
-![Settings > Privacy and security](shots/140-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/120-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Privacy and security > App lock, Off](shots/141-settings-privacy-and-security-app-lock-off.png)  
+![Settings > Privacy and security > App lock, Off](shots/121-settings-privacy-and-security-app-lock-off.png)  
 Settings > Privacy and security > App lock, Off
 
 - Settings > Privacy and security > App lock, Off: opened a dialog
 
-![Settings > Privacy and security > About App lock](shots/142-settings-privacy-and-security-about-app-lock.png)  
+![Settings > Privacy and security > About App lock](shots/122-settings-privacy-and-security-about-app-lock.png)  
 Settings > Privacy and security > About App lock
 
 - Settings > Privacy and security > About App lock: opened a dialog
 
 - Settings > Privacy and security > Hide from screenshots: changed something on the page
 
-![Settings > Privacy and security > Hide from screenshots (changed)](shots/143-settings-privacy-and-security-hide-from-screenshots-changed.png)  
+![Settings > Privacy and security > Hide from screenshots (changed)](shots/123-settings-privacy-and-security-hide-from-screenshots-changed.png)  
 Settings > Privacy and security > Hide from screenshots (changed)
 
-![Settings > Privacy and security > About Hide from screenshots](shots/144-settings-privacy-and-security-about-hide-from-screenshots.png)  
+![Settings > Privacy and security > About Hide from screenshots](shots/124-settings-privacy-and-security-about-hide-from-screenshots.png)  
 Settings > Privacy and security > About Hide from screenshots
 
 - Settings > Privacy and security > About Hide from screenshots: opened a dialog
 
-![Settings > Safe folder](shots/145-settings-safe-folder.png)  
+![Settings > Safe folder](shots/125-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
-![Settings > Safe folder > Open the safe folder](shots/146-settings-safe-folder-open-the-safe-folder.png)  
+![Settings > Safe folder > Open the safe folder](shots/126-settings-safe-folder-open-the-safe-folder.png)  
 Settings > Safe folder > Open the safe folder
 
 - Settings > Safe folder > Open the safe folder: opened a dialog
@@ -732,174 +632,169 @@ Settings > Safe folder > Open the safe folder
 ## dark (true black)
 
 
-![dark (true black): first open 1](shots/147-dark-true-black-first-open-1.png)  
+![dark (true black): first open 1](shots/127-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): first open 2](shots/148-dark-true-black-first-open-2.png)  
+![dark (true black): first open 2](shots/128-dark-true-black-first-open-2.png)  
 dark (true black): first open 2
 
-![dark (true black): first open 3](shots/149-dark-true-black-first-open-3.png)  
+![dark (true black): first open 3](shots/129-dark-true-black-first-open-3.png)  
 dark (true black): first open 3
 
-![dark (true black): first open 4](shots/150-dark-true-black-first-open-4.png)  
+![dark (true black): first open 4](shots/130-dark-true-black-first-open-4.png)  
 dark (true black): first open 4
 
-![dark (true black): main screen](shots/151-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/131-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): main screen: Audio, 0 B](shots/152-dark-true-black-main-screen-audio-0-b.png)  
+![dark (true black): main screen: Audio, 0 B](shots/132-dark-true-black-main-screen-audio-0-b.png)  
 dark (true black): main screen: Audio, 0 B
 
 - dark (true black): main screen: opened Audio, 0 B
 
-![dark (true black): main screen: Audio, 0 B > Sort by (changed)](shots/153-dark-true-black-main-screen-audio-0-b-sort-by-changed.png)  
+![dark (true black): main screen: Audio, 0 B > Sort by (changed)](shots/133-dark-true-black-main-screen-audio-0-b-sort-by-changed.png)  
 dark (true black): main screen: Audio, 0 B > Sort by (changed)
 
-![dark (true black): main screen: Audio, 0 B > Change view type (changed)](shots/154-dark-true-black-main-screen-audio-0-b-change-view-type-chang.png)  
+![dark (true black): main screen: Audio, 0 B > Change view type (changed)](shots/134-dark-true-black-main-screen-audio-0-b-change-view-type-chang.png)  
 dark (true black): main screen: Audio, 0 B > Change view type (changed)
 
-![dark (true black): main screen: Audio, 0 B > More options (changed)](shots/155-dark-true-black-main-screen-audio-0-b-more-options-changed.png)  
+![dark (true black): main screen: Audio, 0 B > More options (changed)](shots/135-dark-true-black-main-screen-audio-0-b-more-options-changed.png)  
 dark (true black): main screen: Audio, 0 B > More options (changed)
 
-![dark (true black): main screen: Documents, 7.5 kB](shots/156-dark-true-black-main-screen-documents-7-5-kb.png)  
+![dark (true black): main screen: Documents, 7.5 kB](shots/136-dark-true-black-main-screen-documents-7-5-kb.png)  
 dark (true black): main screen: Documents, 7.5 kB
 
 - dark (true black): main screen: opened Documents, 7.5 kB
 
-![dark (true black): main screen: Documents, 7.5 kB > Sort by (changed)](shots/157-dark-true-black-main-screen-documents-7-5-kb-sort-by-changed.png)  
+![dark (true black): main screen: Documents, 7.5 kB > Sort by (changed)](shots/137-dark-true-black-main-screen-documents-7-5-kb-sort-by-changed.png)  
 dark (true black): main screen: Documents, 7.5 kB > Sort by (changed)
 
-![dark (true black): main screen: Documents, 7.5 kB > Change view type (changed)](shots/158-dark-true-black-main-screen-documents-7-5-kb-change-view-typ.png)  
+![dark (true black): main screen: Documents, 7.5 kB > Change view type (changed)](shots/138-dark-true-black-main-screen-documents-7-5-kb-change-view-typ.png)  
 dark (true black): main screen: Documents, 7.5 kB > Change view type (changed)
 
-![dark (true black): main screen: Documents, 7.5 kB > More options (changed)](shots/159-dark-true-black-main-screen-documents-7-5-kb-more-options-ch.png)  
+![dark (true black): main screen: Documents, 7.5 kB > More options (changed)](shots/139-dark-true-black-main-screen-documents-7-5-kb-more-options-ch.png)  
 dark (true black): main screen: Documents, 7.5 kB > More options (changed)
 
-![dark (true black): main screen: Documents, 7.5 kB > ui.xml](shots/160-dark-true-black-main-screen-documents-7-5-kb-ui-xml.png)  
+![dark (true black): main screen: Documents, 7.5 kB > ui.xml](shots/140-dark-true-black-main-screen-documents-7-5-kb-ui-xml.png)  
 dark (true black): main screen: Documents, 7.5 kB > ui.xml
 
-![dark (true black): tab Clean, tab 1 of 4](shots/161-dark-true-black-tab-clean-tab-1-of-4.png)  
+![dark (true black): tab Clean, tab 1 of 4](shots/141-dark-true-black-tab-clean-tab-1-of-4.png)  
 dark (true black): tab Clean, tab 1 of 4
 
-![dark (true black): tab Browse, tab 2 of 4](shots/162-dark-true-black-tab-browse-tab-2-of-4.png)  
+![dark (true black): tab Browse, tab 2 of 4](shots/142-dark-true-black-tab-browse-tab-2-of-4.png)  
 dark (true black): tab Browse, tab 2 of 4
 
-![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B](shots/163-dark-true-black-tab-browse-tab-2-of-4-audio-0-b.png)  
+![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B](shots/143-dark-true-black-tab-browse-tab-2-of-4-audio-0-b.png)  
 dark (true black): tab Browse, tab 2 of 4: Audio, 0 B
 
 - dark (true black): tab Browse, tab 2 of 4: opened Audio, 0 B
 
-![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > Sort by (changed)](shots/164-dark-true-black-tab-browse-tab-2-of-4-audio-0-b-sort-by-chan.png)  
+![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > Sort by (changed)](shots/144-dark-true-black-tab-browse-tab-2-of-4-audio-0-b-sort-by-chan.png)  
 dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > Sort by (changed)
 
-![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > Change view type (changed)](shots/165-dark-true-black-tab-browse-tab-2-of-4-audio-0-b-change-view-.png)  
+![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > Change view type (changed)](shots/145-dark-true-black-tab-browse-tab-2-of-4-audio-0-b-change-view-.png)  
 dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > Change view type (changed)
 
-![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > More options (changed)](shots/166-dark-true-black-tab-browse-tab-2-of-4-audio-0-b-more-options.png)  
+![dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > More options (changed)](shots/146-dark-true-black-tab-browse-tab-2-of-4-audio-0-b-more-options.png)  
 dark (true black): tab Browse, tab 2 of 4: Audio, 0 B > More options (changed)
 
-![dark (true black): tab Scan, tab 3 of 4](shots/167-dark-true-black-tab-scan-tab-3-of-4.png)  
+![dark (true black): tab Scan, tab 3 of 4](shots/147-dark-true-black-tab-scan-tab-3-of-4.png)  
 dark (true black): tab Scan, tab 3 of 4
 
-![dark (true black): tab Share, tab 4 of 4](shots/168-dark-true-black-tab-share-tab-4-of-4.png)  
+![dark (true black): tab Share, tab 4 of 4](shots/148-dark-true-black-tab-share-tab-4-of-4.png)  
 dark (true black): tab Share, tab 4 of 4
 
-![dark (true black): top bar Receive](shots/169-dark-true-black-top-bar-receive.png)  
+![dark (true black): top bar Receive](shots/149-dark-true-black-top-bar-receive.png)  
 dark (true black): top bar Receive
 
-![dark (true black): settings](shots/170-dark-true-black-settings.png)  
+![dark (true black): settings](shots/150-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Plenty Connect](shots/171-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/151-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Other ways to sync](shots/172-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/152-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Your data](shots/173-settings-your-data.png)  
+![Settings > Your data](shots/153-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Recycle bin](shots/174-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/154-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen
 
-![Settings > Accounts and clouds](shots/175-settings-accounts-and-clouds.png)  
+![Settings > Accounts and clouds](shots/155-settings-accounts-and-clouds.png)  
 Settings > Accounts and clouds
 
 - Settings > Accounts and clouds: opened a new screen
 
-![Settings > Browsing](shots/176-settings-browsing.png)  
+![Settings > Browsing](shots/156-settings-browsing.png)  
 Settings > Browsing
 
 - Settings > Browsing: opened a new screen
 
-![Settings > Clean-up](shots/177-settings-clean-up.png)  
+![Settings > Clean-up](shots/157-settings-clean-up.png)  
 Settings > Clean-up
 
 - Settings > Clean-up: opened a new screen
 
-![Settings > Scanner](shots/178-settings-scanner.png)  
+![Settings > Scanner](shots/158-settings-scanner.png)  
 Settings > Scanner
 
 - Settings > Scanner: opened a new screen
 
-![Settings > Sharing](shots/179-settings-sharing.png)  
+![Settings > Sharing](shots/159-settings-sharing.png)  
 Settings > Sharing
 
 - Settings > Sharing: opened a new screen
 
-![Settings > Coming soon](shots/180-settings-coming-soon.png)  
-Settings > Coming soon
-
-- Settings > Coming soon: opened a new screen
-
-![Settings > Notifications](shots/181-settings-notifications.png)  
+![Settings > Notifications](shots/160-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/182-settings-permissions.png)  
+![Settings > Permissions](shots/161-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/183-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/162-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/184-settings-accessibility.png)  
+![Settings > Accessibility](shots/163-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-- Settings > Language and region: opened another app (com.android.chrome)
+![Settings > Language and region](shots/164-settings-language-and-region.png)  
+Settings > Language and region
 
-![Settings > Format](shots/185-settings-format.png)  
-Settings > Format
+- Settings > Language and region: opened a new screen
 
-- Settings > Format: opened a new screen
+- Settings > Format: opened another app (com.android.chrome)
 
-![Settings > Privacy and security](shots/186-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/165-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Safe folder](shots/187-settings-safe-folder.png)  
+![Settings > Safe folder](shots/166-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/188-settings-about.png)  
+![Settings > About](shots/167-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen
@@ -908,5 +803,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/189-app-drawer.png)  
+![app drawer](shots/168-app-drawer.png)  
 app drawer
