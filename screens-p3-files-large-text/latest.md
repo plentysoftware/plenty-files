@@ -1,15 +1,16 @@
 # screens-p3-files-large-text: success
 
-- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
+- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108300
-- time: 2026-12-06T23:58:31Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47772175370
+- time: 2026-12-07T08:24:31Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Notifications > About Notification settings: opened a dialog
 - Settings > Permissions: opened a new screen
 - Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
 - Settings > Permissions > About Notifications: opened a dialog
@@ -69,7 +70,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/06/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -87,7 +88,7 @@
 - Settings > Safe folder > Images, 0 B: opened a new screen
 - Settings > Safe folder > Videos, 0 B: opened a new screen
 - Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Documents, 12.6 kB: opened a new screen
+- Settings > Safe folder > Documents, 7.5 kB: opened a new screen
 - Settings > Safe folder > Apps, 0 B: opened a new screen
 - Settings > Safe folder > Favourites: opened a dialog
 - Settings > Safe folder > Safe folder: opened a dialog
@@ -115,7 +116,6 @@
 - Settings > Clean-up: opened a new screen
 - Settings > Scanner: opened a new screen
 - Settings > Sharing: opened a new screen
-- Settings > Coming soon: opened a new screen
 - Settings > Notifications: opened a new screen
 - Settings > Permissions: opened a new screen
 - Settings > Make it yours: opened a new screen
