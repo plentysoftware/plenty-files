@@ -1,104 +1,105 @@
 # screens-large-text: success
 
-- commit: ac7263afe3e838f57c6510ebc0077f2769ac2969
+- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47630388279
-- time: 2026-12-06T10:49:15Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47791909504
+- time: 2026-12-07T10:42:22Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen or dialog
-- Settings > Other ways to sync > About Sync through a folder: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Your data > Choose what to export: opened a new screen or dialog
-- Settings > Your data > About Choose what to export: opened a new screen or dialog
-- Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
-- Settings > Your data > About Choose what to import: opened a new screen or dialog
-- Settings > Your data > Move to a new phone: opened a new screen or dialog
-- Settings > Your data > About Move to a new phone: opened a new screen or dialog
-- Settings > Your data > What's stored: opened a new screen or dialog
-- Settings > Your data > About What's stored: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > Accounts and clouds: opened a new screen or dialog
-- Settings > Accounts and clouds > Add a cloud or share: opened a new screen or dialog
-- Settings > Browsing: opened a new screen or dialog
-- Settings > Browsing > Show hidden files: changed something on the page
-- Settings > Browsing > About Show hidden files: opened a new screen or dialog
-- Settings > Browsing > Home folder, Internal: opened a new screen or dialog
-- Settings > Browsing > About Home folder: opened a new screen or dialog
-- Settings > Browsing > Search inside documents: changed something on the page
-- Settings > Browsing > About Search inside documents: opened a new screen or dialog
-- Settings > Browsing > Open documents in Plenty Files: changed something on the page
-- Settings > Browsing > About Open documents in Plenty Files: opened a new screen or dialog
-- Settings > Browsing > Make Plenty Files your default: opened a new screen or dialog
-- Settings > Clean-up: opened a new screen or dialog
-- Settings > Clean-up > Large file size, 100 MB: opened a new screen or dialog
-- Settings > Clean-up > About Large file size: opened a new screen or dialog
-- Settings > Clean-up > Old screenshots after, 30 days: opened a new screen or dialog
-- Settings > Clean-up > About Old screenshots after: opened a new screen or dialog
-- Settings > Clean-up > Old downloads after, 90 days: opened a new screen or dialog
-- Settings > Clean-up > About Old downloads after: opened a new screen or dialog
-- Settings > Scanner: opened a new screen or dialog
-- Settings > Scanner > Take the picture by itself: changed something on the page
-- Settings > Scanner > About Take the picture by itself: opened a new screen or dialog
-- Settings > Scanner > Look, Auto: opened a new screen or dialog
-- Settings > Scanner > Save as, PDF: opened a new screen or dialog
-- Settings > Scanner > Page size, A4: opened a new screen or dialog
-- Settings > Scanner > About Page size: opened a new screen or dialog
-- Settings > Scanner > Save scans to, Internal/Documents/Scans: opened a new screen or dialog
-- Settings > Sharing: opened a new screen or dialog
-- Settings > Sharing > This phone's name, sdk_gphone64_x86_64: opened a new screen or dialog
-- Settings > Sharing > About This phone's name: opened a new screen or dialog
-- Settings > Sharing > Visible to phones nearby: changed something on the page
-- Settings > Sharing > About Visible to phones nearby: opened a new screen or dialog
-- Settings > Sharing > Work with LocalSend: changed something on the page
-- Settings > Sharing > About Work with LocalSend: opened a new screen or dialog
-- Settings > Sharing > Save received files to, Internal/Download/Plenty Files: opened a new screen or dialog
-- Settings > Coming soon: opened a new screen or dialog
-- Settings > Coming soon > Google Drive, OneDrive and Dropbox sign-in, Soon: opened a new screen or dialog
-- Settings > Coming soon > About Google Drive, OneDrive and Dropbox sign-in: opened a new screen or dialog
-- Settings > Coming soon > Proton Drive, Soon: opened a new screen or dialog
-- Settings > Coming soon > About Proton Drive: opened a new screen or dialog
-- Settings > Coming soon > Folder sync, Soon: opened a new screen or dialog
-- Settings > Coming soon > About Folder sync: opened a new screen or dialog
-- Settings > Coming soon > Encrypted cloud folders, Soon: opened a new screen or dialog
-- Settings > Coming soon > About Encrypted cloud folders: opened a new screen or dialog
-- Settings > Coming soon > Wi-Fi file server, Soon: opened a new screen or dialog
-- Settings > Coming soon > About Wi-Fi file server: opened a new screen or dialog
-- Settings > Coming soon > Send to Plenty apps, Soon: opened a new screen or dialog
-- Settings > Coming soon > About Send to Plenty apps: opened a new screen or dialog
-- Settings > Notifications: opened a new screen or dialog
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Notifications > About Notification settings: opened a new screen or dialog
-- Settings > Permissions: opened a new screen or dialog
+- Settings > Notifications > About Notification settings: opened a dialog
+- Settings > Permissions: opened a new screen
 - Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Notifications: opened a new screen or dialog
+- Settings > Permissions > About Notifications: opened a dialog
 - Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Camera: opened a new screen or dialog
+- Settings > Permissions > About Camera: opened a dialog
 - Settings > Permissions > All files, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About All files: opened a new screen or dialog
+- Settings > Permissions > About All files: opened a dialog
 - Settings > Permissions > App permissions: opened another app (com.android.settings)
-- Settings > Permissions > About App permissions: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
-- Settings > Make it yours > About Light or dark: opened a new screen or dialog
-- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
-- Settings > Make it yours > About Style: opened a new screen or dialog
+- Settings > Permissions > About App permissions: opened a dialog
+- Settings > Make it yours: opened a new screen
+- Settings > Make it yours > Light or dark, Follow phone: opened a dialog
+- Settings > Make it yours > About Light or dark: opened a dialog
+- Settings > Make it yours > Style, Plenty: opened a dialog
+- Settings > Make it yours > About Style: opened a dialog
 - Settings > Make it yours > True black in dark mode: changed something on the page
-- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
-- Settings > Make it yours > Use the Plenty Apps colours: opened a new screen or dialog
-- Settings > Make it yours > Settings: opened a new screen or dialog
-- Settings > Make it yours > QR code, Scan the code on their Receive screen: **nothing happened**
-- Settings > Make it yours > Bluetooth, For small files when there's no Wi-Fi: **nothing happened**
-- Settings > Make it yours > Other apps, Signal, email or any app on your phone: **nothing happened**
-- Settings > Make it yours > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home: opened a new screen or dialog
-- Settings > Make it yours > Clean, tab 1 of 4: opened a new screen or dialog
-- Settings > Make it yours > Browse, tab 2 of 4: opened a new screen or dialog
-- Settings > Make it yours > Scan, tab 3 of 4: opened a new screen or dialog
-- Settings > Make it yours > Share, tab 4 of 4: changed something on the page
+- Settings > Make it yours > About True black in dark mode: opened a dialog
+- Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
+- Settings > Make it yours > About Use the Plenty Apps colours: opened a dialog
+- Settings > Make it yours > Accent colour, Green #1E6B47: opened a dialog
+- Settings > Make it yours > About Accent colour: opened a dialog
+- Settings > Make it yours > Theme colour, Orange #8A5A14: opened a dialog
+- Settings > Make it yours > About Theme colour: opened a dialog
+- Settings > Make it yours > Corners, Round: opened a dialog
+- Settings > Make it yours > About Corners: opened a dialog
+- Settings > Make it yours > Spacing, Normal: opened a dialog
+- Settings > Make it yours > About Spacing: opened a dialog
+- Settings > Make it yours > Names under the tabs, Always: opened a dialog
+- Settings > Make it yours > About Names under the tabs: opened a dialog
+- Settings > Accessibility: opened a new screen
+- Settings > Accessibility > Bold text: changed something on the page
+- Settings > Accessibility > About Bold text: opened a dialog
+- Settings > Accessibility > High contrast: changed something on the page
+- Settings > Accessibility > About High contrast: opened a dialog
+- Settings > Accessibility > Easier reading spacing: changed something on the page
+- Settings > Accessibility > About Easier reading spacing: opened a dialog
+- Settings > Accessibility > Show ticks on switches: changed something on the page
+- Settings > Accessibility > About Show ticks on switches: opened a dialog
+- Settings > Accessibility > Bigger buttons: changed something on the page
+- Settings > Accessibility > About Bigger buttons: opened a dialog
+- Settings > Accessibility > No swiping: changed something on the page
+- Settings > Accessibility > About No swiping: opened a dialog
+- Settings > Accessibility > Less motion: changed something on the page
+- Settings > Accessibility > About Less motion: opened a dialog
+- Settings > Accessibility > Messages stay longer: changed something on the page
+- Settings > Accessibility > About Messages stay longer: opened a dialog
+- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
+- Settings > Language and region: opened a new screen
+- Settings > Language and region > Language, English: opened a dialog
+- Settings > Language and region > About Language: opened a dialog
+- Settings > Language and region > Region, As the phone: United States: opened a dialog
+- Settings > Language and region > About Region: opened a dialog
+- Settings > Language and region > Format: opened a new screen
+- Settings > Format: opened a new screen
+- Settings > Format > Units, Region default: Imperial: opened a dialog
+- Settings > Format > About Units: opened a dialog
+- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
+- Settings > Format > About Temperature: opened a dialog
+- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
+- Settings > Format > About Currency: opened a dialog
+- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > About Date format: opened a dialog
+- Settings > Format > Time format, Region default: 12-hour: opened a dialog
+- Settings > Format > About Time format: opened a dialog
+- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
+- Settings > Format > About First day of the week: opened a dialog
+- Settings > Privacy and security: opened a new screen
+- Settings > Privacy and security > App lock, Off: opened a dialog
+- Settings > Privacy and security > About App lock: opened a dialog
+- Settings > Privacy and security > Hide from screenshots: changed something on the page
+- Settings > Privacy and security > About Hide from screenshots: opened a dialog
+- Settings > Safe folder: opened a new screen
+- Settings > Safe folder > Open the safe folder: opened a dialog
+- Settings > Safe folder > Settings: opened a new screen
+- Settings > Safe folder > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B: opened a new screen
+- Settings > Safe folder > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Documents, 7.5 kB: opened a new screen
+- Settings > Safe folder > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Favourites: opened a dialog
+- Settings > Safe folder > Safe folder: opened a dialog
+- Settings > Safe folder > Bin: opened a new screen
+- Settings > Safe folder > Add: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Browse, tab 2 of 4: **nothing happened**
+- Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4: opened a new screen
 
 ## dark (true black)
 
@@ -106,28 +107,27 @@
 - dark (true black): main screen: opened Images, 0 B
 - dark (true black): tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
 - dark (true black): tab Browse, tab 2 of 4: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Other ways to sync: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > Accounts and clouds: opened a new screen or dialog
-- Settings > Browsing: opened a new screen or dialog
-- Settings > Clean-up: opened a new screen or dialog
-- Settings > Scanner: opened a new screen or dialog
-- Settings > Sharing: opened a new screen or dialog
-- Settings > Coming soon: opened a new screen or dialog
-- Settings > Notifications: opened a new screen or dialog
-- Settings > Permissions: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Format: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Safe folder: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen
+- Settings > Other ways to sync: opened a new screen
+- Settings > Your data: opened a new screen
+- Settings > Recycle bin: opened a new screen
+- Settings > Accounts and clouds: opened a new screen
+- Settings > Browsing: opened a new screen
+- Settings > Clean-up: opened a new screen
+- Settings > Scanner: opened a new screen
+- Settings > Sharing: opened a new screen
+- Settings > Notifications: opened a new screen
+- Settings > Permissions: opened a new screen
+- Settings > Make it yours: opened a new screen
+- Settings > Accessibility: opened a new screen
+- Settings > Language and region: opened a new screen
+- Settings > Format: opened a new screen
+- Settings > Privacy and security: opened a new screen
+- Settings > Safe folder: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
+- Settings > About: opened a new screen
 
 ## The icon on the home screen
 
-3 problems
+1 problems
 ```
