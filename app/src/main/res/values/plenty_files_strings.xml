@@ -284,19 +284,10 @@ New key:
     <string name="c_rclone_none">No WebDAV, SMB, SFTP, FTP or S3 remotes were found in that file.</string>
     <string name="c_rclone_added">Added %d. Open each one to type its password.</string>
 
-    <!-- Coming soon -->
-    <string name="f_coming_soon">Coming soon</string>
-    <string name="f_soon">Soon</string>
-    <string name="f_soon_big_clouds">Google Drive, OneDrive and Dropbox sign-in</string>
-    <string name="f_soon_big_clouds_info">Signing in to these straight from Plenty Files needs Plenty Files registered with Google, Microsoft and Dropbox first. Until then, their folders open through \"A folder from another app\" when their app is on your phone.</string>
-    <string name="f_soon_proton">Proton Drive</string>
+    <!-- Proton Drive (Add a cloud) -->
     <string name="f_soon_proton_info">Proton Drive doesn\'t have an open way for other apps to sign in yet.</string>
     <string name="f_soon_server_send">Send through Plenty Connect</string>
     <string name="f_soon_server_send_info">Send full-quality files, end-to-end encrypted, to someone on your Plenty Connect server, even when you\'re not home. The file is wiped from the server once it arrives.</string>
-    <string name="f_soon_sync">Folder sync</string>
-    <string name="f_soon_sync_info">Keep a folder on this phone and a cloud folder the same, both ways.</string>
-    <string name="f_soon_vault">Encrypted cloud folders</string>
-    <string name="f_soon_vault_info">Keep files encrypted inside any cloud, so only your phone can read them.</string>
 
     <!-- Settings -->
     <string name="fs_desc">How Plenty Files looks and works, your clouds, the scanner and your data.</string>
