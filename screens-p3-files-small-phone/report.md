@@ -1008,7 +1008,7 @@ Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
-- Settings > Help: opened a web page in the browser
+- Settings > Help: opened another app (com.android.chrome)
 
 ![Settings > About](shots/212-settings-about.png)  
 Settings > About

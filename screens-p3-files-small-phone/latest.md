@@ -1,9 +1,9 @@
 # screens-p3-files-small-phone: success
 
-- commit: 261d3a7c12c07dd2397c8f55541695f9b74bb77f
+- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47657034566
-- time: 2026-12-06T19:11:35Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108300
+- time: 2026-12-07T00:04:23Z
 
 ## Errors
 ```
@@ -124,7 +124,7 @@
 - Settings > Format: opened a new screen
 - Settings > Privacy and security: opened a new screen
 - Settings > Safe folder: opened a new screen
-- Settings > Help: opened a web page in the browser
+- Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen
 
 ## The icon on the home screen
