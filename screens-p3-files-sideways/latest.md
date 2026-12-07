@@ -1,9 +1,9 @@
 # screens-p3-files-sideways: success
 
-- commit: 261d3a7c12c07dd2397c8f55541695f9b74bb77f
+- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47657034566
-- time: 2026-12-06T19:50:54Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108300
+- time: 2026-12-07T00:08:12Z
 
 ## Errors
 ```
