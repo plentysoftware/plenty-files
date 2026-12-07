@@ -1,16 +1,17 @@
 # screens-p3-files-small-phone: success
 
-- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
+- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108300
-- time: 2026-12-07T00:04:23Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47772175370
+- time: 2026-12-07T08:25:15Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Coming soon > About Send to Plenty apps: opened a dialog
+- Settings > Sharing > About Work with LocalSend: opened a dialog
+- Settings > Sharing > Save received files to, Internal/Download/Plenty Files: opened a dialog
 - Settings > Notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 - Settings > Notifications > About Notification settings: opened a dialog
@@ -73,7 +74,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/06/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -115,7 +116,6 @@
 - Settings > Clean-up: opened a new screen
 - Settings > Scanner: opened a new screen
 - Settings > Sharing: opened a new screen
-- Settings > Coming soon: opened a new screen
 - Settings > Notifications: opened a new screen
 - Settings > Permissions: opened a new screen
 - Settings > Make it yours: opened a new screen
