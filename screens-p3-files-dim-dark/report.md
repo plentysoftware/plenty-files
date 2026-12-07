@@ -132,54 +132,49 @@ Settings > Sharing
 
 - Settings > Sharing: opened a new screen
 
-![Settings > Coming soon](shots/034-settings-coming-soon.png)  
-Settings > Coming soon
-
-- Settings > Coming soon: opened a new screen
-
-![Settings > Notifications](shots/035-settings-notifications.png)  
+![Settings > Notifications](shots/034-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/036-settings-permissions.png)  
+![Settings > Permissions](shots/035-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/037-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/038-settings-accessibility.png)  
+![Settings > Accessibility](shots/037-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/039-settings-language-and-region.png)  
+![Settings > Language and region](shots/038-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/040-settings-format.png)  
+![Settings > Format](shots/039-settings-format.png)  
 Settings > Format
 
 - Settings > Format: opened a new screen
 
-![Settings > Privacy and security](shots/041-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/040-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Safe folder](shots/042-settings-safe-folder.png)  
+![Settings > Safe folder](shots/041-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/043-settings-about.png)  
+![Settings > About](shots/042-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen
@@ -188,5 +183,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/044-app-drawer.png)  
+![app drawer](shots/043-app-drawer.png)  
 app drawer
