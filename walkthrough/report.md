@@ -87,7 +87,7 @@ light: Save scan > Crop
 ![light: Save scan > Select text](shots/027-light-save-scan-select-text.png)  
 light: Save scan > Select text
 
-Saved scans: `Scan 6 Dec 2026 09.08.pdf
+Saved scans: `Scan 7 Dec 2026 09.47.pdf
 Scans`
 
 ![light: Make Plenty Files your default](shots/028-light-make-plenty-files-your-default.png)  
