@@ -1,15 +1,16 @@
 # household-p3-files: success
 
-- commit: d0d217e223b0bc49dda976b8dc37d4aadfc7f1dc
+- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
 - ref: p3-files
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47694108309
-- time: 2026-12-06T21:53:02Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47772175337
+- time: 2026-12-07T08:37:03Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Notifications > About Notification settings: opened a dialog
 - Settings > Permissions: opened a new screen
 - Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
 - Settings > Permissions > About Notifications: opened a dialog
@@ -68,7 +69,7 @@
 - Settings > Language and region > Format > About Temperature: opened a dialog
 - Settings > Language and region > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Language and region > Format > About Currency: opened a dialog
-- Settings > Language and region > Format > Date format, Region default: 12/06/2026: opened a dialog
+- Settings > Language and region > Format > Date format, Region default: 12/07/2026: opened a dialog
 - Settings > Language and region > Format > About Date format: opened a dialog
 - Settings > Language and region > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Language and region > Format > About Time format: opened a dialog
@@ -81,7 +82,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/06/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -104,7 +105,6 @@
 - Settings > Safe folder > Settings > Clean-up: opened a new screen
 - Settings > Safe folder > Settings > Scanner: opened a new screen
 - Settings > Safe folder > Settings > Sharing: opened a new screen
-- Settings > Safe folder > Settings > Coming soon: opened a new screen
 - Settings > Safe folder > Settings > Notifications: opened a new screen
 - Settings > Safe folder > Settings > Permissions: opened a new screen
 - Settings > Safe folder > Settings > Make it yours: opened a new screen
@@ -126,8 +126,8 @@
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:u-X7xpSbUFZ31xIk2yW3rgx91XsPMcukcXtCV_Nu2TNzl4JW7Q", "dev_ZtRhPlDy.", "removed", null], ["s1:uT5NM4rTy99fmPOEbX5g3-ELwdfNAy70BbTryQfzmfdcW6Q2osk", "dev_vJbAZchf.", "on", null], ["s1:rFSrA3XejpYjmv_nav5kbpycKToWGEOi8EA4rhSGpUk5IJEk4kX5Hxb9cj7FurjYBw2aZAj2", "dev_uzqGRhBy.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- uninstalled and installed again: {"devices": [["s1:u-X7xpSbUFZ31xIk2yW3rgx91XsPMcukcXtCV_Nu2TNzl4JW7Q", "dev_ZtRhPlDy.", "removed", null], ["s1:uT5NM4rTy99fmPOEbX5g3-ELwdfNAy70BbTryQfzmfdcW6Q2osk", "dev_vJbAZchf.", "on", null], ["s1:rFSrA3XejpYjmv_nav5kbpycKToWGEOi8EA4rhSGpUk5IJEk4kX5Hxb9cj7FurjYBw2aZAj2", "dev_uzqGRhBy.", "removed", "dev_6Sq1iuvv_2V1"], ["s1:rFSrA3XejpYjmv_nav5kbpycKToWGEOi8EA4rhSGpUk5IJEk4kX5Hxb9cj7FurjYBw2aZAj2", "dev_6Sq1iuvv.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- left and joined again: {"devices": [["s1:u-X7xpSbUFZ31xIk2yW3rgx91XsPMcukcXtCV_Nu2TNzl4JW7Q", "dev_ZtRhPlDy.", "removed", null], ["s1:uT5NM4rTy99fmPOEbX5g3-ELwdfNAy70BbTryQfzmfdcW6Q2osk", "dev_vJbAZchf.", "on", null], ["s1:rFSrA3XejpYjmv_nav5kbpycKToWGEOi8EA4rhSGpUk5IJEk4kX5Hxb9cj7FurjYBw2aZAj2", "dev_uzqGRhBy.", "removed", "dev_6Sq1iuvv_2V1"], ["s1:rFSrA3XejpYjmv_nav5kbpycKToWGEOi8EA4rhSGpUk5IJEk4kX5Hxb9cj7FurjYBw2aZAj2", "dev_6Sq1iuvv.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:JGhy9I9pE4cv2n70q6uQf_ErmHKzDkir9uyoVhBHAcPPVx4yIg", "dev_8O4BoRBy.", "removed", null], ["s1:J-3caRZG_xgEpy2dWcv0ZtJcsIU_muQ-KUzO9pGgXK0WmzC9OHQ", "dev_w7_ftXIZ.", "on", null], ["s1:nUf-WwYY7rZFafAwp-nGWRo3J68dDWVeJdZZMNhiBZ7zDwPjSNf9josc-MM42QKWDQDBkock", "dev_p8hOnfaQ.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:JGhy9I9pE4cv2n70q6uQf_ErmHKzDkir9uyoVhBHAcPPVx4yIg", "dev_8O4BoRBy.", "removed", null], ["s1:J-3caRZG_xgEpy2dWcv0ZtJcsIU_muQ-KUzO9pGgXK0WmzC9OHQ", "dev_w7_ftXIZ.", "on", null], ["s1:nUf-WwYY7rZFafAwp-nGWRo3J68dDWVeJdZZMNhiBZ7zDwPjSNf9josc-MM42QKWDQDBkock", "dev_p8hOnfaQ.", "removed", "dev_38ETbTZpMCYP"], ["s1:nUf-WwYY7rZFafAwp-nGWRo3J68dDWVeJdZZMNhiBZ7zDwPjSNf9josc-MM42QKWDQDBkock", "dev_38ETbTZp.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:JGhy9I9pE4cv2n70q6uQf_ErmHKzDkir9uyoVhBHAcPPVx4yIg", "dev_8O4BoRBy.", "removed", null], ["s1:J-3caRZG_xgEpy2dWcv0ZtJcsIU_muQ-KUzO9pGgXK0WmzC9OHQ", "dev_w7_ftXIZ.", "on", null], ["s1:nUf-WwYY7rZFafAwp-nGWRo3J68dDWVeJdZZMNhiBZ7zDwPjSNf9josc-MM42QKWDQDBkock", "dev_p8hOnfaQ.", "removed", "dev_38ETbTZpMCYP"], ["s1:nUf-WwYY7rZFafAwp-nGWRo3J68dDWVeJdZZMNhiBZ7zDwPjSNf9josc-MM42QKWDQDBkock", "dev_38ETbTZp.", "on", null]], "records": {"settings": {"(other)": 1}}}
 11 problems
 ```
