@@ -1,133 +1,133 @@
 # household: success
 
-- commit: ac7263afe3e838f57c6510ebc0077f2769ac2969
+- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47630388250
-- time: 2026-12-06T09:45:23Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47791909205
+- time: 2026-12-07T11:04:59Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Converters.kt:41:34 Condition is always 'false'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:28 'static field PROTOCOL_MSN: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:28 'static field PROTOCOL_ICQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:28 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:28 'static field PROTOCOL_GOOGLE_TALK: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:28 'static field PROTOCOL_QQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:28 'static field PROTOCOL_JABBER: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:171:66 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:40 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:64 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:68:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:253:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:266:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/FamilyContacts.kt:301:24 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:54:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsFile.kt:137:25 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:480:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyEverything.kt:589:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyTransferActivity.kt:333:52 Condition is always 'true'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:390:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-
-> Task :plenty-apps:commons:compileDebugJavaWithJavac
-> Task :plenty-apps:commons:compressDebugJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
-> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-
-> Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/JoinQr.kt:167:18 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
-
-> Task :app:compileFossDebugJavaWithJavac
-> Task :app:compressFossDebugJavaRes
-> Task :app:mergeFossDebugJavaResource
-> Task :app:dexBuilderFossDebug
-> Task :app:mergeProjectDexFossDebug
-> Task :app:mergeLibDexFossDebug
-> Task :app:packageFossDebug
-> Task :app:createFossDebugApkListingFileRedirect
-> Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796549481676.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 1m 52s
-62 actionable tasks: 62 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-files/plenty-files/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-files/plenty-files/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-files/plenty-files/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-files/plenty-files/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-Screen: normal, 1080x2400
-
-## Plenty Connect app first
-
-- the Plenty Connect app joined the test household
-
-## light
-
-- light: main screen: opened Downloads, 0 B
-- light: main screen: opened Images, 0 B
-- light: tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
-- light: tab Browse, tab 2 of 4: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Plenty Connect > Sync now: opened a new screen or dialog
+- Settings > Safe folder > Settings > Plenty Connect: opened a new screen
+- Settings > Safe folder > Settings > Other ways to sync: opened a new screen
+- Settings > Safe folder > Settings > Your data: opened a new screen
+- Settings > Safe folder > Settings > Recycle bin: opened a new screen
+- Settings > Safe folder > Settings > Accounts and clouds: opened a new screen
+- Settings > Safe folder > Settings > Browsing: opened a new screen
+- Settings > Safe folder > Settings > Clean-up: opened a new screen
+- Settings > Safe folder > Settings > Scanner: opened a new screen
+- Settings > Safe folder > Settings > Sharing: opened a new screen
+- Settings > Safe folder > Settings > Notifications: opened a new screen
+- Settings > Safe folder > Settings > Permissions: opened a new screen
+- Settings > Safe folder > Settings > Make it yours: opened a new screen
+- Settings > Safe folder > Settings > Accessibility: opened a new screen
+- Settings > Safe folder > Settings > Language and region: opened a new screen
+- Settings > Safe folder > Settings > Format: opened a new screen
+- Settings > Safe folder > Settings > Privacy and security: opened a new screen
+- Settings > Safe folder > Settings > Safe folder: opened a new screen
+- Settings > Safe folder > Settings > Help: opened another app (com.android.chrome)
+- Settings > Safe folder > Settings > About: opened a new screen
+- Settings > Safe folder > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Sort: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > View: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > Folder options: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Internal: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Download: **nothing happened**
+- Settings > Safe folder > Downloads, 0 B > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Browse, tab 2 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Settings: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Images, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Documents, 11.7 kB: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Favourites: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > Safe folder: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > Bin: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Add: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > This phone, 4.9 GB free: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Images, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Search: opened a new screen
+- Settings > Safe folder > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Videos, 0 B > Search: opened a new screen
+- Settings > Safe folder > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Audio, 0 B > Search: opened a new screen
+- Settings > Safe folder > Documents, 11.7 kB: opened a new screen
+- Settings > Safe folder > Documents, 11.7 kB > Search: changed something on the page
+- Settings > Safe folder > Documents, 11.7 kB > Sort by: opened a dialog
+- Settings > Safe folder > Documents, 11.7 kB > ui.xml: opened a new screen
+- Settings > Safe folder > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Apps, 0 B > Search: opened a new screen
+- Settings > Safe folder > Favourites: opened a dialog
+- Settings > Safe folder > Safe folder: opened a dialog
+- Settings > Safe folder > Bin: opened a new screen
+- Settings > Safe folder > Add: opened a new screen
+- Settings > Safe folder > Add > Nextcloud: opened a new screen
+- Settings > Safe folder > Add > OpenCloud: opened a new screen
+- Settings > Safe folder > Add > ownCloud: opened a new screen
+- Settings > Safe folder > Add > Seafile: opened a new screen
+- Settings > Safe folder > Add > Google Drive: opened a dialog
+- Settings > Safe folder > Add > OneDrive: opened a dialog
+- Settings > Safe folder > Add > Dropbox: opened a dialog
+- Settings > Safe folder > Add > Proton Drive: opened a dialog
+- Settings > Safe folder > Add > SMB share: opened a new screen
+- Settings > Safe folder > Add > WebDAV: opened a new screen
+- Settings > Safe folder > Add > SFTP: opened a new screen
+- Settings > Safe folder > Add > FTP: opened a new screen
+- Settings > Safe folder > Add > Your own service: opened a dialog
+- Settings > Safe folder > Add > S3 storage: opened a new screen
+- Settings > Safe folder > Add > rclone import: opened a dialog
+- Settings > Safe folder > Add > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Google Drive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > OneDrive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > Dropbox: opened a dialog
+- Settings > Safe folder > Add a cloud or share > Proton Drive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
+- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Your own service: opened a dialog
+- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
+- Settings > Safe folder > Add a cloud or share > rclone import: opened a dialog
+- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > See storage map: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > Review: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Browse, tab 2 of 4: changed something on the page
+- Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > Start scanning: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > From your photos: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Send: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Receive: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > QR code, Scan the code on their Receive screen: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Bluetooth, For small files when there's no Wi-Fi: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Other apps, Signal, email or any app on your phone: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Browse, tab 2 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Share, tab 4 of 4: changed something on the page
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:x9ypQI-Fz85mxuAFiB7oA8fwYtE_F8cjCjwwgg97cA8roMVvtg", "dev_ZMbTW8Yk.", "removed", null], ["s1:h6hV3W-dABAokLu9uFGAQ86UsZzpXl98Avos0iEtqWaxvZQIWK0", "dev_kQ2gITuL.", "on", null], ["s1:fvu8CUf3erFYYuza80kWfN9MLJxE9hzVRL6YM4agl5DRdkFsAMSko5XnXGBQp4BvU11lu57t", "dev_tzyg80O5.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- uninstalled and installed again: {"devices": [["s1:x9ypQI-Fz85mxuAFiB7oA8fwYtE_F8cjCjwwgg97cA8roMVvtg", "dev_ZMbTW8Yk.", "removed", null], ["s1:h6hV3W-dABAokLu9uFGAQ86UsZzpXl98Avos0iEtqWaxvZQIWK0", "dev_kQ2gITuL.", "on", null], ["s1:fvu8CUf3erFYYuza80kWfN9MLJxE9hzVRL6YM4agl5DRdkFsAMSko5XnXGBQp4BvU11lu57t", "dev_tzyg80O5.", "removed", "dev_2eyrtgdSNSET"], ["s1:fvu8CUf3erFYYuza80kWfN9MLJxE9hzVRL6YM4agl5DRdkFsAMSko5XnXGBQp4BvU11lu57t", "dev_2eyrtgdS.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- left and joined again: {"devices": [["s1:x9ypQI-Fz85mxuAFiB7oA8fwYtE_F8cjCjwwgg97cA8roMVvtg", "dev_ZMbTW8Yk.", "removed", null], ["s1:h6hV3W-dABAokLu9uFGAQ86UsZzpXl98Avos0iEtqWaxvZQIWK0", "dev_kQ2gITuL.", "on", null], ["s1:fvu8CUf3erFYYuza80kWfN9MLJxE9hzVRL6YM4agl5DRdkFsAMSko5XnXGBQp4BvU11lu57t", "dev_tzyg80O5.", "removed", "dev_2eyrtgdSNSET"], ["s1:fvu8CUf3erFYYuza80kWfN9MLJxE9hzVRL6YM4agl5DRdkFsAMSko5XnXGBQp4BvU11lu57t", "dev_2eyrtgdS.", "on", null]], "records": {"settings": {"(other)": 1}}}
-0 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:uqsncE01P6oPVCNedTlF5FuaPliaP5M_MksaCDxsb0nwhe1bMQ", "dev_syXtiUrf.", "removed", null], ["s1:wGpWnEha4FPXokWPqR2ILA_5i9BDL1R_v-LdDSstCSymZy3KPmg", "dev_1Iun87jX.", "on", null], ["s1:goe425vvvol7ZFP65daYyYjb1OMuycrwozy_G4gqh9WgzILBfEgH_zQxx8ym9DlwLdY0FLQi", "dev_go8TTnS6.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:uqsncE01P6oPVCNedTlF5FuaPliaP5M_MksaCDxsb0nwhe1bMQ", "dev_syXtiUrf.", "removed", null], ["s1:wGpWnEha4FPXokWPqR2ILA_5i9BDL1R_v-LdDSstCSymZy3KPmg", "dev_1Iun87jX.", "on", null], ["s1:goe425vvvol7ZFP65daYyYjb1OMuycrwozy_G4gqh9WgzILBfEgH_zQxx8ym9DlwLdY0FLQi", "dev_go8TTnS6.", "removed", "dev_AMcZydqYqhC4"], ["s1:goe425vvvol7ZFP65daYyYjb1OMuycrwozy_G4gqh9WgzILBfEgH_zQxx8ym9DlwLdY0FLQi", "dev_AMcZydqY.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:uqsncE01P6oPVCNedTlF5FuaPliaP5M_MksaCDxsb0nwhe1bMQ", "dev_syXtiUrf.", "removed", null], ["s1:wGpWnEha4FPXokWPqR2ILA_5i9BDL1R_v-LdDSstCSymZy3KPmg", "dev_1Iun87jX.", "on", null], ["s1:goe425vvvol7ZFP65daYyYjb1OMuycrwozy_G4gqh9WgzILBfEgH_zQxx8ym9DlwLdY0FLQi", "dev_go8TTnS6.", "removed", "dev_AMcZydqYqhC4"], ["s1:goe425vvvol7ZFP65daYyYjb1OMuycrwozy_G4gqh9WgzILBfEgH_zQxx8ym9DlwLdY0FLQi", "dev_AMcZydqY.", "on", null]], "records": {"settings": {"(other)": 1}}}
+15 problems
 ```
