@@ -62,7 +62,6 @@ class SettingsActivity : SimpleActivity() {
         SCANNER -> scanner()
         SHARING -> sharing()
         SAFE -> safe()
-        SOON -> soon()
         // Plenty Connect keeps only Plenty Files' setup (settings and saved clouds), never files: said on the page.
         // Sync now runs Plenty Files' registered sync and shows how it went on the page itself.
         ConnectPage.ID -> ConnectPage.page(
@@ -90,7 +89,6 @@ class SettingsActivity : SimpleActivity() {
                     SettingsRow.Page(s(R.string.fs_clean), R.drawable.f_ic_clean, CLEAN),
                     SettingsRow.Page(s(R.string.fs_scanner), R.drawable.f_ic_scan, SCANNER),
                     SettingsRow.Page(s(R.string.fs_sharing), R.drawable.f_ic_share, SHARING),
-                    SettingsRow.Page(s(R.string.f_coming_soon), R.drawable.f_ic_star, SOON),
                 )),
             ),
             // the safe folder sits with the rest of Privacy and security, as in every Plenty app
@@ -243,25 +241,6 @@ class SettingsActivity : SimpleActivity() {
         )),
     ))
 
-    // ------------------------------------------------------------------ Coming soon
-
-    private fun soon() = SettingsPage(SOON, s(R.string.f_coming_soon), R.drawable.f_ic_star, s(R.string.fs_soon_desc), listOf(
-        SettingsSection(s(R.string.fs_soon_clouds), listOf(
-            soonRow(R.string.f_soon_big_clouds, R.string.f_soon_big_clouds_info),
-            soonRow(R.string.f_soon_proton, R.string.f_soon_proton_info),
-        )),
-        SettingsSection(s(R.string.fs_soon_more), listOf(
-            soonRow(R.string.f_soon_sync, R.string.f_soon_sync_info),
-            soonRow(R.string.f_soon_vault, R.string.f_soon_vault_info),
-            soonRow(R.string.fs_soon_wifi, R.string.fs_soon_wifi_info),
-            soonRow(R.string.fs_soon_plenty, R.string.fs_soon_plenty_info),
-        )),
-    ))
-
-    private fun soonRow(title: Int, info: Int) = SettingsRow.Action(s(title), s(info), value = { s(R.string.f_soon) }) { a ->
-        PlentyDialogs.show(a, s(title), s(info), s(org.fossify.commons.R.string.ok), {})
-    }
-
     companion object {
         const val ACCOUNTS = "accounts"
         const val BROWSING = "browsing"
@@ -269,7 +248,6 @@ class SettingsActivity : SimpleActivity() {
         const val SCANNER = "scanner"
         const val SHARING = "sharing"
         const val SAFE = "safe"
-        const val SOON = "soon"
         private const val REPO = "https://github.com/plentysoftware/plenty-files"
 
         /** The open-source projects Plenty Files is built with (after Fossify, which the About page always lists). */

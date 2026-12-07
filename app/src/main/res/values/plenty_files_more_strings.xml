@@ -26,14 +26,6 @@
     <string name="fs_scan_saving">Saving</string>
     <string name="fs_scan_taking">Taking pictures</string>
     <string name="fs_sharing_note">Sending nearby works over your Wi-Fi, straight from phone to phone, encrypted. Nothing goes through the internet or any server, and you\'re always asked before anything arrives.</string>
-    <string name="fs_soon_clouds">Clouds</string>
-    <string name="fs_soon_desc">Things on the way. They\'ll turn up in an update.</string>
-    <string name="fs_soon_more">More</string>
-    <string name="fs_soon_plenty">Send to Plenty apps</string>
-    <string name="fs_soon_plenty_info">Send a file straight into another Plenty app, like a receipt into Restock or a ticket into Wallet.</string>
-    <string name="fs_soon_summary">Google Drive, folder sync and more</string>
-    <string name="fs_soon_wifi">Wi-Fi file server</string>
-    <string name="fs_soon_wifi_info">Open this phone\'s files from a computer\'s web browser on the same Wi-Fi.</string>
     <string name="fs_thanks">Thanks to</string>
     <string name="fs_thanks_text">Fossify File Manager and Fossify Commons, LocalSend (its open sharing protocol), PdfBox-Android, smbj, SSHJ, Apache Commons Net, OkHttp, Bouncy Castle, Zip4j, ZXing and AndroidX CameraX.</string>
     <string name="pdf_add_text_instead">Add text instead</string>

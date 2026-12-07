@@ -13,11 +13,12 @@ Browse, clean up, scan and share files on the phone; saved clouds and network sh
 - Saved clouds now go in Your data's Export and Move to a new phone (`data/FilesData.kt`), without passwords.
 - The server's reason in plain words when it doesn't keep your setup.
 - This phone's folders, name and columns are `phoneOnly` (kept out of settings files, Move and phone sync).
+- The "Coming soon" settings row and page are gone (Declan's go, 7 Dec).
 - Shared code 807f0c0; Screens and Household (debug and release) run on p3-* branches.
 
 ## Held (waiting for Declan's go)
 
-- Settings › Coming soon: keep the row or remove it? (Asked, no answer yet.)
+- Nothing.
 
 ## Known issues
 
@@ -30,4 +31,4 @@ Browse, clean up, scan and share files on the phone; saved clouds and network sh
 
 ## For the Plenty Connect chat
 
-- Nothing.
+- plenty-fdroid: the Files README and website still say "Coming soon: Google Drive, OneDrive and Dropbox sign-in, Proton Drive, folder sync, encrypted cloud folders, a Wi-Fi file server..." (`tools/apps.py`). Reword or drop it now the in-app row is gone.
