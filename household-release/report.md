@@ -13,6 +13,7 @@
 - Nothing happened after tapping **Settings > Browsing > Make Plenty Files your default > Audio, Opens in Plenty Files**
 - Nothing happened after tapping **Settings > Browsing > Make Plenty Files your default > Video, Opens in Plenty Files**
 - Nothing happened after tapping **Settings > Safe folder > Downloads, 0 B > Download**
+- Nothing happened after tapping **Settings > Safe folder > This phone, 5 GB free > Internal**
 - Nothing happened after tapping **Settings > Safe folder > Share, tab 4 of 4 > Send**
 - Nothing happened after tapping **Settings > Safe folder > Share, tab 4 of 4 > QR code, Scan the code on their Receive screen**
 - Nothing happened after tapping **Settings > Safe folder > Share, tab 4 of 4 > Bluetooth, For small files when there's no Wi-Fi**
@@ -860,10 +861,10 @@ Settings > Language and region > Format > About Currency
 
 - Settings > Language and region > Format > About Currency: opened a dialog
 
-![Settings > Language and region > Format > Date format, Region default: 12/07/2026](shots/168-settings-language-and-region-format-date-format-region-defau.png)  
-Settings > Language and region > Format > Date format, Region default: 12/07/2026
+![Settings > Language and region > Format > Date format, Region default: 12/09/2026](shots/168-settings-language-and-region-format-date-format-region-defau.png)  
+Settings > Language and region > Format > Date format, Region default: 12/09/2026
 
-- Settings > Language and region > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Language and region > Format > Date format, Region default: 12/09/2026: opened a dialog
 
 ![Settings > Language and region > Format > About Date format](shots/169-settings-language-and-region-format-about-date-format.png)  
 Settings > Language and region > Format > About Date format
@@ -925,10 +926,10 @@ Settings > Format > About Currency
 
 - Settings > Format > About Currency: opened a dialog
 
-![Settings > Format > Date format, Region default: 12/07/2026](shots/181-settings-format-date-format-region-default-12-07-2026.png)  
-Settings > Format > Date format, Region default: 12/07/2026
+![Settings > Format > Date format, Region default: 12/09/2026](shots/181-settings-format-date-format-region-default-12-09-2026.png)  
+Settings > Format > Date format, Region default: 12/09/2026
 
-- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
 
 ![Settings > Format > About Date format](shots/182-settings-format-about-date-format.png)  
 Settings > Format > About Date format
@@ -1119,382 +1120,429 @@ Settings > Safe folder > Downloads, 0 B > Clean, tab 1 of 4
 
 - Settings > Safe folder > Downloads, 0 B > Clean, tab 1 of 4: opened a new screen
 
-![Settings > Safe folder > Downloads, 0 B > Browse, tab 2 of 4](shots/219-settings-safe-folder-downloads-0-b-browse-tab-2-of-4.png)  
-Settings > Safe folder > Downloads, 0 B > Browse, tab 2 of 4
-
-- Settings > Safe folder > Downloads, 0 B > Browse, tab 2 of 4: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Scan, tab 3 of 4](shots/220-settings-safe-folder-downloads-0-b-scan-tab-3-of-4.png)  
+![Settings > Safe folder > Downloads, 0 B > Scan, tab 3 of 4](shots/219-settings-safe-folder-downloads-0-b-scan-tab-3-of-4.png)  
 Settings > Safe folder > Downloads, 0 B > Scan, tab 3 of 4
 
 - Settings > Safe folder > Downloads, 0 B > Scan, tab 3 of 4: opened a new screen
 
-![Settings > Safe folder > Downloads, 0 B > Share, tab 4 of 4](shots/221-settings-safe-folder-downloads-0-b-share-tab-4-of-4.png)  
+![Settings > Safe folder > Downloads, 0 B > Share, tab 4 of 4](shots/220-settings-safe-folder-downloads-0-b-share-tab-4-of-4.png)  
 Settings > Safe folder > Downloads, 0 B > Share, tab 4 of 4
 
 - Settings > Safe folder > Downloads, 0 B > Share, tab 4 of 4: opened a new screen
 
-![Settings > Safe folder > Downloads, 0 B > Settings](shots/222-settings-safe-folder-downloads-0-b-settings.png)  
-Settings > Safe folder > Downloads, 0 B > Settings
-
-- Settings > Safe folder > Downloads, 0 B > Settings: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Downloads, 0 B](shots/223-settings-safe-folder-downloads-0-b-downloads-0-b.png)  
-Settings > Safe folder > Downloads, 0 B > Downloads, 0 B
-
-- Settings > Safe folder > Downloads, 0 B > Downloads, 0 B: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Images, 0 B](shots/224-settings-safe-folder-downloads-0-b-images-0-b.png)  
-Settings > Safe folder > Downloads, 0 B > Images, 0 B
-
-- Settings > Safe folder > Downloads, 0 B > Images, 0 B: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Videos, 0 B](shots/225-settings-safe-folder-downloads-0-b-videos-0-b.png)  
-Settings > Safe folder > Downloads, 0 B > Videos, 0 B
-
-- Settings > Safe folder > Downloads, 0 B > Videos, 0 B: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Audio, 0 B](shots/226-settings-safe-folder-downloads-0-b-audio-0-b.png)  
-Settings > Safe folder > Downloads, 0 B > Audio, 0 B
-
-- Settings > Safe folder > Downloads, 0 B > Audio, 0 B: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Documents, 12.6 kB](shots/227-settings-safe-folder-downloads-0-b-documents-12-6-kb.png)  
-Settings > Safe folder > Downloads, 0 B > Documents, 12.6 kB
-
-- Settings > Safe folder > Downloads, 0 B > Documents, 12.6 kB: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Apps, 0 B](shots/228-settings-safe-folder-downloads-0-b-apps-0-b.png)  
-Settings > Safe folder > Downloads, 0 B > Apps, 0 B
-
-- Settings > Safe folder > Downloads, 0 B > Apps, 0 B: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Favourites](shots/229-settings-safe-folder-downloads-0-b-favourites.png)  
-Settings > Safe folder > Downloads, 0 B > Favourites
-
-- Settings > Safe folder > Downloads, 0 B > Favourites: opened a dialog
-
-![Settings > Safe folder > Downloads, 0 B > Safe folder](shots/230-settings-safe-folder-downloads-0-b-safe-folder.png)  
-Settings > Safe folder > Downloads, 0 B > Safe folder
-
-- Settings > Safe folder > Downloads, 0 B > Safe folder: opened a dialog
-
-![Settings > Safe folder > Downloads, 0 B > Bin](shots/231-settings-safe-folder-downloads-0-b-bin.png)  
-Settings > Safe folder > Downloads, 0 B > Bin
-
-- Settings > Safe folder > Downloads, 0 B > Bin: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Add](shots/232-settings-safe-folder-downloads-0-b-add.png)  
-Settings > Safe folder > Downloads, 0 B > Add
-
-- Settings > Safe folder > Downloads, 0 B > Add: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > This phone, 5 GB free](shots/233-settings-safe-folder-downloads-0-b-this-phone-5-gb-free.png)  
-Settings > Safe folder > Downloads, 0 B > This phone, 5 GB free
-
-- Settings > Safe folder > Downloads, 0 B > This phone, 5 GB free: opened a new screen
-
-![Settings > Safe folder > Downloads, 0 B > Add a cloud or share](shots/234-settings-safe-folder-downloads-0-b-add-a-cloud-or-share.png)  
-Settings > Safe folder > Downloads, 0 B > Add a cloud or share
-
-- Settings > Safe folder > Downloads, 0 B > Add a cloud or share: opened a new screen
-
-![Settings > Safe folder > Images, 0 B](shots/235-settings-safe-folder-images-0-b.png)  
+![Settings > Safe folder > Images, 0 B](shots/221-settings-safe-folder-images-0-b.png)  
 Settings > Safe folder > Images, 0 B
 
 - Settings > Safe folder > Images, 0 B: opened a new screen
 
-![Settings > Safe folder > Images, 0 B > Search](shots/236-settings-safe-folder-images-0-b-search.png)  
+![Settings > Safe folder > Images, 0 B > Search](shots/222-settings-safe-folder-images-0-b-search.png)  
 Settings > Safe folder > Images, 0 B > Search
 
 - Settings > Safe folder > Images, 0 B > Search: opened a new screen
 
-![Settings > Safe folder > Videos, 0 B](shots/237-settings-safe-folder-videos-0-b.png)  
+![Settings > Safe folder > Images, 0 B > Settings](shots/223-settings-safe-folder-images-0-b-settings.png)  
+Settings > Safe folder > Images, 0 B > Settings
+
+- Settings > Safe folder > Images, 0 B > Settings: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Downloads, 0 B](shots/224-settings-safe-folder-images-0-b-downloads-0-b.png)  
+Settings > Safe folder > Images, 0 B > Downloads, 0 B
+
+- Settings > Safe folder > Images, 0 B > Downloads, 0 B: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Videos, 0 B](shots/225-settings-safe-folder-images-0-b-videos-0-b.png)  
+Settings > Safe folder > Images, 0 B > Videos, 0 B
+
+- Settings > Safe folder > Images, 0 B > Videos, 0 B: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Audio, 0 B](shots/226-settings-safe-folder-images-0-b-audio-0-b.png)  
+Settings > Safe folder > Images, 0 B > Audio, 0 B
+
+- Settings > Safe folder > Images, 0 B > Audio, 0 B: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Documents, 0 B](shots/227-settings-safe-folder-images-0-b-documents-0-b.png)  
+Settings > Safe folder > Images, 0 B > Documents, 0 B
+
+- Settings > Safe folder > Images, 0 B > Documents, 0 B: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Apps, 0 B](shots/228-settings-safe-folder-images-0-b-apps-0-b.png)  
+Settings > Safe folder > Images, 0 B > Apps, 0 B
+
+- Settings > Safe folder > Images, 0 B > Apps, 0 B: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Favourites](shots/229-settings-safe-folder-images-0-b-favourites.png)  
+Settings > Safe folder > Images, 0 B > Favourites
+
+- Settings > Safe folder > Images, 0 B > Favourites: opened a dialog
+
+![Settings > Safe folder > Images, 0 B > Safe folder](shots/230-settings-safe-folder-images-0-b-safe-folder.png)  
+Settings > Safe folder > Images, 0 B > Safe folder
+
+- Settings > Safe folder > Images, 0 B > Safe folder: opened a dialog
+
+![Settings > Safe folder > Images, 0 B > Bin](shots/231-settings-safe-folder-images-0-b-bin.png)  
+Settings > Safe folder > Images, 0 B > Bin
+
+- Settings > Safe folder > Images, 0 B > Bin: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Add](shots/232-settings-safe-folder-images-0-b-add.png)  
+Settings > Safe folder > Images, 0 B > Add
+
+- Settings > Safe folder > Images, 0 B > Add: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > This phone, 5 GB free](shots/233-settings-safe-folder-images-0-b-this-phone-5-gb-free.png)  
+Settings > Safe folder > Images, 0 B > This phone, 5 GB free
+
+- Settings > Safe folder > Images, 0 B > This phone, 5 GB free: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Add a cloud or share](shots/234-settings-safe-folder-images-0-b-add-a-cloud-or-share.png)  
+Settings > Safe folder > Images, 0 B > Add a cloud or share
+
+- Settings > Safe folder > Images, 0 B > Add a cloud or share: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Clean, tab 1 of 4](shots/235-settings-safe-folder-images-0-b-clean-tab-1-of-4.png)  
+Settings > Safe folder > Images, 0 B > Clean, tab 1 of 4
+
+- Settings > Safe folder > Images, 0 B > Clean, tab 1 of 4: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Scan, tab 3 of 4](shots/236-settings-safe-folder-images-0-b-scan-tab-3-of-4.png)  
+Settings > Safe folder > Images, 0 B > Scan, tab 3 of 4
+
+- Settings > Safe folder > Images, 0 B > Scan, tab 3 of 4: opened a new screen
+
+![Settings > Safe folder > Images, 0 B > Share, tab 4 of 4](shots/237-settings-safe-folder-images-0-b-share-tab-4-of-4.png)  
+Settings > Safe folder > Images, 0 B > Share, tab 4 of 4
+
+- Settings > Safe folder > Images, 0 B > Share, tab 4 of 4: opened a new screen
+
+![Settings > Safe folder > Videos, 0 B](shots/238-settings-safe-folder-videos-0-b.png)  
 Settings > Safe folder > Videos, 0 B
 
 - Settings > Safe folder > Videos, 0 B: opened a new screen
 
-![Settings > Safe folder > Videos, 0 B > Search](shots/238-settings-safe-folder-videos-0-b-search.png)  
+![Settings > Safe folder > Videos, 0 B > Search](shots/239-settings-safe-folder-videos-0-b-search.png)  
 Settings > Safe folder > Videos, 0 B > Search
 
 - Settings > Safe folder > Videos, 0 B > Search: opened a new screen
 
-![Settings > Safe folder > Audio, 0 B](shots/239-settings-safe-folder-audio-0-b.png)  
+![Settings > Safe folder > Audio, 0 B](shots/240-settings-safe-folder-audio-0-b.png)  
 Settings > Safe folder > Audio, 0 B
 
 - Settings > Safe folder > Audio, 0 B: opened a new screen
 
-![Settings > Safe folder > Audio, 0 B > Search](shots/240-settings-safe-folder-audio-0-b-search.png)  
+![Settings > Safe folder > Audio, 0 B > Search](shots/241-settings-safe-folder-audio-0-b-search.png)  
 Settings > Safe folder > Audio, 0 B > Search
 
 - Settings > Safe folder > Audio, 0 B > Search: opened a new screen
 
-![Settings > Safe folder > Documents, 12.6 kB](shots/241-settings-safe-folder-documents-12-6-kb.png)  
-Settings > Safe folder > Documents, 12.6 kB
+![Settings > Safe folder > Documents, 0 B](shots/242-settings-safe-folder-documents-0-b.png)  
+Settings > Safe folder > Documents, 0 B
 
-- Settings > Safe folder > Documents, 12.6 kB: opened a new screen
+- Settings > Safe folder > Documents, 0 B: opened a new screen
 
-- Settings > Safe folder > Documents, 12.6 kB > Search: changed something on the page
+![Settings > Safe folder > Documents, 0 B > Search](shots/243-settings-safe-folder-documents-0-b-search.png)  
+Settings > Safe folder > Documents, 0 B > Search
 
-![Settings > Safe folder > Documents, 12.6 kB > Search (changed)](shots/242-settings-safe-folder-documents-12-6-kb-search-changed.png)  
-Settings > Safe folder > Documents, 12.6 kB > Search (changed)
+- Settings > Safe folder > Documents, 0 B > Search: opened a new screen
 
-![Settings > Safe folder > Documents, 12.6 kB > Sort by](shots/243-settings-safe-folder-documents-12-6-kb-sort-by.png)  
-Settings > Safe folder > Documents, 12.6 kB > Sort by
-
-- Settings > Safe folder > Documents, 12.6 kB > Sort by: opened a dialog
-
-![Settings > Safe folder > Documents, 12.6 kB > ui.xml](shots/244-settings-safe-folder-documents-12-6-kb-ui-xml.png)  
-Settings > Safe folder > Documents, 12.6 kB > ui.xml
-
-- Settings > Safe folder > Documents, 12.6 kB > ui.xml: opened a new screen
-
-![Settings > Safe folder > Apps, 0 B](shots/245-settings-safe-folder-apps-0-b.png)  
+![Settings > Safe folder > Apps, 0 B](shots/244-settings-safe-folder-apps-0-b.png)  
 Settings > Safe folder > Apps, 0 B
 
 - Settings > Safe folder > Apps, 0 B: opened a new screen
 
-![Settings > Safe folder > Apps, 0 B > Search](shots/246-settings-safe-folder-apps-0-b-search.png)  
+![Settings > Safe folder > Apps, 0 B > Search](shots/245-settings-safe-folder-apps-0-b-search.png)  
 Settings > Safe folder > Apps, 0 B > Search
 
 - Settings > Safe folder > Apps, 0 B > Search: opened a new screen
 
-![Settings > Safe folder > Favourites](shots/247-settings-safe-folder-favourites.png)  
+![Settings > Safe folder > Favourites](shots/246-settings-safe-folder-favourites.png)  
 Settings > Safe folder > Favourites
 
 - Settings > Safe folder > Favourites: opened a dialog
 
-![Settings > Safe folder > Safe folder](shots/248-settings-safe-folder-safe-folder.png)  
-Settings > Safe folder > Safe folder
-
-- Settings > Safe folder > Safe folder: opened a dialog
-
-![Settings > Safe folder > Bin](shots/249-settings-safe-folder-bin.png)  
+![Settings > Safe folder > Bin](shots/247-settings-safe-folder-bin.png)  
 Settings > Safe folder > Bin
 
 - Settings > Safe folder > Bin: opened a new screen
 
-![Settings > Safe folder > Add](shots/250-settings-safe-folder-add.png)  
+![Settings > Safe folder > Add](shots/248-settings-safe-folder-add.png)  
 Settings > Safe folder > Add
 
 - Settings > Safe folder > Add: opened a new screen
 
-![Settings > Safe folder > Add > Nextcloud](shots/251-settings-safe-folder-add-nextcloud.png)  
+![Settings > Safe folder > Add > Nextcloud](shots/249-settings-safe-folder-add-nextcloud.png)  
 Settings > Safe folder > Add > Nextcloud
 
 - Settings > Safe folder > Add > Nextcloud: opened a new screen
 
-![Settings > Safe folder > Add > OpenCloud](shots/252-settings-safe-folder-add-opencloud.png)  
+![Settings > Safe folder > Add > OpenCloud](shots/250-settings-safe-folder-add-opencloud.png)  
 Settings > Safe folder > Add > OpenCloud
 
 - Settings > Safe folder > Add > OpenCloud: opened a new screen
 
-![Settings > Safe folder > Add > ownCloud](shots/253-settings-safe-folder-add-owncloud.png)  
+![Settings > Safe folder > Add > ownCloud](shots/251-settings-safe-folder-add-owncloud.png)  
 Settings > Safe folder > Add > ownCloud
 
 - Settings > Safe folder > Add > ownCloud: opened a new screen
 
-![Settings > Safe folder > Add > Seafile](shots/254-settings-safe-folder-add-seafile.png)  
+![Settings > Safe folder > Add > Seafile](shots/252-settings-safe-folder-add-seafile.png)  
 Settings > Safe folder > Add > Seafile
 
 - Settings > Safe folder > Add > Seafile: opened a new screen
 
-![Settings > Safe folder > Add > Google Drive](shots/255-settings-safe-folder-add-google-drive.png)  
+![Settings > Safe folder > Add > Google Drive](shots/253-settings-safe-folder-add-google-drive.png)  
 Settings > Safe folder > Add > Google Drive
 
 - Settings > Safe folder > Add > Google Drive: opened a dialog
 
-![Settings > Safe folder > Add > OneDrive](shots/256-settings-safe-folder-add-onedrive.png)  
+![Settings > Safe folder > Add > OneDrive](shots/254-settings-safe-folder-add-onedrive.png)  
 Settings > Safe folder > Add > OneDrive
 
 - Settings > Safe folder > Add > OneDrive: opened a dialog
 
-![Settings > Safe folder > Add > Dropbox](shots/257-settings-safe-folder-add-dropbox.png)  
+![Settings > Safe folder > Add > Dropbox](shots/255-settings-safe-folder-add-dropbox.png)  
 Settings > Safe folder > Add > Dropbox
 
 - Settings > Safe folder > Add > Dropbox: opened a dialog
 
-![Settings > Safe folder > Add > Proton Drive](shots/258-settings-safe-folder-add-proton-drive.png)  
+![Settings > Safe folder > Add > Proton Drive](shots/256-settings-safe-folder-add-proton-drive.png)  
 Settings > Safe folder > Add > Proton Drive
 
 - Settings > Safe folder > Add > Proton Drive: opened a dialog
 
-![Settings > Safe folder > Add > SMB share](shots/259-settings-safe-folder-add-smb-share.png)  
+![Settings > Safe folder > Add > SMB share](shots/257-settings-safe-folder-add-smb-share.png)  
 Settings > Safe folder > Add > SMB share
 
 - Settings > Safe folder > Add > SMB share: opened a new screen
 
-![Settings > Safe folder > Add > WebDAV](shots/260-settings-safe-folder-add-webdav.png)  
+![Settings > Safe folder > Add > WebDAV](shots/258-settings-safe-folder-add-webdav.png)  
 Settings > Safe folder > Add > WebDAV
 
 - Settings > Safe folder > Add > WebDAV: opened a new screen
 
-![Settings > Safe folder > Add > SFTP](shots/261-settings-safe-folder-add-sftp.png)  
+![Settings > Safe folder > Add > SFTP](shots/259-settings-safe-folder-add-sftp.png)  
 Settings > Safe folder > Add > SFTP
 
 - Settings > Safe folder > Add > SFTP: opened a new screen
 
-![Settings > Safe folder > Add > FTP](shots/262-settings-safe-folder-add-ftp.png)  
+![Settings > Safe folder > Add > FTP](shots/260-settings-safe-folder-add-ftp.png)  
 Settings > Safe folder > Add > FTP
 
 - Settings > Safe folder > Add > FTP: opened a new screen
 
-![Settings > Safe folder > Add > Your own service](shots/263-settings-safe-folder-add-your-own-service.png)  
+![Settings > Safe folder > Add > Your own service](shots/261-settings-safe-folder-add-your-own-service.png)  
 Settings > Safe folder > Add > Your own service
 
 - Settings > Safe folder > Add > Your own service: opened a dialog
 
-![Settings > Safe folder > Add > S3 storage](shots/264-settings-safe-folder-add-s3-storage.png)  
+![Settings > Safe folder > Add > S3 storage](shots/262-settings-safe-folder-add-s3-storage.png)  
 Settings > Safe folder > Add > S3 storage
 
 - Settings > Safe folder > Add > S3 storage: opened a new screen
 
-![Settings > Safe folder > Add > rclone import](shots/265-settings-safe-folder-add-rclone-import.png)  
+![Settings > Safe folder > Add > rclone import](shots/263-settings-safe-folder-add-rclone-import.png)  
 Settings > Safe folder > Add > rclone import
 
 - Settings > Safe folder > Add > rclone import: opened a dialog
 
 - Settings > Safe folder > Add > A folder from another app: opened another app (com.google.android.documentsui)
 
-![Settings > Safe folder > Add a cloud or share](shots/266-settings-safe-folder-add-a-cloud-or-share.png)  
+![Settings > Safe folder > This phone, 5 GB free](shots/264-settings-safe-folder-this-phone-5-gb-free.png)  
+Settings > Safe folder > This phone, 5 GB free
+
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+
+![Settings > Safe folder > This phone, 5 GB free > Sort](shots/265-settings-safe-folder-this-phone-5-gb-free-sort.png)  
+Settings > Safe folder > This phone, 5 GB free > Sort
+
+- Settings > Safe folder > This phone, 5 GB free > Sort: opened a dialog
+
+![Settings > Safe folder > This phone, 5 GB free > View](shots/266-settings-safe-folder-this-phone-5-gb-free-view.png)  
+Settings > Safe folder > This phone, 5 GB free > View
+
+- Settings > Safe folder > This phone, 5 GB free > View: opened a dialog
+
+![Settings > Safe folder > This phone, 5 GB free > Folder options](shots/267-settings-safe-folder-this-phone-5-gb-free-folder-options.png)  
+Settings > Safe folder > This phone, 5 GB free > Folder options
+
+- Settings > Safe folder > This phone, 5 GB free > Folder options: opened a new screen
+
+- Settings > Safe folder > This phone, 5 GB free > Internal: **nothing happened**
+
+- Settings > Safe folder > This phone, 5 GB free > Alarms: changed something on the page
+
+![Settings > Safe folder > This phone, 5 GB free > Alarms (changed)](shots/268-settings-safe-folder-this-phone-5-gb-free-alarms-changed.png)  
+Settings > Safe folder > This phone, 5 GB free > Alarms (changed)
+
+![Settings > Safe folder > This phone, 5 GB free > Clean, tab 1 of 4](shots/269-settings-safe-folder-this-phone-5-gb-free-clean-tab-1-of-4.png)  
+Settings > Safe folder > This phone, 5 GB free > Clean, tab 1 of 4
+
+- Settings > Safe folder > This phone, 5 GB free > Clean, tab 1 of 4: opened a new screen
+
+![Settings > Safe folder > This phone, 5 GB free > Scan, tab 3 of 4](shots/270-settings-safe-folder-this-phone-5-gb-free-scan-tab-3-of-4.png)  
+Settings > Safe folder > This phone, 5 GB free > Scan, tab 3 of 4
+
+- Settings > Safe folder > This phone, 5 GB free > Scan, tab 3 of 4: opened a new screen
+
+![Settings > Safe folder > This phone, 5 GB free > Share, tab 4 of 4](shots/271-settings-safe-folder-this-phone-5-gb-free-share-tab-4-of-4.png)  
+Settings > Safe folder > This phone, 5 GB free > Share, tab 4 of 4
+
+- Settings > Safe folder > This phone, 5 GB free > Share, tab 4 of 4: opened a new screen
+
+![Settings > Safe folder > This phone, 5 GB free > Podcasts](shots/272-settings-safe-folder-this-phone-5-gb-free-podcasts.png)  
+Settings > Safe folder > This phone, 5 GB free > Podcasts
+
+- Settings > Safe folder > This phone, 5 GB free > Podcasts: opened a new screen
+
+![Settings > Safe folder > This phone, 5 GB free > Recordings](shots/273-settings-safe-folder-this-phone-5-gb-free-recordings.png)  
+Settings > Safe folder > This phone, 5 GB free > Recordings
+
+- Settings > Safe folder > This phone, 5 GB free > Recordings: opened a new screen
+
+![Settings > Safe folder > This phone, 5 GB free > Ringtones](shots/274-settings-safe-folder-this-phone-5-gb-free-ringtones.png)  
+Settings > Safe folder > This phone, 5 GB free > Ringtones
+
+- Settings > Safe folder > This phone, 5 GB free > Ringtones: opened a new screen
+
+![Settings > Safe folder > This phone, 5 GB free > ui.xml](shots/275-settings-safe-folder-this-phone-5-gb-free-ui-xml.png)  
+Settings > Safe folder > This phone, 5 GB free > ui.xml
+
+- Settings > Safe folder > This phone, 5 GB free > ui.xml: opened a new screen
+
+![Settings > Safe folder > Add a cloud or share](shots/276-settings-safe-folder-add-a-cloud-or-share.png)  
 Settings > Safe folder > Add a cloud or share
 
 - Settings > Safe folder > Add a cloud or share: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > Nextcloud](shots/267-settings-safe-folder-add-a-cloud-or-share-nextcloud.png)  
+![Settings > Safe folder > Add a cloud or share > Nextcloud](shots/277-settings-safe-folder-add-a-cloud-or-share-nextcloud.png)  
 Settings > Safe folder > Add a cloud or share > Nextcloud
 
 - Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > OpenCloud](shots/268-settings-safe-folder-add-a-cloud-or-share-opencloud.png)  
+![Settings > Safe folder > Add a cloud or share > OpenCloud](shots/278-settings-safe-folder-add-a-cloud-or-share-opencloud.png)  
 Settings > Safe folder > Add a cloud or share > OpenCloud
 
 - Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > ownCloud](shots/269-settings-safe-folder-add-a-cloud-or-share-owncloud.png)  
+![Settings > Safe folder > Add a cloud or share > ownCloud](shots/279-settings-safe-folder-add-a-cloud-or-share-owncloud.png)  
 Settings > Safe folder > Add a cloud or share > ownCloud
 
 - Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > Seafile](shots/270-settings-safe-folder-add-a-cloud-or-share-seafile.png)  
+![Settings > Safe folder > Add a cloud or share > Seafile](shots/280-settings-safe-folder-add-a-cloud-or-share-seafile.png)  
 Settings > Safe folder > Add a cloud or share > Seafile
 
 - Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > Google Drive](shots/271-settings-safe-folder-add-a-cloud-or-share-google-drive.png)  
+![Settings > Safe folder > Add a cloud or share > Google Drive](shots/281-settings-safe-folder-add-a-cloud-or-share-google-drive.png)  
 Settings > Safe folder > Add a cloud or share > Google Drive
 
 - Settings > Safe folder > Add a cloud or share > Google Drive: opened a dialog
 
-![Settings > Safe folder > Add a cloud or share > OneDrive](shots/272-settings-safe-folder-add-a-cloud-or-share-onedrive.png)  
+![Settings > Safe folder > Add a cloud or share > OneDrive](shots/282-settings-safe-folder-add-a-cloud-or-share-onedrive.png)  
 Settings > Safe folder > Add a cloud or share > OneDrive
 
 - Settings > Safe folder > Add a cloud or share > OneDrive: opened a dialog
 
-![Settings > Safe folder > Add a cloud or share > Dropbox](shots/273-settings-safe-folder-add-a-cloud-or-share-dropbox.png)  
+![Settings > Safe folder > Add a cloud or share > Dropbox](shots/283-settings-safe-folder-add-a-cloud-or-share-dropbox.png)  
 Settings > Safe folder > Add a cloud or share > Dropbox
 
 - Settings > Safe folder > Add a cloud or share > Dropbox: opened a dialog
 
-![Settings > Safe folder > Add a cloud or share > Proton Drive](shots/274-settings-safe-folder-add-a-cloud-or-share-proton-drive.png)  
+![Settings > Safe folder > Add a cloud or share > Proton Drive](shots/284-settings-safe-folder-add-a-cloud-or-share-proton-drive.png)  
 Settings > Safe folder > Add a cloud or share > Proton Drive
 
 - Settings > Safe folder > Add a cloud or share > Proton Drive: opened a dialog
 
-![Settings > Safe folder > Add a cloud or share > SMB share](shots/275-settings-safe-folder-add-a-cloud-or-share-smb-share.png)  
+![Settings > Safe folder > Add a cloud or share > SMB share](shots/285-settings-safe-folder-add-a-cloud-or-share-smb-share.png)  
 Settings > Safe folder > Add a cloud or share > SMB share
 
 - Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > WebDAV](shots/276-settings-safe-folder-add-a-cloud-or-share-webdav.png)  
+![Settings > Safe folder > Add a cloud or share > WebDAV](shots/286-settings-safe-folder-add-a-cloud-or-share-webdav.png)  
 Settings > Safe folder > Add a cloud or share > WebDAV
 
 - Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > SFTP](shots/277-settings-safe-folder-add-a-cloud-or-share-sftp.png)  
+![Settings > Safe folder > Add a cloud or share > SFTP](shots/287-settings-safe-folder-add-a-cloud-or-share-sftp.png)  
 Settings > Safe folder > Add a cloud or share > SFTP
 
 - Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > FTP](shots/278-settings-safe-folder-add-a-cloud-or-share-ftp.png)  
+![Settings > Safe folder > Add a cloud or share > FTP](shots/288-settings-safe-folder-add-a-cloud-or-share-ftp.png)  
 Settings > Safe folder > Add a cloud or share > FTP
 
 - Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > Your own service](shots/279-settings-safe-folder-add-a-cloud-or-share-your-own-service.png)  
+![Settings > Safe folder > Add a cloud or share > Your own service](shots/289-settings-safe-folder-add-a-cloud-or-share-your-own-service.png)  
 Settings > Safe folder > Add a cloud or share > Your own service
 
 - Settings > Safe folder > Add a cloud or share > Your own service: opened a dialog
 
-![Settings > Safe folder > Add a cloud or share > S3 storage](shots/280-settings-safe-folder-add-a-cloud-or-share-s3-storage.png)  
+![Settings > Safe folder > Add a cloud or share > S3 storage](shots/290-settings-safe-folder-add-a-cloud-or-share-s3-storage.png)  
 Settings > Safe folder > Add a cloud or share > S3 storage
 
 - Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share > rclone import](shots/281-settings-safe-folder-add-a-cloud-or-share-rclone-import.png)  
+![Settings > Safe folder > Add a cloud or share > rclone import](shots/291-settings-safe-folder-add-a-cloud-or-share-rclone-import.png)  
 Settings > Safe folder > Add a cloud or share > rclone import
 
 - Settings > Safe folder > Add a cloud or share > rclone import: opened a dialog
 
 - Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
 
-![Settings > Safe folder > Clean, tab 1 of 4](shots/282-settings-safe-folder-clean-tab-1-of-4.png)  
+![Settings > Safe folder > Clean, tab 1 of 4](shots/292-settings-safe-folder-clean-tab-1-of-4.png)  
 Settings > Safe folder > Clean, tab 1 of 4
 
 - Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
 
-![Settings > Safe folder > Clean, tab 1 of 4 > Settings](shots/283-settings-safe-folder-clean-tab-1-of-4-settings.png)  
+![Settings > Safe folder > Clean, tab 1 of 4 > Settings](shots/293-settings-safe-folder-clean-tab-1-of-4-settings.png)  
 Settings > Safe folder > Clean, tab 1 of 4 > Settings
 
 - Settings > Safe folder > Clean, tab 1 of 4 > Settings: opened a new screen
 
-![Settings > Safe folder > Clean, tab 1 of 4 > See storage map](shots/284-settings-safe-folder-clean-tab-1-of-4-see-storage-map.png)  
+![Settings > Safe folder > Clean, tab 1 of 4 > See storage map](shots/294-settings-safe-folder-clean-tab-1-of-4-see-storage-map.png)  
 Settings > Safe folder > Clean, tab 1 of 4 > See storage map
 
 - Settings > Safe folder > Clean, tab 1 of 4 > See storage map: opened a new screen
 
-![Settings > Safe folder > Clean, tab 1 of 4 > Review](shots/285-settings-safe-folder-clean-tab-1-of-4-review.png)  
+![Settings > Safe folder > Clean, tab 1 of 4 > Review](shots/295-settings-safe-folder-clean-tab-1-of-4-review.png)  
 Settings > Safe folder > Clean, tab 1 of 4 > Review
 
 - Settings > Safe folder > Clean, tab 1 of 4 > Review: opened a new screen
 
 - Settings > Safe folder > Clean, tab 1 of 4 > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
 
-- Settings > Safe folder > Browse, tab 2 of 4: changed something on the page
-
-![Settings > Safe folder > Browse, tab 2 of 4 (changed)](shots/286-settings-safe-folder-browse-tab-2-of-4-changed.png)  
-Settings > Safe folder > Browse, tab 2 of 4 (changed)
-
-![Settings > Safe folder > Scan, tab 3 of 4](shots/287-settings-safe-folder-scan-tab-3-of-4.png)  
+![Settings > Safe folder > Scan, tab 3 of 4](shots/296-settings-safe-folder-scan-tab-3-of-4.png)  
 Settings > Safe folder > Scan, tab 3 of 4
 
 - Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
 
-![Settings > Safe folder > Scan, tab 3 of 4 > Settings](shots/288-settings-safe-folder-scan-tab-3-of-4-settings.png)  
+![Settings > Safe folder > Scan, tab 3 of 4 > Settings](shots/297-settings-safe-folder-scan-tab-3-of-4-settings.png)  
 Settings > Safe folder > Scan, tab 3 of 4 > Settings
 
 - Settings > Safe folder > Scan, tab 3 of 4 > Settings: opened a new screen
 
-![Settings > Safe folder > Scan, tab 3 of 4 > Start scanning](shots/289-settings-safe-folder-scan-tab-3-of-4-start-scanning.png)  
+![Settings > Safe folder > Scan, tab 3 of 4 > Start scanning](shots/298-settings-safe-folder-scan-tab-3-of-4-start-scanning.png)  
 Settings > Safe folder > Scan, tab 3 of 4 > Start scanning
 
 - Settings > Safe folder > Scan, tab 3 of 4 > Start scanning: opened a new screen
 
 - Settings > Safe folder > Scan, tab 3 of 4 > From your photos: opened another app (com.google.android.providers.media.module)
 
-![Settings > Safe folder > Share, tab 4 of 4](shots/290-settings-safe-folder-share-tab-4-of-4.png)  
+![Settings > Safe folder > Share, tab 4 of 4](shots/299-settings-safe-folder-share-tab-4-of-4.png)  
 Settings > Safe folder > Share, tab 4 of 4
 
 - Settings > Safe folder > Share, tab 4 of 4: opened a new screen
 
-![Settings > Safe folder > Share, tab 4 of 4 > Settings](shots/291-settings-safe-folder-share-tab-4-of-4-settings.png)  
+![Settings > Safe folder > Share, tab 4 of 4 > Settings](shots/300-settings-safe-folder-share-tab-4-of-4-settings.png)  
 Settings > Safe folder > Share, tab 4 of 4 > Settings
 
 - Settings > Safe folder > Share, tab 4 of 4 > Settings: opened a new screen
 
 - Settings > Safe folder > Share, tab 4 of 4 > Send: **nothing happened**
 
-![Settings > Safe folder > Share, tab 4 of 4 > Receive](shots/292-settings-safe-folder-share-tab-4-of-4-receive.png)  
+![Settings > Safe folder > Share, tab 4 of 4 > Receive](shots/301-settings-safe-folder-share-tab-4-of-4-receive.png)  
 Settings > Safe folder > Share, tab 4 of 4 > Receive
 
 - Settings > Safe folder > Share, tab 4 of 4 > Receive: opened a new screen
@@ -1505,49 +1553,59 @@ Settings > Safe folder > Share, tab 4 of 4 > Receive
 
 - Settings > Safe folder > Share, tab 4 of 4 > Other apps, Signal, email or any app on your phone: **nothing happened**
 
-![Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home](shots/293-settings-safe-folder-share-tab-4-of-4-send-through-plenty-co.png)  
+![Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home](shots/302-settings-safe-folder-share-tab-4-of-4-send-through-plenty-co.png)  
 Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home
 
 - Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home: opened a new screen
 
-![Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4](shots/294-settings-safe-folder-share-tab-4-of-4-clean-tab-1-of-4.png)  
+![Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4](shots/303-settings-safe-folder-share-tab-4-of-4-clean-tab-1-of-4.png)  
 Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4
 
 - Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4: opened a new screen
+
+![Settings > Safe folder > Share, tab 4 of 4 > Browse, tab 2 of 4](shots/304-settings-safe-folder-share-tab-4-of-4-browse-tab-2-of-4.png)  
+Settings > Safe folder > Share, tab 4 of 4 > Browse, tab 2 of 4
+
+- Settings > Safe folder > Share, tab 4 of 4 > Browse, tab 2 of 4: opened a new screen
+
+![Settings > Safe folder > Share, tab 4 of 4 > Scan, tab 3 of 4](shots/305-settings-safe-folder-share-tab-4-of-4-scan-tab-3-of-4.png)  
+Settings > Safe folder > Share, tab 4 of 4 > Scan, tab 3 of 4
+
+- Settings > Safe folder > Share, tab 4 of 4 > Scan, tab 3 of 4: opened a new screen
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:d-ZKvW9q0glnGivDgzketqa1XO0Em3gVBBFupOoy06XmWzjI4w", "dev_GBgHGFSz.", "removed", null], ["s1:Fv_SvsW-tVlp3IhSAehjvzeQP22PVXBPCwRIGrhqxJtEqz0W-KA", "dev_xpPelXUy.", "on", null], ["s1:oD-ZVN78M1T7blvxmUGAaB6vMyFgrsvBmH1Dta3WAxLib2iOHymjCnf4rFB2mtM0A53pxm9B", "dev_7lqJzGSu.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:SA-kLejLfG-_Vpc5yU9QdZax2OInypD6pxrM2kz0T3h3xb3F0A", "dev_RKtj_22G.", "removed", null], ["s1:EsNOhMfR-dqwlptaQuQMz_s-i2csOUIPrHBKVDmihqNCTyfNPSY", "dev_oS_UwF9i.", "on", null], ["s1:pYf1dK47IVqjlzUHoJCzDT-dthiVaa8rpRlVR09Errq1keSPxt568WVB4eH-y2cK2tQdrPtz", "dev_3-x5mBdw.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: first open 1](shots/295-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/306-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/296-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/307-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/297-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/308-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/298-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/309-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["s1:d-ZKvW9q0glnGivDgzketqa1XO0Em3gVBBFupOoy06XmWzjI4w", "dev_GBgHGFSz.", "removed", null], ["s1:Fv_SvsW-tVlp3IhSAehjvzeQP22PVXBPCwRIGrhqxJtEqz0W-KA", "dev_xpPelXUy.", "on", null], ["s1:oD-ZVN78M1T7blvxmUGAaB6vMyFgrsvBmH1Dta3WAxLib2iOHymjCnf4rFB2mtM0A53pxm9B", "dev_7lqJzGSu.", "removed", "dev_klfFkRk-f6jY"], ["s1:oD-ZVN78M1T7blvxmUGAaB6vMyFgrsvBmH1Dta3WAxLib2iOHymjCnf4rFB2mtM0A53pxm9B", "dev_klfFkRk-.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:SA-kLejLfG-_Vpc5yU9QdZax2OInypD6pxrM2kz0T3h3xb3F0A", "dev_RKtj_22G.", "removed", null], ["s1:EsNOhMfR-dqwlptaQuQMz_s-i2csOUIPrHBKVDmihqNCTyfNPSY", "dev_oS_UwF9i.", "on", null], ["s1:pYf1dK47IVqjlzUHoJCzDT-dthiVaa8rpRlVR09Errq1keSPxt568WVB4eH-y2cK2tQdrPtz", "dev_3-x5mBdw.", "removed", "dev_v9VfX2VsmHvD"], ["s1:pYf1dK47IVqjlzUHoJCzDT-dthiVaa8rpRlVR09Errq1keSPxt568WVB4eH-y2cK2tQdrPtz", "dev_v9VfX2Vs.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: main screen](shots/299-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/310-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/300-plenty-connect-page.png)  
+![Plenty Connect page](shots/311-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/301-left-plenty-connect.png)  
+![left Plenty Connect](shots/312-left-plenty-connect.png)  
 left Plenty Connect
 
-![join screen](shots/302-join-screen.png)  
+![join screen](shots/313-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:d-ZKvW9q0glnGivDgzketqa1XO0Em3gVBBFupOoy06XmWzjI4w", "dev_GBgHGFSz.", "removed", null], ["s1:Fv_SvsW-tVlp3IhSAehjvzeQP22PVXBPCwRIGrhqxJtEqz0W-KA", "dev_xpPelXUy.", "on", null], ["s1:oD-ZVN78M1T7blvxmUGAaB6vMyFgrsvBmH1Dta3WAxLib2iOHymjCnf4rFB2mtM0A53pxm9B", "dev_7lqJzGSu.", "removed", "dev_klfFkRk-f6jY"], ["s1:oD-ZVN78M1T7blvxmUGAaB6vMyFgrsvBmH1Dta3WAxLib2iOHymjCnf4rFB2mtM0A53pxm9B", "dev_klfFkRk-.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:SA-kLejLfG-_Vpc5yU9QdZax2OInypD6pxrM2kz0T3h3xb3F0A", "dev_RKtj_22G.", "removed", null], ["s1:EsNOhMfR-dqwlptaQuQMz_s-i2csOUIPrHBKVDmihqNCTyfNPSY", "dev_oS_UwF9i.", "on", null], ["s1:pYf1dK47IVqjlzUHoJCzDT-dthiVaa8rpRlVR09Errq1keSPxt568WVB4eH-y2cK2tQdrPtz", "dev_3-x5mBdw.", "removed", "dev_v9VfX2VsmHvD"], ["s1:pYf1dK47IVqjlzUHoJCzDT-dthiVaa8rpRlVR09Errq1keSPxt568WVB4eH-y2cK2tQdrPtz", "dev_v9VfX2Vs.", "on", null]], "records": {"settings": {"(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -1565,5 +1623,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.2 on port 8787, data in /tmp/household-DgvgZN
+Plenty Connect 0.21.3 on port 8787, data in /tmp/household-abZyxu
 ```
