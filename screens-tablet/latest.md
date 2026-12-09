@@ -1,9 +1,9 @@
 # screens-tablet: success
 
-- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
+- commit: 95a425dd814cdc3cf55c61b8339e31296644b056
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47791909504
-- time: 2026-12-07T10:25:22Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/48304521855
+- time: 2026-12-09T16:52:44Z
 
 ## Errors
 ```
@@ -67,7 +67,7 @@
 - Settings > Make it yours > About Corners: opened a dialog
 - Settings > Make it yours > Spacing, Normal: opened another app (com.android.chrome)
 - Settings > Make it yours > About Spacing: **nothing happened**
-- Settings > Make it yours > Names under the tabs, Always: **nothing happened**
+- Settings > Make it yours > Names under the tabs, Always: opened another app (com.android.chrome)
 - Settings > Make it yours > About Names under the tabs: opened a dialog
 - Settings > Accessibility: opened a new screen
 - Settings > Accessibility > Bold text: changed something on the page
@@ -105,7 +105,7 @@
 ## dark (true black)
 
 - dark (true black): main screen: opened Audio, 0 B
-- dark (true black): main screen: opened Documents, 7.2 kB
+- dark (true black): main screen: opened Documents, 7.5 kB
 - dark (true black): tab Browse, tab 2 of 4: opened Audio, 0 B
 - Settings > Plenty Connect: opened a new screen
 - Settings > Other ways to sync: opened a new screen
@@ -129,5 +129,5 @@
 
 ## The icon on the home screen
 
-2 problems
+1 problems
 ```

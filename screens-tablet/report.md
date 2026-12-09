@@ -3,7 +3,6 @@
 ## Problems
 
 - Nothing happened after tapping **Settings > Make it yours > About Spacing**
-- Nothing happened after tapping **Settings > Make it yours > Names under the tabs, Always**
 Screen: tablet, 1600x2560, text 1x
 
 
@@ -467,7 +466,7 @@ Settings > Make it yours > About Corners
 
 - Settings > Make it yours > About Spacing: **nothing happened**
 
-- Settings > Make it yours > Names under the tabs, Always: **nothing happened**
+- Settings > Make it yours > Names under the tabs, Always: opened another app (com.android.chrome)
 
 ![Settings > Make it yours > About Names under the tabs](shots/096-settings-make-it-yours-about-names-under-the-tabs.png)  
 Settings > Make it yours > About Names under the tabs
@@ -661,22 +660,22 @@ dark (true black): main screen: Audio, 0 B > Change view type (changed)
 ![dark (true black): main screen: Audio, 0 B > More options (changed)](shots/135-dark-true-black-main-screen-audio-0-b-more-options-changed.png)  
 dark (true black): main screen: Audio, 0 B > More options (changed)
 
-![dark (true black): main screen: Documents, 7.2 kB](shots/136-dark-true-black-main-screen-documents-7-2-kb.png)  
-dark (true black): main screen: Documents, 7.2 kB
+![dark (true black): main screen: Documents, 7.5 kB](shots/136-dark-true-black-main-screen-documents-7-5-kb.png)  
+dark (true black): main screen: Documents, 7.5 kB
 
-- dark (true black): main screen: opened Documents, 7.2 kB
+- dark (true black): main screen: opened Documents, 7.5 kB
 
-![dark (true black): main screen: Documents, 7.2 kB > Sort by (changed)](shots/137-dark-true-black-main-screen-documents-7-2-kb-sort-by-changed.png)  
-dark (true black): main screen: Documents, 7.2 kB > Sort by (changed)
+![dark (true black): main screen: Documents, 7.5 kB > Sort by (changed)](shots/137-dark-true-black-main-screen-documents-7-5-kb-sort-by-changed.png)  
+dark (true black): main screen: Documents, 7.5 kB > Sort by (changed)
 
-![dark (true black): main screen: Documents, 7.2 kB > Change view type (changed)](shots/138-dark-true-black-main-screen-documents-7-2-kb-change-view-typ.png)  
-dark (true black): main screen: Documents, 7.2 kB > Change view type (changed)
+![dark (true black): main screen: Documents, 7.5 kB > Change view type (changed)](shots/138-dark-true-black-main-screen-documents-7-5-kb-change-view-typ.png)  
+dark (true black): main screen: Documents, 7.5 kB > Change view type (changed)
 
-![dark (true black): main screen: Documents, 7.2 kB > More options (changed)](shots/139-dark-true-black-main-screen-documents-7-2-kb-more-options-ch.png)  
-dark (true black): main screen: Documents, 7.2 kB > More options (changed)
+![dark (true black): main screen: Documents, 7.5 kB > More options (changed)](shots/139-dark-true-black-main-screen-documents-7-5-kb-more-options-ch.png)  
+dark (true black): main screen: Documents, 7.5 kB > More options (changed)
 
-![dark (true black): main screen: Documents, 7.2 kB > ui.xml](shots/140-dark-true-black-main-screen-documents-7-2-kb-ui-xml.png)  
-dark (true black): main screen: Documents, 7.2 kB > ui.xml
+![dark (true black): main screen: Documents, 7.5 kB > ui.xml](shots/140-dark-true-black-main-screen-documents-7-5-kb-ui-xml.png)  
+dark (true black): main screen: Documents, 7.5 kB > ui.xml
 
 ![dark (true black): tab Clean, tab 1 of 4](shots/141-dark-true-black-tab-clean-tab-1-of-4.png)  
 dark (true black): tab Clean, tab 1 of 4
