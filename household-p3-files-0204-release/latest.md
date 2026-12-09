@@ -1,0 +1,133 @@
+# household-p3-files-0204-release: success
+
+- commit: 95a425dd814cdc3cf55c61b8339e31296644b056
+- ref: p3-files-0204
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/48280122454
+- time: 2026-12-09T12:11:07Z
+
+## Errors
+```
+```
+## End of the log
+```
+- Settings > Safe folder > Settings > Notifications: opened a new screen
+- Settings > Safe folder > Settings > Permissions: opened a new screen
+- Settings > Safe folder > Settings > Make it yours: opened a new screen
+- Settings > Safe folder > Settings > Accessibility: opened a new screen
+- Settings > Safe folder > Settings > Language and region: opened a new screen
+- Settings > Safe folder > Settings > Format: opened a new screen
+- Settings > Safe folder > Settings > Privacy and security: opened a new screen
+- Settings > Safe folder > Settings > Safe folder: opened a new screen
+- Settings > Safe folder > Settings > Help: opened another app (com.android.chrome)
+- Settings > Safe folder > Settings > About: opened a new screen
+- Settings > Safe folder > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Sort: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > View: opened a dialog
+- Settings > Safe folder > Downloads, 0 B > Folder options: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Internal: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Download: **nothing happened**
+- Settings > Safe folder > Downloads, 0 B > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > Images, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Search: opened a new screen
+- Settings > Safe folder > Images, 0 B > Settings: opened a new screen
+- Settings > Safe folder > Images, 0 B > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Documents, 11.5 kB: opened a new screen
+- Settings > Safe folder > Images, 0 B > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Favourites: opened a dialog
+- Settings > Safe folder > Images, 0 B > Safe folder: opened a dialog
+- Settings > Safe folder > Images, 0 B > Bin: opened a new screen
+- Settings > Safe folder > Images, 0 B > Add: opened a new screen
+- Settings > Safe folder > Images, 0 B > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > Images, 0 B > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Images, 0 B > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Images, 0 B > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Images, 0 B > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Videos, 0 B > Search: opened a new screen
+- Settings > Safe folder > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Audio, 0 B > Search: opened a new screen
+- Settings > Safe folder > Documents, 11.5 kB: opened a new screen
+- Settings > Safe folder > Documents, 11.5 kB > Search: changed something on the page
+- Settings > Safe folder > Documents, 11.5 kB > Sort by: opened a dialog
+- Settings > Safe folder > Documents, 11.5 kB > ui.xml: opened a new screen
+- Settings > Safe folder > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Apps, 0 B > Search: opened a new screen
+- Settings > Safe folder > Favourites: opened a dialog
+- Settings > Safe folder > Bin: opened a new screen
+- Settings > Safe folder > Add: opened a new screen
+- Settings > Safe folder > Add > Nextcloud: opened a new screen
+- Settings > Safe folder > Add > OpenCloud: opened a new screen
+- Settings > Safe folder > Add > ownCloud: opened a new screen
+- Settings > Safe folder > Add > Seafile: opened a new screen
+- Settings > Safe folder > Add > Google Drive: opened a dialog
+- Settings > Safe folder > Add > OneDrive: opened a dialog
+- Settings > Safe folder > Add > Dropbox: opened a dialog
+- Settings > Safe folder > Add > Proton Drive: opened a dialog
+- Settings > Safe folder > Add > SMB share: opened a new screen
+- Settings > Safe folder > Add > WebDAV: opened a new screen
+- Settings > Safe folder > Add > SFTP: opened a new screen
+- Settings > Safe folder > Add > FTP: opened a new screen
+- Settings > Safe folder > Add > Your own service: opened a dialog
+- Settings > Safe folder > Add > S3 storage: opened a new screen
+- Settings > Safe folder > Add > rclone import: opened a dialog
+- Settings > Safe folder > Add > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Sort: opened a dialog
+- Settings > Safe folder > This phone, 5 GB free > View: opened a dialog
+- Settings > Safe folder > This phone, 5 GB free > Folder options: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Internal: **nothing happened**
+- Settings > Safe folder > This phone, 5 GB free > Alarms: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Podcasts: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Recordings: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Ringtones: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > ui.xml: opened a new screen
+- Settings > Safe folder > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Google Drive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > OneDrive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > Dropbox: opened a dialog
+- Settings > Safe folder > Add a cloud or share > Proton Drive: opened a dialog
+- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
+- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Your own service: opened a dialog
+- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
+- Settings > Safe folder > Add a cloud or share > rclone import: opened a dialog
+- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > See storage map: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > Review: opened a new screen
+- Settings > Safe folder > Clean, tab 1 of 4 > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > Start scanning: opened a new screen
+- Settings > Safe folder > Scan, tab 3 of 4 > From your photos: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Settings: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Send: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Receive: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > QR code, Scan the code on their Receive screen: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Bluetooth, For small files when there's no Wi-Fi: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Other apps, Signal, email or any app on your phone: **nothing happened**
+- Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home: opened a new screen
+- Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4: opened a new screen
+
+## Scenarios (checked on the server)
+
+- first install, after the Plenty Connect app: {"devices": [["s1:4P5YsWFAMRXu-wGYihMtBiTW_Jh2RmSjcTTxJGqpjsJVt_tqHA", "dev_oPzKPsvp.", "removed", null], ["s1:uzBpKpQaj-vwGBhgLZnRt4VtHykS__cF3wMslWDuumv-Mxz-93o", "dev_GmXAVjd9.", "on", null], ["s1:S0NLKF1TzX8GpEJIZoQuSVDlxHYpNyVkooEPaV0B5_Nard7Y49ktD1xG0E4PG8bHLsInXm69", "dev_s7lrKKME.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:4P5YsWFAMRXu-wGYihMtBiTW_Jh2RmSjcTTxJGqpjsJVt_tqHA", "dev_oPzKPsvp.", "removed", null], ["s1:uzBpKpQaj-vwGBhgLZnRt4VtHykS__cF3wMslWDuumv-Mxz-93o", "dev_GmXAVjd9.", "on", null], ["s1:S0NLKF1TzX8GpEJIZoQuSVDlxHYpNyVkooEPaV0B5_Nard7Y49ktD1xG0E4PG8bHLsInXm69", "dev_s7lrKKME.", "removed", "dev_7r1Fm-qc7x54"], ["s1:S0NLKF1TzX8GpEJIZoQuSVDlxHYpNyVkooEPaV0B5_Nard7Y49ktD1xG0E4PG8bHLsInXm69", "dev_7r1Fm-qc.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:4P5YsWFAMRXu-wGYihMtBiTW_Jh2RmSjcTTxJGqpjsJVt_tqHA", "dev_oPzKPsvp.", "removed", null], ["s1:uzBpKpQaj-vwGBhgLZnRt4VtHykS__cF3wMslWDuumv-Mxz-93o", "dev_GmXAVjd9.", "on", null], ["s1:S0NLKF1TzX8GpEJIZoQuSVDlxHYpNyVkooEPaV0B5_Nard7Y49ktD1xG0E4PG8bHLsInXm69", "dev_s7lrKKME.", "removed", "dev_7r1Fm-qc7x54"], ["s1:S0NLKF1TzX8GpEJIZoQuSVDlxHYpNyVkooEPaV0B5_Nard7Y49ktD1xG0E4PG8bHLsInXm69", "dev_7r1Fm-qc.", "on", null]], "records": {"settings": {"(other)": 1}}}
+16 problems
+```
