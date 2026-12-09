@@ -54,7 +54,7 @@ The bottom bar has four tabs: **Clean**, **Browse**, **Scan** and **Share**.
 - **Plenty Connect**: your settings and saved clouds (never their passwords) follow you to your other phones through your own server. Your settings can also go straight to your other phone over Wi-Fi, or through a folder (Settings › Plenty Connect › Other ways to sync). Your files are never sent to it, and nor is anything about one phone (its folders, root access, its name for nearby sharing). A reinstall or a new phone gets your clouds back, and a cloud you remove is removed on your other phones too.
 - **Make it yours**, **Accessibility**, **App lock** and **Hide from screenshots**, the same as every Plenty app.
 
-Coming soon: Google Drive, OneDrive and Dropbox sign-in, Proton Drive, folder sync, encrypted cloud folders, a Wi-Fi file server and sending straight into other Plenty apps.
+**Planned, not built yet:** Google Drive, OneDrive and Dropbox sign-in, Proton Drive, folder sync, encrypted cloud folders, a Wi-Fi file server and sending straight into other Plenty apps.
 
 ## Install
 

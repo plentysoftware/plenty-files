@@ -13,7 +13,7 @@
     <string name="rooted_device_only">This operation works only on rooted devices</string>
     <string name="recents">Recents</string>
     <string name="show_recents">Show recents</string>
-    <string name="invert_colors">Invert colors</string>
+    <string name="invert_colors">Invert colours</string>
 
     <!-- Open as -->
     <string name="open_as">Open as</string>
@@ -35,9 +35,9 @@
     <string name="decompressing_failed">Decompressing failed</string>
 
     <!-- Favorites -->
-    <string name="manage_favorites">Manage favorites</string>
-    <string name="go_to_favorite">Go to favorite</string>
-    <string name="favorites_activity_placeholder">You can add frequently used folders to favorites for easy access from anywhere.</string>
+    <string name="manage_favorites">Manage favourites</string>
+    <string name="go_to_favorite">Go to favourite</string>
+    <string name="favorites_activity_placeholder">You can add frequently used folders to favourites for easy access from anywhere.</string>
 
     <!-- File Editor -->
     <string name="file_editor">File Editor</string>
