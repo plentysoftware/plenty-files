@@ -2,7 +2,7 @@
 
 ## Problems
 
-- Nothing happened after tapping **Settings > Safe folder > Browse, tab 2 of 4**
+None found.
 Screen: small-phone, 720x1280, text 1x
 
 
@@ -645,10 +645,10 @@ Settings > Format > About Currency
 
 - Settings > Format > About Currency: opened a dialog
 
-![Settings > Format > Date format, Region default: 12/07/2026](shots/133-settings-format-date-format-region-default-12-07-2026.png)  
-Settings > Format > Date format, Region default: 12/07/2026
+![Settings > Format > Date format, Region default: 12/09/2026](shots/133-settings-format-date-format-region-default-12-09-2026.png)  
+Settings > Format > Date format, Region default: 12/09/2026
 
-- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
 
 ![Settings > Format > About Date format](shots/134-settings-format-about-date-format.png)  
 Settings > Format > About Date format
@@ -735,44 +735,37 @@ Settings > Safe folder > Favourites
 
 - Settings > Safe folder > Favourites: opened a dialog
 
-![Settings > Safe folder > Safe folder](shots/151-settings-safe-folder-safe-folder.png)  
-Settings > Safe folder > Safe folder
-
-- Settings > Safe folder > Safe folder: opened a dialog
-
-![Settings > Safe folder > Bin](shots/152-settings-safe-folder-bin.png)  
+![Settings > Safe folder > Bin](shots/151-settings-safe-folder-bin.png)  
 Settings > Safe folder > Bin
 
 - Settings > Safe folder > Bin: opened a new screen
 
-![Settings > Safe folder > Add](shots/153-settings-safe-folder-add.png)  
+![Settings > Safe folder > Add](shots/152-settings-safe-folder-add.png)  
 Settings > Safe folder > Add
 
 - Settings > Safe folder > Add: opened a new screen
 
-![Settings > Safe folder > This phone, 5 GB free](shots/154-settings-safe-folder-this-phone-5-gb-free.png)  
+![Settings > Safe folder > This phone, 5 GB free](shots/153-settings-safe-folder-this-phone-5-gb-free.png)  
 Settings > Safe folder > This phone, 5 GB free
 
 - Settings > Safe folder > This phone, 5 GB free: opened a new screen
 
-![Settings > Safe folder > Add a cloud or share](shots/155-settings-safe-folder-add-a-cloud-or-share.png)  
+![Settings > Safe folder > Add a cloud or share](shots/154-settings-safe-folder-add-a-cloud-or-share.png)  
 Settings > Safe folder > Add a cloud or share
 
 - Settings > Safe folder > Add a cloud or share: opened a new screen
 
-![Settings > Safe folder > Clean, tab 1 of 4](shots/156-settings-safe-folder-clean-tab-1-of-4.png)  
+![Settings > Safe folder > Clean, tab 1 of 4](shots/155-settings-safe-folder-clean-tab-1-of-4.png)  
 Settings > Safe folder > Clean, tab 1 of 4
 
 - Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
 
-- Settings > Safe folder > Browse, tab 2 of 4: **nothing happened**
-
-![Settings > Safe folder > Scan, tab 3 of 4](shots/157-settings-safe-folder-scan-tab-3-of-4.png)  
+![Settings > Safe folder > Scan, tab 3 of 4](shots/156-settings-safe-folder-scan-tab-3-of-4.png)  
 Settings > Safe folder > Scan, tab 3 of 4
 
 - Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
 
-![Settings > Safe folder > Share, tab 4 of 4](shots/158-settings-safe-folder-share-tab-4-of-4.png)  
+![Settings > Safe folder > Share, tab 4 of 4](shots/157-settings-safe-folder-share-tab-4-of-4.png)  
 Settings > Safe folder > Share, tab 4 of 4
 
 - Settings > Safe folder > Share, tab 4 of 4: opened a new screen
@@ -781,166 +774,166 @@ Settings > Safe folder > Share, tab 4 of 4
 ## dark (true black)
 
 
-![dark (true black): first open 1](shots/159-dark-true-black-first-open-1.png)  
+![dark (true black): first open 1](shots/158-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): first open 2](shots/160-dark-true-black-first-open-2.png)  
+![dark (true black): first open 2](shots/159-dark-true-black-first-open-2.png)  
 dark (true black): first open 2
 
-![dark (true black): first open 3](shots/161-dark-true-black-first-open-3.png)  
+![dark (true black): first open 3](shots/160-dark-true-black-first-open-3.png)  
 dark (true black): first open 3
 
-![dark (true black): first open 4](shots/162-dark-true-black-first-open-4.png)  
+![dark (true black): first open 4](shots/161-dark-true-black-first-open-4.png)  
 dark (true black): first open 4
 
-![dark (true black): main screen](shots/163-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/162-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): main screen: Downloads, 0 B](shots/164-dark-true-black-main-screen-downloads-0-b.png)  
+![dark (true black): main screen: Downloads, 0 B](shots/163-dark-true-black-main-screen-downloads-0-b.png)  
 dark (true black): main screen: Downloads, 0 B
 
 - dark (true black): main screen: opened Downloads, 0 B
 
-![dark (true black): main screen: Downloads, 0 B > Sort (changed)](shots/165-dark-true-black-main-screen-downloads-0-b-sort-changed.png)  
+![dark (true black): main screen: Downloads, 0 B > Sort (changed)](shots/164-dark-true-black-main-screen-downloads-0-b-sort-changed.png)  
 dark (true black): main screen: Downloads, 0 B > Sort (changed)
 
-![dark (true black): main screen: Downloads, 0 B > View (changed)](shots/166-dark-true-black-main-screen-downloads-0-b-view-changed.png)  
+![dark (true black): main screen: Downloads, 0 B > View (changed)](shots/165-dark-true-black-main-screen-downloads-0-b-view-changed.png)  
 dark (true black): main screen: Downloads, 0 B > View (changed)
 
-![dark (true black): main screen: Downloads, 0 B > Folder options (changed)](shots/167-dark-true-black-main-screen-downloads-0-b-folder-options-cha.png)  
+![dark (true black): main screen: Downloads, 0 B > Folder options (changed)](shots/166-dark-true-black-main-screen-downloads-0-b-folder-options-cha.png)  
 dark (true black): main screen: Downloads, 0 B > Folder options (changed)
 
-![dark (true black): main screen: Images, 0 B](shots/168-dark-true-black-main-screen-images-0-b.png)  
+![dark (true black): main screen: Images, 0 B](shots/167-dark-true-black-main-screen-images-0-b.png)  
 dark (true black): main screen: Images, 0 B
 
 - dark (true black): main screen: opened Images, 0 B
 
-![dark (true black): main screen: Images, 0 B > Sort by (changed)](shots/169-dark-true-black-main-screen-images-0-b-sort-by-changed.png)  
+![dark (true black): main screen: Images, 0 B > Sort by (changed)](shots/168-dark-true-black-main-screen-images-0-b-sort-by-changed.png)  
 dark (true black): main screen: Images, 0 B > Sort by (changed)
 
-![dark (true black): main screen: Images, 0 B > More options (changed)](shots/170-dark-true-black-main-screen-images-0-b-more-options-changed.png)  
+![dark (true black): main screen: Images, 0 B > More options (changed)](shots/169-dark-true-black-main-screen-images-0-b-more-options-changed.png)  
 dark (true black): main screen: Images, 0 B > More options (changed)
 
-![dark (true black): tab Clean, tab 1 of 4](shots/171-dark-true-black-tab-clean-tab-1-of-4.png)  
+![dark (true black): tab Clean, tab 1 of 4](shots/170-dark-true-black-tab-clean-tab-1-of-4.png)  
 dark (true black): tab Clean, tab 1 of 4
 
-![dark (true black): tab Browse, tab 2 of 4](shots/172-dark-true-black-tab-browse-tab-2-of-4.png)  
+![dark (true black): tab Browse, tab 2 of 4](shots/171-dark-true-black-tab-browse-tab-2-of-4.png)  
 dark (true black): tab Browse, tab 2 of 4
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B](shots/173-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b.png)  
+![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B](shots/172-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b.png)  
 dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B
 
 - dark (true black): tab Browse, tab 2 of 4: opened Downloads, 0 B
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)](shots/174-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-sort-cha.png)  
+![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)](shots/173-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-sort-cha.png)  
 dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)](shots/175-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-view-cha.png)  
+![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)](shots/174-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-view-cha.png)  
 dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)](shots/176-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-folder-o.png)  
+![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)](shots/175-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-folder-o.png)  
 dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)
 
-![dark (true black): tab Scan, tab 3 of 4](shots/177-dark-true-black-tab-scan-tab-3-of-4.png)  
+![dark (true black): tab Scan, tab 3 of 4](shots/176-dark-true-black-tab-scan-tab-3-of-4.png)  
 dark (true black): tab Scan, tab 3 of 4
 
-![dark (true black): tab Share, tab 4 of 4](shots/178-dark-true-black-tab-share-tab-4-of-4.png)  
+![dark (true black): tab Share, tab 4 of 4](shots/177-dark-true-black-tab-share-tab-4-of-4.png)  
 dark (true black): tab Share, tab 4 of 4
 
-![dark (true black): top bar Receive](shots/179-dark-true-black-top-bar-receive.png)  
+![dark (true black): top bar Receive](shots/178-dark-true-black-top-bar-receive.png)  
 dark (true black): top bar Receive
 
-![dark (true black): settings](shots/180-dark-true-black-settings.png)  
+![dark (true black): settings](shots/179-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Plenty Connect](shots/181-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/180-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Other ways to sync](shots/182-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/181-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Your data](shots/183-settings-your-data.png)  
+![Settings > Your data](shots/182-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Recycle bin](shots/184-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/183-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen
 
-![Settings > Accounts and clouds](shots/185-settings-accounts-and-clouds.png)  
+![Settings > Accounts and clouds](shots/184-settings-accounts-and-clouds.png)  
 Settings > Accounts and clouds
 
 - Settings > Accounts and clouds: opened a new screen
 
-![Settings > Browsing](shots/186-settings-browsing.png)  
+![Settings > Browsing](shots/185-settings-browsing.png)  
 Settings > Browsing
 
 - Settings > Browsing: opened a new screen
 
-![Settings > Clean-up](shots/187-settings-clean-up.png)  
+![Settings > Clean-up](shots/186-settings-clean-up.png)  
 Settings > Clean-up
 
 - Settings > Clean-up: opened a new screen
 
-![Settings > Scanner](shots/188-settings-scanner.png)  
+![Settings > Scanner](shots/187-settings-scanner.png)  
 Settings > Scanner
 
 - Settings > Scanner: opened a new screen
 
-![Settings > Sharing](shots/189-settings-sharing.png)  
+![Settings > Sharing](shots/188-settings-sharing.png)  
 Settings > Sharing
 
 - Settings > Sharing: opened a new screen
 
-![Settings > Notifications](shots/190-settings-notifications.png)  
+![Settings > Notifications](shots/189-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/191-settings-permissions.png)  
+![Settings > Permissions](shots/190-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/192-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/191-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/193-settings-accessibility.png)  
+![Settings > Accessibility](shots/192-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/194-settings-language-and-region.png)  
+![Settings > Language and region](shots/193-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/195-settings-format.png)  
+![Settings > Format](shots/194-settings-format.png)  
 Settings > Format
 
 - Settings > Format: opened a new screen
 
-![Settings > Privacy and security](shots/196-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/195-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Safe folder](shots/197-settings-safe-folder.png)  
+![Settings > Safe folder](shots/196-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/198-settings-about.png)  
+![Settings > About](shots/197-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen
@@ -949,5 +942,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/199-app-drawer.png)  
+![app drawer](shots/198-app-drawer.png)  
 app drawer
