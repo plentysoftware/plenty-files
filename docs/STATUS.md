@@ -2,7 +2,7 @@
 
 ## Version
 
-0.20.1 (beta), December 2026. Shared code: plenty-apps 807f0c0.
+0.20.4 (beta), December 2026. Shared code: plenty-apps 3c7eaa8.
 
 ## What it does now
 

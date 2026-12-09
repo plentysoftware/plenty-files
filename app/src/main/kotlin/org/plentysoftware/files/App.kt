@@ -22,6 +22,8 @@ class App : FossifyApp() {
         settingsFile()
         // Your data's Export and Move to a new phone: your saved clouds too (never their passwords, never files)
         org.plentysoftware.share.PlentyData.app = org.plentysoftware.files.data.FilesData
+        // Files keeps its setup on Plenty Connect its own way (FilesSync's "files-<person>" settings record)
+        org.plentysoftware.connect.ConnectSettingsCopy.enabled = false
         // Sync with your other phone, or through a folder: Plenty Files' settings only (never files)
         org.plentysoftware.sync.PlentySync.register(this, org.plentysoftware.sync.PlentySync.settingsSource())
         // Settings › Permissions: what each one is for, in Plenty Files' words
