@@ -1,15 +1,17 @@
 # screens-sideways: success
 
-- commit: 750b6a1491c6e8dd063a44824cd5acc655d3d4b5
+- commit: 95a425dd814cdc3cf55c61b8339e31296644b056
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47791909504
-- time: 2026-12-07T10:38:01Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/48304521855
+- time: 2026-12-09T16:17:52Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Sharing > About Work with LocalSend: opened a dialog
+- Settings > Sharing > Save received files to, Internal/Download/Plenty Files: opened a dialog
 - Settings > Notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 - Settings > Notifications > About Notification settings: opened a dialog
@@ -72,7 +74,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -90,17 +92,15 @@
 - Settings > Safe folder > Images, 0 B: opened a new screen
 - Settings > Safe folder > Videos, 0 B: opened a new screen
 - Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Documents, 7.5 kB: opened a new screen
+- Settings > Safe folder > Documents, 10.6 kB: opened a new screen
 - Settings > Safe folder > Apps, 0 B: opened a new screen
 - Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
-- Settings > Safe folder > Browse, tab 2 of 4: **nothing happened**
 - Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
 - Settings > Safe folder > Share, tab 4 of 4: opened a new screen
 - Settings > Safe folder > Favourites: opened a dialog
-- Settings > Safe folder > Safe folder: opened a dialog
 - Settings > Safe folder > Bin: opened a new screen
 - Settings > Safe folder > Add: opened a new screen
-- Settings > Safe folder > This phone, 4.9 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
 - Settings > Safe folder > Add a cloud or share: opened a new screen
 
 ## dark (true black)
@@ -129,5 +129,5 @@
 
 ## The icon on the home screen
 
-1 problems
+0 problems
 ```
