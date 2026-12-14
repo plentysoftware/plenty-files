@@ -1,9 +1,9 @@
 # screens-sideways: success
 
-- commit: 95a425dd814cdc3cf55c61b8339e31296644b056
+- commit: 22bc47998a23c10a4a6ef8684d0c5705759a915c
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/48304521855
-- time: 2026-12-09T16:17:52Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/49176119099
+- time: 2026-12-14T04:45:34Z
 
 ## Errors
 ```
@@ -74,7 +74,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -92,7 +92,7 @@
 - Settings > Safe folder > Images, 0 B: opened a new screen
 - Settings > Safe folder > Videos, 0 B: opened a new screen
 - Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Documents, 10.6 kB: opened a new screen
+- Settings > Safe folder > Documents, 0 B: opened a new screen
 - Settings > Safe folder > Apps, 0 B: opened a new screen
 - Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
 - Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
@@ -100,7 +100,7 @@
 - Settings > Safe folder > Favourites: opened a dialog
 - Settings > Safe folder > Bin: opened a new screen
 - Settings > Safe folder > Add: opened a new screen
-- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > This phone, 4.9 GB free: opened a new screen
 - Settings > Safe folder > Add a cloud or share: opened a new screen
 
 ## dark (true black)
@@ -124,7 +124,7 @@
 - Settings > Format: opened a new screen
 - Settings > Privacy and security: opened a new screen
 - Settings > Safe folder: opened a new screen
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: opened a web page in the browser
 - Settings > About: opened a new screen
 
 ## The icon on the home screen
