@@ -1,25 +1,15 @@
 # household: success
 
-- commit: 95a425dd814cdc3cf55c61b8339e31296644b056
+- commit: 22bc47998a23c10a4a6ef8684d0c5705759a915c
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/48304521817
-- time: 2026-12-09T14:54:23Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/49176119051
+- time: 2026-12-14T00:33:38Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Safe folder > Settings: opened a new screen
-- Settings > Safe folder > Settings > Plenty Connect: opened a new screen
-- Settings > Safe folder > Settings > Other ways to sync: opened a new screen
-- Settings > Safe folder > Settings > Your data: opened a new screen
-- Settings > Safe folder > Settings > Recycle bin: opened a new screen
-- Settings > Safe folder > Settings > Accounts and clouds: opened a new screen
-- Settings > Safe folder > Settings > Browsing: opened a new screen
-- Settings > Safe folder > Settings > Clean-up: opened a new screen
-- Settings > Safe folder > Settings > Scanner: opened a new screen
-- Settings > Safe folder > Settings > Sharing: opened a new screen
 - Settings > Safe folder > Settings > Notifications: opened a new screen
 - Settings > Safe folder > Settings > Permissions: opened a new screen
 - Settings > Safe folder > Settings > Make it yours: opened a new screen
@@ -51,12 +41,11 @@
 - Settings > Safe folder > Images, 0 B > Safe folder: opened a dialog
 - Settings > Safe folder > Images, 0 B > Bin: opened a new screen
 - Settings > Safe folder > Images, 0 B > Add: opened a new screen
-- Settings > Safe folder > Images, 0 B > This phone, 4.9 GB free: opened a new screen
+- Settings > Safe folder > Images, 0 B > This phone, 5 GB free: opened a new screen
 - Settings > Safe folder > Images, 0 B > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Images, 0 B > Clean, tab 1 of 4: opened a new screen
 - Settings > Safe folder > Images, 0 B > Scan, tab 3 of 4: opened a new screen
 - Settings > Safe folder > Images, 0 B > Share, tab 4 of 4: opened a new screen
-- Settings > Safe folder > Images, 0 B > This phone, 4.8 GB free: opened a new screen
 - Settings > Safe folder > Videos, 0 B: opened a new screen
 - Settings > Safe folder > Videos, 0 B > Search: opened a new screen
 - Settings > Safe folder > Audio, 0 B: opened a new screen
@@ -86,6 +75,19 @@
 - Settings > Safe folder > Add > S3 storage: opened a new screen
 - Settings > Safe folder > Add > rclone import: opened a dialog
 - Settings > Safe folder > Add > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Sort: opened a dialog
+- Settings > Safe folder > This phone, 5 GB free > View: opened a dialog
+- Settings > Safe folder > This phone, 5 GB free > Folder options: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Internal: **nothing happened**
+- Settings > Safe folder > This phone, 5 GB free > Alarms: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Clean, tab 1 of 4: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Scan, tab 3 of 4: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Share, tab 4 of 4: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Podcasts: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Recordings: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Ringtones: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > ui.xml: opened a new screen
 - Settings > Safe folder > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
 - Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
@@ -121,13 +123,11 @@
 - Settings > Safe folder > Share, tab 4 of 4 > Other apps, Signal, email or any app on your phone: **nothing happened**
 - Settings > Safe folder > Share, tab 4 of 4 > Send through Plenty Connect, Full quality, sealed so only their phones can open it, even when you're not home: opened a new screen
 - Settings > Safe folder > Share, tab 4 of 4 > Clean, tab 1 of 4: opened a new screen
-- Settings > Safe folder > Share, tab 4 of 4 > Browse, tab 2 of 4: opened a new screen
-- Settings > Safe folder > Share, tab 4 of 4 > Scan, tab 3 of 4: opened a new screen
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:1-40_DuUA9QDLq-bg9b3ccrBpQpqhVDBiSSnC6IbVB0R3QAkfA", "dev_kFZg6t5v.", "removed", null], ["s1:U_t9zEzzbY0mytmaf0kxLrAHpGNv9TNuBNFNL4SVf-tOCwfFjJY", "dev_ZLfGiwF4.", "on", null], ["s1:cspFxfjmm-vmpNzUo7QN3HcA_qrVijMtGR8WEAa8MpsCpxddirOFckdTVN-zcEA7_BfCsINE", "dev_-ioN1Auy.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- uninstalled and installed again: {"devices": [["s1:1-40_DuUA9QDLq-bg9b3ccrBpQpqhVDBiSSnC6IbVB0R3QAkfA", "dev_kFZg6t5v.", "removed", null], ["s1:U_t9zEzzbY0mytmaf0kxLrAHpGNv9TNuBNFNL4SVf-tOCwfFjJY", "dev_ZLfGiwF4.", "on", null], ["s1:cspFxfjmm-vmpNzUo7QN3HcA_qrVijMtGR8WEAa8MpsCpxddirOFckdTVN-zcEA7_BfCsINE", "dev_-ioN1Auy.", "removed", "dev_1QclMUJz9ho_"], ["s1:cspFxfjmm-vmpNzUo7QN3HcA_qrVijMtGR8WEAa8MpsCpxddirOFckdTVN-zcEA7_BfCsINE", "dev_1QclMUJz.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- left and joined again: {"devices": [["s1:1-40_DuUA9QDLq-bg9b3ccrBpQpqhVDBiSSnC6IbVB0R3QAkfA", "dev_kFZg6t5v.", "removed", null], ["s1:U_t9zEzzbY0mytmaf0kxLrAHpGNv9TNuBNFNL4SVf-tOCwfFjJY", "dev_ZLfGiwF4.", "on", null], ["s1:cspFxfjmm-vmpNzUo7QN3HcA_qrVijMtGR8WEAa8MpsCpxddirOFckdTVN-zcEA7_BfCsINE", "dev_-ioN1Auy.", "removed", "dev_1QclMUJz9ho_"], ["s1:cspFxfjmm-vmpNzUo7QN3HcA_qrVijMtGR8WEAa8MpsCpxddirOFckdTVN-zcEA7_BfCsINE", "dev_1QclMUJz.", "on", null]], "records": {"settings": {"(other)": 1}}}
-15 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:Q3MseFKmVzdEjXY3SelW3x9lFF8_pjZ_qJG7tdhmfnScfoRyjQ", "dev_FiBL95QF.", "removed", null], ["s1:Jj8q1xKsiuvJ0lEQ0K0WYMCWBsRwBc_aCHTz-8WWx5-yZ4baajg", "dev_kbMlDOQd.", "on", null], ["s1:ts8OVLF-Ufco8-Zy2HgXlpr7B7XMQQSM7FLjdj3UHAywLdB0JoElenIpan5OvAVaVjbQolmf", "dev_bjiyDgRs.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:Q3MseFKmVzdEjXY3SelW3x9lFF8_pjZ_qJG7tdhmfnScfoRyjQ", "dev_FiBL95QF.", "removed", null], ["s1:Jj8q1xKsiuvJ0lEQ0K0WYMCWBsRwBc_aCHTz-8WWx5-yZ4baajg", "dev_kbMlDOQd.", "on", null], ["s1:ts8OVLF-Ufco8-Zy2HgXlpr7B7XMQQSM7FLjdj3UHAywLdB0JoElenIpan5OvAVaVjbQolmf", "dev_bjiyDgRs.", "removed", "dev_0JN5Yf1D73UN"], ["s1:ts8OVLF-Ufco8-Zy2HgXlpr7B7XMQQSM7FLjdj3UHAywLdB0JoElenIpan5OvAVaVjbQolmf", "dev_0JN5Yf1D.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:Q3MseFKmVzdEjXY3SelW3x9lFF8_pjZ_qJG7tdhmfnScfoRyjQ", "dev_FiBL95QF.", "removed", null], ["s1:Jj8q1xKsiuvJ0lEQ0K0WYMCWBsRwBc_aCHTz-8WWx5-yZ4baajg", "dev_kbMlDOQd.", "on", null], ["s1:ts8OVLF-Ufco8-Zy2HgXlpr7B7XMQQSM7FLjdj3UHAywLdB0JoElenIpan5OvAVaVjbQolmf", "dev_bjiyDgRs.", "removed", "dev_0JN5Yf1D73UN"], ["s1:ts8OVLF-Ufco8-Zy2HgXlpr7B7XMQQSM7FLjdj3UHAywLdB0JoElenIpan5OvAVaVjbQolmf", "dev_0JN5Yf1D.", "on", null]], "records": {"settings": {"(other)": 1}}}
+16 problems
 ```
