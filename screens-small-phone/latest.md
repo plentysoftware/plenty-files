@@ -1,9 +1,9 @@
 # screens-small-phone: success
 
-- commit: 95a425dd814cdc3cf55c61b8339e31296644b056
+- commit: 22bc47998a23c10a4a6ef8684d0c5705759a915c
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/48304521855
-- time: 2026-12-09T15:05:56Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/49176119099
+- time: 2026-12-14T04:55:13Z
 
 ## Errors
 ```
@@ -76,7 +76,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
