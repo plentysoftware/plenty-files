@@ -32,9 +32,11 @@ pub mod docsearch;
 pub mod fake;
 pub mod fsops;
 pub mod keep;
+pub mod nearby;
 pub mod pages;
 pub mod parcels;
 pub mod phone;
+pub mod places;
 pub mod remote;
 pub mod takeover;
 

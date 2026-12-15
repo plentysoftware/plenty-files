@@ -118,6 +118,8 @@ pub struct Offered {
     pub size: u64,
     /// Its type.
     pub mime: String,
+    /// Its SHA-256 as its sender gave it (lower-case hex), when it did.
+    pub sha256: Option<String>,
 }
 
 /// `/prepare-upload`'s body for sending these files.
@@ -157,6 +159,7 @@ pub fn read_prepare(v: &Value) -> Option<(String, Vec<Offered>)> {
             name: short(f, "fileName", 255)?,
             size: f.get("size").and_then(Value::as_u64).unwrap_or(0),
             mime: short(f, "fileType", 100).unwrap_or_default(),
+            sha256: short(f, "sha256", 64).filter(|h| h.chars().all(|c| c.is_ascii_hexdigit())),
         });
     }
     Some((sender, out))
@@ -206,9 +209,120 @@ pub fn upload_path(session: &str, file: &str, token: &str) -> String {
     format!("/upload?sessionId={session}&fileId={file}&token={token}")
 }
 
+/// Java's `URLEncoder.encode(s, "UTF-8")`: letters, digits and `.-*_` as they are, a space as `+`, the rest `%XX`.
+pub fn form_encode(s: &str) -> String {
+    let mut out = String::new();
+    for b in s.bytes() {
+        match b {
+            b'a'..=b'z' | b'A'..=b'Z' | b'0'..=b'9' | b'.' | b'-' | b'*' | b'_' => {
+                out.push(char::from(b))
+            }
+            b' ' => out.push('+'),
+            _ => out.push_str(&format!("%{b:02X}")),
+        }
+    }
+    out
+}
+
+/// Java's `URLDecoder.decode(s, "UTF-8")`: `+` a space, `%XX` a byte; None when it's broken.
+pub fn form_decode(s: &str) -> Option<String> {
+    let b = s.as_bytes();
+    let mut out = Vec::with_capacity(b.len());
+    let mut i = 0;
+    while let Some(&c) = b.get(i) {
+        match c {
+            b'+' => out.push(b' '),
+            b'%' => {
+                let hex = std::str::from_utf8(b.get(i + 1..i + 3)?).ok()?;
+                out.push(u8::from_str_radix(hex, 16).ok()?);
+                i += 2;
+            }
+            _ => out.push(c),
+        }
+        i += 1;
+    }
+    String::from_utf8(out).ok()
+}
+
+/// The start of the QR code a phone shows on Receive (0.20.4's "scan to receive").
+pub const CODE_START: &str = "plentyfiles://receive?";
+
+/// The QR code's text for Receive: this phone's Wi-Fi address, port, fingerprint and name, as 0.20.4 made it.
+pub fn receive_code(host: &str, port: u16, fingerprint: &str, name: &str) -> String {
+    format!(
+        "{CODE_START}h={host}&p={port}&f={}&n={}",
+        form_encode(fingerprint),
+        form_encode(name)
+    )
+}
+
+/// A phone from another phone's Receive code; None when it isn't one.
+pub fn read_code(text: &str) -> Option<Peer> {
+    let q = text.trim().strip_prefix(CODE_START)?;
+    let mut host = None;
+    let mut port = PORT;
+    let mut fp = None;
+    let mut name = None;
+    for pair in q.split('&') {
+        let (k, v) = pair.split_once('=').unwrap_or((pair, ""));
+        let v = form_decode(v)?;
+        match k {
+            "h" => host = Some(v),
+            "p" => port = v.parse().unwrap_or(PORT),
+            "f" => fp = Some(v),
+            "n" => name = Some(v),
+            _ => {}
+        }
+    }
+    let host: String = host.filter(|h| {
+        !h.is_empty()
+            && h.chars()
+                .all(|c| c.is_ascii_hexdigit() || c == '.' || c == ':')
+    })?;
+    Some(Peer {
+        alias: name
+            .filter(|n| !n.trim().is_empty())
+            .map(|n| n.chars().filter(|c| !c.is_control()).take(64).collect())
+            .unwrap_or_else(|| host.clone()),
+        model: None,
+        kind: Some("mobile".into()),
+        fingerprint: fp.filter(|f| !f.is_empty()).unwrap_or_else(|| host.clone()),
+        host,
+        port,
+        https: true,
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn receive_codes_as_0_20_4() {
+        let code = receive_code("192.168.1.9", 53318, "AB12", "Sam's phone");
+        assert_eq!(
+            code,
+            "plentyfiles://receive?h=192.168.1.9&p=53318&f=AB12&n=Sam%27s+phone"
+        );
+        let p = read_code(&code).unwrap();
+        assert_eq!(
+            (
+                p.alias.as_str(),
+                p.host.as_str(),
+                p.port,
+                p.fingerprint.as_str()
+            ),
+            ("Sam's phone", "192.168.1.9", 53318, "AB12")
+        );
+        assert_eq!(form_decode("a%C3%A9+b"), Some("aé b".into()));
+        assert_eq!(form_decode("%G1"), None);
+        assert_eq!(read_code("https://example.com"), None);
+        assert_eq!(read_code("plentyfiles://receive?h=evil.com/x"), None);
+        assert_eq!(
+            read_code("plentyfiles://receive?h=10.0.0.2").unwrap().port,
+            PORT
+        );
+    }
 
     #[test]
     fn messages_both_ways() {
@@ -232,6 +346,7 @@ mod tests {
             name: "a.jpg".into(),
             size: 3,
             mime: "image/jpeg".into(),
+            sha256: None,
         }];
         let body = prepare(&me, &files);
         let (who, got) = read_prepare(&body).unwrap();

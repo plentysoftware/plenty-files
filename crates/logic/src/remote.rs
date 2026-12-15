@@ -4,7 +4,8 @@
 //! address on your own network, checked every time (`plenty_sync::net::safe_to_connect`). Never redirected: a
 //! signed request or a password is never sent on somewhere else. Call off the screen's thread.
 //!
-//! SFTP and FTP places keep their details; opening them comes in the next update (as SMB, family answer 81).
+//! SFTP, FTP and FTPS, and another app's folder are `crate::places`'s, each a [`Backend`]. SMB places keep their
+//! details; opening them comes in the next update (family answer 81).
 
 use std::io::{Read, Write};
 use std::sync::Arc;
@@ -13,6 +14,8 @@ use std::time::Duration;
 use files::clouds::{CloudAccount, CloudType};
 use files::remote::{self as r, Dav, RemoteItem, S3};
 use plenty_sync::http::{Body, Http, Request};
+
+use crate::places::{Backend, FtpPlace, SftpPlace, TreePlace};
 
 /// What went wrong, in plain words.
 pub type Problem = String;
@@ -39,6 +42,18 @@ pub enum Place {
         /// The time, for signing.
         now: Arc<dyn Fn() -> i64 + Send + Sync>,
     },
+    /// SFTP, FTP or another app's folder.
+    Other(Box<dyn Backend>),
+}
+
+/// What opening some places needs besides the password: the SFTP server's key trusted before, and another app's
+/// folder as the shell reaches it.
+#[derive(Default)]
+pub struct Reach {
+    /// The fingerprint trusted before for this SFTP server.
+    pub known_key: Option<String>,
+    /// The picked folder (another app's), from the shell.
+    pub tree: Option<Arc<dyn plenty_store::tree::Tree + Send + Sync>>,
 }
 
 /// Words for a place that doesn't open yet.
@@ -60,6 +75,19 @@ pub fn open(
     http: Arc<dyn Http>,
     now: Arc<dyn Fn() -> i64 + Send + Sync>,
 ) -> Result<Place, Problem> {
+    open_with(a, secret, http, now, Reach::default())
+}
+
+/// Opens an account's place, with what SFTP and another app's folder need.
+pub fn open_with(
+    a: &CloudAccount,
+    secret: Option<String>,
+    http: Arc<dyn Http>,
+    now: Arc<dyn Fn() -> i64 + Send + Sync>,
+    reach: Reach,
+) -> Result<Place, Problem> {
+    let port = a.port_or_default();
+    let password = secret.clone().unwrap_or_default();
     let dav = |kind| {
         let base = r::dav_base(kind, &a.address, &a.user);
         guard(&base)?;
@@ -91,7 +119,27 @@ pub fn open(
             guard(&s3.endpoint)?;
             Ok(Place::S3 { s3, http, now })
         }
-        _ => Err(NOT_YET.into()),
+        CloudType::Sftp => SftpPlace::connect(
+            &a.address,
+            port,
+            &a.user,
+            &password,
+            &a.folder,
+            reach.known_key,
+        )
+        .map(|p| Place::Other(Box::new(p))),
+        CloudType::Ftp => {
+            let secure = files::clouds::opt_bool(&a.extra, "ftps", false);
+            FtpPlace::connect(&a.address, port, &a.user, &password, secure, &a.folder)
+                .map(|p| Place::Other(Box::new(p)))
+        }
+        CloudType::Saf => reach
+            .tree
+            .map(|t| Place::Other(Box::new(TreePlace::new(t))))
+            .ok_or_else(|| {
+                "Files may no longer use that folder. Remove it and add it again.".into()
+            }),
+        CloudType::Smb => Err(NOT_YET.into()),
     }
 }
 
@@ -110,7 +158,16 @@ impl Place {
         match self {
             Place::Dav { .. } => "/".into(),
             Place::S3 { .. } => String::new(),
+            Place::Other(b) => b.root(),
         }
+    }
+
+    /// The folder above `folder`, or None at the place's top.
+    pub fn up(&self, folder: &str) -> Option<String> {
+        if folder.trim_end_matches('/') == self.root().trim_end_matches('/') {
+            return None;
+        }
+        r::parent_of(folder)
     }
 
     fn dav_send<'b>(
@@ -204,6 +261,7 @@ impl Place {
                     folder,
                 ))
             }
+            Place::Other(b) => b.list(folder),
             Place::S3 { .. } => {
                 let prefix = S3::prefix(folder);
                 let mut out = Vec::new();
@@ -257,6 +315,7 @@ impl Place {
                 }
                 Ok(resp.streamed)
             }
+            Place::Other(b) => b.read(item, out),
             Place::S3 { .. } => {
                 let resp = self.s3_send(
                     "GET",
@@ -294,6 +353,7 @@ impl Place {
                 )?;
                 r::dav_problem(resp.status, name).map_or(Ok(()), Err)
             }
+            Place::Other(b) => b.write(folder, name, size, input),
             Place::S3 { .. } => self
                 .s3_send(
                     "PUT",
@@ -318,6 +378,7 @@ impl Place {
                     self.dav_send("MKCOL", &path, true, Vec::new(), Body::Bytes(&[]), None)?;
                 r::dav_problem(resp.status, name).map_or(Ok(()), Err)
             }
+            Place::Other(b) => b.make_folder(parent, name),
             Place::S3 { .. } => self
                 .s3_send(
                     "PUT",
@@ -347,6 +408,7 @@ impl Place {
                 )?;
                 r::dav_problem(resp.status, &item.name).map_or(Ok(()), Err)
             }
+            Place::Other(b) => b.delete(item),
             Place::S3 { .. } => {
                 if item.folder {
                     for inside in self.list(&item.id)? {
@@ -402,6 +464,7 @@ impl Place {
                 }
                 r::dav_problem(resp.status, &item.name).map_or(Ok(()), Err)
             }
+            Place::Other(b) => b.rename(item, new_name),
             Place::S3 { s3, .. } => {
                 if item.folder {
                     return Err(
@@ -551,7 +614,7 @@ mod tests {
         )
         .is_err());
         assert_eq!(
-            open(&account(CloudType::Sftp, "x"), None, http, Arc::new(|| 0))
+            open(&account(CloudType::Smb, "x"), None, http, Arc::new(|| 0))
                 .err()
                 .as_deref(),
             Some(NOT_YET)
