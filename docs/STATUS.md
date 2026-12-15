@@ -1,5 +1,7 @@
 # Plenty Files: status
 
+> **For Plenty Gallery's helper (16 Dec):** the shell's reply piece is Plenty Core `files-core` commit **6961c35** (`crates/plenty-shell/src/reply.rs`, `PlentyReply.java`, a row in `docs/SHELL.md`; self-contained, nothing else in that commit but `plenty_sync::parcels` copied unchanged from `gallery-core` 7053741). API: `reply::asked(phone) -> Option<Asked>` (`question`: Choose, Make or Ringtone; `types`, `multiple`, `title`; `Asked::takes(mime)`), `reply::give(phone, &paths, mime, write) -> bool` (one or more files back through `PlentyFiles`, then the app closes), `reply::cancel(phone)`. Cherry-pick it, or copy those three files.
+
 ## Version
 
 0.20.4 (beta) released. Rust rewrite on branch `rust`: 0.21.0, VERSION_CODE 23 (APKs 231 to 233), Plenty Core on `files-core`.

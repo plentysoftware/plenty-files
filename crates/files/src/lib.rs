@@ -8,6 +8,8 @@
 //! - [`settings`]: every setting's key, default and rules. [`sync`]: the Plenty Connect record.
 //! - [`clouds`]: saved clouds and their cleaning. [`export`]: the clouds file. [`rclone`]: rclone's config.
 //! - [`clean`]: Clean's rules. [`archive`]: archive path safety. [`bin`]: the file bin's entries.
+//! - [`office`]: the reading view's documents (Word, Excel, PowerPoint, OpenDocument, EPUB, RTF, CSV).
+//! - [`remote`]: browsing clouds (WebDAV and S3 requests and answers).
 //! - [`misc`]: server keys, e-book places, checksums. [`takeover`]: 0.20.4's files. [`orgjson`]: 0.20.4's JSON.
 //! - [`words`]: 0.20.4's words, the handover's changes and the new ones.
 
@@ -29,9 +31,11 @@ pub mod export;
 pub mod info;
 pub mod kinds;
 pub mod misc;
+pub mod office;
 pub mod orgjson;
 pub mod paths;
 pub mod rclone;
+pub mod remote;
 pub mod settings;
 pub mod size;
 pub mod sort;
@@ -41,7 +45,7 @@ pub mod words;
 
 /// The engine's sources, for the test that every word asked for is there.
 #[cfg(test)]
-pub(crate) const SOURCES: [&str; 17] = [
+pub(crate) const SOURCES: [&str; 19] = [
     include_str!("archive.rs"),
     include_str!("bin.rs"),
     include_str!("clean.rs"),
@@ -50,9 +54,11 @@ pub(crate) const SOURCES: [&str; 17] = [
     include_str!("info.rs"),
     include_str!("kinds.rs"),
     include_str!("misc.rs"),
+    include_str!("office.rs"),
     include_str!("orgjson.rs"),
     include_str!("paths.rs"),
     include_str!("rclone.rs"),
+    include_str!("remote.rs"),
     include_str!("settings.rs"),
     include_str!("size.rs"),
     include_str!("sort.rs"),
