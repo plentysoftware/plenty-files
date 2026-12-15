@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="removed">[&quot;gone-1&quot;,&quot;gone-2&quot;]</string>
+    <long name="rev" value="41" />
+    <boolean name="dirty" value="true" />
+</map>

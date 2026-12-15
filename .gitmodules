@@ -1,3 +1,7 @@
 [submodule "plenty-apps"]
 	path = plenty-apps
 	url = https://github.com/plentysoftware/plenty-apps
+[submodule "plenty-core"]
+	path = plenty-core
+	url = https://github.com/plentysoftware/plenty-core.git
+	branch = files-core

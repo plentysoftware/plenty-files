@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="accounts">[{&quot;id&quot;:&quot;a1&quot;,&quot;type&quot;:&quot;nextcloud&quot;,&quot;name&quot;:&quot;Home cloud&quot;,&quot;address&quot;:&quot;https:\/\/cloud.example.com&quot;,&quot;user&quot;:&quot;sam&quot;,&quot;folder&quot;:&quot;&quot;,&quot;port&quot;:0,&quot;extra&quot;:{}},{&quot;id&quot;:&quot;b2&quot;,&quot;type&quot;:&quot;ftp&quot;,&quot;name&quot;:&quot;NAS&quot;,&quot;address&quot;:&quot;192.168.1.10&quot;,&quot;user&quot;:&quot;sam&quot;,&quot;folder&quot;:&quot;\/share&quot;,&quot;port&quot;:21,&quot;extra&quot;:{&quot;ftps&quot;:false}}]</string>
+</map>
