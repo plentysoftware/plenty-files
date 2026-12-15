@@ -6,6 +6,8 @@
 
 ## Rust rewrite: part A, first pass (16 Dec)
 
+- Build green on `rust` at c25467c (run 49617410524: three debug APKs); Plenty Core `files-core` 627b78f, Check green (run 49604408079).
+
 - Outline: `/srv/plenty-inbox/4-Apps/Files/20261216 Plenty Files Rust outline 1.0.0.md` (copy in `docs/handovers/`).
 - Engine `crates/files` (30 tests: sorting and views as 0.20.4, paths in words and chips, kinds, settings rules, clouds and their cleaning, the clouds file and the bin entries written as 0.20.4's org.json, the Plenty Connect record, Clean's rules, zip-slip safety, rclone, server keys, e-book places, the takeover of 0.20.4's shared_prefs).
 - Logic `crates/logic` (10 tests: what's kept, the takeover end to end with the bin, listing, search, categories, recent files, copy and move a piece at a time, the bin as 0.20.4, the safe folder, Clean's look-through with duplicates by contents, Plenty Connect's settings record, Your data, Settings pages).
