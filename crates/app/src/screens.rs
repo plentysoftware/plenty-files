@@ -1644,8 +1644,10 @@ pub(crate) fn menu_picked(
         }
         ("editor", "share") => {
             if let Some((path, _)) = st.editor.clone() {
-                let _ =
-                    phone.share_paths(&[path.clone()], &kinds::mime_of(&kinds::extension(&path)));
+                let _ = phone.share_paths(
+                    std::slice::from_ref(&path),
+                    &kinds::mime_of(&kinds::extension(&path)),
+                );
             }
         }
         ("review", "all") | ("review", "none") => {
@@ -2600,8 +2602,10 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
         };
         match i {
             0 => {
-                let _ =
-                    phone.share_paths(&[path.clone()], &kinds::mime_of(&kinds::extension(&path)));
+                let _ = phone.share_paths(
+                    std::slice::from_ref(&path),
+                    &kinds::mime_of(&kinds::extension(&path)),
+                );
             }
             1 => file_info(&win, &mut s, phone.as_ref(), &path),
             _ => {

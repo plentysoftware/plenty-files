@@ -257,6 +257,9 @@ pub(crate) enum Place {
 /// What Undo puts back: files from the bin.
 pub(crate) type Undo = Vec<String>;
 
+/// The categories' sizes and the Download folder's, worked out away from the screen.
+pub(crate) type Sizes = Arc<Mutex<Option<(Vec<(files::kinds::Category, u64)>, u64)>>>;
+
 /// Everything on screen.
 pub(crate) struct Ui {
     pub(crate) k: Arc<Mutex<Kept>>,
@@ -265,7 +268,7 @@ pub(crate) struct Ui {
     pub(crate) here: Place,
     pub(crate) d: screens::FolderState,
     pub(crate) found: Vec<files_logic::fsops::Item>,
-    pub(crate) cats: Arc<Mutex<Option<(Vec<(files::kinds::Category, u64)>, u64)>>>,
+    pub(crate) cats: Sizes,
     pub(crate) clean: Arc<Mutex<Option<files_logic::cleaning::Found6>>>,
     pub(crate) looking: Arc<std::sync::atomic::AtomicBool>,
     pub(crate) review: Option<(files::clean::Kind, Vec<files::clean::Found>)>,
@@ -739,17 +742,6 @@ pub(crate) fn hand_in(win: &slint::Weak<FilesWindow>, tag: &str, got: Vec<Picked
 /// What [`hand_in`] handed.
 pub(crate) fn taken_in() -> Vec<Picked> {
     FILE_IN.with(|f| std::mem::take(&mut *f.borrow_mut()))
-}
-
-pub(crate) fn ask_password(win: &FilesWindow, title: &str, body: &str, main: &str) {
-    win.set_pw_title(title.into());
-    win.set_pw_body(body.into());
-    win.set_pw_label(w("plenty_protect_password").into());
-    win.set_pw_problem(SharedString::new());
-    win.set_pw_main(main.into());
-    win.set_pw_cancel(w("cancel").into());
-    win.set_pw_text(SharedString::new());
-    win.set_dialog(14);
 }
 
 type Life = RefCell<Option<Box<dyn Fn(bool)>>>;
