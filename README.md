@@ -338,15 +338,21 @@ Still stuck? [Open an issue](https://github.com/plentysoftware/plenty-files/issu
 
 ## Build
 
+From 0.21.0 Plenty Files is written in Rust on [Plenty Core](https://github.com/plentysoftware/plenty-core), with Slint for its screens (branch `rust` until it's released). The Build workflow (`.github/workflows/build.yml`) is the recipe:
+
 ```
 git clone --recurse-submodules https://github.com/plentysoftware/plenty-files
 cd plenty-files
-./gradlew :app:assembleFossDebug
+cargo test --workspace
+cd crates/app && cargo ndk --platform 26 -t arm64-v8a -o jniLibs build --release && cd ../..
+./gradlew -p android assembleDebug
 ```
+
+`crates/files` is the engine (sorting, paths, kinds, settings, saved clouds, Clean's rules, the takeover of 0.20.4's files), `crates/logic` the app logic, `crates/app` the screens and `android/` the manifest. The Kotlin app (0.20.4) stays in `app/` until the Rust one is released.
 
 ## Credits
 
-Built on [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) and [Fossify Commons](https://github.com/FossifyOrg/Commons). Nearby sharing speaks the open [LocalSend](https://localsend.org/) protocol. PDFs are changed with [PdfBox-Android](https://github.com/TomRoush/PdfBox-Android); network shares use [smbj](https://github.com/hierynomus/smbj), [SSHJ](https://github.com/hierynomus/sshj), [Apache Commons Net](https://commons.apache.org/proper/commons-net/) and [OkHttp](https://square.github.io/okhttp/); also [Bouncy Castle](https://www.bouncycastle.org/), [Zip4j](https://github.com/srikanth-lingala/zip4j), [ZXing](https://github.com/zxing/zxing) and AndroidX CameraX. Text in scans is read with [Tesseract](https://github.com/tesseract-ocr/tesseract) (through [Tesseract4Android](https://github.com/adaptech-cz/Tesseract4Android), with the [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) English model); archives are opened with [libarchive](https://www.libarchive.org/) (through [libarchive-android](https://github.com/zhanghai/libarchive-android)); songs and videos play with AndroidX Media3; Markdown is read with [commonmark-java](https://github.com/commonmark/commonmark-java). Thank you to everyone who made them.
+From 0.21.0: [Plenty Core](https://github.com/plentysoftware/plenty-core) and [Slint](https://slint.dev/) (GPL-3.0); nearby sharing speaks the open [LocalSend](https://localsend.org/) protocol; also serde_json, sha2, base64, unicode-normalization, jiff, rusqlite with SQLite, ureq and rustls, image, qrcode and zxing-android-embedded. Up to 0.20.4 it was built on [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) and [Fossify Commons](https://github.com/FossifyOrg/Commons), with PdfBox-Android, smbj, SSHJ, Apache Commons Net, OkHttp, Bouncy Castle, Zip4j, ZXing, CameraX, Tesseract, libarchive, Media3 and commonmark-java. Thank you to everyone who made them.
 
 ## Privacy
 
