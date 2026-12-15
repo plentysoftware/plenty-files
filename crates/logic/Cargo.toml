@@ -1,0 +1,22 @@
+[package]
+name = "files-logic"
+description = "Plenty Files' app logic without screens: what's kept, the takeover of 0.20.4 end to end, folders listed and sorted, copying and moving a piece at a time, the file bin with Undo, Clean's look through the phone, the safe folder's lock, Plenty Connect's settings record, Your data and Settings pages, all testable on a computer through the Phone trait"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+files = { path = "../files" }
+jiff = { version = "0.2", default-features = false, features = ["std", "tzdb-bundle-always"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+plenty-store = { path = "../../plenty-core/crates/plenty-store" }
+plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
+plenty-shell = { path = "../../plenty-core/crates/plenty-shell" }
+plenty-sync = { path = "../../plenty-core/crates/plenty-sync" }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true

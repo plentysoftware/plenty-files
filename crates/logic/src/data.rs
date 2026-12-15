@@ -1,0 +1,167 @@
+//! Your data (handover §6.9, §8): the settings file (every setting with 0.20.4's keys in one `Prefs`, with Plenty
+//! Core's shared settings; this phone's own never in it, and only known scanner choices taken from one), the clouds
+//! file both ways (exactly as 0.20.4), Transfer's parts, and What's stored. Passwords never go in any of them.
+
+use files::clouds::CloudAccount;
+use files::export;
+use serde_json::{json, Map, Value};
+
+use crate::keep::Kept;
+use crate::phone::{tz, Ids, Phone};
+
+/// The settings file's JSON: `{"plenty_settings": 1, "app": …, "Prefs": {…}}`.
+pub fn settings_json(k: &Kept) -> Value {
+    let mut prefs: Map<String, Value> = k.state.shared.to_prefs();
+    for (key, v) in files::settings::defaults() {
+        prefs.insert(key, v);
+    }
+    for (key, v) in &k.state.settings {
+        if !files::settings::is_this_phone_only(key) {
+            prefs.insert(key.clone(), v.clone());
+        }
+    }
+    json!({"plenty_settings": 1, "app": crate::APP_ID, "Prefs": prefs})
+}
+
+/// Takes settings from a settings file or another phone (never this phone's own, only known scanner choices).
+/// Returns how many were taken.
+pub fn take_settings(k: &mut Kept, v: &Value) -> usize {
+    let Some(p) = v.get("Prefs").and_then(Value::as_object) else {
+        return 0;
+    };
+    let mut n = 0;
+    let take = files::settings::to_take(p);
+    for (key, val) in &take {
+        if key == "plenty_secure_screen" || key == "plenty_screenshots_asked" {
+            continue;
+        }
+        let value = match val {
+            Value::Bool(b) => plenty_ui::settings::Value::Bool(*b),
+            Value::Number(x) => plenty_ui::settings::Value::Int(x.as_i64().unwrap_or(0)),
+            Value::String(s) => plenty_ui::settings::Value::Text(s.clone()),
+            _ => plenty_ui::settings::Value::Text(String::new()),
+        };
+        if k.state.shared.set(key, &value) {
+            n += 1;
+            continue;
+        }
+        let ours = files::settings::defaults().contains_key(key)
+            || key == files::settings::FAVORITES
+            || key == files::sort::SORT_ORDER
+            || key == files::sort::VIEW_TYPE
+            || key == files::settings::DISPLAY_FILE_NAMES;
+        if ours && k.state.settings.get(key) != Some(val) {
+            k.state.settings.insert(key.clone(), val.clone());
+            n += 1;
+        }
+    }
+    let _ = k.save_state();
+    n
+}
+
+/// The clouds file: its name and bytes, exactly as 0.20.4 writes it.
+pub fn export_clouds(k: &Kept, phone: &dyn Phone) -> (String, Vec<u8>) {
+    let z = jiff::Timestamp::from_millisecond(phone.now())
+        .map(|t| t.to_zoned(tz(phone)))
+        .ok();
+    let name = match z {
+        Some(z) => export::file_name(
+            i32::from(z.year()),
+            u32::try_from(z.month()).unwrap_or(1),
+            u32::try_from(z.day()).unwrap_or(1),
+            u32::try_from(z.hour()).unwrap_or(0),
+            u32::try_from(z.minute()).unwrap_or(0),
+        ),
+        None => "plenty-files-clouds.json".into(),
+    };
+    (name, export::write(&k.state.clouds))
+}
+
+/// Brings clouds in from a file: the ones this phone hasn't got, each asking for its password on first open.
+pub fn import_clouds(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> Result<String, String> {
+    let ids = Ids::new(phone);
+    let incoming = export::read(bytes, &mut ids.maker())?;
+    let new: Vec<CloudAccount> = files::clouds::take_in(&k.state.clouds, &incoming);
+    let n = new.len();
+    for c in new {
+        k.put_cloud(c);
+    }
+    let _ = k.save_state();
+    Ok(export::added_words(n))
+}
+
+/// Brings remotes in from an rclone.conf (each asks for its password on first open).
+pub fn import_rclone(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> String {
+    let ids = Ids::new(phone);
+    let text = if bytes.len() > files::rclone::MAX_FILE {
+        String::new()
+    } else {
+        String::from_utf8_lossy(bytes).into_owned()
+    };
+    let list = files::rclone::parse(&text, &mut ids.maker());
+    let n = list.len();
+    for c in list {
+        k.put_cloud(c);
+    }
+    let _ = k.save_state();
+    if n == 0 {
+        crate::w("c_rclone_none")
+    } else {
+        crate::fill("c_rclone_added", &[&n.to_string()])
+    }
+}
+
+/// What's stored on this phone, in words.
+pub fn whats_stored(k: &Kept) -> String {
+    let clouds = k.state.clouds.len();
+    let binned = k.bin().len();
+    format!(
+        "{} {}, {} in the recycle bin, {} favourites. Your files stay in your phone's own folders.",
+        clouds,
+        if clouds == 1 {
+            "saved cloud"
+        } else {
+            "saved clouds"
+        },
+        binned,
+        k.favourites().len()
+    )
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::fake::Fake;
+
+    #[test]
+    fn settings_file_and_clouds_file() {
+        let d = tempfile::tempdir().unwrap();
+        let phone = Fake::new(d.path().to_path_buf());
+        let mut k = Kept::open(&phone).unwrap();
+        k.set(files::settings::SHOW_HIDDEN, Value::Bool(true));
+        k.set(files::settings::HOME_FOLDER, Value::from("/mine"));
+        let f = settings_json(&k);
+        assert_eq!(f["Prefs"]["show_hidden"], true);
+        assert!(f["Prefs"].get("home_folder").is_none());
+        assert_eq!(f["Prefs"]["plenty_files_scan_format"], "pdf");
+        let mut other = Kept::open_in(&d.path().join("other")).unwrap();
+        let n = take_settings(
+            &mut other,
+            &json!({"Prefs": {"show_hidden": true, "home_folder": "/x", "plenty_files_scan_page": "huge"}}),
+        );
+        assert_eq!(n, 1);
+        assert!(other.on(files::settings::SHOW_HIDDEN));
+        let text = r#"{"app":"plenty-files","version":1,"clouds":[{"id":"c1","type":"webdav","name":"D","address":"https://d","user":"","folder":"","port":0,"extra":{}}]}"#;
+        assert!(import_clouds(&mut k, &phone, text.as_bytes())
+            .unwrap()
+            .starts_with("Added 1"));
+        assert_eq!(
+            import_clouds(&mut k, &phone, text.as_bytes()).unwrap(),
+            "Your saved clouds were already on this phone."
+        );
+        let (name, bytes) = export_clouds(&k, &phone);
+        assert!(name.starts_with("plenty-files-clouds-2026-12-"));
+        assert!(String::from_utf8(bytes).unwrap().contains("\"id\": \"c1\""));
+        assert!(import_rclone(&mut k, &phone, b"[n]\ntype = sftp\nhost = h\n").contains('1'));
+    }
+}
