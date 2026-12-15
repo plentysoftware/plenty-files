@@ -1567,7 +1567,7 @@ fn wire_settings(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhon
         });
     }
     on!(win, st, phone, on_bin_restored, |i| {
-        let mut s = take!(st);
+        let s = take!(st);
         let id = s
             .t()
             .bin()
