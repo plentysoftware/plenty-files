@@ -16,10 +16,10 @@ jobs:
   household:
     uses: plentysoftware/plenty-apps/.github/workflows/household.yml@main
     with:
-      build: ':app:checkDebug'
+      build: '-p android :app:checkDebug'
       apk: 'android/app/build/outputs/apk/debug'
-      dir: 'android'
-      release-build: ':app:checkRelease'
+      dir: '.'
+      release-build: '-p android :app:checkRelease'
       release-apk: 'android/app/build/outputs/apk/release'
       shared: 'plenty-apps'
       variants: '["debug", "release"]'
