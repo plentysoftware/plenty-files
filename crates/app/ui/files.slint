@@ -6,6 +6,7 @@
 
 import { PlentyTheme, PlentyWindow, ColourPicker, LockScreen, FirstOpen, TextBox, Chip, SettingsList, SettingsSectionData, SettingsRowData, TopBar, BottomBar, Tab, Card, Dialog, Choice, Message, SettingsPage, IconButton, PlentyMenu, MenuItem, RecycleBin, BinItem, ScreenshotBlocked, Row, Button, MainAction, SectionTitle, EmptyScreen, SendOnceDialog, JoinScreen, QrCode, ZoomPicture, Switch, SwitchRow, FormScreen, SelectBar, BarAction } from "@plenty/plenty.slint";
 import { ScrollView, TextEdit } from "std-widgets.slint";
+export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, MenuItem, Tab }
 
 // a file or folder in a list: its name, the line under it, its icon in a coloured square, chosen while selecting
 export struct FItem { name: string, line: string, icon: image, tint: color, chosen: bool, thumb: image, has-thumb: bool }
@@ -205,7 +206,7 @@ component IconRows inherits Card {
                 }
                 TouchArea { clicked => { root.tapped(i); } }
             }
-            if r.button != "": Button { label: r.button; y: (parent.height - self.height) / 2; clicked => { root.button(i); } }
+            if r.button != "": VerticalLayout { alignment: center; Button { label: r.button; clicked => { root.button(i); } } }
         }
     }
 }
