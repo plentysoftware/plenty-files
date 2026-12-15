@@ -26,7 +26,6 @@ use files::kinds;
 use files::localsend::Peer;
 use files::settings as keys;
 use files_logic::nearby::{self, Nearby, Outgoing, Receiving, SendProblem};
-use files_logic::phone::Phone as _;
 use files_logic::{fill, w};
 use plenty_pdf::pages::{self as pp, Hit, Pick};
 use slint::{ComponentHandle, Image, ModelRc, SharedString, VecModel};
@@ -1172,7 +1171,7 @@ pub(crate) fn draw_page(win: &FilesWindow, phone: &dyn AppPhone, path: &str, pag
     let weak = win.as_weak();
     let p = path.to_string();
     std::thread::spawn(move || {
-        if let Some((wd, ht, px)) = d(&p, page, 1440) {
+        if let Some((wd, ht, px)) = d(p.as_str(), page, 1440) {
             finish(&weak, Done::Page(p, page, wd, ht, px));
         }
     });
@@ -1285,7 +1284,7 @@ fn open_pages(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
         let weak = win.as_weak();
         std::thread::spawn(move || {
             for i in 0..n.min(500) {
-                if let Some((wd, ht, px)) = d(&path, i, 120) {
+                if let Some((wd, ht, px)) = d(path.as_str(), i, 120) {
                     finish(&weak, Done::Thumb(i, wd, ht, px));
                 }
             }
@@ -1410,7 +1409,7 @@ pub(crate) fn menu_picked(
                 show_work(win, st, phone, b, page);
             }
         }
-        ("t:pdf", "save") | ("t:pdf", "save_copy") => save_pdf(win, st, v == "save_copy"),
+        ("t:pdf", "save") | ("t:pdf", "save_copy") => save_pdf(win, st, phone, v == "save_copy"),
         _ => return false,
     }
     true
@@ -1515,7 +1514,7 @@ fn split(
     });
 }
 
-fn save_pdf(win: &FilesWindow, st: &mut Ui, copy: bool) {
+fn save_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, copy: bool) {
     let Some(p) = st.t3.pdf.as_ref() else { return };
     let (work, original) = (p.work.clone(), p.original.clone());
     let to = if copy {
@@ -1527,6 +1526,11 @@ fn save_pdf(win: &FilesWindow, st: &mut Ui, copy: bool) {
     } else {
         PathBuf::from(&original)
     };
+    // the old version goes to the bin, as 0.20.4 did (where the drive has one)
+    if !copy && st.t().state.shared.use_bin {
+        let mut t = st.t();
+        let _ = files_logic::fsops::to_bin(&mut t, phone, std::slice::from_ref(&original));
+    }
     win.set_busy(true);
     win.set_busy_line(w("pdf_working").into());
     let weak = win.as_weak();
@@ -1683,7 +1687,12 @@ pub(crate) fn confirmed(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, wh
             }
         }
         "t:pages_keep" => pages_done(win, st, phone),
-        "t:pdf_leave" => save_pdf(win, st, false),
+        "t:pdf_leave" => {
+            // saved away from the screen with what it needs; the PDF closes now
+            save_pdf(win, st, phone, false);
+            st.t3.pdf = None;
+            go_back(win, st, phone);
+        }
         _ => return false,
     }
     true

@@ -9,7 +9,6 @@ use std::cell::RefCell;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::Arc;
 
-use files_logic::phone::Phone as _;
 use files_logic::{fill, w};
 use plenty_sync::family::PairOffer;
 use plenty_sync::phone::keep::Lock;

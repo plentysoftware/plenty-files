@@ -90,6 +90,11 @@ pub fn credits() -> Vec<String> {
         "sevenz-rust2 (Apache-2.0); bzip2 with libbz2-rs-sys (MIT or Apache-2.0; bzip2 licence)",
         "quick-xml (MIT) and csv (MIT or Unlicense)",
         "pulldown-cmark and pdf-writer (MIT or Apache-2.0)",
+        "lopdf (MIT)",
+        "russh and russh-sftp (Apache-2.0), with tokio (MIT)",
+        "suppaftp (MIT or Apache-2.0) and webpki-roots (CDLA-Permissive-2.0 or MPL-2.0)",
+        "rcgen and socket2 (MIT or Apache-2.0), ring (ISC and others)",
+        "symphonia (MPL-2.0), for playing songs",
     ]
     .iter()
     .map(|s| (*s).to_string())
