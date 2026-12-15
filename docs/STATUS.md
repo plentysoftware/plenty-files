@@ -4,23 +4,21 @@
 
 ## Version
 
-0.20.4 (beta) released. Rust rewrite on branch `rust`: 0.21.0, VERSION_CODE 23 (APKs 231 to 233), Plenty Core on `files-core`.
+0.20.4 (beta) released. Rust rewrite on branch `rust`: 0.21.0, VERSION_CODE 23 (APKs 231 to 233), Plenty Core on `files-core` (Core 0.21.0 merged in).
 
 ## Rust rewrite: part A (16 Dec)
 
+- **Third pass (16 Dec):** Build green on `rust` at cf2281f (run 49649758983); Plenty Core `files-core` c235bdc, Check green (run 49640073502). Screens (run 49653068215) and Household (run 49653075779) started by hand on `rust`.
+  - Core: origin/main (0.21.0) merged into `files-core` (e50559d); `plenty-pdf` gains page work behind its `pages` feature (lopdf: arrange, turn, extract, merge, each page's words, find, page ranges).
+  - Engine (43 tests): the Receive QR code (`plentyfiles://receive?…`, 0.20.4's), a file's SHA-256 from LocalSend senders, SSH server keys encoded as Java did (0.20.4's trusted fingerprints still match). Logic (23 tests): `nearby.rs` (LocalSend's HTTPS server on rustls, this phone's certificate, multicast discovery and announce, receiving with the person asked and each file checked, sending with the fingerprint checked), `places.rs` (SFTP on russh, FTP/FTPS on suppaftp, another app's folder through the shell's `DocTree`), `devices.rs` (Other ways to sync's one settings record).
+  - App (`third.rs`, `othersync.rs`): phones nearby on the Share tab, Send to a phone nearby (selection's More), Receive (asks about each sender; My code, Waiting for you, Folder), QR code sending; songs play in Files (plenty-audio); PDF Tools (Find, Pages, Turn this page, Remove this page, Add another PDF, Split, Undo, Save changes, Save as a copy), pages drawn away from the screen's thread; SFTP's Check this server; Add a cloud › Another app's folder; Settings › Other ways to sync (pairing, folder sync), as Recipes.
 - **Second pass:** Build green on `rust` at cbf3600 (run 49635400525: three debug APKs); Plenty Core `files-core` de8ebd2, Check green (run 49630503205). First pass: c25467c (run 49617410524), Core 627b78f.
 - Outline: `/srv/plenty-inbox/4-Apps/Files/20261216 Plenty Files Rust outline 1.0.0.md` (copy in `docs/handovers/`).
 - Engine `crates/files` (40 tests): the first pass's, plus the reading view's documents (Word, Excel, PowerPoint, OpenDocument, EPUB, RTF, CSV, web pages), WebDAV and S3 requests and answers (S3 Signature V4), search inside documents' index, Nearby's LocalSend v2 messages.
 - Logic `crates/logic` (16 tests): the first pass's, plus Zip and Unzip and other archives (7z, tar, gz, bz2, xz, zst; nothing written outside the folder, links never followed, free space checked; AES-256 zips), browsing WebDAV and S3 over Plenty Core's network (plain http only at home), Send through Plenty Connect and parcels waiting (0.20.4's inbox key kept), search inside documents, Transfer between devices.
 - App `crates/app` (`more.rs` is the second pass): the reading view with find and chapters (e-books open where you were up to), PDF pages (Previous, Next, Go to page), inside an archive (open a file, Take out everything; a locked one asks its password), Zip and Compress with a password, browsing a cloud (open, Upload, New folder, Save to Downloads, Rename, Delete), the scanner (Plenty Core's) and Save scan (PDF, JPEG or PNG; the words too as a .txt, by Plenty Core's text reader), Send through Plenty Connect, Waiting for you (Share's Receive), choosing files for another app (GET_CONTENT, PICK, CREATE_DOCUMENT, ringtones), files shared into Files (save in a folder or send on), search inside documents on Browse, the grid's picture thumbnails, File arrived, Transfer between devices (file, share, phone nearby, both ways). Back twice now leaves on the second press (it took three).
 - Plenty Core `files-core`: the shell's `storage` (first pass), the shell's `reply` (new), `plenty_sync::parcels` (Gallery's, copied unchanged). Core `main` is now 0.21.0 (Voice Recorder's); `files-core` is on 0.20.0, for the main session to merge.
-- **Not in yet (third pass or part B):** Nearby (LocalSend sending and receiving: the messages are in the engine; the HTTPS server and multicast aren't), QR, Other ways to sync (settings only), browsing SFTP, FTP and another app's folder (their details are kept; they say opening comes next), PDF page work and find in PDFs (PDFs are found by name), progress notifications for long copies.
-
-## Paused (third pass of part A, 16 Dec): where it is
-
-- **Done:** Plenty Core `files-core` has Core 0.21.0 merged in (e50559d, the shell's lib.rs conflict kept both sides) and `plenty-pdf`'s page work behind its `pages` feature (c235bdc: arrange, turn, extract, merge, each page's words, find, page ranges, on lopdf; its tests pass here; Check runs it). The app's `plenty-core` submodule points at c235bdc.
-- **Decided:** 0.20.4 played songs itself (ExoPlayer in `MediaActivity`), so songs will play in Files through `plenty-audio` and the shell's speaker (as Voice Recorder's player); videos stay with the phone's own player.
-- **Next, in order:** (1) logic `nearby.rs`: LocalSend's HTTPS server (rustls, a certificate made with rcgen, kept in the app's own folder), multicast discovery and announce (socket2; the multicast lock by the shell's `nearby::Wifi::advertise(&[], 0)`), receive with the person asked, send with the fingerprint checked; the QR text `plentyfiles://receive?h=…&p=…&f=…&n=…` in the engine; (2) remote places SFTP (russh with ring, russh-sftp), FTP/FTPS (suppaftp `rustls-ring`), another app's folder (the shell's `DocTree`); (3) logic `devices.rs` and app `othersync.rs` from Recipes' (the one `settings` record, 0.20.4's SettingsSource); (4) the app's screens for all of it, the PDF tools (Pages, Turn, Remove, Merge, Split, Find) and the song player; (5) push, Build and Check green, the screens and household workflows, then STATUS, README, release note, card, log.
+- **Not in yet (part B):** progress notifications for long copies; SMB and PDF marking up are held.
 
 ## Decisions made for Declan
 
@@ -29,12 +27,17 @@
 - 16 Dec: cloud passwords stay where 0.20.4 sealed them (`plenty_files_secrets`), read through Plenty Core's `secret::Sealed`: nothing moved, nothing to retype. The parcels' inbox key too (`secret_parcel_inbox_private`).
 - 16 Dec: the clouds file says `"app":"plenty-files"` as 0.20.4 writes it (the handover said "files").
 - 16 Dec: Storage and clouds are cards one under another; Browse's eight categories in a 3-column grid.
-- 16 Dec (second pass): songs and videos open in the phone's own player (answer 48), until Music's player pieces are on Plenty Core's main; then Files uses them.
+- 16 Dec (third pass): 0.20.4 played songs itself (Media3), so songs play in Files through Plenty Core's `plenty-audio` and the shell's speaker (Play, Back 10 s, Ahead 10 s, Share, Open with); videos open in the phone's own player (answer 48).
 - 16 Dec: RAR, ISO and CAB open in another app (no free Rust reader for RAR; unrar's licence isn't free software). Zip, 7z, tar, gz, bz2, xz and zst open in Files.
 - 16 Dec: a zip with a password is AES-256 (0.20.4's zip4j could do either); zips locked the old way still open.
 - 16 Dec: libbzip2's own licence (BSD-style, GPL-compatible) allowed in `deny.toml`, for .bz2 and 7z.
 - 16 Dec: Save scan asks the name (it starts as "Scan 2026-12-16 09.30") and saves as the Scan settings say; Read the words saves a .txt beside the scan.
-- 16 Dec: Share's Receive opens Waiting for you (parcels through Plenty Connect) until Nearby is in.
+- 16 Dec (third pass): Receive is a screen of its own: phones nearby may send while it's open (each sender asked, "Take them" or "No thanks"), with My code, Waiting for you (parcels) and Folder. Files go to Settings › Sharing's folder, else Download/Plenty Files (0.20.4's).
+- 16 Dec (third pass): Nearby gets a new certificate, kept in the app's own folder (0.20.4's `files/localsend.p12` is left where it is): phones nearby see this phone's new fingerprint once. A LocalSend phone that wants a PIN is told to turn it off (0.20.4 couldn't send a PIN either).
+- 16 Dec (third pass): Send to a phone nearby is in the selection's More menu; tapping a phone on the Share tab (or scanning its code) opens the files to choose from first.
+- 16 Dec (third pass): PDF Pages picks pages by tapping and moves them with Earlier and Later (no dragging in the list yet); Done or Throw away changes on leaving. Save changes puts the old file in the bin (as 0.20.4), Save as a copy writes "name (edited).pdf" beside it.
+- 16 Dec (third pass): SFTP server keys are checked as 0.20.4 kept them (over Java's encoding of the key), so servers trusted before stay trusted; a new one asks Check this server, a changed one warns first.
+- 16 Dec (third pass): Other ways to sync syncs the one settings record 0.20.4 did (`settings`/`settings`, app key `files`), never clouds or files.
 - 16 Dec: Transfer between devices carries the settings file and the clouds file in Plenty Core's Export everything (no passwords inside, so it isn't locked).
 - 16 Dec: File arrived uses a new channel, `files_arrived` (0.20.4 had no notifications of its own).
 - 16 Dec: a PDF page is drawn when it's shown (Android's renderer, one page at a time), 1,440 pixels wide.
@@ -45,6 +48,12 @@
 - PDF marking up (PDFium, answer 48): after reading, find and page work are checked on the Pixel.
 
 ## Part B checks first
+
+- Phones nearby: the Share tab lists another Plenty Files phone and the LocalSend app; send both ways (Receive asks, the file lands in Download/Plenty Files); My code scanned from the other phone's QR code way; a phone with Receive closed refuses.
+- Songs: an MP3, an M4A and a FLAC play, pause, skip; leaving stops; headphones out pauses.
+- PDF Tools: Find, Pages (turn, Earlier/Later, remove, Done), Turn this page, Remove this page, Add another PDF (from Downloads), Split (every page, 1-2), Undo, Save changes (old one in the bin), Save as a copy; pages come in smoothly.
+- SFTP (Check this server, then browse, upload, rename, delete), FTP at home, FTPS out; Add a cloud › Another app's folder (Google Drive or a USB stick) browses and saves.
+- Other ways to sync: pair with a phone still on 0.20.4 and with this build; folder sync; a settings change arrives on the other phone.
 
 - The update over 0.20.4: settings, favourites, per-folder sorts, clouds (no password retyped), the bin's files back where they were, the safe folder untouched.
 - Choosing a file from another app (Gmail's attach, a ringtone, CREATE_DOCUMENT from a notes app): it opens Files, hands the file back and closes; Back at the top cancels.
