@@ -16,6 +16,12 @@
 - Plenty Core `files-core`: the shell's `storage` (first pass), the shell's `reply` (new), `plenty_sync::parcels` (Gallery's, copied unchanged). Core `main` is now 0.21.0 (Voice Recorder's); `files-core` is on 0.20.0, for the main session to merge.
 - **Not in yet (third pass or part B):** Nearby (LocalSend sending and receiving: the messages are in the engine; the HTTPS server and multicast aren't), QR, Other ways to sync (settings only), browsing SFTP, FTP and another app's folder (their details are kept; they say opening comes next), PDF page work and find in PDFs (PDFs are found by name), progress notifications for long copies.
 
+## Paused (third pass of part A, 16 Dec): where it is
+
+- **Done:** Plenty Core `files-core` has Core 0.21.0 merged in (e50559d, the shell's lib.rs conflict kept both sides) and `plenty-pdf`'s page work behind its `pages` feature (c235bdc: arrange, turn, extract, merge, each page's words, find, page ranges, on lopdf; its tests pass here; Check runs it). The app's `plenty-core` submodule points at c235bdc.
+- **Decided:** 0.20.4 played songs itself (ExoPlayer in `MediaActivity`), so songs will play in Files through `plenty-audio` and the shell's speaker (as Voice Recorder's player); videos stay with the phone's own player.
+- **Next, in order:** (1) logic `nearby.rs`: LocalSend's HTTPS server (rustls, a certificate made with rcgen, kept in the app's own folder), multicast discovery and announce (socket2; the multicast lock by the shell's `nearby::Wifi::advertise(&[], 0)`), receive with the person asked, send with the fingerprint checked; the QR text `plentyfiles://receive?h=…&p=…&f=…&n=…` in the engine; (2) remote places SFTP (russh with ring, russh-sftp), FTP/FTPS (suppaftp `rustls-ring`), another app's folder (the shell's `DocTree`); (3) logic `devices.rs` and app `othersync.rs` from Recipes' (the one `settings` record, 0.20.4's SettingsSource); (4) the app's screens for all of it, the PDF tools (Pages, Turn, Remove, Merge, Split, Find) and the song player; (5) push, Build and Check green, the screens and household workflows, then STATUS, README, release note, card, log.
+
 ## Decisions made for Declan
 
 - 16 Dec: Recent files are back (answer 69), a chip beside Favourites, Safe folder and Bin.
