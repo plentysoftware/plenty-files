@@ -1,14 +1,133 @@
-# household-rust-release: failure
+# household-rust-release: success
 
-- commit: cf2281f0087790bed4f4a9d750176af9cc1b6bb4
+- commit: 67d8a6e3b53064e957c2b59ca863b45081c261e5
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/49653075779
-- time: 2026-12-15T21:36:34Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/49654017452
+- time: 2026-12-15T23:33:10Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-/home/runner/work/_temp/2b5f8ad2-e4b0-4e9c-a7d1-e881155872a3.sh: line 4: ./gradlew: No such file or directory
+- Settings > Clean > Apps, 0 B > View: changed something on the page
+- Settings > Clean > Favourites: opened a new screen
+- Settings > Clean > Recent files: opened a new screen
+- Settings > Clean > Recent files > ui.xml, 10.3 kB · 15 December: opened a new screen
+- Settings > Clean > Recent files > plenty-shot.png, 0 B · 15 December: opened a new screen
+- Settings > Clean > Safe folder: changed something on the page
+- Settings > Clean > Bin: opened a new screen
+- Settings > Clean > Bin > Use the recycle bin: changed something on the page
+- Settings > Clean > Scan: opened a new screen
+- Settings > Clean > Scan > Take the picture by itself: changed something on the page
+- Settings > Clean > Scan > Look, Auto: opened a new screen
+- Settings > Clean > Scan > Save as, PDF: changed something on the page
+- Settings > Clean > Scan > Searchable text: **nothing happened**
+- Settings > Clean > Scan > Page size, A4: changed something on the page
+- Settings > Clean > Scan > Save scans to, This phone › Documents › Scans: changed something on the page
+- Settings > Clean > Recycle bin: opened a new screen
+- Settings > Clean > Recycle bin > Use the recycle bin: changed something on the page
+- Settings > Clean > Accounts and clouds: opened a new screen
+- Settings > Clean > Accounts and clouds > Add a cloud or share: opened a new screen
+- Settings > Clean > Browsing: opened a new screen
+- Settings > Clean > Browsing > Show hidden files: changed something on the page
+- Settings > Clean > Browsing > Home folder, This phone: opened a new screen
+- Settings > Clean > Browsing > Search inside documents: changed something on the page
+- Settings > Clean > Browsing > Open documents in Plenty Files: changed something on the page
+- Settings > Clean > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
+- Settings > Clean > Scanner: opened a new screen
+- Settings > Clean > Scanner > Take the picture by itself: changed something on the page
+- Settings > Clean > Scanner > Look, Auto: opened a new screen
+- Settings > Clean > Scanner > Save as, PDF: changed something on the page
+- Settings > Clean > Scanner > Searchable text: **nothing happened**
+- Settings > Clean > Scanner > Page size, A4: changed something on the page
+- Settings > Clean > Scanner > Save scans to, This phone › Documents › Scans: changed something on the page
+- Settings > Clean > Sharing: opened a new screen
+- Settings > Clean > Sharing > This phone's name, Google sdk_gphone64_x86_64: changed something on the page
+- Settings > Clean > Sharing > Visible to phones nearby: changed something on the page
+- Settings > Clean > Sharing > Work with LocalSend: changed something on the page
+- Settings > Clean > Sharing > Save received files to, This phone › Download › Plenty Files: changed something on the page
+- Settings > Clean > Format: opened a new screen
+- Settings > Clean > Format > Units, Region default: Imperial: changed something on the page
+- Settings > Clean > Format > Temperature, Region default: Fahrenheit (°F): changed something on the page
+- Settings > Clean > Format > Currency, Region default: USD: changed something on the page
+- Settings > Clean > Format > Thousands marks, $1,234.00: changed something on the page
+- Settings > Clean > Format > Date format, Region default: 12/15/2026: changed something on the page
+- Settings > Clean > Format > Time format, Region default: 12-hour: changed something on the page
+- Settings > Clean > Format > First day of the week, Region default: Sunday: changed something on the page
+- Settings > Scanner: opened a new screen
+- Settings > Scanner > Take the picture by itself: changed something on the page
+- Settings > Scanner > Look, Auto: opened a new screen
+- Settings > Scanner > Look, Auto > Take the picture by itself: **nothing happened**
+- Settings > Scanner > Look, Auto > Auto: **nothing happened**
+- Settings > Scanner > Look, Auto > Colour: changed something on the page
+- Settings > Scanner > Look, Auto > Grey: changed something on the page
+- Settings > Scanner > Look, Auto > Save as, PDF: changed something on the page
+- Settings > Scanner > Look, Auto > B&W: changed something on the page
+- Settings > Scanner > Look, Auto > Searchable text: changed something on the page
+- Settings > Scanner > Look, Auto > Cancel: changed something on the page
+- Settings > Scanner > Look, Auto > Page size, A4: changed something on the page
+- Settings > Scanner > Look, Auto > Save scans to, This phone › Documents › Scans: changed something on the page
+- Settings > Scanner > Save as, PDF: opened a new screen
+- Settings > Scanner > Save as, PDF > Take the picture by itself: **nothing happened**
+- Settings > Scanner > Save as, PDF > PDF: **nothing happened**
+- Settings > Scanner > Save as, PDF > Look, Auto: **nothing happened**
+- Settings > Scanner > Save as, PDF > Picture (JPG): changed something on the page
+- Settings > Scanner > Save as, PDF > Picture (PNG): changed something on the page
+- Settings > Scanner > Save as, PDF > Searchable text: changed something on the page
+- Settings > Scanner > Save as, PDF > Page size, A4: changed something on the page
+- Settings > Scanner > Save as, PDF > Save scans to, This phone › Documents › Scans: changed something on the page
+- Settings > Scanner > Searchable text: changed something on the page
+- Settings > Scanner > Page size, A4: changed something on the page
+- Settings > Scanner > Save scans to, This phone › Documents › Scans: changed something on the page
+- Settings > Sharing: opened a new screen
+- Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64: changed something on the page
+- Settings > Sharing > Visible to phones nearby: changed something on the page
+- Settings > Sharing > Work with LocalSend: changed something on the page
+- Settings > Sharing > Save received files to, This phone › Download › Plenty Files: changed something on the page
+- Settings > Safe folder: opened a new screen
+- Settings > Safe folder > Open the safe folder: changed something on the page
+- Settings > Notifications: opened a new screen
+- Settings > Notifications > Copying and moving. How a long copy or move is going: **nothing happened**
+- Settings > Notifications > Copying and moving: **nothing happened**
+- Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
+- Settings > Notifications > File arrived: **nothing happened**
+- Settings > Notifications > Notification settings: opened another app (com.android.settings)
+- Settings > Format: opened a new screen
+- Settings > Format > Units, Region default: Imperial: changed something on the page
+- Settings > Format > Temperature, Region default: Fahrenheit (°F): changed something on the page
+- Settings > Format > Currency, Region default: USD: changed something on the page
+- Settings > Format > Thousands marks, $1,234.00: changed something on the page
+- Settings > Format > Date format, Region default: 12/15/2026: changed something on the page
+- Settings > Format > Time format, Region default: 12-hour: changed something on the page
+- Settings > Format > First day of the week, Region default: Sunday: changed something on the page
+- Settings > Privacy and security: opened a new screen
+- Settings > Privacy and security > App lock, Off: opened a new screen
+- Settings > Privacy and security > App lock, Off > Pattern: opened a new screen
+- Settings > Privacy and security > App lock, Off > OK: opened a new screen
+- Settings > Privacy and security > App lock, Off > Settings: opened a new screen
+- Settings > Privacy and security > App lock, Off > Downloads, 0 B: opened a new screen
+- Settings > Privacy and security > App lock, Off > Images, 0 B: opened a new screen
+- Settings > Privacy and security > App lock, Off > Videos, 0 B: opened a new screen
+- Settings > Privacy and security > App lock, Off > Audio, 0 B: opened a new screen
+- Settings > Privacy and security > App lock, Off > Documents, 5.3 kB: opened a new screen
+- Settings > Privacy and security > App lock, Off > Apps, 0 B: opened a new screen
+- Settings > Privacy and security > App lock, Off > Favourites: opened a new screen
+- Settings > Privacy and security > App lock, Off > Recent files: opened a new screen
+- Settings > Privacy and security > App lock, Off > Safe folder: changed something on the page
+- Settings > Privacy and security > App lock, Off > Bin: opened a new screen
+- Settings > Privacy and security > App lock, Off > This phone, 4.9 GB free: opened a new screen
+- Settings > Privacy and security > App lock, Off > Add a cloud or share: opened a new screen
+- Settings > Privacy and security > App lock, Off > New: changed something on the page
+- Settings > Privacy and security > App lock, Off > Clean: changed something on the page
+- Settings > Privacy and security > App lock, Off > Browse: opened a new screen
+- Settings > Privacy and security > App lock, Off > Scan: opened a new screen
+- Settings > Privacy and security > App lock, Off > Share: opened a new screen
+
+## Scenarios (checked on the server)
+
+- first install, after the Plenty Connect app: {"devices": [["s1:6G2IEnzwfcVWpzHqcrh1HYuaHm3_eXuh0wW65q0OnhbGxdQy1w", "dev_QMcC0ZF8.", "removed", null], ["s1:XqtaAPsbJHHFE8YONatRcfoImljJsidf0nteNTrPGzvSDXDGnr0", "dev_J0I9BQsD.", "on", null], ["s1:jApIMfVQSneyBZZXHytX5Plar8Jfg521pTEYBQ6StK88H6SH4JnQwHj0aDY9dy3cQ0cSklUU", "dev_DZMaRBsd.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:6G2IEnzwfcVWpzHqcrh1HYuaHm3_eXuh0wW65q0OnhbGxdQy1w", "dev_QMcC0ZF8.", "removed", null], ["s1:XqtaAPsbJHHFE8YONatRcfoImljJsidf0nteNTrPGzvSDXDGnr0", "dev_J0I9BQsD.", "on", null], ["s1:jApIMfVQSneyBZZXHytX5Plar8Jfg521pTEYBQ6StK88H6SH4JnQwHj0aDY9dy3cQ0cSklUU", "dev_DZMaRBsd.", "removed", "dev_GC0KQH4rY5K3"], ["s1:jApIMfVQSneyBZZXHytX5Plar8Jfg521pTEYBQ6StK88H6SH4JnQwHj0aDY9dy3cQ0cSklUU", "dev_GC0KQH4r.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:6G2IEnzwfcVWpzHqcrh1HYuaHm3_eXuh0wW65q0OnhbGxdQy1w", "dev_QMcC0ZF8.", "removed", null], ["s1:XqtaAPsbJHHFE8YONatRcfoImljJsidf0nteNTrPGzvSDXDGnr0", "dev_J0I9BQsD.", "on", null], ["s1:jApIMfVQSneyBZZXHytX5Plar8Jfg521pTEYBQ6StK88H6SH4JnQwHj0aDY9dy3cQ0cSklUU", "dev_DZMaRBsd.", "removed", "dev_GC0KQH4rY5K3"], ["s1:jApIMfVQSneyBZZXHytX5Plar8Jfg521pTEYBQ6StK88H6SH4JnQwHj0aDY9dy3cQ0cSklUU", "dev_GC0KQH4r.", "on", null], ["s1:jApIMfVQSneyBZZXHytX5Plar8Jfg521pTEYBQ6StK88H6SH4JnQwHj0aDY9dy3cQ0cSklUU", "dev_JZ0QPm3-.", "on", null]], "records": {"settings": {"(other)": 1}}}
+202 problems
 ```
