@@ -1,0 +1,14 @@
+{
+  "about": "The rewrite's new words (design handover §4, §5, §7), never replacing one of 0.20.4's.",
+  "words": {
+    "fn_search_place": "Search %s",
+    "fn_clean_large_body": "%1$d files over %2$s you haven't opened in 3 months (%3$s).",
+    "fn_clean_screens_body": "%1$d screenshots older than %2$s days (%3$s).",
+    "fn_clean_downloads_body": "%1$d downloads older than %2$s days (%3$s).",
+    "fn_copies#one": "%d copy",
+    "fn_copies#other": "%d copies",
+    "fn_items#one": "%d item",
+    "fn_items#other": "%d items",
+    "fn_folder": "Folder"
+  }
+}

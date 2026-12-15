@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="show_hidden" value="true" />
+    <boolean name="press_back_twice" value="false" />
+    <string name="home_folder">/storage/emulated/0/Download</string>
+    <int name="sort_order" value="32769" />
+    <int name="sort_folder_/storage/emulated/0/download" value="1028" />
+    <int name="view_type" value="2" />
+    <int name="view_type_folder_/storage/emulated/0/dcim" value="1" />
+    <int name="file_column_cnt" value="3" />
+    <set name="favorites">
+        <string>/storage/emulated/0/Download</string>
+        <string>/storage/emulated/0/DCIM</string>
+    </set>
+    <boolean name="plenty_files_search_inside" value="false" />
+    <int name="plenty_files_large_mb" value="250" />
+    <string name="plenty_files_scan_format">png</string>
+    <string name="plenty_files_scan_look">GREY</string>
+    <string name="plenty_files_share_name">Kitchen tablet</string>
+    <float name="editor_text_zoom" value="1.5" />
+</map>

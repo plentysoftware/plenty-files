@@ -1,0 +1,19 @@
+[package]
+name = "files"
+description = "Plenty Files' engine: sorting and views exactly as 0.20.4, paths and path chips in words, kinds of file and categories, sizes, every setting with its rules, saved clouds and their cleaning, the clouds file, the Plenty Connect record, Clean's rules, archive path safety, rclone's config, the file bin's entries, File info, server keys, e-book places, and the takeover of 0.20.4's files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+base64 = "0.22"
+unicode-normalization = "0.1"
+plenty-store = { path = "../../plenty-core/crates/plenty-store" }
+
+[dev-dependencies]
+regex = "1"
+
+[lints]
+workspace = true

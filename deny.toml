@@ -1,0 +1,40 @@
+# Licences allowed in Plenty Files (checked by the Build workflow: `cargo deny check licenses`, for the engine and
+# logic workspace and for the app). Plenty Files is GPL-3.0-or-later, so anything compatible with it may come in.
+# The text reader's models aren't crates: they're CC BY-SA 4.0 (ocrs-models), credited in About and the README.
+[graph]
+targets = [
+    "aarch64-linux-android",
+    "armv7-linux-androideabi",
+    "x86_64-linux-android",
+    "x86_64-unknown-linux-gnu",
+]
+
+[licenses]
+confidence-threshold = 0.8
+allow = [
+    "MIT",
+    "MIT-0",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "0BSD",
+    "Zlib",
+    "Unlicense",
+    "Unicode-3.0",
+    "Unicode-DFS-2016",
+    "CC0-1.0",
+    "BSL-1.0",
+    "MPL-2.0",
+    "CDLA-Permissive-2.0",
+    "OFL-1.1",
+    "GPL-3.0-only",
+    "GPL-3.0-or-later",
+    "LicenseRef-Slint-Royalty-free-2.0",
+    "LicenseRef-Slint-Software-3.0",
+]
+
+[licenses.private]
+# our own crates (Plenty Core's and Recipes'): GPL-3.0
+ignore = true
