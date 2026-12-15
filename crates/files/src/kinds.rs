@@ -391,7 +391,7 @@ pub fn icon(name: &str, is_dir: bool) -> (&'static str, u32) {
         Viewer::Office | Viewer::Ebook | Viewer::Text | Viewer::Markdown | Viewer::Web => {
             ("fl-document", 0x4A7BE0)
         }
-        Viewer::None => ("fl-file", 0x8A8A8A),
+        Viewer::None => ("fl-document", 0x8A8A8A),
     }
 }
 

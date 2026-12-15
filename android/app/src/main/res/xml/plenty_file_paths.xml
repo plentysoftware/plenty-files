@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plenty Files hands any file on the phone's storage to another app (Open with, Share, install an APK), through
+     plenty-shell's PlentyFiles; this takes the place of the shell's own list. The cache's plenty folder is kept for
+     exports. Plenty Files' own files (the safe folder, the bin) are never handed out: Rust checks first. -->
+<paths>
+    <cache-path name="plenty" path="plenty/" />
+    <external-path name="external_files" path="." />
+    <root-path name="external_files" path="/" />
+</paths>

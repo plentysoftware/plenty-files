@@ -2,6 +2,13 @@
   "about": "0.20.4's words the design handover rewords on purpose (§4 #10, #12, #13, §2), each replacing 0.20.4's under its name.",
   "words": {
     "f_clean_nothing": "Nothing to clean right now.",
-    "fs_clean": "Clean"
+    "fs_clean": "Clean",
+    "press_back_again": "Press back again to leave",
+    "rooted_device_only": "That needs a rooted phone",
+    "fs_back_twice": "Press back twice to leave",
+    "c_share_hint": "like media",
+    "fs_sharing_note": "Sending nearby works over your Wi-Fi, straight from phone to phone, encrypted. Nothing goes through the internet or any server, and you're always asked before anything arrives.",
+    "c_fingerprint_changed": "The server's key has changed since last time. This can mean someone is pretending to be your server. Only carry on if you changed it yourself. New key: %s",
+    "sh_visible_as": "Phones nearby see this phone as \"%s\". Change it in Settings › Sharing."
   }
 }

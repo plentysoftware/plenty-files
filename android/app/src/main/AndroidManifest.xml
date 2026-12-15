@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <!-- a file manager: every file on the phone (All files access on Android 11+, asked on Browse, never on first
+         open; the storage permissions on older Android) -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <!-- installing an APK you open (Android asks first) -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- how a long copy or move is going; a file arriving -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- only the clouds and shares you add, your Plenty Connect server, and phones nearby on the same Wi-Fi -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- the document scanner and QR codes (asked when first used) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <!-- the safe folder and App lock -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" tools:node="remove" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" tools:node="remove" />
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher"
+        android:allowBackup="false" android:extractNativeLibs="false" android:supportsRtl="true"
+        android:requestLegacyExternalStorage="true" android:appCategory="productivity">
+        <!-- the Rust library plenty-shell loads when the app isn't open (sync, the family door) -->
+        <meta-data android:name="org.plentysoftware.rust_lib" android:value="plenty_files" />
+        <!-- plenty-shell's PlentyActivity: Android's NativeActivity, which also takes a shortcut while the app is open -->
+        <activity android:name="org.plentysoftware.shell.PlentyActivity" android:exported="true" android:label="@string/app_home_name"
+            android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|keyboard|density|fontScale|uiMode">
+            <meta-data android:name="android.app.lib_name" android:value="plenty_files" />
+        </activity>
+        <!-- 0.20.4's main activity's name, kept so home-screen icons keep working -->
+        <activity-alias android:name="org.plentysoftware.files.activities.MainActivity" android:exported="true"
+            android:label="@string/app_home_name" android:targetActivity="org.plentysoftware.shell.PlentyActivity">
+            <meta-data android:name="android.app.lib_name" android:value="plenty_files" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="resource/folder" />
+            </intent-filter>
+        </activity-alias>
+        <!-- 0.20.4's folder shortcuts on the home screen (VIEW with the folder's file:// address) open through here -->
+        <activity-alias android:name="org.plentysoftware.files.activities.SplashActivity" android:exported="false"
+            android:targetActivity="org.plentysoftware.shell.PlentyActivity">
+            <meta-data android:name="android.app.lib_name" android:value="plenty_files" />
+        </activity-alias>
+        <!-- 0.20.4's text editor: text files open in Files' own editor -->
+        <activity-alias android:name="org.plentysoftware.files.activities.ReadTextActivity" android:exported="true"
+            android:label="@string/app_home_name" android:targetActivity="org.plentysoftware.shell.PlentyActivity">
+            <meta-data android:name="android.app.lib_name" android:value="plenty_files" />
+            <meta-data android:name="android.app.default_searchable" android:resource="@xml/searchable" />
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <action android:name="android.intent.action.EDIT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="text/markdown" />
+                <data android:mimeType="application/json" />
+                <data android:mimeType="application/xml" />
+            </intent-filter>
+        </activity-alias>
+        <!-- 0.20.4's picture, song and video viewer: pictures open in Files' own viewer -->
+        <activity-alias android:name="org.plentysoftware.files.open.MediaActivity" android:exported="true"
+            android:label="@string/app_home_name" android:targetActivity="org.plentysoftware.shell.PlentyActivity">
+            <meta-data android:name="android.app.lib_name" android:value="plenty_files" />
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity-alias>
+        <!-- Plenty Connect: the server's QR code holds a plentyconnect://join link -->
+        <activity android:name="org.plentysoftware.connect.ConnectJoinActivity" android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" android:excludeFromRecents="true" android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="plentyconnect" android:host="join" />
+            </intent-filter>
+        </activity>
+        <!-- Android's app-settings button: 0.20.4's name (`.activities.SettingsEntry`); PlentyOpen opens Files at Settings -->
+        <activity android:name="org.plentysoftware.files.activities.SettingsEntry" android:exported="true"
+            android:label="@string/settings" android:theme="@android:style/Theme.NoDisplay"
+            android:excludeFromRecents="true" android:noHistory="true">
+            <meta-data android:name="org.plentysoftware.open_place" android:value="settings" />
+            <intent-filter>
+                <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

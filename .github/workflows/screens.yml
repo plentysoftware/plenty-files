@@ -16,9 +16,10 @@ jobs:
   screens:
     uses: plentysoftware/plenty-apps/.github/workflows/screens.yml@main
     with:
-      build: ':app:assembleFossDebug'
-      apk: 'app/build/outputs/apk/foss/debug'
-      dir: '.'
-      # main: "screens"; a work branch: "screens-<branch>" on ci-results
-      name: ${{ github.ref_name == 'main' && 'screens' || format('screens-{0}', github.ref_name) }}
+      build: ':app:checkDebug'
+      apk: 'android/app/build/outputs/apk/debug'
+      dir: 'android'
+      release-build: ':app:checkRelease'
+      release-apk: 'android/app/build/outputs/apk/release'
       variants: '["normal", "large-text", "small-phone", "tablet", "sideways", "dim-dark"]'
+      name: ${{ github.ref_name == 'main' && 'screens' || format('screens-{0}', github.ref_name) }}
