@@ -1750,9 +1750,9 @@ fn wire_start(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone>)
         let mut s = take!(st);
         let now = now_ms();
         if now - s.back_at < 2500 {
+            // the next press leaves (Back with nothing left to go back through closes the app)
             s.back_at = 0;
             win.set_back_twice(false);
-            win.invoke_go_back();
             return;
         }
         s.back_at = now;

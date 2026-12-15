@@ -428,7 +428,12 @@ impl plenty_sync::family::Door for FilesDoor<'_> {
         t.state.own.sync_minutes = i64::from(minutes);
         let _ = t.save_state();
         drop(t);
-        crate::AppPhone::every(&Android(self.0), jobs::SYNC, i64::from(minutes));
+        let _ = plenty_shell::background::schedule(
+            self.0,
+            &format!("{}_every", jobs::SYNC),
+            plenty_shell::background::When::Every(i64::from(minutes).max(15)),
+            true,
+        );
     }
 }
 

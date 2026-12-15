@@ -56,7 +56,7 @@ component ItemRow inherits Rectangle {
     callback held();
     min-height: PlentyTheme.touch + 8px;
     background: root.f.chosen ? PlentyTheme.accent.with-alpha(0.18) : (ta.pressed ? PlentyTheme.text.with-alpha(0.06) : transparent);
-    accessible-role: root.selecting ? AccessibleRole.checkbox : AccessibleRole.button;
+    accessible-role: AccessibleRole.button;
     accessible-label: root.f.name + ", " + root.f.line;
     accessible-checkable: root.selecting;
     accessible-checked: root.f.chosen;
@@ -105,7 +105,7 @@ component ItemTile inherits Rectangle {
     callback tapped();
     callback held();
     horizontal-stretch: 1;
-    height: self.width + (root.names ? 28px : 0px);
+    height: 112px + (root.names ? 28px : 0px);
     border-radius: 12px;
     background: root.f.chosen ? PlentyTheme.accent.with-alpha(0.25) : PlentyTheme.card;
     accessible-role: button;
@@ -194,7 +194,7 @@ component IconRows inherits Card {
             Square { icon: r.icon; tint: PlentyTheme.text-accent; y: (parent.height - self.height) / 2; }
             Rectangle {
                 horizontal-stretch: 1;
-                accessible-role: button;
+                accessible-role: AccessibleRole.button;
                 accessible-label: r.title + ", " + r.line;
                 accessible-action-default => { root.tapped(i); }
                 VerticalLayout {
@@ -684,7 +684,8 @@ export component FilesWindow inherits PlentyWindow {
                             spacing: 8px;
                             for c[i] in root.b-cats: CatTile {
                                 visible: i >= ln * 3 && i < ln * 3 + 3;
-                                width: self.visible ? (parent.width - 16px) / 3 : 0px;
+                                horizontal-stretch: self.visible ? 1 : 0;
+                                max-width: self.visible ? 100000px : 0px;
                                 c: c;
                                 tapped => { root.b-cat(i); }
                             }
@@ -857,7 +858,8 @@ export component FilesWindow inherits PlentyWindow {
                             spacing: 8px;
                             for f[i] in root.d-items: ItemTile {
                                 visible: i >= ln * root.d-columns && i < (ln + 1) * root.d-columns;
-                                width: self.visible ? (parent.width - (root.d-columns - 1) * 8px) / max(root.d-columns, 1) : 0px;
+                                horizontal-stretch: self.visible ? 1 : 0;
+                                max-width: self.visible ? 100000px : 0px;
                                 f: f;
                                 names: root.d-names;
                                 tapped => { root.d-tapped(i); }
