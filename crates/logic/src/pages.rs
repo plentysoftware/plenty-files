@@ -45,7 +45,7 @@ pub fn app(rooted: bool) -> App {
         description: "How Plenty Files looks and works, your clouds, the scanner and your data"
             .into(),
         connect: true,
-        other_sync: false,
+        other_sync: true,
         backups: false,
         bin: true,
         own: vec![make::section(

@@ -330,13 +330,40 @@ impl russh::client::Handler for KeyCheck {
         &mut self,
         key: &russh::keys::PublicKeyOrCertificate,
     ) -> Result<bool, Self::Error> {
-        let fp = key
-            .public_key()
-            .fingerprint(russh::keys::HashAlg::Sha256)
-            .to_string();
+        let fp = java_fingerprint(&key.public_key());
         let ok = self.known.as_deref() == Some(fp.as_str());
         *lock(&self.seen) = Some(fp);
         Ok(ok)
+    }
+}
+
+/// The key's fingerprint as 0.20.4 showed and kept it (over Java's encoding of the key), so the servers it
+/// trusted are still trusted; the usual OpenSSH fingerprint for a kind Java didn't know.
+fn java_fingerprint(key: &russh::keys::PublicKey) -> String {
+    use files::misc::SshKey;
+    use russh::keys::ssh_key::public::KeyData;
+    let spki = match key.key_data() {
+        KeyData::Ed25519(k) => Some(SshKey::Ed25519(&k.0).spki()),
+        KeyData::Ecdsa(k) => {
+            let bits = match k.curve() {
+                russh::keys::EcdsaCurve::NistP384 => 384,
+                russh::keys::EcdsaCurve::NistP521 => 521,
+                _ => 256,
+            };
+            Some(SshKey::Ecdsa(bits, k.as_sec1_bytes()).spki())
+        }
+        KeyData::Rsa(k) => Some(
+            SshKey::Rsa {
+                n: k.n().as_bytes(),
+                e: k.e().as_bytes(),
+            }
+            .spki(),
+        ),
+        _ => None,
+    };
+    match spki {
+        Some(b) => files::misc::fingerprint(&b),
+        None => key.fingerprint(russh::keys::HashAlg::Sha256).to_string(),
     }
 }
 
