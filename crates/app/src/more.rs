@@ -18,6 +18,7 @@ use files::remote::RemoteItem;
 use files::settings as keys;
 use files_logic::archives::{self, Entry};
 use files_logic::fsops;
+use files_logic::phone::Phone;
 use files_logic::{fill, w};
 use plenty_shell::reply::{Asked, Question};
 use plenty_sync::parcels::{Person, Waiting};
