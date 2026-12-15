@@ -1521,6 +1521,7 @@ dependencies = [
  "jiff",
  "lzma-rs",
  "p256",
+ "plenty-backup",
  "plenty-crypto",
  "plenty-shell",
  "plenty-store",
@@ -3969,6 +3970,16 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6"
 
 [[package]]
+name = "plenty-backup"
+version = "0.20.0"
+dependencies = [
+ "plenty-crypto",
+ "serde_json",
+ "thiserror 2.0.21",
+ "zip",
+]
+
+[[package]]
 name = "plenty-crypto"
 version = "0.20.0"
 dependencies = [
@@ -3994,6 +4005,7 @@ dependencies = [
  "files",
  "files-logic",
  "jiff",
+ "plenty-backup",
  "plenty-crypto",
  "plenty-ocr",
  "plenty-shell",

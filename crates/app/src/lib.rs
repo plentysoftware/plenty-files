@@ -1404,7 +1404,7 @@ fn do_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: plenty_ui:
 }
 
 fn settings_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
-    if screens::settings_action(win, st, phone, id) {
+    if more::settings_action(win, st, phone, id) || screens::settings_action(win, st, phone, id) {
         return;
     }
     match id {

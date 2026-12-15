@@ -156,6 +156,7 @@
     "f2_upload": "Upload",
     "f2_use": "Use",
     "f2_waiting": "Waiting for you",
-    "f2_working": "Working…"
+    "f2_working": "Working…",
+    "f2_settings_taken": "%s settings taken."
   }
 }
