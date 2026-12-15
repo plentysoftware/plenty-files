@@ -211,6 +211,7 @@ pub(crate) fn words(win: &FilesWindow) {
 
 /// Shows the tab on show.
 pub(crate) fn show_main(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
+    win.set_back_twice(st.t().on(keys::PRESS_BACK_TWICE));
     match win.get_tab() {
         1 => show_clean(win, st, phone),
         2 => show_scan(win, st, phone),
