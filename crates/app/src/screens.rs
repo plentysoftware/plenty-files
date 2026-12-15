@@ -19,7 +19,7 @@ use files_logic::phone::Phone;
 use files_logic::{count, fill, w};
 use plenty_shell::storage::PlaceKind;
 use plenty_ui::settings::{make, Section};
-use slint::{Color, ModelRc, SharedString, VecModel};
+use slint::{Color, ComponentHandle, ModelRc, SharedString, VecModel};
 
 use crate::{
     choose, confirm, go_back, icon, kept, menu, on, push, say, say_undo, settings_sections,
