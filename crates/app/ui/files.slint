@@ -4,9 +4,9 @@
 // Share and Scan pages); the sign-in form; the text editor; pictures; and Plenty Core's shared screens (first open,
 // joining Plenty Connect, Settings, the recycle bin, App lock).
 
-import { PlentyTheme, PlentyWindow, ColourPicker, LockScreen, FirstOpen, TextBox, Chip, SettingsList, SettingsSectionData, SettingsRowData, TopBar, BottomBar, Tab, Card, Dialog, Choice, Message, SettingsPage, IconButton, PlentyMenu, MenuItem, RecycleBin, BinItem, ScreenshotBlocked, Row, Button, MainAction, SectionTitle, EmptyScreen, SendOnceDialog, JoinScreen, QrCode, ZoomPicture, Switch, SwitchRow, FormScreen, SelectBar, BarAction } from "@plenty/plenty.slint";
+import { PlentyTheme, PlentyWindow, ColourPicker, LockScreen, FirstOpen, TextBox, Chip, SettingsList, SettingsSectionData, SettingsRowData, TopBar, BottomBar, Tab, Card, Dialog, Choice, Message, SettingsPage, IconButton, PlentyMenu, MenuItem, RecycleBin, BinItem, ScreenshotBlocked, Row, Button, MainAction, SectionTitle, EmptyScreen, SendOnceDialog, JoinScreen, QrCode, ZoomPicture, Switch, SwitchRow, FormScreen, SelectBar, BarAction, MarkdownView, MdBlock, FindBar, ScanScreen, StepScreen } from "@plenty/plenty.slint";
 import { ScrollView, TextEdit } from "std-widgets.slint";
-export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, MenuItem, Tab }
+export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, MenuItem, Tab, MdBlock }
 
 // a file or folder in a list: its name, the line under it, its icon in a coloured square, chosen while selecting
 export struct FItem { name: string, line: string, icon: image, tint: color, chosen: bool, thumb: image, has-thumb: bool }
@@ -264,12 +264,16 @@ export component FilesWindow inherits PlentyWindow {
         else if (root.screen == 11) { root.pg-back(); }
         else if (root.screen == 13) { root.f-back(); }
         else if (root.screen == 15) { root.te-back(); }
+        else if (root.screen == 16) { root.rd-back(); }
+        else if (root.screen == 17) { root.sc-back(); }
+        else if (root.screen == 18) { root.ls-back(); }
         else { root.screen-back(); }
     }
     changed screen => { self.take-back-focus(); }
     changed tab => { self.take-back-focus(); }
     // 0 the tabs, 1 settings, 2 first open, 3 a folder, 5 the bin, 7 joining, 8 use Plenty Connect?, 9 blocked for
-    // privacy, 10 a picture, 11 a page, 13 a form, 15 the text editor
+    // privacy, 10 a picture (or a PDF page), 11 a page, 13 a form, 15 the text editor, 16 the reading view, 17 the
+    // scanner, 18 a list (inside an archive, a cloud, phones nearby, parcels, people)
     in-out property <int> screen: 2;
     callback screen-back();
     // 0 none, 1 a choice, 5 confirm, 6 colour, 9 a QR code, 13 send once, 14 a password, 22 words, 30 sort, 31 view
@@ -636,6 +640,64 @@ export component FilesWindow inherits PlentyWindow {
     callback lock-cancel();
     callback synced();
     callback file-in(string);
+
+    // ---------------------------------------------------------------- the reading view (documents, e-books, Markdown)
+    in property <string> rd-title;
+    in property <string> rd-line;
+    in property <[MdBlock]> rd-blocks;
+    in property <[Tab]> rd-actions;
+    in-out property <bool> rd-finding;
+    in-out property <string> rd-query;
+    in property <string> rd-count;
+    in property <string> rd-find-label: "Find";
+    in property <string> rd-find-hint: "Find in this document";
+    in property <float> rd-jump;
+    in property <int> rd-jump-tick;
+    callback rd-back();
+    callback rd-action(int);
+    callback rd-more();
+    callback rd-found(string);
+    callback rd-step(bool);
+    callback rd-link(string);
+    in property <string> pv-line;
+    // ---------------------------------------------------------------- the scanner (Plenty Core's)
+    in property <string> sc-title;
+    in property <string> sc-line;
+    in property <string> sc-hint;
+    in property <image> sc-photo;
+    in property <float> sc-width: 1;
+    in property <float> sc-height: 1;
+    in property <[float]> sc-corners: [0, 0, 1, 0, 1, 1, 0, 1];
+    in property <[string]> sc-corner-labels;
+    in property <string> sc-turn;
+    in property <string> sc-whole;
+    in property <string> sc-add;
+    in property <string> sc-again;
+    in property <string> sc-keep;
+    in property <bool> sc-can-add: true;
+    in property <bool> sc-busy;
+    in property <string> sc-busy-line;
+    callback sc-back();
+    callback sc-corner(int, float, float);
+    callback sc-turn-tapped();
+    callback sc-whole-tapped();
+    callback sc-add-tapped();
+    callback sc-again-tapped();
+    callback sc-keep-tapped();
+    // ---------------------------------------------------------------- a list (an archive, a cloud, phones nearby, parcels)
+    in property <string> ls-title;
+    in property <string> ls-line;
+    in property <[FItem]> ls-items;
+    in property <string> ls-empty;
+    in property <[Tab]> ls-actions;
+    in property <bool> ls-has-more;
+    in property <bool> ls-busy;
+    in property <string> ls-busy-line;
+    callback ls-back();
+    callback ls-tapped(int);
+    callback ls-held(int);
+    callback ls-action(int);
+    callback ls-more();
 
     // ---------------------------------------------------------------- the tabs
     if root.screen == 0: Rectangle {
@@ -1018,7 +1080,7 @@ export component FilesWindow inherits PlentyWindow {
     if root.screen == 10: Rectangle {
         background: PlentyTheme.page;
         VerticalLayout {
-            TopBar { title: root.pv-title; back: true; go-back => { root.pv-back(); } }
+            TopBar { title: root.pv-title; subtitle: root.pv-line; back: true; go-back => { root.pv-back(); } }
             if root.pv-has-photo: ZoomPicture { vertical-stretch: 1; below: [root.pv-photo]; spoken: root.pv-title; }
             if !root.pv-has-photo: Rectangle { vertical-stretch: 1; }
             BottomBar {
@@ -1130,6 +1192,123 @@ export component FilesWindow inherits PlentyWindow {
         keep-off: root.ss-keep-off;
         allowed => { root.ss-allowed(); }
         kept-off => { root.ss-kept-off(); }
+    }
+
+    // ---------------------------------------------------------------- the reading view
+    if root.screen == 16: Rectangle {
+        background: PlentyTheme.page;
+        VerticalLayout {
+            TopBar {
+                title: root.rd-title;
+                subtitle: root.rd-line;
+                back: true;
+                go-back => { root.rd-back(); }
+                IconButton { icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/search.svg"); label: root.rd-find-label; clicked => { root.rd-finding = !root.rd-finding; if (!root.rd-finding) { root.rd-query = ""; root.rd-found(""); } } }
+                IconButton { icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/more.svg"); label: root.w-more; clicked => { root.rd-more(); } }
+            }
+            if root.rd-finding: FindBar {
+                query <=> root.rd-query;
+                hint: root.rd-find-hint;
+                count: root.rd-count;
+                edited(t) => { root.rd-found(t); }
+                previous => { root.rd-step(false); }
+                next => { root.rd-step(true); }
+                close => { root.rd-finding = false; root.rd-query = ""; root.rd-found(""); }
+            }
+            reader := Flickable {
+                vertical-stretch: 1;
+                viewport-height: reading.preferred-height;
+                property <int> tick: root.rd-jump-tick;
+                changed tick => { self.viewport-y = -max(0px, min(self.viewport-height - self.height, self.viewport-height * root.rd-jump)); }
+                reading := VerticalLayout {
+                    padding: 16px;
+                    padding-bottom: 24px;
+                    MarkdownView { blocks: root.rd-blocks; can-tick: false; link(u) => { root.rd-link(u); } }
+                }
+            }
+            if root.rd-actions.length > 0: BottomBar {
+                tabs: root.rd-actions;
+                current: -1;
+                chosen(i) => { root.rd-action(i); }
+            }
+        }
+        if root.message != "": Message {
+            text: root.message;
+            stays: root.long-messages ? 10s : 4s;
+            x: 12px;
+            width: parent.width - 24px;
+            y: parent.height - self.height - 88px - PlentyTheme.inset-bottom;
+            gone => { root.message = ""; }
+        }
+    }
+
+    // ---------------------------------------------------------------- the scanner
+    if root.screen == 17: ScanScreen {
+        title: root.sc-title;
+        line: root.sc-line;
+        hint: root.sc-hint;
+        photo: root.sc-photo;
+        photo-width: root.sc-width;
+        photo-height: root.sc-height;
+        corners: root.sc-corners;
+        corner-labels: root.sc-corner-labels;
+        turn-label: root.sc-turn;
+        whole-label: root.sc-whole;
+        add-label: root.sc-add;
+        again-label: root.sc-again;
+        keep-label: root.sc-keep;
+        can-add: root.sc-can-add;
+        busy: root.sc-busy;
+        busy-line: root.sc-busy-line;
+        go-back => { root.sc-back(); }
+        corner-moved(i, x, y) => { root.sc-corner(i, x, y); }
+        turn => { root.sc-turn-tapped(); }
+        whole => { root.sc-whole-tapped(); }
+        add-page => { root.sc-add-tapped(); }
+        again => { root.sc-again-tapped(); }
+        keep => { root.sc-keep-tapped(); }
+    }
+
+    // ---------------------------------------------------------------- a list
+    if root.screen == 18: Rectangle {
+        background: PlentyTheme.page;
+        VerticalLayout {
+            TopBar {
+                title: root.ls-title;
+                subtitle: root.ls-line;
+                back: true;
+                go-back => { root.ls-back(); }
+                if root.ls-has-more: IconButton { icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/more.svg"); label: root.w-more; clicked => { root.ls-more(); } }
+            }
+            if root.ls-busy: Text { text: root.ls-busy-line; color: PlentyTheme.quiet; font-size: 1.0rem; horizontal-alignment: center; wrap: word-wrap; accessible-role: AccessibleRole.text; accessible-live-region: polite; }
+            if root.ls-items.length == 0 && !root.ls-busy: EmptyScreen { vertical-stretch: 1; line: root.ls-empty; }
+            if root.ls-items.length > 0: Flickable {
+                vertical-stretch: 1;
+                viewport-height: rows.preferred-height;
+                rows := VerticalLayout {
+                    padding-bottom: 16px;
+                    for f[i] in root.ls-items: ItemRow {
+                        f: f;
+                        selecting: false;
+                        tapped => { root.ls-tapped(i); }
+                        held => { root.ls-held(i); }
+                    }
+                }
+            }
+            if root.ls-actions.length > 0: BottomBar {
+                tabs: root.ls-actions;
+                current: -1;
+                chosen(i) => { root.ls-action(i); }
+            }
+        }
+        if root.message != "": Message {
+            text: root.message;
+            stays: root.long-messages ? 10s : 4s;
+            x: 12px;
+            width: parent.width - 24px;
+            y: parent.height - self.height - 88px - PlentyTheme.inset-bottom;
+            gone => { root.message = ""; }
+        }
     }
 
     // a screenshot tried while the app is open (Android 14 and newer say so): asked about once

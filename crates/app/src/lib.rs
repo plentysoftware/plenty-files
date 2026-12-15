@@ -38,6 +38,7 @@ plenty_ui::lock_glue!(FilesWindow);
 #[cfg(target_os = "android")]
 mod android;
 pub mod kept;
+mod more;
 mod screens;
 
 /// Files' own icons (`ui/icons`, from the design pack), by name.
@@ -75,6 +76,8 @@ pub(crate) fn app_icon(name: &str) -> Option<&'static [u8]> {
         "fl-usb" => include_bytes!("../ui/icons/fl-usb.svg"),
         "fl-video" => include_bytes!("../ui/icons/fl-video.svg"),
         "fl-open-with" => include_bytes!("../ui/icons/fl-open-with.svg"),
+        "fl-text" => include_bytes!("../ui/icons/fl-text.svg"),
+        "fl-receive" => include_bytes!("../ui/icons/fl-receive.svg"),
         "folder" => include_bytes!("../ui/icons/fl-folder.svg"),
         "cloud" => include_bytes!("../ui/icons/fl-cloud.svg"),
         "clean" => include_bytes!("../ui/icons/fl-clean.svg"),
@@ -239,6 +242,42 @@ pub trait AppPhone: Phone {
     fn rooted(&self) -> bool {
         false
     }
+    /// What another app asked for, when it opened Files to choose files (Plenty Core's reply).
+    fn asked(&self) -> Option<plenty_shell::reply::Asked> {
+        None
+    }
+    /// Hands these files back to the app that asked, and closes (`write`: a file it asked to make).
+    fn give(&self, _paths: &[String], _mime: &str, _write: bool) -> bool {
+        false
+    }
+    /// Tells the app that asked that nothing was chosen, and closes.
+    fn cancel_reply(&self) {}
+    /// How many pages a PDF on the phone has (Android's own renderer).
+    fn pdf_pages(&self, _path: &str) -> Result<usize, String> {
+        Err("PDFs open on the phone.".into())
+    }
+    /// A PDF page drawn `width` pixels wide: (width, height, ARGB pixels).
+    fn pdf_page(&self, _path: &str, _index: usize, _width: u32) -> Option<(u32, u32, Vec<u32>)> {
+        None
+    }
+    /// Takes a photo with the phone's camera app (the scanner).
+    fn take_photo(&self, then: Box<dyn FnOnce(Option<Vec<u8>>) + Send>) {
+        then(None);
+    }
+    /// A file the app was built with (the text reader's models).
+    fn asset(&self, _name: &str) -> Option<Vec<u8>> {
+        None
+    }
+    /// The app's cache folder.
+    fn cache_dir(&self) -> std::path::PathBuf {
+        std::env::temp_dir().join("plenty-files")
+    }
+    /// Bytes free on the drive holding `path` (None: not known).
+    fn free_space(&self, _path: &str) -> Option<u64> {
+        None
+    }
+    /// Shows a notification (File arrived), on 0.20.4's channel.
+    fn notify(&self, _id: i32, _title: &str, _text: &str) {}
 }
 
 /// Where the screen is (Back goes through these).
@@ -252,6 +291,8 @@ pub(crate) enum Place {
     Form,
     Editor,
     Picture(String),
+    /// One of the second pass's screens (the reading view, a PDF, a list, the scanner), by its key.
+    More(String),
 }
 
 /// What Undo puts back: files from the bin.
@@ -291,6 +332,7 @@ pub(crate) struct Ui {
     pub(crate) away_since: Option<i64>,
     pub(crate) back_at: i64,
     pub(crate) access_later: bool,
+    pub(crate) m: more::More,
 }
 
 impl Ui {
@@ -499,6 +541,7 @@ pub(crate) fn show_place(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, p
             show_bin(win, st, phone);
             win.set_screen(5);
         }
+        Place::More(key) => more::show_again(win, st, phone, &key),
         Place::Form | Place::Editor | Place::Picture(_) => go_back(win, st, phone),
     }
 }
@@ -907,6 +950,10 @@ pub const JOIN_PLACE: &str = "join_link:";
 pub const FOLDER_PLACE: &str = "path:";
 /// A file handed to open (VIEW).
 pub const OPEN_PLACE: &str = "open:";
+/// Opened by another app to choose files for it (Plenty Core's reply).
+pub const REPLY_PLACE: &str = "reply";
+/// Files shared into Files (Share from another app), copied into the cache: their paths, a line each.
+pub const SEND_PLACE: &str = "send:";
 /// The safe folder (0.20.4's `plenty_files_open_safe`).
 pub const SAFE_PLACE: &str = "safe";
 
@@ -932,6 +979,19 @@ fn open_at(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, place: &str) {
                 screens::open_folder(win, st, phone, path);
             } else if let Some(path) = place.strip_prefix(OPEN_PLACE) {
                 screens::open_file(win, st, phone, path);
+            } else if place == REPLY_PLACE {
+                if let Some(asked) = phone.asked() {
+                    to_tabs(win, st, phone, 0);
+                    more::start_reply(win, st, phone, asked);
+                }
+            } else if let Some(list) = place.strip_prefix(SEND_PLACE) {
+                st.m.incoming = list
+                    .lines()
+                    .map(str::to_string)
+                    .filter(|l| !l.is_empty())
+                    .collect();
+                to_tabs(win, st, phone, 0);
+                more::show_incoming(win, st);
             }
         }
     }
@@ -972,6 +1032,7 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
         away_since: None,
         back_at: 0,
         access_later: false,
+        m: more::More::default(),
     }));
     {
         let mut t = kept::lock(&k);
@@ -1021,6 +1082,7 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
         to_tabs(win, &mut s, phone.as_ref(), 0);
     }
     wire(win, &st, &phone);
+    more::start(&st.borrow(), phone.as_ref());
     handle_opened(
         win,
         &mut st.borrow_mut(),
@@ -1133,6 +1195,7 @@ pub(crate) fn refresh(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
 
 fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone>) {
     screens::wire(win, st, phone);
+    more::wire(win, st, phone);
     wire_dialogs(win, st, phone);
     wire_settings(win, st, phone);
     wire_start(win, st, phone);
@@ -1217,8 +1280,9 @@ fn wire_dialogs(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone
         win.set_dialog(0);
     });
     on!(win, st, phone, on_so_closed, || {});
-    on!(win, st, phone, on_pw_done, |_text| {
-        win.set_dialog(0);
+    on!(win, st, phone, on_pw_done, |text| {
+        let mut s = take!(st);
+        more::password(&win, &mut s, phone.as_ref(), &text);
     });
     on!(win, st, phone, on_pw_cancelled, || {});
     on!(win, st, phone, on_undo, || {
@@ -1241,11 +1305,14 @@ fn text_done(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, what: &str, t
         start_join(win, st, phone, text);
         return;
     }
+    if more::text_done(win, st, phone, what, text) {
+        return;
+    }
     screens::text_done(win, st, phone, what, text);
 }
 
 fn confirmed(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, what: &str) {
-    if screens::confirmed(win, st, phone, what) {
+    if more::confirmed(win, st, phone, what) || screens::confirmed(win, st, phone, what) {
         return;
     }
     match what {
@@ -1740,15 +1807,18 @@ fn wire_start(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone>)
     });
     on!(win, st, phone, on_leave_pressed, || {
         let mut s = take!(st);
-        let now = now_ms();
-        if now - s.back_at < 2500 {
-            // the next press leaves (Back with nothing left to go back through closes the app)
-            s.back_at = 0;
-            win.set_back_twice(false);
-            return;
-        }
-        s.back_at = now;
+        // Back once says so and steps aside, so the second press leaves (it took three: the second only cleared
+        // the setting's step); after 2.5 seconds Back asks again
+        s.back_at = now_ms();
+        win.set_back_twice(false);
         say(&win, Some(w("press_back_again")));
+        let w3 = win.as_weak();
+        let st3 = st.clone();
+        slint::Timer::single_shot(std::time::Duration::from_millis(2500), move || {
+            let Some(win) = w3.upgrade() else { return };
+            let Ok(s) = st3.try_borrow() else { return };
+            win.set_back_twice(s.t().on(files::settings::PRESS_BACK_TWICE));
+        });
     });
     // App lock
     {
@@ -1874,6 +1944,7 @@ mod tests {
         let sources = [
             include_str!("lib.rs"),
             include_str!("screens.rs"),
+            include_str!("more.rs"),
             include_str!("../../logic/src/pages.rs"),
         ];
         let mut missing = Vec::new();

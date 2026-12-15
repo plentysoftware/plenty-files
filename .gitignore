@@ -12,3 +12,5 @@ local.properties
 /target
 /crates/app/jniLibs
 /crates/app/target
+# the text reader's models, fetched by the build (plenty-core/tools/ocr-models.sh), never kept here
+android/app/src/main/assets/*.onnx
