@@ -86,6 +86,10 @@ pub fn credits() -> Vec<String> {
         "image (MIT or Apache-2.0)",
         "qrcode (MIT or Apache-2.0)",
         "zxing-android-embedded (Apache-2.0)",
+        "zip, flate2, tar, lzma-rs and ruzstd (MIT or Apache-2.0)",
+        "sevenz-rust2 (Apache-2.0); bzip2 with libbz2-rs-sys (MIT or Apache-2.0; bzip2 licence)",
+        "quick-xml (MIT) and csv (MIT or Unlicense)",
+        "pulldown-cmark and pdf-writer (MIT or Apache-2.0)",
     ]
     .iter()
     .map(|s| (*s).to_string())

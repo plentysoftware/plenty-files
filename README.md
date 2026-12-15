@@ -344,15 +344,16 @@ From 0.21.0 Plenty Files is written in Rust on [Plenty Core](https://github.com/
 git clone --recurse-submodules https://github.com/plentysoftware/plenty-files
 cd plenty-files
 cargo test --workspace
+sh plenty-core/tools/ocr-models.sh android/app/src/main/assets
 cd crates/app && cargo ndk --platform 26 -t arm64-v8a -o jniLibs build --release && cd ../..
 ./gradlew -p android assembleDebug
 ```
 
-`crates/files` is the engine (sorting, paths, kinds, settings, saved clouds, Clean's rules, the takeover of 0.20.4's files), `crates/logic` the app logic, `crates/app` the screens and `android/` the manifest. The Kotlin app (0.20.4) stays in `app/` until the Rust one is released.
+`crates/files` is the engine (sorting, paths, kinds, settings, saved clouds, Clean's rules, the reading view's documents, WebDAV and S3, search inside documents, the takeover of 0.20.4's files), `crates/logic` the app logic (archives, clouds, parcels, Transfer between devices), `crates/app` the screens and `android/` the manifest. The text reader's two models are fetched by the build and checked against their pinned SHA-256; they're never kept in the repo. The Kotlin app (0.20.4) stays in `app/` until the Rust one is released.
 
 ## Credits
 
-From 0.21.0: [Plenty Core](https://github.com/plentysoftware/plenty-core) and [Slint](https://slint.dev/) (GPL-3.0); nearby sharing speaks the open [LocalSend](https://localsend.org/) protocol; also serde_json, sha2, base64, unicode-normalization, jiff, rusqlite with SQLite, ureq and rustls, image, qrcode and zxing-android-embedded. Up to 0.20.4 it was built on [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) and [Fossify Commons](https://github.com/FossifyOrg/Commons), with PdfBox-Android, smbj, SSHJ, Apache Commons Net, OkHttp, Bouncy Castle, Zip4j, ZXing, CameraX, Tesseract, libarchive, Media3 and commonmark-java. Thank you to everyone who made them.
+From 0.21.0: [Plenty Core](https://github.com/plentysoftware/plenty-core) and [Slint](https://slint.dev/) (GPL-3.0); nearby sharing speaks the open [LocalSend](https://localsend.org/) protocol; also serde_json, sha2, base64, unicode-normalization, jiff, rusqlite with SQLite, ureq and rustls, image, qrcode, zxing-android-embedded, zip, quick-xml, csv, flate2, tar, sevenz-rust2, bzip2 (libbz2-rs-sys), lzma-rs, ruzstd, pulldown-cmark, pdf-writer, ocrs with the ocrs-models (text reading, CC BY-SA 4.0) and Android's own PdfRenderer. Up to 0.20.4 it was built on [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) and [Fossify Commons](https://github.com/FossifyOrg/Commons), with PdfBox-Android, smbj, SSHJ, Apache Commons Net, OkHttp, Bouncy Castle, Zip4j, ZXing, CameraX, Tesseract, libarchive, Media3 and commonmark-java. Thank you to everyone who made them.
 
 ## Privacy
 
