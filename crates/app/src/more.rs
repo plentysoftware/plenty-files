@@ -18,7 +18,6 @@ use files::remote::RemoteItem;
 use files::settings as keys;
 use files_logic::archives::{self, Entry};
 use files_logic::fsops;
-use files_logic::phone::Phone;
 use files_logic::{fill, w};
 use plenty_shell::reply::{Asked, Question};
 use plenty_sync::parcels::{Person, Waiting};
@@ -104,7 +103,7 @@ enum Done {
     Opened(String, Result<files_logic::remote::Place, String>),
     Listed(String, String, Result<Vec<RemoteItem>, String>),
     Fetched(Result<String, String>, bool),
-    CloudDone(Result<String, String>),
+    Worked(Result<String, String>),
     People(Vec<String>, Result<Vec<Person>, String>),
     Parcels(Result<Vec<(Waiting, String)>, String>),
     Sent(Result<usize, String>),
@@ -605,11 +604,7 @@ pub(crate) fn pv_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i:
         3 => {
             let _ = phone.share_paths(std::slice::from_ref(&path), "application/pdf");
         }
-        4 => {
-            if !phone.open_file(&path, "application/pdf", true) {
-                say(win, Some(w("fn_no_app")));
-            }
-        }
+        4 if !phone.open_file(&path, "application/pdf", true) => say(win, Some(w("fn_no_app"))),
         _ => {}
     }
     true
@@ -1034,7 +1029,7 @@ fn cloud_job(
     let weak = win.as_weak();
     std::thread::spawn(move || {
         let got = job(&place, &folder);
-        finish(&weak, Done::CloudDone(got));
+        finish(&weak, Done::Worked(got));
     });
 }
 
@@ -1759,7 +1754,7 @@ pub(crate) fn menu_picked(
                 let weak = win.as_weak();
                 std::thread::spawn(move || {
                     let got = files_logic::parcels::turn_down(&c, &p).map(|_| w("f2_turned_down"));
-                    finish(&weak, Done::CloudDone(got));
+                    finish(&weak, Done::Worked(got));
                 });
             }
         }
@@ -2130,7 +2125,7 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
             }
             Err(e) => say(win, Some(e)),
         },
-        Done::CloudDone(got) => match got {
+        Done::Worked(got) => match got {
             Ok(said) => {
                 if !said.is_empty() {
                     say(win, Some(said));
