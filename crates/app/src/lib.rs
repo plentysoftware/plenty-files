@@ -39,7 +39,9 @@ plenty_ui::lock_glue!(FilesWindow);
 mod android;
 pub mod kept;
 mod more;
+mod othersync;
 mod screens;
+pub mod third;
 
 /// Files' own icons (`ui/icons`, from the design pack), by name.
 pub(crate) fn app_icon(name: &str) -> Option<&'static [u8]> {
@@ -278,7 +280,80 @@ pub trait AppPhone: Phone {
     }
     /// Shows a notification (File arrived), on 0.20.4's channel.
     fn notify(&self, _id: i32, _title: &str, _text: &str) {}
+    /// The Wi-Fi's multicast lock, held while it's kept (Nearby listening for phones).
+    fn wifi_lock(&self) -> Option<Box<dyn Send>> {
+        None
+    }
+    /// A folder another app shares (a picked folder's address), as a tree to browse.
+    fn tree(&self, _address: &str) -> Option<Arc<dyn plenty_store::tree::Tree + Send + Sync>> {
+        None
+    }
+    /// Picks a folder through Android's picker (another app's folder, the sync folder): its address.
+    fn pick_folder(&self, then: GotText) {
+        then(None);
+    }
+    /// Picks a file through Android's picker, up to 64 MB (a PDF to add).
+    fn pick_big(&self, _mime: &str, then: Box<dyn FnOnce(Option<Picked>) + Send>) {
+        then(None);
+    }
+    /// The phone's sound, for playing songs in Files.
+    fn sound(&self) -> Option<Arc<dyn third::Sound>> {
+        None
+    }
+    /// Draws PDF pages from any thread: (path, page, width) to (width, height, ARGB pixels).
+    fn pdf_drawer(&self) -> Option<PdfDrawer> {
+        None
+    }
+    /// Runs a background job once, `secs` from now.
+    fn run_later(&self, _job: &str, _secs: i64) {}
+    /// Other ways to sync's place; None on a computer.
+    fn sync_keep(&self) -> Option<Arc<plenty_sync::phone::keep::Keep>> {
+        None
+    }
+    /// Whether a backup password is set (it can lock the sync folder's files).
+    fn has_backup_password(&self) -> bool {
+        false
+    }
+    /// One sync with your other devices and the folder, away from the screen.
+    fn other_sync(
+        &self,
+        _listen_ms: i64,
+        _manual: bool,
+        then: Box<dyn FnOnce(plenty_sync::phone::runner::Ran) + Send>,
+    ) {
+        then(plenty_sync::phone::runner::Ran::default());
+    }
+    /// Pairs with another device.
+    fn pair(
+        &self,
+        _scanned: Option<String>,
+        _show: Box<dyn Fn(String) + Send + Sync>,
+        _check: Box<dyn Fn(String, String) -> bool + Send + Sync>,
+        _stop: Arc<std::sync::atomic::AtomicBool>,
+        then: Box<dyn FnOnce(Result<String, plenty_sync::phone::runner::PairProblem>) + Send>,
+    ) {
+        then(Err(plenty_sync::phone::runner::PairProblem::NoWifi));
+    }
+    /// Pairings in Files' sister apps on this phone that this one hasn't got.
+    fn pair_offers(
+        &self,
+        _mine: Vec<String>,
+        then: Box<dyn FnOnce(Vec<plenty_sync::family::PairOffer>) + Send>,
+    ) {
+        then(Vec::new());
+    }
+    /// The other Plenty apps here that use the pairing `id`.
+    fn pair_used_by(&self, _id: String, then: Box<dyn FnOnce(Vec<String>) + Send>) {
+        then(Vec::new());
+    }
+    /// Unpairs `id` in every Plenty app here.
+    fn unpair_everywhere(&self, _id: String) {}
+    /// Stops syncing through the folder.
+    fn stop_folder(&self) {}
 }
+
+/// Draws a PDF page from any thread: (path, page, width) to (width, height, ARGB pixels).
+pub type PdfDrawer = Arc<dyn Fn(&str, usize, u32) -> Option<(u32, u32, Vec<u32>)> + Send + Sync>;
 
 /// Where the screen is (Back goes through these).
 #[derive(Debug, Clone, PartialEq)]
@@ -333,6 +408,7 @@ pub(crate) struct Ui {
     pub(crate) back_at: i64,
     pub(crate) access_later: bool,
     pub(crate) m: more::More,
+    pub(crate) t3: third::Third,
 }
 
 impl Ui {
@@ -568,6 +644,9 @@ pub(crate) fn allowed(phone: &dyn AppPhone) -> files_logic::pages::Allowed {
 fn own_page(st: &Ui, phone: &dyn AppPhone, id: &str) -> Option<Page> {
     let client = phone.client();
     let joined = client.as_ref().is_some_and(|c| c.is_joined());
+    if let Some(p) = othersync::page(st, phone, id) {
+        return Some(p);
+    }
     let t = st.t();
     if let Some(p) = files_logic::pages::page(&t, id, allowed(phone), &phone.device_name()) {
         return Some(p);
@@ -1033,6 +1112,7 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
         back_at: 0,
         access_later: false,
         m: more::More::default(),
+        t3: third::Third::default(),
     }));
     {
         let mut t = kept::lock(&k);
@@ -1082,6 +1162,8 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
         to_tabs(win, &mut s, phone.as_ref(), 0);
     }
     wire(win, &st, &phone);
+    third::set_screen(win, &st, &phone);
+    othersync::schedule(phone.as_ref(), st.borrow().t().state.own.sync_minutes);
     more::start(&st.borrow(), phone.as_ref());
     handle_opened(
         win,
@@ -1227,7 +1309,14 @@ fn wire_dialogs(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone
         if let Ok(mut s) = st.try_borrow_mut() {
             let d = win.get_dialog();
             if d == 5 {
-                s.confirming = None;
+                let was = s.confirming.take();
+                win.set_dialog(0);
+                if !third::cancelled(&win, &mut s, phone.as_ref(), was.as_deref()) {
+                    othersync::cancelled(was.as_deref());
+                }
+            }
+            if d == 9 {
+                othersync::code_closed();
             }
             if d == 1 {
                 s.choosing = None;
@@ -1251,7 +1340,9 @@ fn wire_dialogs(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone
             let Some(v) = usize::try_from(i).ok().and_then(|i| values.get(i)).cloned() else {
                 return;
             };
-            screens::chose(&win, &mut s, phone.as_ref(), &what, &v);
+            if !othersync::chose(&win, &mut s, phone.as_ref(), &what, &v) {
+                screens::chose(&win, &mut s, phone.as_ref(), &what, &v);
+            }
             return;
         }
         let picked = s.nav.chose(usize::try_from(i).ok());
@@ -1266,7 +1357,14 @@ fn wire_dialogs(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone
         confirmed(&win, &mut s, phone.as_ref(), &what);
     });
     on!(win, st, phone, on_confirm_cancelled, || {
-        take!(st).confirming = None;
+        let mut s = take!(st);
+        let was = s.confirming.take();
+        if !third::cancelled(&win, &mut s, phone.as_ref(), was.as_deref()) {
+            othersync::cancelled(was.as_deref());
+        }
+    });
+    on!(win, st, phone, on_qr_closed, || {
+        othersync::code_closed();
     });
     on!(win, st, phone, on_text_done, |text| {
         let mut s = take!(st);
@@ -1305,14 +1403,18 @@ fn text_done(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, what: &str, t
         start_join(win, st, phone, text);
         return;
     }
-    if more::text_done(win, st, phone, what, text) {
+    if third::text_done(win, st, phone, what, text) || more::text_done(win, st, phone, what, text) {
         return;
     }
     screens::text_done(win, st, phone, what, text);
 }
 
 fn confirmed(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, what: &str) {
-    if more::confirmed(win, st, phone, what) || screens::confirmed(win, st, phone, what) {
+    if third::confirmed(win, st, phone, what)
+        || othersync::confirmed(win, st, phone, what)
+        || more::confirmed(win, st, phone, what)
+        || screens::confirmed(win, st, phone, what)
+    {
         return;
     }
     match what {
@@ -1404,7 +1506,10 @@ fn do_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: plenty_ui:
 }
 
 fn settings_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
-    if more::settings_action(win, st, phone, id) || screens::settings_action(win, st, phone, id) {
+    if othersync::action(win, st, phone, id)
+        || more::settings_action(win, st, phone, id)
+        || screens::settings_action(win, st, phone, id)
+    {
         return;
     }
     match id {
@@ -1585,7 +1690,12 @@ fn wire_settings(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhon
                 win.set_dialog(1);
             }
             Tapped::Set(k, v) => set_value(&win, &mut s, phone.as_ref(), &k, &v, Some(&row)),
-            Tapped::Action(id) => settings_action(&win, &mut s, phone.as_ref(), &id),
+            Tapped::Action(id) => {
+                let r = usize::try_from(r).unwrap_or(usize::MAX);
+                if !othersync::row_action(&win, &mut s, phone.as_ref(), &id, r) {
+                    settings_action(&win, &mut s, phone.as_ref(), &id);
+                }
+            }
             Tapped::Colour => {
                 if let Row::Colour {
                     title,

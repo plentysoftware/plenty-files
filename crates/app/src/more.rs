@@ -163,6 +163,7 @@ pub(crate) fn open(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, path: &
             true
         }
         Viewer::Pdf => open_pdf(win, st, phone, path),
+        Viewer::Audio => crate::third::open_song(win, st, phone, path),
         Viewer::Zip | Viewer::Archive if archives::kind(path).is_some() => {
             open_archive(win, st, phone, path, None);
             true
@@ -547,10 +548,25 @@ fn open_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, path: &str) ->
     }
 }
 
-fn show_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
+pub(crate) fn show_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
     let Some((path, page, n)) = st.m.pdf.clone() else {
         return;
     };
+    win.set_pv_title(crate::third::pdf_title(st, &path).into());
+    win.set_pv_line(fill("f2_page_of", &[&(page + 1).to_string(), &n.to_string()]).into());
+    win.set_pv_actions(tabs(&[
+        ("f2_previous", "back"),
+        ("f2_next", "chevron"),
+        ("f2_go_to_page", "fl-text"),
+        ("fn_share", "fl-share"),
+        ("mv_open_with", "fl-open-with"),
+        ("pdf_tools_tab", "more"),
+    ]));
+    win.set_screen(10);
+    // drawn away from the screen's thread when the phone can (it comes in when it's ready)
+    if crate::third::draw_page(win, phone, &path, page) {
+        return;
+    }
     let img = phone.pdf_page(&path, page, 1440).map(|(wd, ht, px)| {
         let mut rgba = Vec::with_capacity(px.len() * 4);
         for p in px {
@@ -560,22 +576,15 @@ fn show_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
             slint::SharedPixelBuffer::<slint::Rgba8Pixel>::clone_from_slice(&rgba, wd, ht),
         )
     });
-    win.set_pv_title(name_of(&path).into());
-    win.set_pv_line(fill("f2_page_of", &[&(page + 1).to_string(), &n.to_string()]).into());
     win.set_pv_has_photo(img.is_some());
     win.set_pv_photo(img.unwrap_or_default());
-    win.set_pv_actions(tabs(&[
-        ("f2_previous", "back"),
-        ("f2_next", "chevron"),
-        ("f2_go_to_page", "fl-text"),
-        ("fn_share", "fl-share"),
-        ("mv_open_with", "fl-open-with"),
-    ]));
-    win.set_screen(10);
 }
 
 /// The picture screen's action bar, while it shows a PDF page; false when it shows a picture.
 pub(crate) fn pv_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i: i32) -> bool {
+    if crate::third::pv_action(win, st, phone, i) {
+        return true;
+    }
     if st.here != Place::More("pdf".into()) {
         return false;
     }
@@ -889,7 +898,7 @@ fn zip_these(win: &FilesWindow, files: Vec<String>, name: &str, password: Option
     });
 }
 
-fn ask_password(win: &FilesWindow, st: &mut Ui, what: &str, title: &str, body: &str) {
+pub(crate) fn ask_password(win: &FilesWindow, st: &mut Ui, what: &str, title: &str, body: &str) {
     st.m.password_for = what.into();
     win.set_pw_title(title.into());
     win.set_pw_body(body.into());
@@ -906,6 +915,7 @@ pub(crate) fn password(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, tex
     win.set_dialog(0);
     let what = std::mem::take(&mut st.m.password_for);
     match what.as_str() {
+        "folder_pw" => crate::othersync::folder_password(win, st, phone, text),
         "archive" => {
             if let Some(List::Archive { path, .. }) = st.m.list.as_ref() {
                 let p = path.clone();
@@ -940,6 +950,14 @@ pub(crate) fn open_cloud(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i
         return;
     };
     let secret = phone.secret(&a.secret_name());
+    let reach = files_logic::remote::Reach {
+        known_key: st.t().state.host_keys.get(id).cloned(),
+        tree: if a.kind == files::clouds::CloudType::Saf {
+            phone.tree(&a.address)
+        } else {
+            None
+        },
+    };
     st.m.list = Some(List::Cloud {
         id: a.id.clone(),
         name: a.name.clone(),
@@ -953,7 +971,7 @@ pub(crate) fn open_cloud(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i
     let weak = win.as_weak();
     std::thread::spawn(move || {
         let now: Arc<dyn Fn() -> i64 + Send + Sync> = Arc::new(crate::now_ms);
-        let got = files_logic::remote::open(&a, secret, http, now);
+        let got = files_logic::remote::open_with(&a, secret, http, now, reach);
         finish(&weak, Done::Opened(a.id.clone(), got));
     });
 }
@@ -1525,6 +1543,9 @@ pub(crate) fn show_incoming(win: &FilesWindow, st: &mut Ui) {
 // ---------------------------------------------------------------- the list screen's taps
 
 fn list_tapped(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i: usize) {
+    if crate::third::list_tapped(win, st, phone, i) {
+        return;
+    }
     match st.m.list.as_mut() {
         Some(List::Archive { inside, shown, .. }) => {
             let Some((name, dir)) = shown.get(i).cloned() else {
@@ -1594,6 +1615,9 @@ fn list_tapped(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i: usize) {
 }
 
 fn list_back(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
+    if crate::third::list_back(win, st, phone) {
+        return;
+    }
     match st.m.list.as_mut() {
         Some(List::Archive { inside, .. }) if !inside.is_empty() => {
             *inside = inside
@@ -1601,10 +1625,12 @@ fn list_back(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
                 .map_or(String::new(), |(p, _)| p.to_string());
             show_list(win, st);
         }
-        Some(List::Cloud { folder, place, .. })
-            if place.is_some() && !folder.trim_matches('/').is_empty() =>
-        {
-            let up = files::remote::parent_of(folder).unwrap_or_default();
+        Some(List::Cloud {
+            folder,
+            place: Some(p),
+            ..
+        }) if p.up(folder).is_some() => {
+            let up = p.up(folder).unwrap_or_default();
             cloud_list(win, st, up);
         }
         _ => {
@@ -1615,6 +1641,9 @@ fn list_back(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
 }
 
 fn list_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i: i32) {
+    if crate::third::list_action(win, st, phone, i) {
+        return;
+    }
     match st.m.list.as_ref() {
         Some(List::Archive { .. }) => extract(win, st, phone, None, false),
         Some(List::Cloud { folder, .. }) => match i {
@@ -1685,6 +1714,9 @@ pub(crate) fn menu_picked(
     what: &str,
     v: &str,
 ) -> bool {
+    if crate::third::menu_picked(win, st, phone, what, v) {
+        return true;
+    }
     match (what, v) {
         ("m:reader", "top") => jump(win, 0.0),
         ("m:reader", part) => {
@@ -2080,7 +2112,9 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
                 }
                 Err(e) => {
                     win.set_ls_busy(false);
-                    say(win, Some(e));
+                    if !crate::third::key_problem(win, st, phone, &id, &e) {
+                        say(win, Some(e));
+                    }
                 }
             }
         }
@@ -2210,6 +2244,9 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
 
 /// Shows one of these places again (Back landed on it).
 pub(crate) fn show_again(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, key: &str) {
+    if crate::third::show_again(win, st, phone, key) {
+        return;
+    }
     if key.starts_with("reader:") && st.m.reader.is_some() {
         win.set_screen(16);
     } else if key == "pdf" && st.m.pdf.is_some() {
