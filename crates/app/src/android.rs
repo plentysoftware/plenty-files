@@ -390,6 +390,141 @@ impl crate::AppPhone for Android<'static> {
             },
         );
     }
+    fn wifi_lock(&self) -> Option<Box<dyn Send>> {
+        use plenty_sync::phone::runner::Nearby as _;
+        let wifi = plenty_shell::nearby::Wifi::new(self.0).ok()?;
+        // listening under no names: only the Wi-Fi's multicast lock is held, until it's dropped
+        Some(wifi.advertise(&[], 0))
+    }
+    fn tree(&self, address: &str) -> Option<Arc<dyn plenty_store::tree::Tree + Send + Sync>> {
+        Some(Arc::new(plenty_shell::files::DocTree::new(self.0, address)))
+    }
+    fn pick_folder(&self, then: crate::GotText) {
+        let _ = plenty_shell::files::pick(self.0, &plenty_shell::files::Pick::Folder, then);
+    }
+    fn pick_big(&self, mime: &str, then: Box<dyn FnOnce(Option<Picked>) + Send>) {
+        let p = self.0;
+        let _ = plenty_shell::files::pick(
+            p,
+            &plenty_shell::files::Pick::Open(mime.into()),
+            move |got| {
+                then(got.and_then(|address| {
+                    let bytes = plenty_shell::files::read(p, &address).ok()?;
+                    (bytes.len() as u64 <= MAX_HANDED).then(|| Picked {
+                        bytes,
+                        mime: String::new(),
+                        name: plenty_shell::files::display_name(p, &address).unwrap_or_default(),
+                    })
+                }));
+            },
+        );
+    }
+    fn sound(&self) -> Option<Arc<dyn crate::third::Sound>> {
+        Some(Arc::new(ShellSound(self.0)))
+    }
+    fn pdf_drawer(&self) -> Option<crate::PdfDrawer> {
+        let p = self.0;
+        Some(Arc::new(move |path: &str, index: usize, width: u32| {
+            plenty_shell::pdf::page(p, path, index, width)
+                .ok()
+                .map(|pg| (pg.width, pg.height, pg.pixels))
+        }))
+    }
+    fn run_later(&self, job: &str, secs: i64) {
+        let _ = plenty_shell::background::schedule(
+            self.0,
+            job,
+            plenty_shell::background::When::Once(secs.max(0)),
+            false,
+        );
+    }
+    fn sync_keep(&self) -> Option<Arc<plenty_sync::phone::keep::Keep>> {
+        sync_keep(self.0)
+    }
+    fn has_backup_password(&self) -> bool {
+        plenty_shell::secret::has_backup_password(self.0)
+    }
+    fn other_sync(
+        &self,
+        listen_ms: i64,
+        manual: bool,
+        then: Box<dyn FnOnce(plenty_sync::phone::runner::Ran) + Send>,
+    ) {
+        let p = self.0;
+        std::thread::spawn(move || then(other_sync_here(p, listen_ms, manual)));
+    }
+    fn pair(
+        &self,
+        scanned: Option<String>,
+        show: Box<dyn Fn(String) + Send + Sync>,
+        check: Box<dyn Fn(String, String) -> bool + Send + Sync>,
+        stop: Arc<std::sync::atomic::AtomicBool>,
+        then: Box<dyn FnOnce(Result<String, plenty_sync::phone::runner::PairProblem>) + Send>,
+    ) {
+        use plenty_sync::phone::runner::{pair_scan, pair_show, PairProblem};
+        let p = self.0;
+        std::thread::spawn(move || {
+            let (Some(keep), Ok(wifi)) = (sync_keep(p), plenty_shell::nearby::Wifi::new(p)) else {
+                then(Err(PairProblem::NoWifi));
+                return;
+            };
+            let name = plenty_shell::phone::device_name(p);
+            let ask = |n: &str, c: &str| check(n.to_string(), c.to_string());
+            let r = match scanned {
+                Some(text) => pair_scan(
+                    &keep,
+                    files_logic::devices::APP,
+                    &name,
+                    &wifi,
+                    &text,
+                    &ask,
+                    &now,
+                ),
+                None => pair_show(
+                    &keep,
+                    files_logic::devices::APP,
+                    &name,
+                    &wifi,
+                    &|l| show(l.to_string()),
+                    &ask,
+                    &stop,
+                    &now,
+                ),
+            };
+            then(r);
+        });
+    }
+    fn pair_offers(
+        &self,
+        mine: Vec<String>,
+        then: Box<dyn FnOnce(Vec<plenty_sync::family::PairOffer>) + Send>,
+    ) {
+        let p = self.0;
+        std::thread::spawn(move || then(plenty_shell::family::pair_offers(p, &mine)));
+    }
+    fn pair_used_by(&self, id: String, then: Box<dyn FnOnce(Vec<String>) + Send>) {
+        let p = self.0;
+        std::thread::spawn(move || then(plenty_shell::family::pair_used_by(p, &id)));
+    }
+    fn unpair_everywhere(&self, id: String) {
+        let p = self.0;
+        std::thread::spawn(move || plenty_shell::family::unpair_everywhere(p, &id));
+    }
+    fn stop_folder(&self) {
+        if let Some(keep) = sync_keep(self.0) {
+            let tree = keep.status().folder;
+            let folder = tree
+                .as_deref()
+                .map(|t| plenty_shell::files::TreeFolder::new(self.0, t));
+            plenty_sync::phone::runner::stop_folder(
+                &keep,
+                files_logic::devices::APP,
+                folder
+                    .as_ref()
+                    .map(|f| f as &dyn plenty_sync::phone::folder::Folder),
+            );
+        }
+    }
     fn rooted(&self) -> bool {
         [
             "/system/bin/su",
@@ -402,6 +537,99 @@ impl crate::AppPhone for Android<'static> {
     }
 }
 
+/// The speaker, played through AAudio.
+struct Out(plenty_shell::audio::Output);
+
+impl crate::third::Speaker for Out {
+    fn write(&self, pcm: &[i16], wait: std::time::Duration) -> Result<usize, String> {
+        self.0.write(pcm, wait)
+    }
+    fn start(&self) {
+        let _ = self.0.start();
+    }
+    fn pause(&self) {
+        let _ = self.0.pause();
+    }
+}
+
+/// The phone's sound, from the player's thread.
+struct ShellSound(&'static ShellPhone);
+
+impl crate::third::Sound for ShellSound {
+    fn speaker(&self, rate: u32, channels: u16) -> Result<Box<dyn crate::third::Speaker>, String> {
+        Ok(Box::new(Out(plenty_shell::audio::Output::open(
+            rate, channels,
+        )?)))
+    }
+    fn playing(&self, on: bool) {
+        let _ = plenty_shell::audio::playing(self.0, on);
+    }
+}
+
+/// Other ways to sync's place (0.20.4's `<no-backup>/plenty_sync`), made once, 0.20.4's status taken over.
+fn sync_keep(p: &ShellPhone) -> Option<Arc<plenty_sync::phone::keep::Keep>> {
+    static KEEP: OnceLock<Arc<plenty_sync::phone::keep::Keep>> = OnceLock::new();
+    if let Some(k) = KEEP.get() {
+        return Some(k.clone());
+    }
+    let dir = p.no_backup()?.join("plenty_sync");
+    let sealer = plenty_shell::secret::KeystoreSealer::sync(p).ok()?;
+    let keep = plenty_sync::phone::keep::Keep::new(dir, Box::new(sealer));
+    if !keep.has_status() {
+        let xml = p
+            .files()
+            .and_then(|f| {
+                f.parent()
+                    .map(|d| d.join("shared_prefs/plenty_connect_othersync.xml"))
+            })
+            .and_then(|f| std::fs::read_to_string(f).ok());
+        let prefs: serde_json::Map<String, serde_json::Value> = xml
+            .and_then(|x| plenty_store::takeover::read_prefs(&x).ok())
+            .map(|m| m.iter().map(|(k, v)| (k.clone(), v.plain())).collect())
+            .unwrap_or_default();
+        keep.take_over(&prefs);
+    }
+    Some(KEEP.get_or_init(|| Arc::new(keep)).clone())
+}
+
+/// One sync with your other devices and the folder, here and now.
+fn other_sync_here(
+    p: &ShellPhone,
+    listen_ms: i64,
+    manual: bool,
+) -> plenty_sync::phone::runner::Ran {
+    let (Some(keep), Ok(wifi)) = (sync_keep(p), plenty_shell::nearby::Wifi::new(p)) else {
+        return plenty_sync::phone::runner::Ran::default();
+    };
+    let phone = Hook(p);
+    let k = kept::kept(&phone);
+    let open = |tree: &str| -> Option<Box<dyn plenty_sync::phone::folder::Folder + '_>> {
+        Some(Box::new(plenty_shell::files::TreeFolder::new(p, tree)))
+    };
+    let password = || plenty_shell::secret::backup_password(p);
+    let name = plenty_shell::phone::device_name(p);
+    let ran = files_logic::devices::run(
+        &phone, &k, &keep, &wifi, &open, &password, &name, listen_ms, manual,
+    );
+    if ran.changed > 0 {
+        kept::refresh_ui();
+    }
+    ran
+}
+
+fn schedule_other(p: &ShellPhone, phone: &dyn Phone, minutes: i64) {
+    if let Some(keep) = sync_keep(p) {
+        if let Some(secs) = files_logic::devices::next_in(phone, &keep, minutes) {
+            let _ = plenty_shell::background::schedule(
+                p,
+                files_logic::devices::JOB,
+                plenty_shell::background::When::Once(secs.max(0)),
+                false,
+            );
+        }
+    }
+}
+
 fn background_hook(job: &str, p: &ShellPhone) -> bool {
     let phone = Hook(p);
     if job.starts_with(jobs::SYNC) {
@@ -409,7 +637,15 @@ fn background_hook(job: &str, p: &ShellPhone) -> bool {
         if let Some(c) = client(p).filter(|c| c.is_joined()) {
             kept::sync(&phone, &c, &k);
         }
+        if sync_keep(p).is_some_and(|keep| keep.is_set_up(now())) {
+            other_sync_here(p, plenty_sync::phone::runner::QUICK_MS, false);
+        }
         kept::refresh_ui();
+    } else if job == files_logic::devices::JOB {
+        other_sync_here(p, plenty_sync::phone::runner::BACKGROUND_MS, false);
+        let k = kept::kept(&phone);
+        let minutes = kept::lock(&k).state.own.sync_minutes;
+        schedule_other(p, &phone, minutes);
     }
     true
 }
@@ -482,10 +718,14 @@ impl plenty_sync::family::Door for FilesDoor<'_> {
         kept::refresh_ui();
     }
     fn pairings(&self) -> Vec<plenty_sync::family::Pairing> {
-        Vec::new()
+        sync_keep(self.0)
+            .map(|k| plenty_sync::phone::runner::pairings(&k, now()))
+            .unwrap_or_default()
     }
-    fn unpair(&self, _id: &str) -> bool {
-        false
+    fn unpair(&self, id: &str) -> bool {
+        sync_keep(self.0)
+            .and_then(|k| k.remove_pair(id, true, now()))
+            .is_some()
     }
     fn interval(&self, minutes: i32) {
         let k = kept::kept(&Hook(self.0));

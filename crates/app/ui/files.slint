@@ -384,6 +384,8 @@ export component FilesWindow inherits PlentyWindow {
     in property <string> sh-other-label;
     in property <[CRow]> sh-ways;
     in property <string> sh-note;
+    in property <[CRow]> sh-peers;
+    callback sh-peer(int);
     callback sh-send-tapped();
     callback sh-receive-tapped();
     callback sh-way(int);
@@ -547,6 +549,7 @@ export component FilesWindow inherits PlentyWindow {
     in property <string> qr-label;
     in property <string> qr-hint;
     in property <string> qr-done;
+    callback qr-closed();
 
     in property <string> settings-title;
     in property <string> settings-header;
@@ -830,7 +833,8 @@ export component FilesWindow inherits PlentyWindow {
                             Button { label: root.sh-receive; horizontal-stretch: 1; clicked => { root.sh-receive-tapped(); } }
                         }
                         SectionTitle { text: root.sh-nearby-label; }
-                        Card {
+                        if root.sh-peers.length > 0: IconRows { rows: root.sh-peers; tapped(i) => { root.sh-peer(i); } button(i) => { root.sh-peer(i); } }
+                        if root.sh-peers.length == 0: Card {
                             VerticalLayout {
                                 padding: 16px;
                                 Text { text: root.sh-nearby-line; color: PlentyTheme.quiet; font-size: 1.0rem; wrap: word-wrap; accessible-role: AccessibleRole.text; }
@@ -1396,7 +1400,7 @@ export component FilesWindow inherits PlentyWindow {
         cancel-label: "";
         HorizontalLayout { alignment: center; QrCode { code: root.qr; label: root.qr-label; } }
         Text { text: root.qr-hint; color: PlentyTheme.text; font-size: 1.0rem; wrap: word-wrap; }
-        main => { root.dialog = 0; }
+        main => { root.dialog = 0; root.qr-closed(); }
     }
 
     if root.dialog == 14: Dialog {

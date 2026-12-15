@@ -216,6 +216,9 @@ pub(crate) fn words(win: &FilesWindow) {
 /// Shows the tab on show.
 pub(crate) fn show_main(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
     win.set_back_twice(st.t().on(keys::PRESS_BACK_TWICE));
+    if win.get_tab() != 3 {
+        crate::third::share_hidden(st);
+    }
     match win.get_tab() {
         1 => show_clean(win, st, phone),
         2 => show_scan(win, st, phone),
@@ -502,6 +505,7 @@ fn show_share(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
         .filter(|n| !n.trim().is_empty())
         .unwrap_or_else(|| phone.device_name());
     win.set_sh_note(fill("fn_visible_as", &[&name]).into());
+    crate::third::show_share(win, st, phone);
 }
 
 // ---------------------------------------------------------------- a folder
@@ -1435,6 +1439,9 @@ fn selection_menu(win: &FilesWindow, st: &mut Ui) {
     }
     items.push((w("compress"), "zip".into(), false));
     items.push((w("f2_compress_locked"), "zip_locked".into(), false));
+    if crate::third::can_send_nearby(st) {
+        items.push((w("f3_send_nearby"), "nearby".into(), false));
+    }
     items.push((w("f2_send_connect"), "connect".into(), false));
     items.push((w("c_file_info"), "info".into(), false));
     items.push((w("fn_copy_where"), "copy_where".into(), false));
@@ -1955,7 +1962,7 @@ fn cloud_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str, 
 
 /// A file handed back from a picker, or an answer from the phone.
 pub(crate) fn file_in(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, tag: &str) {
-    if crate::more::file_in(win, st, phone, tag) {
+    if crate::third::file_in(win, st, phone, tag) || crate::more::file_in(win, st, phone, tag) {
         return;
     }
     if let Some(a) = tag.strip_prefix("safe:") {
@@ -2251,7 +2258,16 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
     });
     on!(win, st, phone, on_sh_receive_tapped, || {
         let mut s = take!(st);
-        crate::more::show_parcels(&win, &mut s, phone.as_ref());
+        crate::third::open_receive(&win, &mut s, phone.as_ref());
+    });
+    on!(win, st, phone, on_sh_peer, |i| {
+        let mut s = take!(st);
+        crate::third::peer_tapped(
+            &win,
+            &mut s,
+            phone.as_ref(),
+            usize::try_from(i).unwrap_or(usize::MAX),
+        );
     });
     on!(win, st, phone, on_sh_way, |i| {
         let mut s = take!(st);
@@ -2268,7 +2284,7 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
                 open_folder(&win, &mut s, phone.as_ref(), &root);
                 say(&win, Some(w("f2_hold_connect")));
             }
-            _ => say(&win, Some(w("fn_nearby_next"))),
+            _ => crate::third::qr_send(&win, &mut s, phone.as_ref()),
         }
     });
     // a folder
@@ -2490,7 +2506,7 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
                 } else if sec == 2 && r == 1 {
                     settings_action(&win, &mut s, phone.as_ref(), "import_rclone");
                 } else if sec == 2 {
-                    say(&win, Some(w("fn_clouds_next")));
+                    crate::third::add_other_apps_folder(&win, &mut s, phone.as_ref());
                 }
             }
             "info" => {
@@ -2663,6 +2679,9 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
     // a picture
     on!(win, st, phone, on_pv_back, || {
         let mut s = take!(st);
+        if crate::third::pv_back(&win, &mut s, phone.as_ref()) {
+            return;
+        }
         go_back(&win, &mut s, phone.as_ref());
     });
     on!(win, st, phone, on_pv_action, |i| {
