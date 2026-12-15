@@ -1217,9 +1217,9 @@ export component FilesWindow inherits PlentyWindow {
             }
             reader := Flickable {
                 vertical-stretch: 1;
-                viewport-height: reading.preferred-height;
+                content-height: reading.preferred-height;
                 property <int> tick: root.rd-jump-tick;
-                changed tick => { self.viewport-y = -max(0px, min(self.viewport-height - self.height, self.viewport-height * root.rd-jump)); }
+                changed tick => { self.content-y = -max(0px, min(self.content-height - self.height, self.content-height * root.rd-jump)); }
                 reading := VerticalLayout {
                     padding: 16px;
                     padding-bottom: 24px;
@@ -1284,7 +1284,7 @@ export component FilesWindow inherits PlentyWindow {
             if root.ls-items.length == 0 && !root.ls-busy: EmptyScreen { vertical-stretch: 1; line: root.ls-empty; }
             if root.ls-items.length > 0: Flickable {
                 vertical-stretch: 1;
-                viewport-height: rows.preferred-height;
+                content-height: rows.preferred-height;
                 rows := VerticalLayout {
                     padding-bottom: 16px;
                     for f[i] in root.ls-items: ItemRow {
