@@ -50,6 +50,10 @@ pub(crate) enum Choose {
     MoveTo(Vec<String>),
     /// A setting's folder (Home folder, Save scans to, Save received files to).
     Setting(&'static str),
+    /// Files shared into Files, saved here (moved from the cache).
+    Save(Vec<String>),
+    /// The folder for a new file another app asked to make.
+    Reply,
 }
 
 /// The folder screen's state.
@@ -471,7 +475,7 @@ fn look_through(st: &Ui, phone: &dyn AppPhone, rules: files::clean::Rules) {
     });
 }
 
-fn scan_folder(st: &Ui, phone: &dyn AppPhone) -> String {
+pub(crate) fn scan_folder(st: &Ui, phone: &dyn AppPhone) -> String {
     let set = st.t().text(keys::SCAN_FOLDER);
     if set.is_empty() {
         format!("{}/Documents/Scans", files_logic::phone::phone_root(phone))
@@ -650,7 +654,27 @@ pub(crate) fn show_folder(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) 
     win.set_d_grid(grid);
     win.set_d_columns(cols as i32);
     win.set_d_names(names);
-    win.set_d_items(items_model(phone, &items, &st.d.chosen));
+    if grid {
+        // pictures show themselves in the grid (made away from the screen, then shown)
+        let thumbs = crate::more::thumbs_for(win, st, &items);
+        let rows: Vec<FItem> = items
+            .iter()
+            .enumerate()
+            .map(|(n, i)| {
+                let mut r = item_row(phone, i, st.d.chosen.get(n).copied().unwrap_or(false));
+                if let Some(Some(t)) = thumbs.get(n) {
+                    if t.size().width > 0 {
+                        r.thumb = t.clone();
+                        r.has_thumb = true;
+                    }
+                }
+                r
+            })
+            .collect();
+        win.set_d_items(ModelRc::new(VecModel::from(rows)));
+    } else {
+        win.set_d_items(items_model(phone, &items, &st.d.chosen));
+    }
     win.set_d_empty(
         match &wh {
             Where::Category(Some(Category::Images)) => w("fn_no_pictures"),
@@ -662,11 +686,14 @@ pub(crate) fn show_folder(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) 
     let n = st.d.chosen.iter().filter(|c| **c).count();
     win.set_d_selecting(st.d.selecting);
     win.set_d_count(fill("fn_selected", &[&n.to_string()]).into());
-    win.set_d_choosing(st.d.choose.is_some());
+    let many = st.d.selecting && crate::more::picking_many(st);
+    win.set_d_choosing(st.d.choose.is_some() || many);
     win.set_d_choose_label(
         match &st.d.choose {
+            _ if many => w("f2_choose"),
             Some(Choose::CopyTo(_)) => w("fn_copy_here"),
             Some(Choose::MoveTo(_)) => w("fn_move_here"),
+            Some(Choose::Save(_)) | Some(Choose::Reply) => w("f2_save_here"),
             _ => w("fn_use_folder"),
         }
         .into(),
@@ -679,7 +706,7 @@ pub(crate) fn show_folder(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) 
     st.d.items = items;
 }
 
-fn chosen_paths(st: &Ui) -> Vec<String> {
+pub(crate) fn chosen_paths(st: &Ui) -> Vec<String> {
     st.d.items
         .iter()
         .zip(st.d.chosen.iter())
@@ -716,6 +743,9 @@ pub(crate) fn open_file(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, pa
         .unwrap_or_default();
     let ext = kinds::extension(&name);
     let own = st.t().on(keys::OPEN_OWN);
+    if own && crate::more::open(win, st, phone, path) {
+        return;
+    }
     match kinds::viewer(&ext, None) {
         Viewer::Text | Viewer::Markdown if own => open_editor(win, st, path),
         Viewer::Image if own => open_picture(win, st, path),
@@ -789,7 +819,7 @@ fn open_picture(win: &FilesWindow, st: &mut Ui, path: &str) {
     win.set_screen(10);
 }
 
-fn file_info(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, path: &str) {
+pub(crate) fn file_info(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, path: &str) {
     let Some(i) = fsops::item(Path::new(path)) else {
         return;
     };
@@ -1403,6 +1433,9 @@ fn selection_menu(win: &FilesWindow, st: &mut Ui) {
     if one && !one_dir {
         items.push((w("mv_open_with"), "open_with".into(), false));
     }
+    items.push((w("compress"), "zip".into(), false));
+    items.push((w("f2_compress_locked"), "zip_locked".into(), false));
+    items.push((w("f2_send_connect"), "connect".into(), false));
     items.push((w("c_file_info"), "info".into(), false));
     items.push((w("fn_copy_where"), "copy_where".into(), false));
     if one_dir {
@@ -1465,6 +1498,9 @@ pub(crate) fn menu_picked(
     what: &str,
     v: &str,
 ) {
+    if crate::more::menu_picked(win, st, phone, what, v) {
+        return;
+    }
     match (what, v) {
         ("selection", "copy_to") | ("selection", "move_to") => {
             let list = chosen_paths(st);
@@ -1913,12 +1949,15 @@ fn cloud_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str, 
             st.page_rows = vec![id.to_string()];
             menu_picked(win, st, phone, "place", "remove");
         }
-        _ => say(win, Some(w("fn_clouds_next"))),
+        _ => crate::more::open_cloud(win, st, phone, id),
     }
 }
 
 /// A file handed back from a picker, or an answer from the phone.
 pub(crate) fn file_in(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, tag: &str) {
+    if crate::more::file_in(win, st, phone, tag) {
+        return;
+    }
     if let Some(a) = tag.strip_prefix("safe:") {
         match a {
             "1" => {
@@ -1984,6 +2023,7 @@ fn tapped_item(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i: usize) {
     };
     if item.is_dir {
         open_folder(win, st, phone, &item.path);
+    } else if crate::more::reply_tapped(win, st, phone, &item.path) {
     } else if st.d.choose.is_none() {
         open_file(win, st, phone, &item.path);
     }
@@ -2013,6 +2053,15 @@ fn chose_folder(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
             }
             go_back(win, st, phone);
         }
+        Choose::Save(list) => {
+            st.m.incoming.clear();
+            go_back(win, st, phone);
+            copy_or_move(win, st, phone, list, dest, true);
+        }
+        Choose::Reply => {
+            st.d.choose = Some(Choose::Reply);
+            crate::more::reply_folder(win, st, dest);
+        }
     }
 }
 
@@ -2032,6 +2081,12 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
         } else {
             Vec::new()
         };
+        // and files found by what they say (search inside documents)
+        for i in crate::more::found_inside(&s, phone.as_ref(), &q) {
+            if !s.found.iter().any(|f| f.path == i.path) {
+                s.found.push(i);
+            }
+        }
         win.set_b_found(items_model(phone.as_ref(), &s.found, &[]));
     });
     on!(win, st, phone, on_b_found_tapped, |i| {
@@ -2171,10 +2226,10 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
         }
     });
     on!(win, st, phone, on_s_start_tapped, || {
-        say(&win, Some(w("fn_scanner_next")));
+        crate::more::scan_start(&win, phone.as_ref(), false, false);
     });
     on!(win, st, phone, on_s_photos_tapped, || {
-        say(&win, Some(w("fn_scanner_next")));
+        crate::more::scan_start(&win, phone.as_ref(), true, false);
     });
     on!(win, st, phone, on_s_recent_tapped, |i| {
         let mut s = take!(st);
@@ -2195,7 +2250,8 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
         say(&win, Some(w("fn_hold_to_send")));
     });
     on!(win, st, phone, on_sh_receive_tapped, || {
-        say(&win, Some(w("fn_nearby_next")));
+        let mut s = take!(st);
+        crate::more::show_parcels(&win, &mut s, phone.as_ref());
     });
     on!(win, st, phone, on_sh_way, |i| {
         let mut s = take!(st);
@@ -2206,6 +2262,12 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
                 open_folder(&win, &mut s, phone.as_ref(), &root);
                 say(&win, Some(w("fn_hold_to_send")));
             }
+            3 => {
+                let root = files_logic::phone::phone_root(phone.as_ref());
+                s.d.wh = None;
+                open_folder(&win, &mut s, phone.as_ref(), &root);
+                say(&win, Some(w("f2_hold_connect")));
+            }
             _ => say(&win, Some(w("fn_nearby_next"))),
         }
     });
@@ -2215,6 +2277,9 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
         if s.d.selecting {
             s.d.selecting = false;
             show_folder(&win, &mut s, phone.as_ref());
+            return;
+        }
+        if crate::more::reply_back(&s, phone.as_ref()) {
             return;
         }
         if s.d.choose.is_some() && !matches!(s.places.last(), Some(Place::Folder(_))) {
@@ -2363,6 +2428,11 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
     });
     on!(win, st, phone, on_d_choose, || {
         let mut s = take!(st);
+        if s.d.selecting && crate::more::picking_many(&s) {
+            let list = chosen_paths(&s);
+            crate::more::reply_chosen(&win, &mut s, phone.as_ref(), list);
+            return;
+        }
         chose_folder(&win, &mut s, phone.as_ref());
     });
     // pages
@@ -2597,6 +2667,9 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
     });
     on!(win, st, phone, on_pv_action, |i| {
         let mut s = take!(st);
+        if crate::more::pv_action(&win, &mut s, phone.as_ref(), i) {
+            return;
+        }
         let Place::Picture(path) = s.here.clone() else {
             return;
         };

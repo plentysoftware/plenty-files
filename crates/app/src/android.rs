@@ -16,6 +16,10 @@ use crate::{FilesWindow, Picked};
 const MAX_FILE: u64 = 4 * 1024 * 1024;
 /// The most a file handed in to view is copied in whole.
 const MAX_HANDED: u64 = 64 * 1024 * 1024;
+/// The biggest file the app was built with that's read (the text reader's models).
+const MAX_ASSET: usize = 64 * 1024 * 1024;
+/// The channel for File arrived (0.20.4 had none of its own; new in 0.21.0).
+const NOTE_CHANNEL: &str = "files_arrived";
 
 static CLIENT: OnceLock<Option<Arc<Client>>> = OnceLock::new();
 
@@ -325,6 +329,67 @@ impl crate::AppPhone for Android<'static> {
         );
         plenty_shell::shortcut::pin(self.0, &s)
     }
+    fn asked(&self) -> Option<plenty_shell::reply::Asked> {
+        plenty_shell::reply::asked(self.0)
+    }
+    fn give(&self, paths: &[String], mime: &str, write: bool) -> bool {
+        plenty_shell::reply::give(self.0, paths, mime, write)
+    }
+    fn cancel_reply(&self) {
+        plenty_shell::reply::cancel(self.0);
+    }
+    fn pdf_pages(&self, path: &str) -> Result<usize, String> {
+        plenty_shell::pdf::sizes(self.0, path)
+            .map(|v| v.len())
+            .map_err(|e| e.words().to_string())
+    }
+    fn pdf_page(&self, path: &str, index: usize, width: u32) -> Option<(u32, u32, Vec<u32>)> {
+        plenty_shell::pdf::page(self.0, path, index, width)
+            .ok()
+            .map(|p| (p.width, p.height, p.pixels))
+    }
+    fn take_photo(&self, then: Box<dyn FnOnce(Option<Vec<u8>>) + Send>) {
+        let _ = plenty_shell::files::pick(self.0, &plenty_shell::files::Pick::Photo, move |got| {
+            let bytes = got.as_deref().and_then(|path| {
+                let b = std::fs::read(path).ok();
+                let _ = std::fs::remove_file(path);
+                b
+            });
+            then(bytes.filter(|b| !b.is_empty() && b.len() as u64 <= MAX_HANDED));
+        });
+    }
+    fn asset(&self, name: &str) -> Option<Vec<u8>> {
+        plenty_shell::files::asset(self.0, name, MAX_ASSET).ok()
+    }
+    fn cache_dir(&self) -> PathBuf {
+        self.0
+            .cache()
+            .unwrap_or_else(std::env::temp_dir)
+            .join("plenty")
+    }
+    fn free_space(&self, path: &str) -> Option<u64> {
+        plenty_shell::storage::places(self.0)
+            .into_iter()
+            .filter(|p| path.starts_with(&p.path))
+            .max_by_key(|p| p.path.len())
+            .map(|p| p.free)
+    }
+    fn notify(&self, id: i32, title: &str, text: &str) {
+        if !plenty_shell::notify::allowed(self.0) {
+            return;
+        }
+        let _ = plenty_shell::notify::channel(self.0, NOTE_CHANNEL, "Files arriving", false);
+        let _ = plenty_shell::notify::show(
+            self.0,
+            &plenty_shell::notify::Note {
+                id,
+                channel: NOTE_CHANNEL.into(),
+                title: title.into(),
+                text: text.into(),
+                actions: Vec::new(),
+            },
+        );
+    }
     fn rooted(&self) -> bool {
         [
             "/system/bin/su",
@@ -470,7 +535,29 @@ fn opened_place(phone: &ShellPhone) -> Option<String> {
                 == Some(plenty_shell::widget::SETTINGS_ACTION))
             .then(|| crate::SETTINGS_PLACE.to_string())
         })
+        .or_else(|| plenty_shell::reply::asked(phone).map(|_| crate::REPLY_PLACE.to_string()))
+        .or_else(|| sent_place(phone))
         .or_else(|| handed_place(phone))
+}
+
+/// Files shared into Files (Share, `SEND` and `SEND_MULTIPLE`): each copied into the cache, a piece at a time
+/// up to [`MAX_HANDED`], and their paths handed to the screens.
+fn sent_place(p: &ShellPhone) -> Option<String> {
+    let action = plenty_shell::widget::opened_action(p)?;
+    if action != "android.intent.action.SEND" && action != "android.intent.action.SEND_MULTIPLE" {
+        return None;
+    }
+    let mut paths = Vec::new();
+    for h in plenty_shell::inbound::handed(p).into_iter().take(500) {
+        let Ok(bytes) = plenty_shell::inbound::read_handed(p, &h, MAX_HANDED) else {
+            continue;
+        };
+        let name = plenty_crypto::parcel::safe_name(&h.name, "file");
+        if let Ok(path) = write_shared(p, &name, &bytes) {
+            paths.push(path.to_string_lossy().into_owned());
+        }
+    }
+    (!paths.is_empty()).then(|| format!("{}{}", crate::SEND_PLACE, paths.join("\n")))
 }
 
 fn door_hook(p: &ShellPhone) -> Option<Box<dyn plenty_sync::family::Door + '_>> {

@@ -74,6 +74,8 @@ jobs:
             exit 1
           fi
           echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/plenty.jks"
+      - name: The text reader's two models (ocrs-models, Apache-2.0), each checked against its pinned SHA-256
+        run: sh plenty-core/tools/ocr-models.sh android/app/src/main/assets
       - name: Build the release APK
         env:
           SIGNING_STORE_FILE: ${{ runner.temp }}/plenty.jks

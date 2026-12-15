@@ -21,6 +21,7 @@ if [ -n "${ANDROID_HOME:-}" ] && [ ! -d "$ANDROID_HOME/platforms/android-36" ]; 
 fi
 export ANDROID_JAR="$ANDROID_HOME/platforms/android-36/android.jar"
 export ANDROID_NDK_HOME="${ANDROID_NDK_LATEST_HOME:-${ANDROID_NDK_HOME:-}}"
+sh plenty-core/tools/ocr-models.sh android/app/src/main/assets
 cd crates/app
 rm -rf jniLibs
 cargo ndk --platform 26 -t x86_64 -o jniLibs build --release

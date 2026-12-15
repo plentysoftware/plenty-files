@@ -66,6 +66,8 @@ jobs:
         run: |
           export ANDROID_JAR="$ANDROID_HOME/platforms/android-36/android.jar" ANDROID_NDK_HOME="$ANDROID_NDK_LATEST_HOME"
           cargo ndk --platform 26 -t arm64-v8a -t armeabi-v7a -t x86_64 -o jniLibs build --release
+      - name: The text reader's two models (ocrs-models, Apache-2.0), each checked against its pinned SHA-256
+        run: sh plenty-core/tools/ocr-models.sh android/app/src/main/assets
       - uses: gradle/actions/setup-gradle@v4
       - name: The Android app (debug)
         run: ./gradlew --no-daemon -p android assembleDebug
