@@ -78,7 +78,10 @@ fn decode(s: &str) -> String {
     while i < b.len() {
         let c = b.get(i).copied().unwrap_or(0);
         if c == b'%' {
-            if let Some(h) = s.get(i + 1..i + 3).and_then(|h| u8::from_str_radix(h, 16).ok()) {
+            if let Some(h) = s
+                .get(i + 1..i + 3)
+                .and_then(|h| u8::from_str_radix(h, 16).ok())
+            {
                 out.push(h);
                 i += 3;
                 continue;
@@ -185,7 +188,9 @@ pub fn read_propfind(xml: &str, base: &str, folder: &str) -> Vec<RemoteItem> {
                 }
             }
             Ok(Event::Empty(e)) if e.local_name().as_ref() == b"collection" => collection = true,
-            Ok(Event::Text(t)) => text.push_str(&t.unescape().map(|c| c.into_owned()).unwrap_or_default()),
+            Ok(Event::Text(t)) => {
+                text.push_str(&t.unescape().map(|c| c.into_owned()).unwrap_or_default())
+            }
             Ok(Event::End(e)) => match e.local_name().as_ref() {
                 b"href" => href = text.trim().to_string(),
                 b"getcontentlength" => size = text.trim().parse().unwrap_or(0),
@@ -237,7 +242,10 @@ pub fn http_date(s: &str) -> Option<i64> {
         return None;
     };
     Some(
-        (days_from_civil(year.parse().ok()?, m, day.parse().ok()?) * 86_400 + h * 3600 + mi * 60 + se)
+        (days_from_civil(year.parse().ok()?, m, day.parse().ok()?) * 86_400
+            + h * 3600
+            + mi * 60
+            + se)
             * 1000,
     )
 }
@@ -283,9 +291,9 @@ pub fn dav_problem(status: u16, what: &str) -> Option<String> {
         403 => "The server won't let this account do that.".into(),
         404 => format!("{what} isn't there any more."),
         507 => "The server is out of space.".into(),
-        300..=399 => format!(
-            "The server sent Plenty Files somewhere else ({status}). Check the address."
-        ),
+        300..=399 => {
+            format!("The server sent Plenty Files somewhere else ({status}). Check the address.")
+        }
         _ => format!("The server answered {status}."),
     })
 }
@@ -323,7 +331,10 @@ fn hmac(key: &[u8], data: &[u8]) -> Vec<u8> {
     k.resize(64, 0);
     let ipad: Vec<u8> = k.iter().map(|b| b ^ 0x36).collect();
     let opad: Vec<u8> = k.iter().map(|b| b ^ 0x5c).collect();
-    let inner = Sha256::new().chain_update(&ipad).chain_update(data).finalize();
+    let inner = Sha256::new()
+        .chain_update(&ipad)
+        .chain_update(data)
+        .finalize();
     Sha256::new()
         .chain_update(&opad)
         .chain_update(inner)
@@ -506,7 +517,9 @@ pub fn read_s3_list(xml: &str, prefix: &str) -> (Vec<RemoteItem>, Option<String>
                     _ => {}
                 }
             }
-            Ok(Event::Text(t)) => text.push_str(&t.unescape().map(|c| c.into_owned()).unwrap_or_default()),
+            Ok(Event::Text(t)) => {
+                text.push_str(&t.unescape().map(|c| c.into_owned()).unwrap_or_default())
+            }
             Ok(Event::End(e)) => match e.local_name().as_ref() {
                 b"Key" => key = text.clone(),
                 b"Size" => size = text.trim().parse().unwrap_or(0),
@@ -581,7 +594,10 @@ mod tests {
         assert_eq!(got[1].name, "a&b.jpg");
         assert_eq!(got[1].size, 1234);
         assert_eq!(got[1].modified, 1_797_327_000_000);
-        assert_eq!(dav_problem(401, "x").unwrap(), "The username or password wasn't accepted.");
+        assert_eq!(
+            dav_problem(401, "x").unwrap(),
+            "The username or password wasn't accepted."
+        );
         assert_eq!(parent_of("/Photos/2026"), Some("/Photos".into()));
         assert_eq!(parent_of("/Photos"), Some("/".into()));
         assert_eq!(parent_of("/"), None);
@@ -590,7 +606,10 @@ mod tests {
         assert_eq!(join("/", "x"), "/x");
         assert_eq!(join("", "x"), "x");
         assert_eq!(join("a", "x"), "a/x");
-        assert_eq!(basic("Aladdin", "open sesame"), "Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==");
+        assert_eq!(
+            basic("Aladdin", "open sesame"),
+            "Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="
+        );
     }
 
     #[test]
@@ -604,18 +623,41 @@ mod tests {
             "",
         );
         let now = (days_from_civil(2013, 5, 24) * 86_400) * 1000;
-        let (url, headers) = s.sign("GET", "test.txt", &[], &[("Range", "bytes=0-9")], &S3::empty_payload(), now);
+        let (url, headers) = s.sign(
+            "GET",
+            "test.txt",
+            &[],
+            &[("Range", "bytes=0-9")],
+            &S3::empty_payload(),
+            now,
+        );
         assert_eq!(url, "https://s3.amazonaws.com/examplebucket/test.txt");
-        let auth = &headers.iter().find(|(k, _)| k == "authorization").unwrap().1;
+        let auth = &headers
+            .iter()
+            .find(|(k, _)| k == "authorization")
+            .unwrap()
+            .1;
         assert!(auth.starts_with("AWS4-HMAC-SHA256 Credential=AKIAIOSFODNN7EXAMPLE/20130524/us-east-1/s3/aws4_request, SignedHeaders=host;range;x-amz-content-sha256;x-amz-date, Signature="));
-        assert!(headers.iter().any(|(k, v)| k == "x-amz-date" && v == "20130524T000000Z"));
+        assert!(headers
+            .iter()
+            .any(|(k, v)| k == "x-amz-date" && v == "20130524T000000Z"));
         // RFC 4231 test case 2
         assert_eq!(
             hex(&hmac(b"Jefe", b"what do ya want for nothing?")),
             "5bdcc146bf60754e6a042426089575c75a003f089d2739839dec58b964ec3843"
         );
-        let (url, _) = s.sign("GET", "", &[("prefix", "a b/"), ("list-type", "2")], &[], UNSIGNED, now);
-        assert_eq!(url, "https://s3.amazonaws.com/examplebucket?list-type=2&prefix=a%20b%2F");
+        let (url, _) = s.sign(
+            "GET",
+            "",
+            &[("prefix", "a b/"), ("list-type", "2")],
+            &[],
+            UNSIGNED,
+            now,
+        );
+        assert_eq!(
+            url,
+            "https://s3.amazonaws.com/examplebucket?list-type=2&prefix=a%20b%2F"
+        );
         let xml = r#"<ListBucketResult><IsTruncated>true</IsTruncated><NextContinuationToken>t1</NextContinuationToken>
 <Contents><Key>Photos/a.jpg</Key><Size>5</Size><LastModified>2026-12-15T09:30:00.000Z</LastModified></Contents>
 <Contents><Key>Photos/</Key><Size>0</Size></Contents>
@@ -626,9 +668,13 @@ mod tests {
         assert_eq!(items[0].modified, 1_797_327_000_000);
         assert!(items[1].folder && items[1].name == "2026");
         assert_eq!(
-            s.problem(403, "<Error><Code>AccessDenied</Code></Error>", "x").unwrap(),
+            s.problem(403, "<Error><Code>AccessDenied</Code></Error>", "x")
+                .unwrap(),
             "This key isn't allowed to do that."
         );
-        assert_eq!(civil_from_days(days_from_civil(2026, 12, 16)), (2026, 12, 16));
+        assert_eq!(
+            civil_from_days(days_from_civil(2026, 12, 16)),
+            (2026, 12, 16)
+        );
     }
 }

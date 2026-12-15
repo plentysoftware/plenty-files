@@ -11,6 +11,8 @@
 //! - [`connect`]: Plenty Connect's one `settings` record (settings and saved clouds, never passwords or files).
 //! - [`data`]: Your data (the settings file, the clouds file both ways), What's stored.
 //! - [`pages`]: Files' own Settings pages.
+//! - [`archives`]: Zip and Unzip, and looking inside other archives. [`remote`]: browsing clouds (WebDAV, S3).
+//! - [`parcels`]: Send through Plenty Connect and parcels waiting. [`docsearch`]: search inside documents.
 
 #![cfg_attr(
     test,
@@ -22,14 +24,18 @@
     )
 )]
 
+pub mod archives;
 pub mod cleaning;
 pub mod connect;
 pub mod data;
+pub mod docsearch;
 pub mod fake;
 pub mod fsops;
 pub mod keep;
 pub mod pages;
+pub mod parcels;
 pub mod phone;
+pub mod remote;
 pub mod takeover;
 
 /// The app colour (handover §3).

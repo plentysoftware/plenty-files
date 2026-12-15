@@ -87,7 +87,9 @@ impl Problem {
     pub fn words(self) -> &'static str {
         match self {
             Problem::Damaged => "This document couldn't be read. It may be damaged.",
-            Problem::Locked => "This document is locked with a password, so it can't be shown here.",
+            Problem::Locked => {
+                "This document is locked with a password, so it can't be shown here."
+            }
             Problem::NotThisKind => "This kind of document can't be shown here.",
         }
     }
@@ -253,7 +255,10 @@ fn column_of(r: &str) -> Option<usize> {
 }
 
 fn trim_table(mut rows: Vec<Vec<String>>) -> Vec<Vec<String>> {
-    while rows.last().is_some_and(|r| r.iter().all(|c| c.trim().is_empty())) {
+    while rows
+        .last()
+        .is_some_and(|r| r.iter().all(|c| c.trim().is_empty()))
+    {
         rows.pop();
     }
     let width = rows
@@ -634,22 +639,24 @@ fn pptx(bytes: &[u8]) -> Result<Doc, Problem> {
                     _ => {}
                 },
                 Ok(Event::Text(t)) if in_t => para.push_str(&text_of(&t)),
-                Ok(Event::End(e)) => match String::from_utf8_lossy(e.local_name().as_ref()).as_ref() {
-                    "t" => in_t = false,
-                    "p" => {
-                        let text = para.trim().to_string();
-                        if !text.is_empty() {
-                            doc.push(if title_shape || first {
-                                Block::Heading(2, tidy(&text))
-                            } else {
-                                Block::Para(text)
-                            });
-                            first = false;
+                Ok(Event::End(e)) => {
+                    match String::from_utf8_lossy(e.local_name().as_ref()).as_ref() {
+                        "t" => in_t = false,
+                        "p" => {
+                            let text = para.trim().to_string();
+                            if !text.is_empty() {
+                                doc.push(if title_shape || first {
+                                    Block::Heading(2, tidy(&text))
+                                } else {
+                                    Block::Para(text)
+                                });
+                                first = false;
+                            }
+                            para.clear();
                         }
-                        para.clear();
+                        _ => {}
                     }
-                    _ => {}
-                },
+                }
                 Ok(Event::Eof) | Err(_) => break,
                 _ => {}
             }
@@ -923,7 +930,9 @@ fn percent_decoded(s: &str) -> String {
     while i < b.len() {
         let c = b.get(i).copied().unwrap_or(0);
         if c == b'%' {
-            let h = s.get(i + 1..i + 3).and_then(|h| u8::from_str_radix(h, 16).ok());
+            let h = s
+                .get(i + 1..i + 3)
+                .and_then(|h| u8::from_str_radix(h, 16).ok());
             if let Some(h) = h {
                 out.push(h);
                 i += 3;
@@ -1319,7 +1328,10 @@ mod tests {
             ]
         );
         let locked = zipped(&[
-            ("META-INF/manifest.xml", "<m><manifest:encryption-data/></m>"),
+            (
+                "META-INF/manifest.xml",
+                "<m><manifest:encryption-data/></m>",
+            ),
             ("content.xml", c),
         ]);
         assert_eq!(read("odt", &locked), Err(Problem::Locked));
