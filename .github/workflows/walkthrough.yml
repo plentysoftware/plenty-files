@@ -2,10 +2,9 @@
 # files, in light, dark and big text, and saves the screenshots and any crash to the ci-results branch
 # (walkthrough/report.md).
 name: Walkthrough
+# 0.21.0 (the Rust rewrite): by hand only until it walks the Rust app's viewers (part B); it builds 0.20.4's Kotlin.
 on:
   workflow_dispatch:
-  push:
-    branches: [main, 'files-*', 'p2-*']
 concurrency:
   group: walkthrough-${{ github.ref }}
   cancel-in-progress: true

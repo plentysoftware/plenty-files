@@ -1,36 +1,75 @@
 name: Build
+# Plenty Files in Rust: the engine and the app logic tested on the computer, the licences of everything in the app
+# checked, and the Android app built for phones and the emulator (three debug APKs, one per processor).
 on:
   push:
-    branches: ['**']
-  workflow_dispatch:
+    branches: [rust, main]
   pull_request:
-permissions:
-  contents: write
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@v4
         with:
           submodules: recursive
-      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target
+            crates/app -> target
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
-      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
-      - name: Build Plenty Files and run its tests
+          java-version: "17"
+      - name: The engine's and the app logic's tests (crates/files, crates/logic), as Plenty Core asks
         run: |
-          set -o pipefail
-          ./gradlew --no-daemon :app:assembleFossDebug :app:testFossDebugUnitTest 2>&1 | tee build.log
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+          rustup toolchain install stable --profile minimal --component clippy,rustfmt
+          cargo fmt --all --check
+          cargo clippy --workspace --all-targets -- -D warnings
+          cargo test --workspace
+      - name: Slint with its screen-reader changes (fidderr/slint@a7e3398, the same download as on Declan's computer)
+        run: |
+          curl -sSL -o slint.tgz https://codeload.github.com/fidderr/slint/tar.gz/a7e339888d0b4067f283789df3dc60b3f446e124
+          echo "db4cfb48af49db3b717be18ac5c778db4ca66bc21262413992828c5fe4abf79b  slint.tgz" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/slint" && tar -xzf slint.tgz -C "$RUNNER_TEMP/slint" --strip-components=1
+          sed -i "s#/home/plentydev/plenty/trial-deps/slint-a11y-a7e339888#$RUNNER_TEMP/slint#g" crates/app/Cargo.toml
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-deny
+      - name: Licences of every crate in the app (deny.toml)
+        run: |
+          cargo deny --manifest-path Cargo.toml check licenses
+          cargo deny --manifest-path crates/app/Cargo.toml check licenses
+      - name: The app's own tests (crates/app on the computer; fontconfig for Slint's fonts)
+        working-directory: crates/app
+        run: |
+          sudo apt-get update -q > /dev/null
+          sudo apt-get install -y -q libfontconfig1-dev libxkbcommon-dev > /dev/null
+          cargo fmt --check
+          cargo test --release
+      - name: Android's platform 36
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" > /dev/null
+      - name: Rust for Android
+        run: |
+          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+          cargo install cargo-ndk --locked
+      - name: Clippy for Android (arm64), as on Declan's computer
+        working-directory: crates/app
+        run: |
+          export ANDROID_JAR="$ANDROID_HOME/platforms/android-36/android.jar" ANDROID_NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          rustup component add clippy
+          cargo ndk -t arm64-v8a clippy -- -D warnings
+      - name: The app's library (phones and the emulator)
+        working-directory: crates/app
+        run: |
+          export ANDROID_JAR="$ANDROID_HOME/platforms/android-36/android.jar" ANDROID_NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          cargo ndk --platform 26 -t arm64-v8a -t armeabi-v7a -t x86_64 -o jniLibs build --release
+      - uses: gradle/actions/setup-gradle@v4
+      - name: The Android app (debug)
+        run: ./gradlew --no-daemon -p android assembleDebug
+      - uses: actions/upload-artifact@v4
         with:
           name: plenty-files-debug
-          path: app/build/outputs/apk/foss/debug/*.apk
-      # the result, errors included, on the ci-results branch (the round's work branches: build-<branch>/latest.md)
-      - name: Save the report
-        if: always() && github.event_name == 'push' && (startsWith(github.ref_name, 'p1-') || startsWith(github.ref_name, 'p2-') || startsWith(github.ref_name, 'p3-'))
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          kind="build-$(echo "${GITHUB_REF_NAME}" | tr -c 'A-Za-z0-9._\n-' '-')"
-          bash plenty-apps/tools/publish_ci_result.sh "$kind" "${{ job.status }}" build.log
+          path: android/app/build/outputs/apk/debug/*.apk

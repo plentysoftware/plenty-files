@@ -342,6 +342,22 @@ pub fn move_into(
     Ok(to)
 }
 
+/// A file's SHA-256 in lower-case hex, as 0.20.4's File info shows it (read a piece at a time).
+pub fn sha256_hex(p: &Path) -> Option<String> {
+    use sha2::{Digest, Sha256};
+    let mut f = fs::File::open(p).ok()?;
+    let mut h = Sha256::new();
+    let mut buf = vec![0u8; PIECE];
+    loop {
+        let n = f.read(&mut buf).ok()?;
+        if n == 0 {
+            break;
+        }
+        h.update(buf.get(..n)?);
+    }
+    Some(files::misc::hex(&h.finalize()))
+}
+
 /// Deletes for good (a file, or a folder and everything in it).
 pub fn remove(p: &Path) -> std::io::Result<()> {
     if fs::symlink_metadata(p)?.is_dir() {
@@ -597,6 +613,10 @@ mod tests {
         assert!(r.ends_with("two.jpg"));
         assert!(rename(&r, "sub").is_err());
         assert!(rename(&r, "a/b").is_err());
+        assert_eq!(
+            sha256_hex(&r).unwrap(),
+            "a97b629a5b1da759586c3353a9bc284bf673970d8eca56e11e556b715c329614"
+        );
         assert!(make_new(&root, "New folder", true).unwrap().is_dir());
         assert!(make_new(&root, "New folder", false).is_err());
         let stop = AtomicBool::new(true);

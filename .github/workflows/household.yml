@@ -16,10 +16,12 @@ jobs:
   household:
     uses: plentysoftware/plenty-apps/.github/workflows/household.yml@main
     with:
-      build: ':app:assembleFossDebug'
-      apk: 'app/build/outputs/apk/foss/debug'
-      dir: '.'
-      # main: "household"; a work branch: "household-<branch>" on ci-results
-      name: ${{ github.ref_name == 'main' && 'household' || format('household-{0}', github.ref_name) }}
+      build: ':app:checkDebug'
+      apk: 'android/app/build/outputs/apk/debug'
+      dir: 'android'
+      release-build: ':app:checkRelease'
+      release-apk: 'android/app/build/outputs/apk/release'
       shared: 'plenty-apps'
       variants: '["debug", "release"]'
+      # a work branch's results in their own folder (household-p3-..., and -release after it)
+      name: ${{ github.ref_name == 'main' && 'household' || format('household-{0}', github.ref_name) }}

@@ -75,7 +75,7 @@ impl Kind {
             Kind::Junk => "fl-clean",
             Kind::Duplicates => "fl-duplicate",
             Kind::Large => "fl-large",
-            Kind::Screenshots => "fl-image",
+            Kind::Screenshots => "fl-screenshot",
             Kind::Downloads => "fl-download",
             Kind::Apks => "fl-apps",
         }

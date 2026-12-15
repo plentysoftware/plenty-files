@@ -7,3 +7,8 @@ local.properties
 .kotlin/
 *.jks
 *.keystore
+
+# Rust
+/target
+/crates/app/jniLibs
+/crates/app/target
