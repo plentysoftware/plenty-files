@@ -1940,6 +1940,35 @@ pub(crate) fn file_in(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, tag:
                 done_one(win, st, phone, d);
             }
         }
+        "m:move" => {
+            if let Some(f) = crate::taken_in().into_iter().next() {
+                bring_in(win, st, phone, &f.bytes);
+            }
+        }
+        t if t.starts_with("m:move_code:") => {
+            let code = t.trim_start_matches("m:move_code:").to_string();
+            let Some(offer) = plenty_backup::lan::Offer::parse(&code) else {
+                say(win, Some(w("plenty_move_failed")));
+                return true;
+            };
+            win.set_busy(true);
+            win.set_busy_line(w("f2_loading").into());
+            let weak = win.as_weak();
+            std::thread::spawn(move || {
+                let mut got = Vec::new();
+                let ok = plenty_backup::lan::receive(&offer, &mut got).is_ok();
+                let got = if ok { got } else { Vec::new() };
+                crate::hand_in(
+                    &weak,
+                    "m:move",
+                    vec![crate::Picked {
+                        bytes: got,
+                        name: String::new(),
+                        mime: String::new(),
+                    }],
+                );
+            });
+        }
         "m:upload" => {
             let got = crate::taken_in();
             let Some(f) = got.into_iter().next() else {
@@ -2200,6 +2229,136 @@ pub(crate) fn show_again(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, k
     } else {
         go_back(win, st, phone);
     }
+}
+
+// ---------------------------------------------------------------- Transfer between devices
+
+/// Transfer between devices' rows (Plenty Core's page): out to a file, shared, or to a phone nearby; in from a file
+/// or a phone nearby's code (true: handled).
+pub(crate) fn settings_action(
+    win: &FilesWindow,
+    st: &mut Ui,
+    phone: &dyn AppPhone,
+    id: &str,
+) -> bool {
+    match id {
+        "move_save" | "move_share" => {
+            let out = files_logic::data::transfer(&st.t(), phone);
+            match out {
+                Ok((name, bytes)) => {
+                    if id == "move_share" {
+                        if let Err(e) =
+                            phone.share_files(&[(name, "application/zip".into(), bytes)])
+                        {
+                            say(win, Some(e));
+                        }
+                    } else {
+                        let weak = win.as_weak();
+                        phone.save_file(
+                            &name,
+                            "application/zip",
+                            bytes,
+                            Box::new(move |ok| {
+                                let _ = slint::invoke_from_event_loop(move || {
+                                    if let Some(win) = weak.upgrade() {
+                                        win.set_can_undo(false);
+                                        win.set_message(
+                                            if ok {
+                                                w("plenty_settings_saved")
+                                            } else {
+                                                w("plenty_move_failed")
+                                            }
+                                            .into(),
+                                        );
+                                    }
+                                });
+                            }),
+                        );
+                    }
+                }
+                Err(e) => say(win, Some(e)),
+            }
+        }
+        "move_from_file" => {
+            let weak = win.as_weak();
+            phone.pick_file(
+                "*/*",
+                Box::new(move |got| {
+                    if let Some(p) = got {
+                        crate::hand_in(&weak, "m:move", vec![p]);
+                    }
+                }),
+            );
+        }
+        "move_nearby" => {
+            let Some((host, package)) = phone.nearby() else {
+                say(win, Some(w("plenty_move_no_wifi")));
+                return true;
+            };
+            let Ok((_, bytes)) = files_logic::data::transfer(&st.t(), phone) else {
+                return true;
+            };
+            match plenty_backup::lan::send(&host, &package, "Plenty Files", bytes) {
+                Ok((offer, sender)) => {
+                    if let Some((wd, ht, px)) = plenty_ui::qr::rgba(&offer.link(), 6) {
+                        win.set_qr(Image::from_rgba8(slint::SharedPixelBuffer::<
+                            slint::Rgba8Pixel,
+                        >::clone_from_slice(
+                            &px, wd, ht
+                        )));
+                    }
+                    win.set_qr_title(w("plenty_move_nearby").into());
+                    win.set_qr_label(w("plenty_move_nearby_qr").into());
+                    win.set_qr_hint(fill("plenty_move_nearby_hint", &["Plenty Files"]).into());
+                    win.set_dialog(9);
+                    let weak = win.as_weak();
+                    std::thread::spawn(move || {
+                        let sent = sender.join().unwrap_or(false);
+                        let _ = slint::invoke_from_event_loop(move || {
+                            if let Some(win) = weak.upgrade() {
+                                if win.get_dialog() == 9 {
+                                    win.set_dialog(0);
+                                }
+                                if sent {
+                                    win.set_message(w("plenty_move_nearby_done").into());
+                                }
+                            }
+                        });
+                    });
+                }
+                Err(_) => say(win, Some(w("plenty_move_no_wifi"))),
+            }
+        }
+        "move_scan" => {
+            if !phone.allowed("camera") {
+                phone.ask("camera");
+            }
+            let weak = win.as_weak();
+            phone.scan_code(
+                &w("plenty_move_scan"),
+                Box::new(move |code| {
+                    let Some(code) = code else { return };
+                    let _ = slint::invoke_from_event_loop(move || {
+                        if let Some(win) = weak.upgrade() {
+                            win.invoke_file_in(format!("m:move_code:{code}").into());
+                        }
+                    });
+                }),
+            );
+        }
+        _ => return false,
+    }
+    true
+}
+
+fn bring_in(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, bytes: &[u8]) {
+    win.set_busy(false);
+    let said = {
+        let mut t = st.t();
+        files_logic::data::bring_in(&mut t, phone, bytes)
+    };
+    say(win, Some(said.unwrap_or_else(|e| e)));
+    crate::refresh(win, st, phone);
 }
 
 // ---------------------------------------------------------------- the grid's thumbnails

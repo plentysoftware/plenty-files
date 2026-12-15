@@ -111,6 +111,68 @@ pub fn import_rclone(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> String {
     }
 }
 
+/// Transfer between devices' file (Plenty Core's Export everything, as 0.20.4's Move): the settings file and the
+/// clouds file inside (never passwords, never files). Its name and bytes.
+pub fn transfer(k: &Kept, phone: &dyn Phone) -> Result<(String, Vec<u8>), String> {
+    use plenty_backup::everything::{self, Entry, Info, Part};
+    let (clouds_name, clouds) = export_clouds(k, phone);
+    let settings = settings_json(k).to_string().into_bytes();
+    let data_name = format!("data/{clouds_name}");
+    let parts = vec![
+        Part::new(everything::DATA, &[everything::DATA], move || {
+            Ok(Entry::bytes(&data_name, clouds))
+        }),
+        Part::new(everything::SETTINGS, &[everything::SETTINGS], move || {
+            Ok(Entry::bytes("settings.json", settings))
+        }),
+    ];
+    let info = Info {
+        app: crate::APP_ID.into(),
+        app_name: "Plenty Files".into(),
+        version: Some(crate::VERSION.into()),
+        made: phone.now(),
+    };
+    let mut out = std::io::Cursor::new(Vec::new());
+    everything::write(&mut out, parts, &info).map_err(|_| crate::w("plenty_move_failed"))?;
+    let day = jiff::Timestamp::from_millisecond(phone.now())
+        .map(|t| t.to_zoned(tz(phone)).strftime("%Y-%m-%d").to_string())
+        .unwrap_or_default();
+    Ok((everything::file_name("files", &day), out.into_inner()))
+}
+
+/// Brings in a Transfer file (or a settings file, or a clouds file): settings taken by the settings rules, clouds
+/// this phone hasn't got added. The words to say.
+pub fn bring_in(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> Result<String, String> {
+    if bytes.len() > 8 * 1024 * 1024 {
+        return Err(crate::w("f_import_not_clouds"));
+    }
+    let mut data = Vec::new();
+    if let Ok(Some(opened)) =
+        plenty_backup::everything::open(std::io::Cursor::new(bytes), &mut data)
+    {
+        let mut said = Vec::new();
+        if let Some(s) = opened
+            .files
+            .get("settings.json")
+            .and_then(|b| serde_json::from_slice::<Value>(b).ok())
+        {
+            let n = take_settings(k, &s);
+            said.push(crate::fill("f2_settings_taken", &[&n.to_string()]));
+        }
+        if !data.is_empty() {
+            said.push(import_clouds(k, phone, &data)?);
+        }
+        return Ok(said.join(" "));
+    }
+    match serde_json::from_slice::<Value>(bytes) {
+        Ok(v) if v.get("plenty_settings").is_some() => {
+            let n = take_settings(k, &v);
+            Ok(crate::fill("f2_settings_taken", &[&n.to_string()]))
+        }
+        _ => import_clouds(k, phone, bytes),
+    }
+}
+
 /// What's stored on this phone, in words.
 pub fn whats_stored(k: &Kept) -> String {
     let clouds = k.state.clouds.len();
@@ -163,5 +225,14 @@ mod tests {
         assert!(name.starts_with("plenty-files-clouds-2026-12-"));
         assert!(String::from_utf8(bytes).unwrap().contains("\"id\": \"c1\""));
         assert!(import_rclone(&mut k, &phone, b"[n]\ntype = sftp\nhost = h\n").contains('1'));
+        // Transfer between devices: the settings and the clouds into another phone
+        let (name, file) = transfer(&k, &phone).unwrap();
+        assert!(name.contains("files"));
+        let mut fresh = Kept::open_in(&d.path().join("fresh")).unwrap();
+        let said = bring_in(&mut fresh, &phone, &file).unwrap();
+        assert!(said.contains("Added"), "{said}");
+        assert!(fresh.on(files::settings::SHOW_HIDDEN));
+        assert_eq!(fresh.state.clouds.len(), k.state.clouds.len());
+        assert!(bring_in(&mut fresh, &phone, b"junk").is_err());
     }
 }

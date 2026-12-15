@@ -20,6 +20,7 @@ sevenz-rust2 = { version = "0.28", default-features = false, features = ["aes256
 p256 = { version = "0.13", features = ["ecdh", "pkcs8"] }
 plenty-crypto = { path = "../../plenty-core/crates/plenty-crypto" }
 plenty-store = { path = "../../plenty-core/crates/plenty-store" }
+plenty-backup = { path = "../../plenty-core/crates/plenty-backup" }
 plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
 plenty-shell = { path = "../../plenty-core/crates/plenty-shell" }
 plenty-sync = { path = "../../plenty-core/crates/plenty-sync" }
