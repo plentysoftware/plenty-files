@@ -10,6 +10,15 @@ files = { path = "../files" }
 jiff = { version = "0.2", default-features = false, features = ["std", "tzdb-bundle-always"] }
 serde_json = { version = "1", features = ["preserve_order"] }
 sha2 = "0.10"
+zip = { version = "9", default-features = false, features = ["deflate-flate2", "aes-crypto"] }
+tar = "0.4"
+flate2 = "1"
+lzma-rs = "0.3"
+ruzstd = "0.8"
+bzip2 = "0.6"
+sevenz-rust2 = { version = "0.28", default-features = false, features = ["aes256", "bzip2", "ppmd"] }
+p256 = { version = "0.13", features = ["ecdh", "pkcs8"] }
+plenty-crypto = { path = "../../plenty-core/crates/plenty-crypto" }
 plenty-store = { path = "../../plenty-core/crates/plenty-store" }
 plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
 plenty-shell = { path = "../../plenty-core/crates/plenty-shell" }
