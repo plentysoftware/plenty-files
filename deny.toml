@@ -23,6 +23,8 @@ allow = [
     "Zlib",
     "Unlicense",
     "Unicode-3.0",
+    # libbzip2's own licence (BSD-style, GPL-compatible): libbz2-rs-sys, the pure-Rust bzip2 behind .bz2 and 7z
+    "bzip2-1.0.6",
     "Unicode-DFS-2016",
     "CC0-1.0",
     "BSL-1.0",
