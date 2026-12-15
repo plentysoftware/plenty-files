@@ -28,6 +28,7 @@ pub mod archives;
 pub mod cleaning;
 pub mod connect;
 pub mod data;
+pub mod devices;
 pub mod docsearch;
 pub mod fake;
 pub mod fsops;

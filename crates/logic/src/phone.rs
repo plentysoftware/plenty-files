@@ -129,6 +129,8 @@ impl Ids {
 pub mod jobs {
     /// Plenty Connect's sync.
     pub const SYNC: &str = "sync";
+    /// Sync with your other devices and through a folder (0.20.4's "plenty-other-sync").
+    pub const OTHER: &str = "other_sync";
 }
 
 /// A day and time in words for lists ("11 December", or "11 December 2025" in another year).
