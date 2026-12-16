@@ -59,6 +59,7 @@ Debug build ce52648 (Build run 49691342055, green; Core `files-core` 6ea5437) is
 - 16 Dec: Transfer between devices carries the settings file and the clouds file in Plenty Core's Export everything (no passwords inside, so it isn't locked).
 - 16 Dec: File arrived uses a new channel, `files_arrived` (0.20.4 had no notifications of its own).
 - 16 Dec: a PDF page is drawn when it's shown (Android's renderer, one page at a time), 1,440 pixels wide.
+- 17 Dec: the old Kotlin app/ stays on rust for now (Declan said to remove it; not yet): walkthrough.yml (.github/tools/files_walk.py) opens 0.20.4's Kotlin viewers by their Android activities (Archive, Defaults, DocViewer, Media, Pdf, Scan). The Rust app is one Android screen with none of these, so the check can't go through the same screens until it's rewritten for the Rust app; app/ goes then (and its model files with it), with the workflow moved to android/ as Budget's, Recipes' and To Do's were. Screens now checks the Rust app with Plenty Core's screens check on the six screens (it was plenty-apps' shared check on the Rust app), as Calendar and Camera do; before the first start, tools/screens-before.sh has the made-up person allow screenshots (shared_prefs/Prefs.xml, taken over at the first start); until that's answered the app hides itself, so every picture was black (Price Tracker's find, 17 Dec); a broken step fails the check.
 
 ## Held (suggested answer built)
 
