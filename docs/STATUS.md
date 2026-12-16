@@ -6,6 +6,8 @@
 
 Released: **0.21.0 (beta), rewritten in Rust** (16 Dec 2026, `v0.21.0 at 4f971bd`), on `main` and `rust`, VERSION_CODE 23 (APKs 231, 232, 233), on **Plenty Core 0.25.0** (612d5dd, Files' pieces released). Before it: 0.20.4 (beta), Kotlin. Going online now lists what Files reaches (it said "This app doesn't go online").
 
+**On `rust`, not released (17 Dec, a6372e5, Build 49845680737 green):** the reading view's Find now shows its hits, underlined in the accent, the one Next and Previous are on in bold too (Plenty Core's `MarkdownView` has no highlight, so the hit's block is redrawn from its plain words while Find is open); SFTP's Check this server and changed-key warning show the fingerprint in groups of four (`files::misc::fingerprint_grouped`), so it wraps instead of being cut off at the right edge; the kept fingerprint is unchanged. Not yet looked at on the phone. They reach `main` at the next update.
+
 ## Rust rewrite: part A (16 Dec)
 
 - **Third pass (16 Dec):** Build green on `rust` at 82691a2 (run 49664953679); Plenty Core `files-core` d30e8e5, Check green (run 49664880212), with Core 0.22.0 merged in (Gallery's pieces; the reply and parcels files were already the same). Screens green on all six screens at 67d8a6e (run 49653068215 failed on the old `dir: android`; fixed: `-p android` from the top; run 49654008467 passed); Household green, debug and release (run 49654017452).
