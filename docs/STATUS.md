@@ -4,7 +4,7 @@
 
 ## Version
 
-Released: **0.21.0 (beta), rewritten in Rust** (16 Dec 2026), on `main` and `rust`, VERSION_CODE 23 (APKs 231, 232, 233), on **Plenty Core 0.25.0** (612d5dd, Files' pieces released). Before it: 0.20.4 (beta), Kotlin. Going online now lists what Files reaches (it said "This app doesn't go online").
+Released: **0.21.0 (beta), rewritten in Rust** (16 Dec 2026, `v0.21.0 at 4f971bd`), on `main` and `rust`, VERSION_CODE 23 (APKs 231, 232, 233), on **Plenty Core 0.25.0** (612d5dd, Files' pieces released). Before it: 0.20.4 (beta), Kotlin. Going online now lists what Files reaches (it said "This app doesn't go online").
 
 ## Rust rewrite: part A (16 Dec)
 
@@ -20,7 +20,7 @@ Released: **0.21.0 (beta), rewritten in Rust** (16 Dec 2026), on `main` and `rus
 - Plenty Core `files-core`: the shell's `storage` (first pass), the shell's `reply` (new), `plenty_sync::parcels` (Gallery's, copied unchanged). Core `main` is now 0.21.0 (Voice Recorder's); `files-core` is on 0.20.0, for the main session to merge.
 - **Not in yet (part B):** progress notifications for long copies; SMB and PDF marking up are held.
 
-## Part B: the Pixel 9a (16 Dec), in progress
+## Part B: the Pixel 9a (16 Dec), done
 
 Debug build ce52648 (Build run 49691342055, green; Core `files-core` 6ea5437) is on the Pixel; the first run was 90ebc37 (run 49688436955).
 
@@ -33,7 +33,7 @@ Debug build ce52648 (Build run 49691342055, green; Core `files-core` 6ea5437) is
 
 ## Questions for Declan
 
-- Privacy and security's Going online says "This app doesn't go online." but Files reaches clouds you add, Plenty Connect and the text-reading models' download. Suggested: list those as switch rows (clouds and Plenty Connect shown, models), as Clock does; built only after your answer.
+- Answered: Privacy and security's Going online used to say "This app doesn't go online." The released app lists what Files reaches (clouds you add, Plenty Connect and the text-reading models' download).
 - Choosing a file for another app, Share into Files and Move/Copy all open at the phone's top folder, which lists every folder on the phone. Suggested: open them in the Home folder setting; needs your answer.
 
 ## Decisions made for Declan
