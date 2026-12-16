@@ -24,7 +24,7 @@ use plenty_sync::parcels::{Person, Waiting};
 use plenty_ui::markdown;
 use plenty_ui::picture::Picture;
 use plenty_ui::scan::{self, Quad};
-use slint::{ComponentHandle, Image, ModelRc, SharedString, StyledText, VecModel};
+use slint::{ComponentHandle, Image, Model, ModelRc, SharedString, StyledText, VecModel};
 
 use crate::screens::{self, Where};
 use crate::{
@@ -58,6 +58,10 @@ pub(crate) struct More {
 /// The reading view's document.
 pub(crate) struct Reader {
     path: String,
+    /// The view's blocks as the document has them; Find marks its hits on a copy.
+    blocks: Vec<MdBlock>,
+    /// A table row's cells as plain words (empty for other blocks), for marking Find's hits in them.
+    cells: Vec<Vec<String>>,
     plain: Vec<String>,
     parts: Vec<(usize, String)>,
     found: Vec<usize>,
@@ -237,10 +241,11 @@ fn styled(inline: &str) -> StyledText {
         .unwrap_or_else(|_| StyledText::from_plain_text(&markdown::unmark(inline)))
 }
 
-/// A document's blocks for the formatted view, and each block's words for find.
-fn doc_blocks(doc: &Doc, slides: bool) -> (Vec<MdBlock>, Vec<String>) {
+/// A document's blocks for the formatted view, each block's words for find, and a table row's cells.
+fn doc_blocks(doc: &Doc, slides: bool) -> (Vec<MdBlock>, Vec<String>, Vec<Vec<String>>) {
     let mut out = Vec::new();
     let mut words = Vec::new();
+    let mut cells = Vec::new();
     for b in &doc.blocks {
         match b {
             Block::Heading(l, t) => {
@@ -301,18 +306,21 @@ fn doc_blocks(doc: &Doc, slides: bool) -> (Vec<MdBlock>, Vec<String>) {
                         ..MdBlock::default()
                     });
                     words.push(r.join(" "));
+                    cells.push(r.clone());
                 }
             }
         }
+        cells.resize(out.len(), Vec::new());
     }
-    (out, words)
+    (out, words, cells)
 }
 
 /// Markdown's blocks for the formatted view (as Plenty Notes shows them; pictures by their words only).
-fn md_blocks(text: &str) -> (Vec<MdBlock>, Vec<String>) {
+fn md_blocks(text: &str) -> (Vec<MdBlock>, Vec<String>, Vec<Vec<String>>) {
     use markdown::{Block as M, Marker};
     let mut out = Vec::new();
     let mut words = Vec::new();
+    let mut table_cells = Vec::new();
     for b in markdown::blocks(text) {
         let mut m = MdBlock::default();
         match &b {
@@ -369,6 +377,7 @@ fn md_blocks(text: &str) -> (Vec<MdBlock>, Vec<String>) {
                         .collect::<Vec<_>>(),
                 ));
                 m.plain = cells.join(" ").into();
+                table_cells.push(cells.iter().map(|c| markdown::unmark(c)).collect());
             }
             M::Picture { alt, .. } => {
                 m.kind = 7;
@@ -377,13 +386,14 @@ fn md_blocks(text: &str) -> (Vec<MdBlock>, Vec<String>) {
         }
         words.push(m.plain.to_string());
         out.push(m);
+        table_cells.resize(out.len(), Vec::new());
     }
-    (out, words)
+    (out, words, table_cells)
 }
 
 fn show_reader(win: &FilesWindow, st: &mut Ui, path: String, doc: Doc, md: bool) {
     let ext = kinds::extension(&name_of(&path));
-    let (blocks, words) = if md {
+    let (blocks, words, cells) = if md {
         let text = match doc.blocks.first() {
             Some(Block::Para(t)) => t.clone(),
             _ => String::new(),
@@ -420,7 +430,7 @@ fn show_reader(win: &FilesWindow, st: &mut Ui, path: String, doc: Doc, md: bool)
     );
     win.set_rd_find_label(w("f2_find").into());
     win.set_rd_find_hint(w("f2_find_hint").into());
-    win.set_rd_blocks(ModelRc::new(VecModel::from(blocks)));
+    win.set_rd_blocks(ModelRc::new(VecModel::from(blocks.clone())));
     win.set_rd_actions(tabs(&[
         ("fn_share", "fl-share"),
         ("mv_open_with", "fl-open-with"),
@@ -441,6 +451,8 @@ fn show_reader(win: &FilesWindow, st: &mut Ui, path: String, doc: Doc, md: bool)
     };
     st.m.reader = Some(Reader {
         path: path.clone(),
+        blocks,
+        cells,
         plain: words,
         parts,
         found: Vec::new(),
@@ -476,6 +488,7 @@ fn reader_found(win: &FilesWindow, st: &mut Ui, q: &str) {
             .collect()
     };
     r.at = 0;
+    mark_found(win, r, &q);
     win.set_rd_count(
         if q.is_empty() {
             String::new()
@@ -490,6 +503,127 @@ fn reader_found(win: &FilesWindow, st: &mut Ui, q: &str) {
     }
 }
 
+/// Shows the view's blocks with Find's hits marked: each hit underlined in the accent, the one Next and Previous are
+/// on in bold as well. A marked block shows its plain words (its links and bold come back when Find closes).
+fn mark_found(win: &FilesWindow, r: &Reader, q: &str) {
+    let c = win.global::<crate::PlentyTheme>().get_text_accent();
+    let accent = format!("#{:02x}{:02x}{:02x}", c.red(), c.green(), c.blue());
+    let mut blocks = r.blocks.clone();
+    for (n, i) in r.found.iter().enumerate() {
+        let Some(b) = blocks.get_mut(*i) else {
+            continue;
+        };
+        let on = n == r.at;
+        match b.kind {
+            0 => {
+                if let Some(t) = marked(&b.plain, q, &accent, false, true) {
+                    b.text = t;
+                }
+            }
+            1..=3 => {
+                if let Some(t) = marked(&b.plain, q, &accent, on, false) {
+                    b.text = t;
+                }
+            }
+            6 => {
+                let Some(row) = r.cells.get(*i) else { continue };
+                let cells: Vec<StyledText> = row
+                    .iter()
+                    .map(|c| {
+                        marked(c, q, &accent, on, b.head).unwrap_or_else(|| {
+                            if b.head {
+                                bold(c)
+                            } else {
+                                plain(c)
+                            }
+                        })
+                    })
+                    .collect();
+                if cells.len() == b.cells.row_count() {
+                    b.cells = ModelRc::new(VecModel::from(cells));
+                }
+            }
+            _ => {}
+        }
+    }
+    win.set_rd_blocks(ModelRc::new(VecModel::from(blocks)));
+}
+
+/// `text` with each case-blind hit of `q` (lowercase, trimmed) underlined in `accent`, the current one also in bold
+/// (unless the whole is bold). None when it has no hit or Slint can't read the result.
+fn marked(text: &str, q: &str, accent: &str, current: bool, all_bold: bool) -> Option<StyledText> {
+    if q.is_empty() {
+        return None;
+    }
+    let mut out = String::new();
+    let mut hits = 0;
+    for line in text.lines() {
+        let line = line.trim_start();
+        if line.is_empty() {
+            continue;
+        }
+        if !out.is_empty() {
+            out.push('\n');
+        }
+        let mut at = 0;
+        while at < line.len() {
+            if let Some(end) = hit_at(line, at, q) {
+                let words = escape_all(line.get(at..end).unwrap_or(""));
+                if current && !all_bold {
+                    out.push_str(&format!(
+                        "<font color=\"{accent}\"><u>**{words}**</u></font>"
+                    ));
+                } else {
+                    out.push_str(&format!("<font color=\"{accent}\"><u>{words}</u></font>"));
+                }
+                hits += 1;
+                at = end;
+            } else {
+                let next = line
+                    .get(at..)
+                    .and_then(|t| t.chars().next())
+                    .map_or(1, char::len_utf8);
+                out.push_str(&escape_all(line.get(at..at + next).unwrap_or("")));
+                at += next;
+            }
+        }
+    }
+    if hits == 0 {
+        return None;
+    }
+    if all_bold {
+        out = format!("**{out}**");
+    }
+    StyledText::from_markdown(&out).ok()
+}
+
+/// Where a case-blind hit of `q` starting at byte `at` of `line` ends, if there is one.
+fn hit_at(line: &str, at: usize, q: &str) -> Option<usize> {
+    let mut seen = String::new();
+    for (i, ch) in line.get(at..)?.char_indices() {
+        seen.extend(ch.to_lowercase());
+        if !q.starts_with(seen.as_str()) {
+            return None;
+        }
+        if seen.len() == q.len() {
+            return Some(at + i + ch.len_utf8());
+        }
+    }
+    None
+}
+
+/// Words made safe for Markdown: every ASCII mark escaped, so nothing in them reads as formatting.
+fn escape_all(t: &str) -> String {
+    let mut out = String::with_capacity(t.len());
+    for c in t.chars() {
+        if c.is_ascii_punctuation() {
+            out.push('\\');
+        }
+        out.push(c);
+    }
+    out
+}
+
 fn reader_step(win: &FilesWindow, st: &mut Ui, forward: bool) {
     let Some(r) = st.m.reader.as_mut() else {
         return;
@@ -498,6 +632,8 @@ fn reader_step(win: &FilesWindow, st: &mut Ui, forward: bool) {
         return;
     }
     r.at = markdown::step(r.at, r.found.len(), forward);
+    let q = win.get_rd_query().trim().to_lowercase();
+    mark_found(win, r, &q);
     win.set_rd_count(markdown::find_words(r.at, r.found.len()).into());
     if let Some(i) = r.found.get(r.at) {
         let total = r.plain.len().max(1);
