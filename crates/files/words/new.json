@@ -203,6 +203,10 @@
     "f3_back10": "Back 10 s",
     "f3_ahead10": "Ahead 10 s",
     "f3_at": "%1$s of %2$s",
-    "f3_cant_play": "This song can't be played here. Open with another app plays it."
+    "f3_cant_play": "This song can't be played here. Open with another app plays it.",
+    "f3_online_clouds": "The clouds and servers you add (Nextcloud and other WebDAV, S3, SFTP, FTP), only the ones you added. Your files go only there.",
+    "f3_online_nearby": "Phones on your own Wi-Fi, only while you send or Receive is open (phones nearby, encrypted).",
+    "f3_online_connect": "Your own Plenty Connect server, once you join it, for sending files to your family.",
+    "f3_online_ocr": "Nothing else: words in scans are read on the phone."
   }
 }

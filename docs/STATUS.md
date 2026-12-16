@@ -4,7 +4,7 @@
 
 ## Version
 
-0.20.4 (beta) released. Rust rewrite on branch `rust`: 0.21.0, VERSION_CODE 23 (APKs 231 to 233), Plenty Core on `files-core` (Core 0.21.0 merged in).
+Released: **0.21.0 (beta), rewritten in Rust** (16 Dec 2026), on `main` and `rust`, VERSION_CODE 23 (APKs 231, 232, 233), on **Plenty Core 0.25.0** (612d5dd, Files' pieces released). Before it: 0.20.4 (beta), Kotlin. Going online now lists what Files reaches (it said "This app doesn't go online").
 
 ## Rust rewrite: part A (16 Dec)
 
