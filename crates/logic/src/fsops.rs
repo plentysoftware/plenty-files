@@ -315,6 +315,20 @@ fn copy_to(
     }
 }
 
+/// Puts `from` at exactly `to`: a rename, else (Android keeps each app's own `Android/data` on a separate mount, so
+/// the bin's rename can fail across it) a copy and then the original removed.
+fn put_at(from: &Path, to: &Path) -> Result<(), String> {
+    if fs::rename(from, to).is_ok() {
+        return Ok(());
+    }
+    let never = AtomicBool::new(false);
+    if let Err(e) = copy_to(from, to, &mut |_| {}, &never) {
+        let _ = remove(to);
+        return Err(e);
+    }
+    remove(from).map_err(|_| "The original couldn't be removed after copying.".to_string())
+}
+
 /// Moves a file or folder into `dest_dir`: a rename on the same drive, else a copy then the original removed.
 pub fn move_into(
     from: &Path,
@@ -438,7 +452,7 @@ pub fn to_bin(k: &mut Kept, phone: &dyn Phone, list: &[String]) -> Binned {
             .map(Path::to_path_buf)
             .unwrap_or_default();
         let is_dir = p.is_dir();
-        if fs::create_dir_all(&holder).is_err() || fs::rename(p, &held).is_err() {
+        if fs::create_dir_all(&holder).is_err() || put_at(p, Path::new(&held)).is_err() {
             let _ = fs::remove_dir(&holder);
             out.failed.push(path.clone());
             continue;
@@ -479,7 +493,8 @@ pub fn restore(k: &mut Kept, phone: &dyn Phone, id: &str) -> Result<String, Prob
     if let Some(parent) = Path::new(&to).parent() {
         let _ = fs::create_dir_all(parent);
     }
-    fs::rename(&b.held.held, &to).map_err(|_| Problem("It couldn't be put back.".into()))?;
+    put_at(Path::new(&b.held.held), Path::new(&to))
+        .map_err(|_| Problem("It couldn't be put back.".into()))?;
     let _ = fs::remove_dir(b.held.holder());
     k.bin_forget(id)?;
     phone.media_changed(std::slice::from_ref(&to));
