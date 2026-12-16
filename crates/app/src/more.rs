@@ -47,6 +47,8 @@ pub(crate) struct More {
     pub(crate) incoming: Vec<String>,
     /// What a password is asked for.
     pub(crate) password_for: String,
+    /// The taking out (which file or all, whether to open it) a locked archive stopped, tried again with the password.
+    pub(crate) retry_extract: Option<(Option<String>, bool)>,
     /// Files waiting for a name (Zip) or a person (Send through Plenty Connect).
     pub(crate) pending: Vec<String>,
     /// The grid's thumbnails, by path.
@@ -840,6 +842,7 @@ fn extract(
         return;
     };
     let (path, password) = (path.clone(), password.clone());
+    st.m.retry_extract = Some((only.clone(), open_after));
     let dest = if open_after {
         let d = scratch(phone, "open");
         let _ = std::fs::remove_dir_all(&d);
@@ -917,7 +920,14 @@ pub(crate) fn password(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, tex
     match what.as_str() {
         "folder_pw" => crate::othersync::folder_password(win, st, phone, text),
         "archive" => {
-            if let Some(List::Archive { path, .. }) = st.m.list.as_ref() {
+            let retry = st.m.retry_extract.take();
+            if let (Some((only, open_after)), Some(List::Archive { password, .. })) =
+                (retry, st.m.list.as_mut())
+            {
+                // the taking out that asked for it goes on with the password
+                *password = Some(text.to_string());
+                extract(win, st, phone, only, open_after);
+            } else if let Some(List::Archive { path, .. }) = st.m.list.as_ref() {
                 let p = path.clone();
                 open_archive(win, st, phone, &p, Some(text.to_string()));
             }
@@ -2055,7 +2065,7 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
                     win,
                     st,
                     "archive",
-                    &w("c_needs_password"),
+                    &w("f2_archive_locked_title"),
                     &w("f2_archive_locked"),
                 );
             }
@@ -2063,6 +2073,7 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
         },
         Done::Extracted(got, open_after) => match got {
             Ok((path, n)) => {
+                st.m.retry_extract = None;
                 let p = path.to_string_lossy().into_owned();
                 if open_after {
                     screens::open_file(win, st, phone, &p);
@@ -2080,7 +2091,7 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
                     win,
                     st,
                     "archive",
-                    &w("c_needs_password"),
+                    &w("f2_archive_locked_title"),
                     &w("f2_archive_locked"),
                 );
             }

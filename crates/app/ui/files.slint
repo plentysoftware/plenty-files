@@ -1286,16 +1286,22 @@ export component FilesWindow inherits PlentyWindow {
             }
             if root.ls-busy: Text { text: root.ls-busy-line; color: PlentyTheme.quiet; font-size: 1.0rem; horizontal-alignment: center; wrap: word-wrap; accessible-role: AccessibleRole.text; accessible-live-region: polite; }
             if root.ls-items.length == 0 && !root.ls-busy: EmptyScreen { vertical-stretch: 1; line: root.ls-empty; }
-            if root.ls-items.length > 0: Flickable {
+            // in a Rectangle that takes the room, so a short list never makes the bars grow (the Pixel showed Pages and
+            // an archive's bars filling the screen)
+            if root.ls-items.length > 0: Rectangle {
                 vertical-stretch: 1;
-                content-height: rows.preferred-height;
-                rows := VerticalLayout {
-                    padding-bottom: 16px;
-                    for f[i] in root.ls-items: ItemRow {
-                        f: f;
-                        selecting: false;
-                        tapped => { root.ls-tapped(i); }
-                        held => { root.ls-held(i); }
+                Flickable {
+                    width: parent.width;
+                    height: parent.height;
+                    content-height: rows.preferred-height;
+                    rows := VerticalLayout {
+                        padding-bottom: 16px;
+                        for f[i] in root.ls-items: ItemRow {
+                            f: f;
+                            selecting: false;
+                            tapped => { root.ls-tapped(i); }
+                            held => { root.ls-held(i); }
+                        }
                     }
                 }
             }

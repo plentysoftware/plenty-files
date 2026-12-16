@@ -82,6 +82,7 @@
     "fn_view_grid": "Grid",
     "fn_view_list": "List",
     "fn_visible_as": "Phones nearby see this phone as \"%s\". Change it in Settings › Sharing.",
+    "f2_archive_locked_title": "Locked archive",
     "f2_archive_locked": "This archive is locked. Type its password to look inside.",
     "f2_camera_needed": "Allow the camera to scan, then tap again.",
     "f2_cant_give": "That couldn't be handed back to the other app.",
