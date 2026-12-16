@@ -34,7 +34,7 @@ Debug build ce52648 (Build run 49691342055, green; Core `files-core` 6ea5437) is
 ## Questions for Declan
 
 - Privacy and security's Going online says "This app doesn't go online." but Files reaches clouds you add, Plenty Connect and the text-reading models' download. Suggested: list those as switch rows (clouds and Plenty Connect shown, models), as Clock does; built only after your answer.
-- Choosing a file for another app, Share into Files and Move/Copy all open at the phone's top folder (as 0.20.4 did). Suggested: open them in the Home folder setting; needs your answer.
+- Choosing a file for another app, Share into Files and Move/Copy all open at the phone's top folder, which lists every folder on the phone. Suggested: open them in the Home folder setting; needs your answer.
 
 ## Decisions made for Declan
 
