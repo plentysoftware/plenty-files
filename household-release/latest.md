@@ -1,15 +1,20 @@
 # household-release: success
 
-- commit: 4f971bdd8419f805064cb5e4f2e9a17791710f2e
+- commit: b5b6bd605b05d1678996f9cc954ef1f562d30e38
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/49699451154
-- time: 2026-12-16T04:01:59Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/49732031280
+- time: 2026-12-16T08:24:44Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Clean > Downloads, 0 B > Sort: opened a new screen
+- Settings > Clean > Downloads, 0 B > View: changed something on the page
+- Settings > Clean > Images, 0 B: opened a new screen
+- Settings > Clean > Images, 0 B > Sort: opened a new screen
+- Settings > Clean > Images, 0 B > View: changed something on the page
 - Settings > Clean > Images, 0 B > plenty-shot.png, 0 B · 16 December: changed something on the page
 - Settings > Clean > Videos, 0 B: opened a new screen
 - Settings > Clean > Videos, 0 B > Sort: opened a new screen
@@ -60,6 +65,15 @@
 - Settings > Clean > Sharing > Visible to phones nearby: changed something on the page
 - Settings > Clean > Sharing > Work with LocalSend: changed something on the page
 - Settings > Clean > Sharing > Save received files to, This phone › Download › Plenty Files: changed something on the page
+- Settings > Clean > Format: opened a new screen
+- Settings > Clean > Format > Units, Region default: Imperial: changed something on the page
+- Settings > Clean > Format > Temperature, Region default: Fahrenheit (°F): changed something on the page
+- Settings > Clean > Format > Currency, Region default: USD: changed something on the page
+- Settings > Clean > Format > Thousands marks, $1,234.00: changed something on the page
+- Settings > Clean > Format > Date format, Region default: 12/16/2026: changed something on the page
+- Settings > Clean > Format > Time format, Region default: 12-hour: changed something on the page
+- Settings > Clean > Format > First day of the week, Region default: Sunday: changed something on the page
+- Settings > Clean > Your data: **nothing happened**
 - Settings > Clean > Privacy and security: opened a new screen
 - Settings > Clean > Privacy and security > App lock, Off: opened a new screen
 - Settings > Clean > Privacy and security > Hide from screenshots: changed something on the page
@@ -101,33 +115,19 @@
 - Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
 - Settings > Notifications > File arrived: **nothing happened**
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Privacy and security: opened a new screen
-- Settings > Privacy and security > App lock, Off: opened a new screen
-- Settings > Privacy and security > App lock, Off > Pattern: opened a new screen
-- Settings > Privacy and security > App lock, Off > OK: opened a new screen
-- Settings > Privacy and security > App lock, Off > Settings: opened a new screen
-- Settings > Privacy and security > App lock, Off > Downloads, 0 B: opened a new screen
-- Settings > Privacy and security > App lock, Off > Images, 0 B: opened a new screen
-- Settings > Privacy and security > App lock, Off > Videos, 0 B: opened a new screen
-- Settings > Privacy and security > App lock, Off > Audio, 0 B: opened a new screen
-- Settings > Privacy and security > App lock, Off > Documents, 5.3 kB: opened a new screen
-- Settings > Privacy and security > App lock, Off > Apps, 0 B: opened a new screen
-- Settings > Privacy and security > App lock, Off > Favourites: opened a new screen
-- Settings > Privacy and security > App lock, Off > Recent files: opened a new screen
-- Settings > Privacy and security > App lock, Off > Safe folder: changed something on the page
-- Settings > Privacy and security > App lock, Off > Bin: opened a new screen
-- Settings > Privacy and security > App lock, Off > This phone, 4.9 GB free: opened a new screen
-- Settings > Privacy and security > App lock, Off > Add a cloud or share: opened a new screen
-- Settings > Privacy and security > App lock, Off > New: changed something on the page
-- Settings > Privacy and security > App lock, Off > Clean: changed something on the page
-- Settings > Privacy and security > App lock, Off > Browse: opened a new screen
-- Settings > Privacy and security > App lock, Off > Scan: opened a new screen
-- Settings > Privacy and security > App lock, Off > Share: opened a new screen
+- Settings > Format: opened a new screen
+- Settings > Format > Units, Region default: Imperial: changed something on the page
+- Settings > Format > Temperature, Region default: Fahrenheit (°F): changed something on the page
+- Settings > Format > Currency, Region default: USD: changed something on the page
+- Settings > Format > Thousands marks, $1,234.00: changed something on the page
+- Settings > Format > Date format, Region default: 12/16/2026: changed something on the page
+- Settings > Format > Time format, Region default: 12-hour: changed something on the page
+- Settings > Format > First day of the week, Region default: Sunday: changed something on the page
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:adoAnjgLpJ7FdTsISmDetjzHLG3fLLSJl0XWH5o5VMq102sGeA", "dev_2KSSqN51.", "removed", null], ["s1:k07NUD_Oha8V3YS3GK3wmU3Ms0Un8KqR-2xvHgDmI76OLBIND_o", "dev_RpzS6Fu-.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_ZMNjjvQr.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- uninstalled and installed again: {"devices": [["s1:adoAnjgLpJ7FdTsISmDetjzHLG3fLLSJl0XWH5o5VMq102sGeA", "dev_2KSSqN51.", "removed", null], ["s1:k07NUD_Oha8V3YS3GK3wmU3Ms0Un8KqR-2xvHgDmI76OLBIND_o", "dev_RpzS6Fu-.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_ZMNjjvQr.", "removed", "dev_20t6M-s2PI2R"], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_20t6M-s2.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- left and joined again: {"devices": [["s1:adoAnjgLpJ7FdTsISmDetjzHLG3fLLSJl0XWH5o5VMq102sGeA", "dev_2KSSqN51.", "removed", null], ["s1:k07NUD_Oha8V3YS3GK3wmU3Ms0Un8KqR-2xvHgDmI76OLBIND_o", "dev_RpzS6Fu-.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_ZMNjjvQr.", "removed", "dev_20t6M-s2PI2R"], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_20t6M-s2.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_E8nLnY_F.", "on", null]], "records": {"settings": {"(other)": 1}}}
-188 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:sfD_nYvkQITIbTg251HMTnp2JNv0Ny_lNdX7rP5jUrj3j8-75w", "dev_pjwXRR46.", "removed", null], ["s1:F_8GqQjD0-22h6YxomdItqI_VyBaHyhQixT79EYY0SY0LGdjLGo", "dev_stzLN3Tw.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev__cWrIr2h.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:sfD_nYvkQITIbTg251HMTnp2JNv0Ny_lNdX7rP5jUrj3j8-75w", "dev_pjwXRR46.", "removed", null], ["s1:F_8GqQjD0-22h6YxomdItqI_VyBaHyhQixT79EYY0SY0LGdjLGo", "dev_stzLN3Tw.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev__cWrIr2h.", "removed", "dev_rVLnh3aHvuoQ"], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev_rVLnh3aH.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:sfD_nYvkQITIbTg251HMTnp2JNv0Ny_lNdX7rP5jUrj3j8-75w", "dev_pjwXRR46.", "removed", null], ["s1:F_8GqQjD0-22h6YxomdItqI_VyBaHyhQixT79EYY0SY0LGdjLGo", "dev_stzLN3Tw.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev__cWrIr2h.", "removed", "dev_rVLnh3aHvuoQ"], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev_rVLnh3aH.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev_b5B1g8H2.", "on", null]], "records": {"settings": {"(other)": 1}}}
+183 problems
 ```

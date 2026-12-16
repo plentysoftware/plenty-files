@@ -45,7 +45,7 @@
 - The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > Recent files** came out empty
 - The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > Safe folder (changed)** came out empty
 - The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > Bin** came out empty
-- The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5 GB free** came out empty
+- The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5.1 GB free** came out empty
 - The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > Add a cloud or share** came out empty
 - The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > New (changed)** came out empty
 - The screenshot for **Settings > Plenty Connect > Sync in the background, Every 15 minutes > Clean (changed)** came out empty
@@ -121,6 +121,15 @@
 - The screenshot for **Settings > Clean > Sharing > Visible to phones nearby (changed)** came out empty
 - The screenshot for **Settings > Clean > Sharing > Work with LocalSend (changed)** came out empty
 - The screenshot for **Settings > Clean > Sharing > Save received files to, This phone › Download › Plenty Files (changed)** came out empty
+- The screenshot for **Settings > Clean > Format** came out empty
+- The screenshot for **Settings > Clean > Format > Units, Region default: Imperial (changed)** came out empty
+- The screenshot for **Settings > Clean > Format > Temperature, Region default: Fahrenheit (°F) (changed)** came out empty
+- The screenshot for **Settings > Clean > Format > Currency, Region default: USD (changed)** came out empty
+- The screenshot for **Settings > Clean > Format > Thousands marks, $1,234.00 (changed)** came out empty
+- The screenshot for **Settings > Clean > Format > Date format, Region default: 12/16/2026 (changed)** came out empty
+- The screenshot for **Settings > Clean > Format > Time format, Region default: 12-hour (changed)** came out empty
+- The screenshot for **Settings > Clean > Format > First day of the week, Region default: Sunday (changed)** came out empty
+- Nothing happened after tapping **Settings > Clean > Your data**
 - The screenshot for **Settings > Clean > Privacy and security** came out empty
 - The screenshot for **Settings > Clean > Privacy and security > App lock, Off** came out empty
 - The screenshot for **Settings > Scanner** came out empty
@@ -160,28 +169,14 @@
 - Nothing happened after tapping **Settings > Notifications > Copying and moving**
 - Nothing happened after tapping **Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby**
 - Nothing happened after tapping **Settings > Notifications > File arrived**
-- The screenshot for **Settings > Privacy and security** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Pattern** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > OK** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Settings** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Downloads, 0 B** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Images, 0 B** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Videos, 0 B** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Audio, 0 B** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Documents, 5.3 kB** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Apps, 0 B** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Favourites** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Recent files** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Safe folder (changed)** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Bin** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > This phone, 4.9 GB free** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Add a cloud or share** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > New (changed)** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Clean (changed)** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Browse** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Scan** came out empty
-- The screenshot for **Settings > Privacy and security > App lock, Off > Share** came out empty
+- The screenshot for **Settings > Format** came out empty
+- The screenshot for **Settings > Format > Units, Region default: Imperial (changed)** came out empty
+- The screenshot for **Settings > Format > Temperature, Region default: Fahrenheit (°F) (changed)** came out empty
+- The screenshot for **Settings > Format > Currency, Region default: USD (changed)** came out empty
+- The screenshot for **Settings > Format > Thousands marks, $1,234.00 (changed)** came out empty
+- The screenshot for **Settings > Format > Date format, Region default: 12/16/2026 (changed)** came out empty
+- The screenshot for **Settings > Format > Time format, Region default: 12-hour (changed)** came out empty
+- The screenshot for **Settings > Format > First day of the week, Region default: Sunday (changed)** came out empty
 - The screenshot for **reinstalled: first open 1** came out empty
 - The screenshot for **reinstalled: after Use Plenty Connect** came out empty
 - The screenshot for **reinstalled: first open 2** came out empty
@@ -379,10 +374,10 @@ Settings > Plenty Connect > Sync in the background, Every 15 minutes > Bin
 
 - Settings > Plenty Connect > Sync in the background, Every 15 minutes > Bin: opened a new screen
 
-![Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5 GB free](shots/044-settings-plenty-connect-sync-in-the-background-every-15-minu.png)  
-Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5 GB free
+![Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5.1 GB free](shots/044-settings-plenty-connect-sync-in-the-background-every-15-minu.png)  
+Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5.1 GB free
 
-- Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5 GB free: opened a new screen
+- Settings > Plenty Connect > Sync in the background, Every 15 minutes > This phone, 5.1 GB free: opened a new screen
 
 ![Settings > Plenty Connect > Sync in the background, Every 15 minutes > Add a cloud or share](shots/045-settings-plenty-connect-sync-in-the-background-every-15-minu.png)  
 Settings > Plenty Connect > Sync in the background, Every 15 minutes > Add a cloud or share
@@ -755,32 +750,74 @@ Settings > Clean > Sharing > Work with LocalSend (changed)
 ![Settings > Clean > Sharing > Save received files to, This phone › Download › Plenty Files (changed)](shots/117-settings-clean-sharing-save-received-files-to-this-phone-dow.png)  
 Settings > Clean > Sharing > Save received files to, This phone › Download › Plenty Files (changed)
 
-![Settings > Clean > Privacy and security](shots/118-settings-clean-privacy-and-security.png)  
+![Settings > Clean > Format](shots/118-settings-clean-format.png)  
+Settings > Clean > Format
+
+- Settings > Clean > Format: opened a new screen
+
+- Settings > Clean > Format > Units, Region default: Imperial: changed something on the page
+
+![Settings > Clean > Format > Units, Region default: Imperial (changed)](shots/119-settings-clean-format-units-region-default-imperial-changed.png)  
+Settings > Clean > Format > Units, Region default: Imperial (changed)
+
+- Settings > Clean > Format > Temperature, Region default: Fahrenheit (°F): changed something on the page
+
+![Settings > Clean > Format > Temperature, Region default: Fahrenheit (°F) (changed)](shots/120-settings-clean-format-temperature-region-default-fahrenheit-.png)  
+Settings > Clean > Format > Temperature, Region default: Fahrenheit (°F) (changed)
+
+- Settings > Clean > Format > Currency, Region default: USD: changed something on the page
+
+![Settings > Clean > Format > Currency, Region default: USD (changed)](shots/121-settings-clean-format-currency-region-default-usd-changed.png)  
+Settings > Clean > Format > Currency, Region default: USD (changed)
+
+- Settings > Clean > Format > Thousands marks, $1,234.00: changed something on the page
+
+![Settings > Clean > Format > Thousands marks, $1,234.00 (changed)](shots/122-settings-clean-format-thousands-marks-1-234-00-changed.png)  
+Settings > Clean > Format > Thousands marks, $1,234.00 (changed)
+
+- Settings > Clean > Format > Date format, Region default: 12/16/2026: changed something on the page
+
+![Settings > Clean > Format > Date format, Region default: 12/16/2026 (changed)](shots/123-settings-clean-format-date-format-region-default-12-16-2026-.png)  
+Settings > Clean > Format > Date format, Region default: 12/16/2026 (changed)
+
+- Settings > Clean > Format > Time format, Region default: 12-hour: changed something on the page
+
+![Settings > Clean > Format > Time format, Region default: 12-hour (changed)](shots/124-settings-clean-format-time-format-region-default-12-hour-cha.png)  
+Settings > Clean > Format > Time format, Region default: 12-hour (changed)
+
+- Settings > Clean > Format > First day of the week, Region default: Sunday: changed something on the page
+
+![Settings > Clean > Format > First day of the week, Region default: Sunday (changed)](shots/125-settings-clean-format-first-day-of-the-week-region-default-s.png)  
+Settings > Clean > Format > First day of the week, Region default: Sunday (changed)
+
+- Settings > Clean > Your data: **nothing happened**
+
+![Settings > Clean > Privacy and security](shots/126-settings-clean-privacy-and-security.png)  
 Settings > Clean > Privacy and security
 
 - Settings > Clean > Privacy and security: opened a new screen
 
-![Settings > Clean > Privacy and security > App lock, Off](shots/119-settings-clean-privacy-and-security-app-lock-off.png)  
+![Settings > Clean > Privacy and security > App lock, Off](shots/127-settings-clean-privacy-and-security-app-lock-off.png)  
 Settings > Clean > Privacy and security > App lock, Off
 
 - Settings > Clean > Privacy and security > App lock, Off: opened a new screen
 
 - Settings > Clean > Privacy and security > Hide from screenshots: changed something on the page
 
-![Settings > Clean > Privacy and security > Hide from screenshots (changed)](shots/120-settings-clean-privacy-and-security-hide-from-screenshots-ch.png)  
+![Settings > Clean > Privacy and security > Hide from screenshots (changed)](shots/128-settings-clean-privacy-and-security-hide-from-screenshots-ch.png)  
 Settings > Clean > Privacy and security > Hide from screenshots (changed)
 
-![Settings > Scanner](shots/121-settings-scanner.png)  
+![Settings > Scanner](shots/129-settings-scanner.png)  
 Settings > Scanner
 
 - Settings > Scanner: opened a new screen
 
 - Settings > Scanner > Take the picture by itself: changed something on the page
 
-![Settings > Scanner > Take the picture by itself (changed)](shots/122-settings-scanner-take-the-picture-by-itself-changed.png)  
+![Settings > Scanner > Take the picture by itself (changed)](shots/130-settings-scanner-take-the-picture-by-itself-changed.png)  
 Settings > Scanner > Take the picture by itself (changed)
 
-![Settings > Scanner > Look, Auto](shots/123-settings-scanner-look-auto.png)  
+![Settings > Scanner > Look, Auto](shots/131-settings-scanner-look-auto.png)  
 Settings > Scanner > Look, Auto
 
 - Settings > Scanner > Look, Auto: opened a new screen
@@ -791,45 +828,45 @@ Settings > Scanner > Look, Auto
 
 - Settings > Scanner > Look, Auto > Colour: changed something on the page
 
-![Settings > Scanner > Look, Auto > Colour (changed)](shots/124-settings-scanner-look-auto-colour-changed.png)  
+![Settings > Scanner > Look, Auto > Colour (changed)](shots/132-settings-scanner-look-auto-colour-changed.png)  
 Settings > Scanner > Look, Auto > Colour (changed)
 
 - Settings > Scanner > Look, Auto > Grey: changed something on the page
 
-![Settings > Scanner > Look, Auto > Grey (changed)](shots/125-settings-scanner-look-auto-grey-changed.png)  
+![Settings > Scanner > Look, Auto > Grey (changed)](shots/133-settings-scanner-look-auto-grey-changed.png)  
 Settings > Scanner > Look, Auto > Grey (changed)
 
 - Settings > Scanner > Look, Auto > Save as, PDF: changed something on the page
 
-![Settings > Scanner > Look, Auto > Save as, PDF (changed)](shots/126-settings-scanner-look-auto-save-as-pdf-changed.png)  
+![Settings > Scanner > Look, Auto > Save as, PDF (changed)](shots/134-settings-scanner-look-auto-save-as-pdf-changed.png)  
 Settings > Scanner > Look, Auto > Save as, PDF (changed)
 
 - Settings > Scanner > Look, Auto > B&W: changed something on the page
 
-![Settings > Scanner > Look, Auto > B&W (changed)](shots/127-settings-scanner-look-auto-b-w-changed.png)  
+![Settings > Scanner > Look, Auto > B&W (changed)](shots/135-settings-scanner-look-auto-b-w-changed.png)  
 Settings > Scanner > Look, Auto > B&W (changed)
 
 - Settings > Scanner > Look, Auto > Searchable text: changed something on the page
 
-![Settings > Scanner > Look, Auto > Searchable text (changed)](shots/128-settings-scanner-look-auto-searchable-text-changed.png)  
+![Settings > Scanner > Look, Auto > Searchable text (changed)](shots/136-settings-scanner-look-auto-searchable-text-changed.png)  
 Settings > Scanner > Look, Auto > Searchable text (changed)
 
 - Settings > Scanner > Look, Auto > Cancel: changed something on the page
 
-![Settings > Scanner > Look, Auto > Cancel (changed)](shots/129-settings-scanner-look-auto-cancel-changed.png)  
+![Settings > Scanner > Look, Auto > Cancel (changed)](shots/137-settings-scanner-look-auto-cancel-changed.png)  
 Settings > Scanner > Look, Auto > Cancel (changed)
 
 - Settings > Scanner > Look, Auto > Page size, A4: changed something on the page
 
-![Settings > Scanner > Look, Auto > Page size, A4 (changed)](shots/130-settings-scanner-look-auto-page-size-a4-changed.png)  
+![Settings > Scanner > Look, Auto > Page size, A4 (changed)](shots/138-settings-scanner-look-auto-page-size-a4-changed.png)  
 Settings > Scanner > Look, Auto > Page size, A4 (changed)
 
 - Settings > Scanner > Look, Auto > Save scans to, This phone › Documents › Scans: changed something on the page
 
-![Settings > Scanner > Look, Auto > Save scans to, This phone › Documents › Scans (changed)](shots/131-settings-scanner-look-auto-save-scans-to-this-phone-document.png)  
+![Settings > Scanner > Look, Auto > Save scans to, This phone › Documents › Scans (changed)](shots/139-settings-scanner-look-auto-save-scans-to-this-phone-document.png)  
 Settings > Scanner > Look, Auto > Save scans to, This phone › Documents › Scans (changed)
 
-![Settings > Scanner > Save as, PDF](shots/132-settings-scanner-save-as-pdf.png)  
+![Settings > Scanner > Save as, PDF](shots/140-settings-scanner-save-as-pdf.png)  
 Settings > Scanner > Save as, PDF
 
 - Settings > Scanner > Save as, PDF: opened a new screen
@@ -842,80 +879,80 @@ Settings > Scanner > Save as, PDF
 
 - Settings > Scanner > Save as, PDF > Picture (JPG): changed something on the page
 
-![Settings > Scanner > Save as, PDF > Picture (JPG) (changed)](shots/133-settings-scanner-save-as-pdf-picture-jpg-changed.png)  
+![Settings > Scanner > Save as, PDF > Picture (JPG) (changed)](shots/141-settings-scanner-save-as-pdf-picture-jpg-changed.png)  
 Settings > Scanner > Save as, PDF > Picture (JPG) (changed)
 
 - Settings > Scanner > Save as, PDF > Picture (PNG): changed something on the page
 
-![Settings > Scanner > Save as, PDF > Picture (PNG) (changed)](shots/134-settings-scanner-save-as-pdf-picture-png-changed.png)  
+![Settings > Scanner > Save as, PDF > Picture (PNG) (changed)](shots/142-settings-scanner-save-as-pdf-picture-png-changed.png)  
 Settings > Scanner > Save as, PDF > Picture (PNG) (changed)
 
 - Settings > Scanner > Save as, PDF > Searchable text: changed something on the page
 
-![Settings > Scanner > Save as, PDF > Searchable text (changed)](shots/135-settings-scanner-save-as-pdf-searchable-text-changed.png)  
+![Settings > Scanner > Save as, PDF > Searchable text (changed)](shots/143-settings-scanner-save-as-pdf-searchable-text-changed.png)  
 Settings > Scanner > Save as, PDF > Searchable text (changed)
 
 - Settings > Scanner > Save as, PDF > Page size, A4: changed something on the page
 
-![Settings > Scanner > Save as, PDF > Page size, A4 (changed)](shots/136-settings-scanner-save-as-pdf-page-size-a4-changed.png)  
+![Settings > Scanner > Save as, PDF > Page size, A4 (changed)](shots/144-settings-scanner-save-as-pdf-page-size-a4-changed.png)  
 Settings > Scanner > Save as, PDF > Page size, A4 (changed)
 
 - Settings > Scanner > Save as, PDF > Save scans to, This phone › Documents › Scans: changed something on the page
 
-![Settings > Scanner > Save as, PDF > Save scans to, This phone › Documents › Scans (changed)](shots/137-settings-scanner-save-as-pdf-save-scans-to-this-phone-docume.png)  
+![Settings > Scanner > Save as, PDF > Save scans to, This phone › Documents › Scans (changed)](shots/145-settings-scanner-save-as-pdf-save-scans-to-this-phone-docume.png)  
 Settings > Scanner > Save as, PDF > Save scans to, This phone › Documents › Scans (changed)
 
 - Settings > Scanner > Searchable text: changed something on the page
 
-![Settings > Scanner > Searchable text (changed)](shots/138-settings-scanner-searchable-text-changed.png)  
+![Settings > Scanner > Searchable text (changed)](shots/146-settings-scanner-searchable-text-changed.png)  
 Settings > Scanner > Searchable text (changed)
 
 - Settings > Scanner > Page size, A4: changed something on the page
 
-![Settings > Scanner > Page size, A4 (changed)](shots/139-settings-scanner-page-size-a4-changed.png)  
+![Settings > Scanner > Page size, A4 (changed)](shots/147-settings-scanner-page-size-a4-changed.png)  
 Settings > Scanner > Page size, A4 (changed)
 
 - Settings > Scanner > Save scans to, This phone › Documents › Scans: changed something on the page
 
-![Settings > Scanner > Save scans to, This phone › Documents › Scans (changed)](shots/140-settings-scanner-save-scans-to-this-phone-documents-scans-ch.png)  
+![Settings > Scanner > Save scans to, This phone › Documents › Scans (changed)](shots/148-settings-scanner-save-scans-to-this-phone-documents-scans-ch.png)  
 Settings > Scanner > Save scans to, This phone › Documents › Scans (changed)
 
-![Settings > Sharing](shots/141-settings-sharing.png)  
+![Settings > Sharing](shots/149-settings-sharing.png)  
 Settings > Sharing
 
 - Settings > Sharing: opened a new screen
 
 - Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64: changed something on the page
 
-![Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64 (changed)](shots/142-settings-sharing-this-phone-s-name-google-sdk-gphone64-x86-6.png)  
+![Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64 (changed)](shots/150-settings-sharing-this-phone-s-name-google-sdk-gphone64-x86-6.png)  
 Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64 (changed)
 
 - Settings > Sharing > Visible to phones nearby: changed something on the page
 
-![Settings > Sharing > Visible to phones nearby (changed)](shots/143-settings-sharing-visible-to-phones-nearby-changed.png)  
+![Settings > Sharing > Visible to phones nearby (changed)](shots/151-settings-sharing-visible-to-phones-nearby-changed.png)  
 Settings > Sharing > Visible to phones nearby (changed)
 
 - Settings > Sharing > Work with LocalSend: changed something on the page
 
-![Settings > Sharing > Work with LocalSend (changed)](shots/144-settings-sharing-work-with-localsend-changed.png)  
+![Settings > Sharing > Work with LocalSend (changed)](shots/152-settings-sharing-work-with-localsend-changed.png)  
 Settings > Sharing > Work with LocalSend (changed)
 
 - Settings > Sharing > Save received files to, This phone › Download › Plenty Files: changed something on the page
 
-![Settings > Sharing > Save received files to, This phone › Download › Plenty Files (changed)](shots/145-settings-sharing-save-received-files-to-this-phone-download-.png)  
+![Settings > Sharing > Save received files to, This phone › Download › Plenty Files (changed)](shots/153-settings-sharing-save-received-files-to-this-phone-download-.png)  
 Settings > Sharing > Save received files to, This phone › Download › Plenty Files (changed)
 
-![Settings > Safe folder](shots/146-settings-safe-folder.png)  
+![Settings > Safe folder](shots/154-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
 - Settings > Safe folder > Open the safe folder: changed something on the page
 
-![Settings > Safe folder > Open the safe folder (changed)](shots/147-settings-safe-folder-open-the-safe-folder-changed.png)  
+![Settings > Safe folder > Open the safe folder (changed)](shots/155-settings-safe-folder-open-the-safe-folder-changed.png)  
 Settings > Safe folder > Open the safe folder (changed)
 
-![Settings > Notifications](shots/148-settings-notifications.png)  
+![Settings > Notifications](shots/156-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
@@ -930,146 +967,76 @@ Settings > Notifications
 
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 
-![Settings > Privacy and security](shots/149-settings-privacy-and-security.png)  
-Settings > Privacy and security
+![Settings > Format](shots/157-settings-format.png)  
+Settings > Format
 
-- Settings > Privacy and security: opened a new screen
+- Settings > Format: opened a new screen
 
-![Settings > Privacy and security > App lock, Off](shots/150-settings-privacy-and-security-app-lock-off.png)  
-Settings > Privacy and security > App lock, Off
+- Settings > Format > Units, Region default: Imperial: changed something on the page
 
-- Settings > Privacy and security > App lock, Off: opened a new screen
+![Settings > Format > Units, Region default: Imperial (changed)](shots/158-settings-format-units-region-default-imperial-changed.png)  
+Settings > Format > Units, Region default: Imperial (changed)
 
-![Settings > Privacy and security > App lock, Off > Pattern](shots/151-settings-privacy-and-security-app-lock-off-pattern.png)  
-Settings > Privacy and security > App lock, Off > Pattern
+- Settings > Format > Temperature, Region default: Fahrenheit (°F): changed something on the page
 
-- Settings > Privacy and security > App lock, Off > Pattern: opened a new screen
+![Settings > Format > Temperature, Region default: Fahrenheit (°F) (changed)](shots/159-settings-format-temperature-region-default-fahrenheit-f-chan.png)  
+Settings > Format > Temperature, Region default: Fahrenheit (°F) (changed)
 
-![Settings > Privacy and security > App lock, Off > OK](shots/152-settings-privacy-and-security-app-lock-off-ok.png)  
-Settings > Privacy and security > App lock, Off > OK
+- Settings > Format > Currency, Region default: USD: changed something on the page
 
-- Settings > Privacy and security > App lock, Off > OK: opened a new screen
+![Settings > Format > Currency, Region default: USD (changed)](shots/160-settings-format-currency-region-default-usd-changed.png)  
+Settings > Format > Currency, Region default: USD (changed)
 
-![Settings > Privacy and security > App lock, Off > Settings](shots/153-settings-privacy-and-security-app-lock-off-settings.png)  
-Settings > Privacy and security > App lock, Off > Settings
+- Settings > Format > Thousands marks, $1,234.00: changed something on the page
 
-- Settings > Privacy and security > App lock, Off > Settings: opened a new screen
+![Settings > Format > Thousands marks, $1,234.00 (changed)](shots/161-settings-format-thousands-marks-1-234-00-changed.png)  
+Settings > Format > Thousands marks, $1,234.00 (changed)
 
-![Settings > Privacy and security > App lock, Off > Downloads, 0 B](shots/154-settings-privacy-and-security-app-lock-off-downloads-0-b.png)  
-Settings > Privacy and security > App lock, Off > Downloads, 0 B
+- Settings > Format > Date format, Region default: 12/16/2026: changed something on the page
 
-- Settings > Privacy and security > App lock, Off > Downloads, 0 B: opened a new screen
+![Settings > Format > Date format, Region default: 12/16/2026 (changed)](shots/162-settings-format-date-format-region-default-12-16-2026-change.png)  
+Settings > Format > Date format, Region default: 12/16/2026 (changed)
 
-![Settings > Privacy and security > App lock, Off > Images, 0 B](shots/155-settings-privacy-and-security-app-lock-off-images-0-b.png)  
-Settings > Privacy and security > App lock, Off > Images, 0 B
+- Settings > Format > Time format, Region default: 12-hour: changed something on the page
 
-- Settings > Privacy and security > App lock, Off > Images, 0 B: opened a new screen
+![Settings > Format > Time format, Region default: 12-hour (changed)](shots/163-settings-format-time-format-region-default-12-hour-changed.png)  
+Settings > Format > Time format, Region default: 12-hour (changed)
 
-![Settings > Privacy and security > App lock, Off > Videos, 0 B](shots/156-settings-privacy-and-security-app-lock-off-videos-0-b.png)  
-Settings > Privacy and security > App lock, Off > Videos, 0 B
+- Settings > Format > First day of the week, Region default: Sunday: changed something on the page
 
-- Settings > Privacy and security > App lock, Off > Videos, 0 B: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Audio, 0 B](shots/157-settings-privacy-and-security-app-lock-off-audio-0-b.png)  
-Settings > Privacy and security > App lock, Off > Audio, 0 B
-
-- Settings > Privacy and security > App lock, Off > Audio, 0 B: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Documents, 5.3 kB](shots/158-settings-privacy-and-security-app-lock-off-documents-5-3-kb.png)  
-Settings > Privacy and security > App lock, Off > Documents, 5.3 kB
-
-- Settings > Privacy and security > App lock, Off > Documents, 5.3 kB: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Apps, 0 B](shots/159-settings-privacy-and-security-app-lock-off-apps-0-b.png)  
-Settings > Privacy and security > App lock, Off > Apps, 0 B
-
-- Settings > Privacy and security > App lock, Off > Apps, 0 B: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Favourites](shots/160-settings-privacy-and-security-app-lock-off-favourites.png)  
-Settings > Privacy and security > App lock, Off > Favourites
-
-- Settings > Privacy and security > App lock, Off > Favourites: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Recent files](shots/161-settings-privacy-and-security-app-lock-off-recent-files.png)  
-Settings > Privacy and security > App lock, Off > Recent files
-
-- Settings > Privacy and security > App lock, Off > Recent files: opened a new screen
-
-- Settings > Privacy and security > App lock, Off > Safe folder: changed something on the page
-
-![Settings > Privacy and security > App lock, Off > Safe folder (changed)](shots/162-settings-privacy-and-security-app-lock-off-safe-folder-chang.png)  
-Settings > Privacy and security > App lock, Off > Safe folder (changed)
-
-![Settings > Privacy and security > App lock, Off > Bin](shots/163-settings-privacy-and-security-app-lock-off-bin.png)  
-Settings > Privacy and security > App lock, Off > Bin
-
-- Settings > Privacy and security > App lock, Off > Bin: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > This phone, 4.9 GB free](shots/164-settings-privacy-and-security-app-lock-off-this-phone-4-9-gb.png)  
-Settings > Privacy and security > App lock, Off > This phone, 4.9 GB free
-
-- Settings > Privacy and security > App lock, Off > This phone, 4.9 GB free: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Add a cloud or share](shots/165-settings-privacy-and-security-app-lock-off-add-a-cloud-or-sh.png)  
-Settings > Privacy and security > App lock, Off > Add a cloud or share
-
-- Settings > Privacy and security > App lock, Off > Add a cloud or share: opened a new screen
-
-- Settings > Privacy and security > App lock, Off > New: changed something on the page
-
-![Settings > Privacy and security > App lock, Off > New (changed)](shots/166-settings-privacy-and-security-app-lock-off-new-changed.png)  
-Settings > Privacy and security > App lock, Off > New (changed)
-
-- Settings > Privacy and security > App lock, Off > Clean: changed something on the page
-
-![Settings > Privacy and security > App lock, Off > Clean (changed)](shots/167-settings-privacy-and-security-app-lock-off-clean-changed.png)  
-Settings > Privacy and security > App lock, Off > Clean (changed)
-
-![Settings > Privacy and security > App lock, Off > Browse](shots/168-settings-privacy-and-security-app-lock-off-browse.png)  
-Settings > Privacy and security > App lock, Off > Browse
-
-- Settings > Privacy and security > App lock, Off > Browse: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Scan](shots/169-settings-privacy-and-security-app-lock-off-scan.png)  
-Settings > Privacy and security > App lock, Off > Scan
-
-- Settings > Privacy and security > App lock, Off > Scan: opened a new screen
-
-![Settings > Privacy and security > App lock, Off > Share](shots/170-settings-privacy-and-security-app-lock-off-share.png)  
-Settings > Privacy and security > App lock, Off > Share
-
-- Settings > Privacy and security > App lock, Off > Share: opened a new screen
+![Settings > Format > First day of the week, Region default: Sunday (changed)](shots/164-settings-format-first-day-of-the-week-region-default-sunday-.png)  
+Settings > Format > First day of the week, Region default: Sunday (changed)
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:adoAnjgLpJ7FdTsISmDetjzHLG3fLLSJl0XWH5o5VMq102sGeA", "dev_2KSSqN51.", "removed", null], ["s1:k07NUD_Oha8V3YS3GK3wmU3Ms0Un8KqR-2xvHgDmI76OLBIND_o", "dev_RpzS6Fu-.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_ZMNjjvQr.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:sfD_nYvkQITIbTg251HMTnp2JNv0Ny_lNdX7rP5jUrj3j8-75w", "dev_pjwXRR46.", "removed", null], ["s1:F_8GqQjD0-22h6YxomdItqI_VyBaHyhQixT79EYY0SY0LGdjLGo", "dev_stzLN3Tw.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev__cWrIr2h.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: first open 1](shots/171-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/165-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: after Use Plenty Connect](shots/172-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/166-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 2](shots/173-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/167-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-- uninstalled and installed again: {"devices": [["s1:adoAnjgLpJ7FdTsISmDetjzHLG3fLLSJl0XWH5o5VMq102sGeA", "dev_2KSSqN51.", "removed", null], ["s1:k07NUD_Oha8V3YS3GK3wmU3Ms0Un8KqR-2xvHgDmI76OLBIND_o", "dev_RpzS6Fu-.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_ZMNjjvQr.", "removed", "dev_20t6M-s2PI2R"], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_20t6M-s2.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:sfD_nYvkQITIbTg251HMTnp2JNv0Ny_lNdX7rP5jUrj3j8-75w", "dev_pjwXRR46.", "removed", null], ["s1:F_8GqQjD0-22h6YxomdItqI_VyBaHyhQixT79EYY0SY0LGdjLGo", "dev_stzLN3Tw.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev__cWrIr2h.", "removed", "dev_rVLnh3aHvuoQ"], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev_rVLnh3aH.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: main screen](shots/174-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/168-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/175-plenty-connect-page.png)  
+![Plenty Connect page](shots/169-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/176-left-plenty-connect.png)  
+![left Plenty Connect](shots/170-left-plenty-connect.png)  
 left Plenty Connect
 
-![join screen](shots/177-join-screen.png)  
+![join screen](shots/171-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:adoAnjgLpJ7FdTsISmDetjzHLG3fLLSJl0XWH5o5VMq102sGeA", "dev_2KSSqN51.", "removed", null], ["s1:k07NUD_Oha8V3YS3GK3wmU3Ms0Un8KqR-2xvHgDmI76OLBIND_o", "dev_RpzS6Fu-.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_ZMNjjvQr.", "removed", "dev_20t6M-s2PI2R"], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_20t6M-s2.", "on", null], ["s1:RZ6Prlb6ZaHlPsmRqcvPNtDzSC6u23xbreizUNd1sZ2g4fTRq-S3S_1pl3p7ELqQ0D8xKa6M", "dev_E8nLnY_F.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["s1:sfD_nYvkQITIbTg251HMTnp2JNv0Ny_lNdX7rP5jUrj3j8-75w", "dev_pjwXRR46.", "removed", null], ["s1:F_8GqQjD0-22h6YxomdItqI_VyBaHyhQixT79EYY0SY0LGdjLGo", "dev_stzLN3Tw.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev__cWrIr2h.", "removed", "dev_rVLnh3aHvuoQ"], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev_rVLnh3aH.", "on", null], ["s1:vQhMWiXzG10IwxY-6yYzcyeqWebiCkw-AqDlCQtTX-hb9pS5MzFj2W1PzjO_FvKaATkdFsgO", "dev_b5B1g8H2.", "on", null]], "records": {"settings": {"(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -1087,5 +1054,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.31.0 on port 8787, data in /tmp/household-5KW6xK
+Plenty Connect 0.31.0 on port 8787, data in /tmp/household-PH8syx
 ```
