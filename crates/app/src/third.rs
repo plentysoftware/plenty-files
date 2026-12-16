@@ -1570,13 +1570,15 @@ pub(crate) fn key_problem(
     st.m.list = None;
     go_back(win, st, phone);
     st.t3.trust = Some((id.to_string(), fp.clone()));
+    // in groups, so a long fingerprint wraps instead of running off the dialog's edge
+    let shown = files::misc::fingerprint_grouped(&fp);
     if changed {
         confirm(
             win,
             st,
             "t:trust",
             &w("f3_changed_title"),
-            &fill("f3_changed_body", &[&name, &fp]),
+            &fill("f3_changed_body", &[&name, &shown]),
             &w("f3_trust"),
             &w("cancel"),
             true,
@@ -1587,7 +1589,7 @@ pub(crate) fn key_problem(
             st,
             "t:trust",
             &w("f3_trust_title"),
-            &fill("f3_trust_body", &[&name, &fp]),
+            &fill("f3_trust_body", &[&name, &shown]),
             &w("f3_trust"),
             &w("cancel"),
             false,

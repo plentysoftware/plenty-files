@@ -14,6 +14,23 @@ pub fn fingerprint(key: &[u8]) -> String {
     )
 }
 
+/// A fingerprint for reading on a small screen: "SHA256:" then the rest in groups of four, so it wraps instead of
+/// running off the edge and is easy to check against the server's, group by group. Only for showing; the kept one
+/// stays as [`fingerprint`] makes it.
+pub fn fingerprint_grouped(fp: &str) -> String {
+    let (head, rest) = match fp.split_once(':') {
+        Some((h, r)) => (format!("{h}: "), r),
+        None => (String::new(), fp),
+    };
+    let groups: Vec<String> = rest
+        .chars()
+        .collect::<Vec<_>>()
+        .chunks(4)
+        .map(|g| g.iter().collect())
+        .collect();
+    format!("{head}{}", groups.join(" "))
+}
+
 /// What a server key check says.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum KeyCheck {
@@ -141,6 +158,19 @@ pub fn hex(bytes: &[u8]) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_fingerprint_is_shown_in_groups_of_four() {
+        assert_eq!(
+            fingerprint_grouped("SHA256:abcdefghij"),
+            "SHA256: abcd efgh ij"
+        );
+        assert_eq!(fingerprint_grouped("abcdefgh"), "abcd efgh");
+        let fp = fingerprint(b"key");
+        let shown = fingerprint_grouped(&fp);
+        assert!(shown.split(' ').all(|g| g.chars().count() <= 7));
+        assert_eq!(shown.replace(' ', ""), fp);
+    }
 
     #[test]
     fn as_0_20_4() {
