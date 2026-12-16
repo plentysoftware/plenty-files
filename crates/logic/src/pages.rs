@@ -580,3 +580,13 @@ mod tests {
         assert_eq!(app(false).own.len(), 1);
     }
 }
+
+/// Privacy and security's "Going online": every place Files can reach, and what for.
+pub fn online() -> Vec<Row> {
+    vec![
+        make::note(&w("f3_online_clouds")),
+        make::note(&w("f3_online_nearby")),
+        make::note(&w("f3_online_connect")),
+        make::note(&w("f3_online_ocr")),
+    ]
+}

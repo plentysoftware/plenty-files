@@ -450,7 +450,7 @@ impl Ui {
             internet: true,
             your_data: files_logic::pages::your_data(),
             lock: (t.state.lock.on, t.state.lock.after_ms),
-            online: Vec::new(),
+            online: files_logic::pages::online(),
             phone_first_day: self.first_day.get(),
         }
     }
