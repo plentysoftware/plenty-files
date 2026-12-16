@@ -86,7 +86,8 @@ component ItemRow inherits Rectangle {
         if root.f.chosen: Image { source: @image-url("icons/fl-tick.svg"); colorize: PlentyTheme.text-accent; width: 22px; height: 22px; y: (parent.height - self.height) / 2; accessible-role: none; }
     }
     ta := TouchArea {
-        clicked => { root.tapped(); }
+        // the press that held isn't also a tap (a cloud's row opened the file as well as its menu)
+        clicked => { if (!root.long) { root.tapped(); } }
         pointer-event(e) => {
             if (e.kind == PointerEventKind.down) { hold.running = true; root.long = false; }
             if (e.kind == PointerEventKind.up || e.kind == PointerEventKind.cancel) { hold.running = false; }
@@ -125,16 +126,17 @@ component ItemTile inherits Rectangle {
         if root.names: Text { text: root.f.name; color: PlentyTheme.text; font-size: 0.786rem; overflow: elide; horizontal-alignment: center; accessible-role: none; }
     }
     TouchArea {
-        clicked => { root.tapped(); }
+        clicked => { if (!root.long) { root.tapped(); } }
         pointer-event(e) => {
-            if (e.kind == PointerEventKind.down) { hold.running = true; }
+            if (e.kind == PointerEventKind.down) { hold.running = true; root.long = false; }
             if (e.kind == PointerEventKind.up || e.kind == PointerEventKind.cancel) { hold.running = false; }
         }
     }
+    property <bool> long;
     hold := Timer {
         interval: 550ms;
         running: false;
-        triggered => { self.running = false; root.held(); }
+        triggered => { self.running = false; root.long = true; root.held(); }
     }
 }
 
@@ -150,16 +152,17 @@ component PlaceRow inherits Rectangle {
     accessible-label: root.p.title + ", " + root.p.line;
     accessible-action-default => { root.tapped(); }
     TouchArea {
-        clicked => { root.tapped(); }
+        clicked => { if (!root.long) { root.tapped(); } }
         pointer-event(e) => {
-            if (e.kind == PointerEventKind.down) { hold.running = true; }
+            if (e.kind == PointerEventKind.down) { hold.running = true; root.long = false; }
             if (e.kind == PointerEventKind.up || e.kind == PointerEventKind.cancel) { hold.running = false; }
         }
     }
+    property <bool> long;
     hold := Timer {
         interval: 550ms;
         running: false;
-        triggered => { self.running = false; root.held(); }
+        triggered => { self.running = false; root.long = true; root.held(); }
     }
     VerticalLayout {
         padding: 14px;
