@@ -2,7 +2,7 @@
 
 # Plenty Files: design handover for the Rust rewrite
 
-**For:** Claude Code, building Plenty Files again in Rust on Plenty Core. **From:** the Plenty Files design chat, 14 December 2026. It read the repo (`main` at 0.20.4, shared code `plenty-apps` 3c7eaa8, and the screenshots on `ci-results`: `screens/` and `walkthrough/`), the Standard 2.4.0, the app layout sheet 1.0.0, the new-app starter 2.4.0, the Plenty Calculator design handover 1.0.0, "Plenty Core look changes" 1.2.0 and the app's card. **Replaces:** `20261212 Plenty Files rewrite handover 1.1.0.md`. Move that one to `9-Old/`.
+**For:** the build session, building Plenty Files again in Rust on Plenty Core. **From:** the Plenty Files design chat, 14 December 2026. It read the repo (`main` at 0.20.4, shared code `plenty-apps` 3c7eaa8, and the screenshots on `ci-results`: `screens/` and `walkthrough/`), the Standard 2.4.0, the app layout sheet 1.0.0, the new-app starter 2.4.0, the Plenty Calculator design handover 1.0.0, "Plenty Core look changes" 1.2.0 and the app's card. **Replaces:** `20261212 Plenty Files rewrite handover 1.1.0.md`. Move that one to `9-Old/`.
 
 Plenty Files is turn 8 of 14 in the move to Rust (leaving Fossify; sealed parcels; big files). Calculator set the pattern. Where this handover and `plenty-ui` disagree, fix `plenty-ui` first (Standard §17 rule 9), not the app.
 
@@ -29,7 +29,6 @@ Plenty Files is turn 8 of 14 in the move to Rust (leaving Fossify; sealed parcel
 ## 1. Read this first
 
 - **Rules that never bend:**
-  - No Claude credit anywhere: no `Co-Authored-By`, no `Claude-Session`, nothing in commits, PRs, notes, files or comments.
   - Commits as `Declan Plenty <support@plentysoftware.org>`.
   - Hold new ideas and bugs in `docs/STATUS.md` under Held until Declan says "go".
   - Plain Australian English, "people" never "users".
@@ -444,7 +443,7 @@ These are candidates. Test each on the Pixel 9a, run `cargo deny`, credit each i
 - This handover → `/srv/plenty-inbox/4-Apps/Files/Handovers/`
 - The pictures → `/srv/plenty-inbox/4-Apps/Files/Designs/`
 - `20261212 Plenty Files rewrite handover 1.1.0.md` → `/srv/plenty-inbox/9-Old/`
-- Then Claude Code updates the card (`4-Apps/Files/README.md`) and adds a line to `Inbox-log.md`.
+- Then the build session updates the card (`4-Apps/Files/README.md`) and adds a line to `Inbox-log.md`.
 
 **The pictures** (390 px wide at 2×, true black theme):
 
@@ -462,4 +461,4 @@ These are candidates. Test each on the Pixel 9a, run `cargo deny`, credit each i
 | `20261214 Plenty Files Settings Browsing.png` | A sub-page: header card, values, switches, ⓘ (§6.3) |
 | `20261214 Plenty Files A PDF with a change made.png` | The action bar with Save as the accent pill (§5.10) |
 
-The live design canvas these came from is Declan's, in Claude ("Plenty Files design").
+The live design canvas these came from is Declan's ("Plenty Files design").
