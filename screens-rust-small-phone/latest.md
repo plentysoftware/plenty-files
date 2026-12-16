@@ -1,133 +1,133 @@
 # screens-rust-small-phone: success
 
-- commit: 67d8a6e3b53064e957c2b59ca863b45081c261e5
+- commit: 332865aea67ddafda4ca57da3bef01c438d45078
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/49654008467
-- time: 2026-12-15T23:03:10Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/49900366231
+- time: 2026-12-16T21:10:38Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+     Copying libraries to /home/runner/work/plenty-files/plenty-files/crates/app/jniLibs
+plenty-ocr models ready in android/app/src/main/assets
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :shell:preBuild UP-TO-DATE
+> Task :shell:preDebugBuild UP-TO-DATE
+> Task :shell:processDebugNavigationResources
+> Task :app:processDebugNavigationResources
+> Task :shell:generateDebugResources
+> Task :shell:packageDebugResources
+> Task :shell:javaPreCompileDebug
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :shell:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :shell:mergeDebugAssets
+> Task :shell:parseDebugLocalResources
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :shell:generateDebugRFile
+> Task :app:generateDebugRFile
+> Task :app:compressDebugAssets
+> Task :app:generateDebugGlobalSynthetics
+> Task :shell:compileDebugKotlin NO-SOURCE
 
-## light
+> Task :shell:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
 
-- light: main screen: opened Downloads, 0 B
-- light: main screen: opened Images, 0 B
-- light: tab Clean: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Plenty Connect > Scan the QR code: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Plenty Connect > Paste a join link: changed something on the page
-- Settings > Other ways to sync: opened a new screen
-- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Your data > Choose what to export: **nothing happened**
-- Settings > Your data > Choose what to import: **nothing happened**
-- Settings > Your data > Transfer between devices: opened a new screen
-- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
-- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
-- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
-- Settings > Your data > What's stored: changed something on the page
-- Settings > Recycle bin: opened a new screen
-- Settings > Recycle bin > Use the recycle bin: changed something on the page
-- Settings > Accounts and clouds: opened a new screen
-- Settings > Accounts and clouds > Add a cloud or share: opened a new screen
-- Settings > Browsing: opened a new screen
-- Settings > Browsing > Show hidden files: changed something on the page
-- Settings > Browsing > Home folder, This phone: opened a new screen
-- Settings > Browsing > Search inside documents: changed something on the page
-- Settings > Browsing > Open documents in Plenty Files: changed something on the page
-- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
-- Settings > Scanner: changed something on the page
-- Settings > Notifications: opened a new screen
-- Settings > Notifications > Copying and moving. How a long copy or move is going: **nothing happened**
-- Settings > Notifications > Copying and moving: **nothing happened**
-- Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
-- Settings > Notifications > File arrived: **nothing happened**
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Accessibility: opened a new screen
-- Settings > Accessibility > Bold text. Heavier letters everywhere, easier to read.: changed something on the page
-- Settings > Accessibility > Bold text: changed something on the page
-- Settings > Accessibility > High contrast: changed something on the page
-- Settings > Accessibility > Easier reading spacing. More space between letters and lines. Can help with dyslexia.: changed something on the page
-- Settings > Accessibility > Easier reading spacing: changed something on the page
-- Settings > Accessibility > Show ticks on switches: changed something on the page
-- Settings > Accessibility > Bigger buttons. Every button, tab and row at least finger-sized.: changed something on the page
-- Settings > Accessibility > Bigger buttons: changed something on the page
-- Settings > Accessibility > No swiping. Nothing happens by swiping; use the buttons instead.: changed something on the page
-- Settings > Accessibility > No swiping: changed something on the page
-- Settings > Accessibility > Less motion: changed something on the page
-- Settings > Accessibility > Messages stay longer. Short messages at the bottom of the screen stay longer.: changed something on the page
-- Settings > Accessibility > Messages stay longer: changed something on the page
-- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-- Settings > Favourites: opened a new screen
-- Settings > Recent files: opened a new screen
-- Settings > Recent files > ui.xml, 9 kB · 15 December: opened a new screen
-- Settings > Recent files > plenty-shot.png, 0 B · 15 December: opened a new screen
-- Settings > Bin: changed something on the page
-- Settings > New: opened a new screen
-- Settings > New > Settings: changed something on the page
-- Settings > New > Bin: opened a new screen
-- Settings > New > Scan: opened a new screen
-- Settings > New > Share: opened a new screen
-- Settings > New > This phone, 5.1 GB free: opened a new screen
-- Settings > Browse: opened a new screen
-- Settings > Browse > Settings: opened a new screen
-- Settings > Browse > See storage map: opened a new screen
-- Settings > Browse > Review: opened a new screen
-- Settings > Browse > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
-- Settings > Scan: opened a new screen
-- Settings > Scan > Settings: opened a new screen
-- Settings > Scan > Start scanning: **nothing happened**
-- Settings > Scan > From your photos: opened another app (com.google.android.documentsui)
-- Settings > Scan > Clean: opened a new screen
-- Settings > Scan > Browse: opened a new screen
-- Settings > Scan > Share: opened a new screen
-- Settings > Scan > Favourites: opened a new screen
-- Settings > Scan > Recent files: opened a new screen
-- Settings > Scan > Safe folder: changed something on the page
-- Settings > Scan > Bin: changed something on the page
-- Settings > Scan > New: opened a new screen
-- Settings > Share: opened a new screen
-- Settings > Share > Settings: opened a new screen
-- Settings > Share > QR code,: opened a dialog
-- Settings > Share > Bluetooth,: opened a new screen
-- Settings > Share > Other apps,: opened a new screen
-- Settings > Share > Send through Plenty Connect,: opened a new screen
-- Settings > Share > Clean: opened a new screen
-- Settings > Share > Browse: opened a new screen
-- Settings > Share > Scan: opened a new screen
-- Settings > Share > Favourites: opened a new screen
-- Settings > Share > Recent files: opened a new screen
-- Settings > Share > Safe folder: changed something on the page
-- Settings > Share > Bin: changed something on the page
-- Settings > Share > New: opened a new screen
+> Task :shell:compressDebugJavaRes NO-SOURCE
+> Task :shell:bundleLibCompileToJarDebug
+> Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:checkDebugDuplicateClasses
+> Task :app:compileDebugJavaWithJavac
+> Task :app:compressDebugJavaRes NO-SOURCE
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJavaResource
+> Task :shell:writeDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :shell:bundleLibRuntimeToDirDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :shell:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :shell:mapDebugSourceSetPaths
 
-## dark (true black)
+> Task :shell:processDebugManifest
+/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:79:9-80:96 Warning:
+	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:79 to replace other declarations but no other declaration present
 
-- dark (true black): main screen: opened Downloads, 0 B
-- dark (true black): main screen: opened Images, 0 B
-- dark (true black): tab Clean: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Other ways to sync: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Recycle bin: opened a new screen
-- Settings > Accounts and clouds: opened a new screen
-- Settings > Browsing: opened a new screen
-- Settings > Scanner: changed something on the page
-- Settings > Notifications: opened a new screen
-- Settings > Accessibility: opened a new screen
-- Settings > Favourites: opened a new screen
-- Settings > Recent files: opened a new screen
-- Settings > Bin: changed something on the page
-- Settings > New: opened a new screen
-- Settings > Browse: opened a new screen
-- Settings > Scan: opened a new screen
-- Settings > Share: opened a new screen
+> Task :shell:compileDebugLibraryResources
 
-## The icon on the home screen
+> Task :app:processDebugMainManifest
+/home/runner/work/plenty-files/plenty-files/android/app/src/main/AndroidManifest.xml:25:37-70 Warning:
+	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
+The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
+/home/runner/work/plenty-files/plenty-files/android/app/src/debug/AndroidManifest.xml Warning:
+	uses-permission#android.permission.USE_FINGERPRINT was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
+/home/runner/work/plenty-files/plenty-files/android/app/src/debug/AndroidManifest.xml Warning:
+	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
-138 problems
+> Task :app:processDebugManifest
+> Task :app:mergeDebugJniLibFolders
+> Task :shell:mergeDebugJniLibFolders
+> Task :app:processDebugManifestForPackage
+> Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :shell:copyDebugJniLibsProjectOnly
+> Task :app:mergeDebugNativeLibs
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libocrs.so, libplenty_files.so, librten.so, libsevenz_rust2.so. Run with --info option to learn more.
+
+> Task :app:processDebugResources
+> Task :app:mergeExtDexDebug
+> Task :app:validateSigningDebug
+> Task :app:mergeLibDexDebug
+> Task :app:dexBuilderDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:mergeProjectDexDebug
+> Task :app:writeDebugSigningConfigVersions
+> Task :shell:checkDebugAarMetadata
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:copyDebugJniLibsProjectAndLocalJars
+
+> Task :app:packageDebug
+There are no .so files available to package in the APK for arm64-v8a.
+There are no .so files available to package in the APK for armeabi-v7a.
+
+> Task :shell:extractDebugAnnotations
+> Task :shell:extractDeepLinksForAarDebug
+> Task :shell:mergeDebugGeneratedProguardFiles
+> Task :shell:mergeDebugConsumerProguardFiles
+> Task :shell:prepareDebugArtProfile
+> Task :shell:prepareLintJarForPublish
+> Task :shell:mergeDebugJavaResource
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :shell:syncDebugLibJars
+> Task :shell:bundleDebugAar
+> Task :shell:assembleDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797454643476.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 28s
+63 actionable tasks: 63 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+29 screenshots, 0 problems: out/report.md
 ```
