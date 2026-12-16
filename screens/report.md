@@ -2,7 +2,106 @@
 
 ## Problems
 
-None found.
+- The screenshot for **light: first open 1** came out empty
+- The screenshot for **light: main screen** came out empty
+- The screenshot for **light: main screen: Downloads, 0 B** came out empty
+- The screenshot for **light: main screen: Downloads, 0 B > Sort (changed)** came out empty
+- The screenshot for **light: main screen: Downloads, 0 B > View (changed)** came out empty
+- The screenshot for **light: main screen: Downloads, 0 B > More options (changed)** came out empty
+- The screenshot for **light: main screen: Images, 0 B** came out empty
+- The screenshot for **light: main screen: Images, 0 B > Sort (changed)** came out empty
+- The screenshot for **light: main screen: Images, 0 B > View (changed)** came out empty
+- The screenshot for **light: main screen: Images, 0 B > More options (changed)** came out empty
+- The screenshot for **light: main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)** came out empty
+- The screenshot for **light: tab Clean** came out empty
+- The screenshot for **light: tab Clean: Downloads, 0 B** came out empty
+- The screenshot for **light: tab Clean: Downloads, 0 B > Sort (changed)** came out empty
+- The screenshot for **light: tab Clean: Downloads, 0 B > View (changed)** came out empty
+- The screenshot for **light: tab Clean: Downloads, 0 B > More options (changed)** came out empty
+- The screenshot for **light: tab Browse** came out empty
+- The screenshot for **light: tab Scan** came out empty
+- The screenshot for **light: tab Share** came out empty
+- The screenshot for **light: top bar Send** came out empty
+- The screenshot for **light: top bar Receive** came out empty
+- The screenshot for **light: settings** came out empty
+- The screenshot for **Settings > Plenty Connect** came out empty
+- The screenshot for **Settings > Plenty Connect > Paste a join link (changed)** came out empty
+- The screenshot for **Settings > Other ways to sync** came out empty
+- The screenshot for **Settings > Other ways to sync > Sync with another device, Off** came out empty
+- The screenshot for **Settings > Other ways to sync > Sync through a folder, Off** came out empty
+- The screenshot for **Settings > Your data** came out empty
+- Nothing happened after tapping **Settings > Your data > Choose what to export**
+- Nothing happened after tapping **Settings > Your data > Choose what to import**
+- The screenshot for **Settings > Your data > Transfer between devices** came out empty
+- The screenshot for **Settings > Your data > What's stored (changed)** came out empty
+- The screenshot for **Settings > Recycle bin** came out empty
+- The screenshot for **Settings > Recycle bin > Use the recycle bin (changed)** came out empty
+- The screenshot for **Settings > Accounts and clouds** came out empty
+- The screenshot for **Settings > Accounts and clouds > Add a cloud or share** came out empty
+- The screenshot for **Settings > Browsing** came out empty
+- The screenshot for **Settings > Browsing > Show hidden files (changed)** came out empty
+- The screenshot for **Settings > Browsing > Home folder, This phone** came out empty
+- The screenshot for **Settings > Browsing > Search inside documents (changed)** came out empty
+- The screenshot for **Settings > Browsing > Open documents in Plenty Files (changed)** came out empty
+- The screenshot for **Settings > Clean** came out empty
+- The screenshot for **Settings > Clean > Large file size, 100 MB** came out empty
+- The screenshot for **Settings > Clean > Old screenshots after, 30 days** came out empty
+- The screenshot for **Settings > Clean > Old downloads after, 90 days** came out empty
+- The screenshot for **Settings > Scanner** came out empty
+- The screenshot for **Settings > Scanner > Take the picture by itself (changed)** came out empty
+- The screenshot for **Settings > Scanner > Look, Auto** came out empty
+- The screenshot for **Settings > Scanner > Save as, PDF (changed)** came out empty
+- Nothing happened after tapping **Settings > Scanner > Searchable text**
+- The screenshot for **Settings > Scanner > Page size, A4 (changed)** came out empty
+- The screenshot for **Settings > Scanner > Save scans to, This phone › Documents › Scans (changed)** came out empty
+- The screenshot for **Settings > Sharing** came out empty
+- The screenshot for **Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64 (changed)** came out empty
+- The screenshot for **Settings > Sharing > Visible to phones nearby (changed)** came out empty
+- The screenshot for **Settings > Sharing > Work with LocalSend (changed)** came out empty
+- The screenshot for **Settings > Sharing > Save received files to, This phone › Download › Plenty Files (changed)** came out empty
+- The screenshot for **Settings > Safe folder** came out empty
+- The screenshot for **Settings > Safe folder > Open the safe folder (changed)** came out empty
+- The screenshot for **Settings > Notifications** came out empty
+- Nothing happened after tapping **Settings > Notifications > Copying and moving. How a long copy or move is going**
+- Nothing happened after tapping **Settings > Notifications > Copying and moving**
+- Nothing happened after tapping **Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby**
+- Nothing happened after tapping **Settings > Notifications > File arrived**
+- The screenshot for **Settings > Privacy and security** came out empty
+- The screenshot for **Settings > Privacy and security > App lock, Off** came out empty
+- The screenshot for **dark (true black): first open 1** came out empty
+- The screenshot for **dark (true black): main screen** came out empty
+- The screenshot for **dark (true black): main screen: Downloads, 0 B** came out empty
+- The screenshot for **dark (true black): main screen: Downloads, 0 B > Sort (changed)** came out empty
+- The screenshot for **dark (true black): main screen: Downloads, 0 B > View (changed)** came out empty
+- The screenshot for **dark (true black): main screen: Downloads, 0 B > More options (changed)** came out empty
+- The screenshot for **dark (true black): main screen: Images, 0 B** came out empty
+- The screenshot for **dark (true black): main screen: Images, 0 B > Sort (changed)** came out empty
+- The screenshot for **dark (true black): main screen: Images, 0 B > View (changed)** came out empty
+- The screenshot for **dark (true black): main screen: Images, 0 B > More options (changed)** came out empty
+- The screenshot for **dark (true black): main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)** came out empty
+- The screenshot for **dark (true black): tab Clean** came out empty
+- The screenshot for **dark (true black): tab Clean: Downloads, 0 B** came out empty
+- The screenshot for **dark (true black): tab Clean: Downloads, 0 B > Sort (changed)** came out empty
+- The screenshot for **dark (true black): tab Clean: Downloads, 0 B > View (changed)** came out empty
+- The screenshot for **dark (true black): tab Clean: Downloads, 0 B > More options (changed)** came out empty
+- The screenshot for **dark (true black): tab Browse** came out empty
+- The screenshot for **dark (true black): tab Scan** came out empty
+- The screenshot for **dark (true black): tab Share** came out empty
+- The screenshot for **dark (true black): top bar Send** came out empty
+- The screenshot for **dark (true black): top bar Receive** came out empty
+- The screenshot for **dark (true black): settings** came out empty
+- The screenshot for **Settings > Plenty Connect** came out empty
+- The screenshot for **Settings > Other ways to sync** came out empty
+- The screenshot for **Settings > Your data** came out empty
+- The screenshot for **Settings > Recycle bin** came out empty
+- The screenshot for **Settings > Accounts and clouds** came out empty
+- The screenshot for **Settings > Browsing** came out empty
+- The screenshot for **Settings > Clean** came out empty
+- The screenshot for **Settings > Scanner** came out empty
+- The screenshot for **Settings > Sharing** came out empty
+- The screenshot for **Settings > Safe folder** came out empty
+- The screenshot for **Settings > Notifications** came out empty
+- The screenshot for **Settings > Format** came out empty
 Screen: normal, 1080x2400, text 1x
 
 
@@ -12,973 +111,433 @@ Screen: normal, 1080x2400, text 1x
 ![light: first open 1](shots/001-light-first-open-1.png)  
 light: first open 1
 
-![light: first open 2](shots/002-light-first-open-2.png)  
-light: first open 2
-
-![light: first open 3](shots/003-light-first-open-3.png)  
-light: first open 3
-
-![light: first open 4](shots/004-light-first-open-4.png)  
-light: first open 4
-
-![light: main screen](shots/005-light-main-screen.png)  
+![light: main screen](shots/002-light-main-screen.png)  
 light: main screen
 
-![light: main screen: Downloads, 0 B](shots/006-light-main-screen-downloads-0-b.png)  
+![light: main screen: Downloads, 0 B](shots/003-light-main-screen-downloads-0-b.png)  
 light: main screen: Downloads, 0 B
 
 - light: main screen: opened Downloads, 0 B
 
-![light: main screen: Downloads, 0 B > Sort (changed)](shots/007-light-main-screen-downloads-0-b-sort-changed.png)  
+![light: main screen: Downloads, 0 B > Sort (changed)](shots/004-light-main-screen-downloads-0-b-sort-changed.png)  
 light: main screen: Downloads, 0 B > Sort (changed)
 
-![light: main screen: Downloads, 0 B > View (changed)](shots/008-light-main-screen-downloads-0-b-view-changed.png)  
+![light: main screen: Downloads, 0 B > View (changed)](shots/005-light-main-screen-downloads-0-b-view-changed.png)  
 light: main screen: Downloads, 0 B > View (changed)
 
-![light: main screen: Downloads, 0 B > Folder options (changed)](shots/009-light-main-screen-downloads-0-b-folder-options-changed.png)  
-light: main screen: Downloads, 0 B > Folder options (changed)
+![light: main screen: Downloads, 0 B > More options (changed)](shots/006-light-main-screen-downloads-0-b-more-options-changed.png)  
+light: main screen: Downloads, 0 B > More options (changed)
 
-![light: main screen: Downloads, 0 B > Internal (changed)](shots/010-light-main-screen-downloads-0-b-internal-changed.png)  
-light: main screen: Downloads, 0 B > Internal (changed)
+![light: main screen: Images, 0 B](shots/007-light-main-screen-images-0-b.png)  
+light: main screen: Images, 0 B
 
-![light: main screen: Downloads, 0 B > Download (changed)](shots/011-light-main-screen-downloads-0-b-download-changed.png)  
-light: main screen: Downloads, 0 B > Download (changed)
+- light: main screen: opened Images, 0 B
 
-![light: tab Clean, tab 1 of 4](shots/012-light-tab-clean-tab-1-of-4.png)  
-light: tab Clean, tab 1 of 4
+![light: main screen: Images, 0 B > Sort (changed)](shots/008-light-main-screen-images-0-b-sort-changed.png)  
+light: main screen: Images, 0 B > Sort (changed)
 
-![light: tab Clean, tab 1 of 4: App caches, Apps rebuild these when needed. Android asks you to confirm.](shots/013-light-tab-clean-tab-1-of-4-app-caches-apps-rebuild-these-whe.png)  
-light: tab Clean, tab 1 of 4: App caches, Apps rebuild these when needed. Android asks you to confirm.
+![light: main screen: Images, 0 B > View (changed)](shots/009-light-main-screen-images-0-b-view-changed.png)  
+light: main screen: Images, 0 B > View (changed)
 
-- light: tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
+![light: main screen: Images, 0 B > More options (changed)](shots/010-light-main-screen-images-0-b-more-options-changed.png)  
+light: main screen: Images, 0 B > More options (changed)
 
-![light: tab Browse, tab 2 of 4](shots/014-light-tab-browse-tab-2-of-4.png)  
-light: tab Browse, tab 2 of 4
+![light: main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)](shots/011-light-main-screen-images-0-b-plenty-shot-png-0-b-16-december.png)  
+light: main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B](shots/015-light-tab-browse-tab-2-of-4-downloads-0-b.png)  
-light: tab Browse, tab 2 of 4: Downloads, 0 B
+![light: tab Clean](shots/012-light-tab-clean.png)  
+light: tab Clean
 
-- light: tab Browse, tab 2 of 4: opened Downloads, 0 B
+![light: tab Clean: Downloads, 0 B](shots/013-light-tab-clean-downloads-0-b.png)  
+light: tab Clean: Downloads, 0 B
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)](shots/016-light-tab-browse-tab-2-of-4-downloads-0-b-sort-changed.png)  
-light: tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)
+- light: tab Clean: opened Downloads, 0 B
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)](shots/017-light-tab-browse-tab-2-of-4-downloads-0-b-view-changed.png)  
-light: tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)
+![light: tab Clean: Downloads, 0 B > Sort (changed)](shots/014-light-tab-clean-downloads-0-b-sort-changed.png)  
+light: tab Clean: Downloads, 0 B > Sort (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)](shots/018-light-tab-browse-tab-2-of-4-downloads-0-b-folder-options-cha.png)  
-light: tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)
+![light: tab Clean: Downloads, 0 B > View (changed)](shots/015-light-tab-clean-downloads-0-b-view-changed.png)  
+light: tab Clean: Downloads, 0 B > View (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Internal (changed)](shots/019-light-tab-browse-tab-2-of-4-downloads-0-b-internal-changed.png)  
-light: tab Browse, tab 2 of 4: Downloads, 0 B > Internal (changed)
+![light: tab Clean: Downloads, 0 B > More options (changed)](shots/016-light-tab-clean-downloads-0-b-more-options-changed.png)  
+light: tab Clean: Downloads, 0 B > More options (changed)
 
-![light: tab Browse, tab 2 of 4: Downloads, 0 B > Download (changed)](shots/020-light-tab-browse-tab-2-of-4-downloads-0-b-download-changed.png)  
-light: tab Browse, tab 2 of 4: Downloads, 0 B > Download (changed)
+![light: tab Browse](shots/017-light-tab-browse.png)  
+light: tab Browse
 
-![light: tab Scan, tab 3 of 4](shots/021-light-tab-scan-tab-3-of-4.png)  
-light: tab Scan, tab 3 of 4
+![light: tab Scan](shots/018-light-tab-scan.png)  
+light: tab Scan
 
-![light: tab Share, tab 4 of 4](shots/022-light-tab-share-tab-4-of-4.png)  
-light: tab Share, tab 4 of 4
+![light: tab Share](shots/019-light-tab-share.png)  
+light: tab Share
 
-![light: top bar Receive](shots/023-light-top-bar-receive.png)  
+![light: top bar Send](shots/020-light-top-bar-send.png)  
+light: top bar Send
+
+![light: top bar Receive](shots/021-light-top-bar-receive.png)  
 light: top bar Receive
 
-![light: settings](shots/024-light-settings.png)  
+![light: settings](shots/022-light-settings.png)  
 light: settings
 
-![Settings > Plenty Connect](shots/025-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/023-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Plenty Connect > Scan the QR code](shots/026-settings-plenty-connect-scan-the-qr-code.png)  
+![Settings > Plenty Connect > Scan the QR code](shots/024-settings-plenty-connect-scan-the-qr-code.png)  
 Settings > Plenty Connect > Scan the QR code
 
 - Settings > Plenty Connect > Scan the QR code: opened a dialog
 
-![Settings > Plenty Connect > About Scan the QR code](shots/027-settings-plenty-connect-about-scan-the-qr-code.png)  
-Settings > Plenty Connect > About Scan the QR code
+- Settings > Plenty Connect > Paste a join link: changed something on the page
 
-- Settings > Plenty Connect > About Scan the QR code: opened a dialog
+![Settings > Plenty Connect > Paste a join link (changed)](shots/025-settings-plenty-connect-paste-a-join-link-changed.png)  
+Settings > Plenty Connect > Paste a join link (changed)
 
-![Settings > Plenty Connect > Paste a join link](shots/028-settings-plenty-connect-paste-a-join-link.png)  
-Settings > Plenty Connect > Paste a join link
-
-- Settings > Plenty Connect > Paste a join link: opened a dialog
-
-![Settings > Other ways to sync](shots/029-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/026-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Other ways to sync > Sync with your other phone, Off](shots/030-settings-other-ways-to-sync-sync-with-your-other-phone-off.png)  
-Settings > Other ways to sync > Sync with your other phone, Off
+![Settings > Other ways to sync > Sync with another device, Off](shots/027-settings-other-ways-to-sync-sync-with-another-device-off.png)  
+Settings > Other ways to sync > Sync with another device, Off
 
-- Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
+- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
 
-![Settings > Other ways to sync > About Sync with your other phone](shots/031-settings-other-ways-to-sync-about-sync-with-your-other-phone.png)  
-Settings > Other ways to sync > About Sync with your other phone
-
-- Settings > Other ways to sync > About Sync with your other phone: opened a dialog
-
-![Settings > Other ways to sync > Sync through a folder, Off](shots/032-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
+![Settings > Other ways to sync > Sync through a folder, Off](shots/028-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
 Settings > Other ways to sync > Sync through a folder, Off
 
 - Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
 
-![Settings > Other ways to sync > About Sync through a folder](shots/033-settings-other-ways-to-sync-about-sync-through-a-folder.png)  
-Settings > Other ways to sync > About Sync through a folder
-
-- Settings > Other ways to sync > About Sync through a folder: opened a dialog
-
-![Settings > Your data](shots/034-settings-your-data.png)  
+![Settings > Your data](shots/029-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Your data > Choose what to export](shots/035-settings-your-data-choose-what-to-export.png)  
-Settings > Your data > Choose what to export
+- Settings > Your data > Choose what to export: **nothing happened**
 
-- Settings > Your data > Choose what to export: opened a dialog
+- Settings > Your data > Choose what to import: **nothing happened**
 
-![Settings > Your data > About Choose what to export](shots/036-settings-your-data-about-choose-what-to-export.png)  
-Settings > Your data > About Choose what to export
+![Settings > Your data > Transfer between devices](shots/030-settings-your-data-transfer-between-devices.png)  
+Settings > Your data > Transfer between devices
 
-- Settings > Your data > About Choose what to export: opened a dialog
+- Settings > Your data > Transfer between devices: opened a new screen
 
-- Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
+- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
 
-![Settings > Your data > About Choose what to import](shots/037-settings-your-data-about-choose-what-to-import.png)  
-Settings > Your data > About Choose what to import
+- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
 
-- Settings > Your data > About Choose what to import: opened a dialog
+- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
 
-![Settings > Your data > Move to a new phone](shots/038-settings-your-data-move-to-a-new-phone.png)  
-Settings > Your data > Move to a new phone
+- Settings > Your data > What's stored: changed something on the page
 
-- Settings > Your data > Move to a new phone: opened a new screen
+![Settings > Your data > What's stored (changed)](shots/031-settings-your-data-what-s-stored-changed.png)  
+Settings > Your data > What's stored (changed)
 
-![Settings > Your data > About Move to a new phone](shots/039-settings-your-data-about-move-to-a-new-phone.png)  
-Settings > Your data > About Move to a new phone
-
-- Settings > Your data > About Move to a new phone: opened a dialog
-
-![Settings > Your data > What's stored](shots/040-settings-your-data-what-s-stored.png)  
-Settings > Your data > What's stored
-
-- Settings > Your data > What's stored: opened a dialog
-
-![Settings > Your data > About What's stored](shots/041-settings-your-data-about-what-s-stored.png)  
-Settings > Your data > About What's stored
-
-- Settings > Your data > About What's stored: opened a dialog
-
-![Settings > Recycle bin](shots/042-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/032-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen
 
-![Settings > Accounts and clouds](shots/043-settings-accounts-and-clouds.png)  
+- Settings > Recycle bin > Use the recycle bin: changed something on the page
+
+![Settings > Recycle bin > Use the recycle bin (changed)](shots/033-settings-recycle-bin-use-the-recycle-bin-changed.png)  
+Settings > Recycle bin > Use the recycle bin (changed)
+
+![Settings > Accounts and clouds](shots/034-settings-accounts-and-clouds.png)  
 Settings > Accounts and clouds
 
 - Settings > Accounts and clouds: opened a new screen
 
-![Settings > Accounts and clouds > Add a cloud or share](shots/044-settings-accounts-and-clouds-add-a-cloud-or-share.png)  
+![Settings > Accounts and clouds > Add a cloud or share](shots/035-settings-accounts-and-clouds-add-a-cloud-or-share.png)  
 Settings > Accounts and clouds > Add a cloud or share
 
 - Settings > Accounts and clouds > Add a cloud or share: opened a new screen
 
-![Settings > Browsing](shots/045-settings-browsing.png)  
+![Settings > Browsing](shots/036-settings-browsing.png)  
 Settings > Browsing
 
 - Settings > Browsing: opened a new screen
 
 - Settings > Browsing > Show hidden files: changed something on the page
 
-![Settings > Browsing > Show hidden files (changed)](shots/046-settings-browsing-show-hidden-files-changed.png)  
+![Settings > Browsing > Show hidden files (changed)](shots/037-settings-browsing-show-hidden-files-changed.png)  
 Settings > Browsing > Show hidden files (changed)
 
-![Settings > Browsing > About Show hidden files](shots/047-settings-browsing-about-show-hidden-files.png)  
-Settings > Browsing > About Show hidden files
+![Settings > Browsing > Home folder, This phone](shots/038-settings-browsing-home-folder-this-phone.png)  
+Settings > Browsing > Home folder, This phone
 
-- Settings > Browsing > About Show hidden files: opened a dialog
-
-![Settings > Browsing > Home folder, Internal](shots/048-settings-browsing-home-folder-internal.png)  
-Settings > Browsing > Home folder, Internal
-
-- Settings > Browsing > Home folder, Internal: opened a dialog
-
-![Settings > Browsing > About Home folder](shots/049-settings-browsing-about-home-folder.png)  
-Settings > Browsing > About Home folder
-
-- Settings > Browsing > About Home folder: opened a dialog
+- Settings > Browsing > Home folder, This phone: opened a new screen
 
 - Settings > Browsing > Search inside documents: changed something on the page
 
-![Settings > Browsing > Search inside documents (changed)](shots/050-settings-browsing-search-inside-documents-changed.png)  
+![Settings > Browsing > Search inside documents (changed)](shots/039-settings-browsing-search-inside-documents-changed.png)  
 Settings > Browsing > Search inside documents (changed)
-
-![Settings > Browsing > About Search inside documents](shots/051-settings-browsing-about-search-inside-documents.png)  
-Settings > Browsing > About Search inside documents
-
-- Settings > Browsing > About Search inside documents: opened a dialog
 
 - Settings > Browsing > Open documents in Plenty Files: changed something on the page
 
-![Settings > Browsing > Open documents in Plenty Files (changed)](shots/052-settings-browsing-open-documents-in-plenty-files-changed.png)  
+![Settings > Browsing > Open documents in Plenty Files (changed)](shots/040-settings-browsing-open-documents-in-plenty-files-changed.png)  
 Settings > Browsing > Open documents in Plenty Files (changed)
 
-![Settings > Browsing > About Open documents in Plenty Files](shots/053-settings-browsing-about-open-documents-in-plenty-files.png)  
-Settings > Browsing > About Open documents in Plenty Files
+- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
 
-- Settings > Browsing > About Open documents in Plenty Files: opened a dialog
+![Settings > Clean](shots/041-settings-clean.png)  
+Settings > Clean
 
-![Settings > Browsing > Make Plenty Files your default](shots/054-settings-browsing-make-plenty-files-your-default.png)  
-Settings > Browsing > Make Plenty Files your default
+- Settings > Clean: opened a new screen
 
-- Settings > Browsing > Make Plenty Files your default: opened a new screen
+![Settings > Clean > Large file size, 100 MB](shots/042-settings-clean-large-file-size-100-mb.png)  
+Settings > Clean > Large file size, 100 MB
 
-![Settings > Browsing > About Make Plenty Files your default](shots/055-settings-browsing-about-make-plenty-files-your-default.png)  
-Settings > Browsing > About Make Plenty Files your default
+- Settings > Clean > Large file size, 100 MB: opened a new screen
 
-- Settings > Browsing > About Make Plenty Files your default: opened a dialog
+![Settings > Clean > Old screenshots after, 30 days](shots/043-settings-clean-old-screenshots-after-30-days.png)  
+Settings > Clean > Old screenshots after, 30 days
 
-![Settings > Clean-up](shots/056-settings-clean-up.png)  
-Settings > Clean-up
+- Settings > Clean > Old screenshots after, 30 days: opened a new screen
 
-- Settings > Clean-up: opened a new screen
+![Settings > Clean > Old downloads after, 90 days](shots/044-settings-clean-old-downloads-after-90-days.png)  
+Settings > Clean > Old downloads after, 90 days
 
-![Settings > Clean-up > Large file size, 100 MB](shots/057-settings-clean-up-large-file-size-100-mb.png)  
-Settings > Clean-up > Large file size, 100 MB
+- Settings > Clean > Old downloads after, 90 days: opened a new screen
 
-- Settings > Clean-up > Large file size, 100 MB: opened a dialog
-
-![Settings > Clean-up > About Large file size](shots/058-settings-clean-up-about-large-file-size.png)  
-Settings > Clean-up > About Large file size
-
-- Settings > Clean-up > About Large file size: opened a dialog
-
-![Settings > Clean-up > Old screenshots after, 30 days](shots/059-settings-clean-up-old-screenshots-after-30-days.png)  
-Settings > Clean-up > Old screenshots after, 30 days
-
-- Settings > Clean-up > Old screenshots after, 30 days: opened a dialog
-
-![Settings > Clean-up > About Old screenshots after](shots/060-settings-clean-up-about-old-screenshots-after.png)  
-Settings > Clean-up > About Old screenshots after
-
-- Settings > Clean-up > About Old screenshots after: opened a dialog
-
-![Settings > Clean-up > Old downloads after, 90 days](shots/061-settings-clean-up-old-downloads-after-90-days.png)  
-Settings > Clean-up > Old downloads after, 90 days
-
-- Settings > Clean-up > Old downloads after, 90 days: opened a dialog
-
-![Settings > Clean-up > About Old downloads after](shots/062-settings-clean-up-about-old-downloads-after.png)  
-Settings > Clean-up > About Old downloads after
-
-- Settings > Clean-up > About Old downloads after: opened a dialog
-
-![Settings > Scanner](shots/063-settings-scanner.png)  
+![Settings > Scanner](shots/045-settings-scanner.png)  
 Settings > Scanner
 
 - Settings > Scanner: opened a new screen
 
 - Settings > Scanner > Take the picture by itself: changed something on the page
 
-![Settings > Scanner > Take the picture by itself (changed)](shots/064-settings-scanner-take-the-picture-by-itself-changed.png)  
+![Settings > Scanner > Take the picture by itself (changed)](shots/046-settings-scanner-take-the-picture-by-itself-changed.png)  
 Settings > Scanner > Take the picture by itself (changed)
 
-![Settings > Scanner > About Take the picture by itself](shots/065-settings-scanner-about-take-the-picture-by-itself.png)  
-Settings > Scanner > About Take the picture by itself
-
-- Settings > Scanner > About Take the picture by itself: opened a dialog
-
-![Settings > Scanner > Look, Auto](shots/066-settings-scanner-look-auto.png)  
+![Settings > Scanner > Look, Auto](shots/047-settings-scanner-look-auto.png)  
 Settings > Scanner > Look, Auto
 
-- Settings > Scanner > Look, Auto: opened a dialog
+- Settings > Scanner > Look, Auto: opened a new screen
 
-![Settings > Scanner > Save as, PDF](shots/067-settings-scanner-save-as-pdf.png)  
-Settings > Scanner > Save as, PDF
+- Settings > Scanner > Save as, PDF: changed something on the page
 
-- Settings > Scanner > Save as, PDF: opened a dialog
+![Settings > Scanner > Save as, PDF (changed)](shots/048-settings-scanner-save-as-pdf-changed.png)  
+Settings > Scanner > Save as, PDF (changed)
 
-![Settings > Scanner > Page size, A4](shots/068-settings-scanner-page-size-a4.png)  
-Settings > Scanner > Page size, A4
+- Settings > Scanner > Searchable text: **nothing happened**
 
-- Settings > Scanner > Page size, A4: opened a dialog
+- Settings > Scanner > Page size, A4: changed something on the page
 
-![Settings > Scanner > About Page size](shots/069-settings-scanner-about-page-size.png)  
-Settings > Scanner > About Page size
+![Settings > Scanner > Page size, A4 (changed)](shots/049-settings-scanner-page-size-a4-changed.png)  
+Settings > Scanner > Page size, A4 (changed)
 
-- Settings > Scanner > About Page size: opened a dialog
+- Settings > Scanner > Save scans to, This phone › Documents › Scans: changed something on the page
 
-![Settings > Scanner > Save scans to, Internal/Documents/Scans](shots/070-settings-scanner-save-scans-to-internal-documents-scans.png)  
-Settings > Scanner > Save scans to, Internal/Documents/Scans
+![Settings > Scanner > Save scans to, This phone › Documents › Scans (changed)](shots/050-settings-scanner-save-scans-to-this-phone-documents-scans-ch.png)  
+Settings > Scanner > Save scans to, This phone › Documents › Scans (changed)
 
-- Settings > Scanner > Save scans to, Internal/Documents/Scans: opened a dialog
-
-![Settings > Sharing](shots/071-settings-sharing.png)  
+![Settings > Sharing](shots/051-settings-sharing.png)  
 Settings > Sharing
 
 - Settings > Sharing: opened a new screen
 
-![Settings > Sharing > This phone's name, sdk_gphone64_x86_64](shots/072-settings-sharing-this-phone-s-name-sdk-gphone64-x86-64.png)  
-Settings > Sharing > This phone's name, sdk_gphone64_x86_64
+- Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64: changed something on the page
 
-- Settings > Sharing > This phone's name, sdk_gphone64_x86_64: opened a dialog
-
-![Settings > Sharing > About This phone's name](shots/073-settings-sharing-about-this-phone-s-name.png)  
-Settings > Sharing > About This phone's name
-
-- Settings > Sharing > About This phone's name: opened a dialog
+![Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64 (changed)](shots/052-settings-sharing-this-phone-s-name-google-sdk-gphone64-x86-6.png)  
+Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64 (changed)
 
 - Settings > Sharing > Visible to phones nearby: changed something on the page
 
-![Settings > Sharing > Visible to phones nearby (changed)](shots/074-settings-sharing-visible-to-phones-nearby-changed.png)  
+![Settings > Sharing > Visible to phones nearby (changed)](shots/053-settings-sharing-visible-to-phones-nearby-changed.png)  
 Settings > Sharing > Visible to phones nearby (changed)
-
-![Settings > Sharing > About Visible to phones nearby](shots/075-settings-sharing-about-visible-to-phones-nearby.png)  
-Settings > Sharing > About Visible to phones nearby
-
-- Settings > Sharing > About Visible to phones nearby: opened a dialog
 
 - Settings > Sharing > Work with LocalSend: changed something on the page
 
-![Settings > Sharing > Work with LocalSend (changed)](shots/076-settings-sharing-work-with-localsend-changed.png)  
+![Settings > Sharing > Work with LocalSend (changed)](shots/054-settings-sharing-work-with-localsend-changed.png)  
 Settings > Sharing > Work with LocalSend (changed)
 
-![Settings > Sharing > About Work with LocalSend](shots/077-settings-sharing-about-work-with-localsend.png)  
-Settings > Sharing > About Work with LocalSend
+- Settings > Sharing > Save received files to, This phone › Download › Plenty Files: changed something on the page
 
-- Settings > Sharing > About Work with LocalSend: opened a dialog
+![Settings > Sharing > Save received files to, This phone › Download › Plenty Files (changed)](shots/055-settings-sharing-save-received-files-to-this-phone-download-.png)  
+Settings > Sharing > Save received files to, This phone › Download › Plenty Files (changed)
 
-![Settings > Sharing > Save received files to, Internal/Download/Plenty Files](shots/078-settings-sharing-save-received-files-to-internal-download-pl.png)  
-Settings > Sharing > Save received files to, Internal/Download/Plenty Files
-
-- Settings > Sharing > Save received files to, Internal/Download/Plenty Files: opened a dialog
-
-![Settings > Notifications](shots/079-settings-notifications.png)  
-Settings > Notifications
-
-- Settings > Notifications: opened a new screen
-
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-
-![Settings > Notifications > About Notification settings](shots/080-settings-notifications-about-notification-settings.png)  
-Settings > Notifications > About Notification settings
-
-- Settings > Notifications > About Notification settings: opened a dialog
-
-![Settings > Permissions](shots/081-settings-permissions.png)  
-Settings > Permissions
-
-- Settings > Permissions: opened a new screen
-
-- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
-
-![Settings > Permissions > About Notifications](shots/082-settings-permissions-about-notifications.png)  
-Settings > Permissions > About Notifications
-
-- Settings > Permissions > About Notifications: opened a dialog
-
-- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
-
-![Settings > Permissions > About Camera](shots/083-settings-permissions-about-camera.png)  
-Settings > Permissions > About Camera
-
-- Settings > Permissions > About Camera: opened a dialog
-
-- Settings > Permissions > All files, Allowed: opened another app (com.android.settings)
-
-![Settings > Permissions > About All files](shots/084-settings-permissions-about-all-files.png)  
-Settings > Permissions > About All files
-
-- Settings > Permissions > About All files: opened a dialog
-
-- Settings > Permissions > App permissions: opened another app (com.android.settings)
-
-![Settings > Permissions > About App permissions](shots/085-settings-permissions-about-app-permissions.png)  
-Settings > Permissions > About App permissions
-
-- Settings > Permissions > About App permissions: opened a dialog
-
-![Settings > Make it yours](shots/086-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen
-
-![Settings > Make it yours > Light or dark, Follow phone](shots/087-settings-make-it-yours-light-or-dark-follow-phone.png)  
-Settings > Make it yours > Light or dark, Follow phone
-
-- Settings > Make it yours > Light or dark, Follow phone: opened a dialog
-
-![Settings > Make it yours > About Light or dark](shots/088-settings-make-it-yours-about-light-or-dark.png)  
-Settings > Make it yours > About Light or dark
-
-- Settings > Make it yours > About Light or dark: opened a dialog
-
-![Settings > Make it yours > Style, Plenty](shots/089-settings-make-it-yours-style-plenty.png)  
-Settings > Make it yours > Style, Plenty
-
-- Settings > Make it yours > Style, Plenty: opened a dialog
-
-![Settings > Make it yours > About Style](shots/090-settings-make-it-yours-about-style.png)  
-Settings > Make it yours > About Style
-
-- Settings > Make it yours > About Style: opened a dialog
-
-- Settings > Make it yours > True black in dark mode: changed something on the page
-
-![Settings > Make it yours > True black in dark mode (changed)](shots/091-settings-make-it-yours-true-black-in-dark-mode-changed.png)  
-Settings > Make it yours > True black in dark mode (changed)
-
-![Settings > Make it yours > About True black in dark mode](shots/092-settings-make-it-yours-about-true-black-in-dark-mode.png)  
-Settings > Make it yours > About True black in dark mode
-
-- Settings > Make it yours > About True black in dark mode: opened a dialog
-
-- Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
-
-![Settings > Make it yours > Use the Plenty Apps colours (changed)](shots/093-settings-make-it-yours-use-the-plenty-apps-colours-changed.png)  
-Settings > Make it yours > Use the Plenty Apps colours (changed)
-
-![Settings > Make it yours > About Use the Plenty Apps colours](shots/094-settings-make-it-yours-about-use-the-plenty-apps-colours.png)  
-Settings > Make it yours > About Use the Plenty Apps colours
-
-- Settings > Make it yours > About Use the Plenty Apps colours: opened a dialog
-
-![Settings > Make it yours > Accent colour, Green #1E6B47](shots/095-settings-make-it-yours-accent-colour-green-1e6b47.png)  
-Settings > Make it yours > Accent colour, Green #1E6B47
-
-- Settings > Make it yours > Accent colour, Green #1E6B47: opened a dialog
-
-![Settings > Make it yours > About Accent colour](shots/096-settings-make-it-yours-about-accent-colour.png)  
-Settings > Make it yours > About Accent colour
-
-- Settings > Make it yours > About Accent colour: opened a dialog
-
-![Settings > Make it yours > Theme colour, Orange #8A5A14](shots/097-settings-make-it-yours-theme-colour-orange-8a5a14.png)  
-Settings > Make it yours > Theme colour, Orange #8A5A14
-
-- Settings > Make it yours > Theme colour, Orange #8A5A14: opened a dialog
-
-![Settings > Make it yours > About Theme colour](shots/098-settings-make-it-yours-about-theme-colour.png)  
-Settings > Make it yours > About Theme colour
-
-- Settings > Make it yours > About Theme colour: opened a dialog
-
-![Settings > Make it yours > Corners, Round](shots/099-settings-make-it-yours-corners-round.png)  
-Settings > Make it yours > Corners, Round
-
-- Settings > Make it yours > Corners, Round: opened a dialog
-
-![Settings > Make it yours > About Corners](shots/100-settings-make-it-yours-about-corners.png)  
-Settings > Make it yours > About Corners
-
-- Settings > Make it yours > About Corners: opened a dialog
-
-![Settings > Make it yours > Spacing, Normal](shots/101-settings-make-it-yours-spacing-normal.png)  
-Settings > Make it yours > Spacing, Normal
-
-- Settings > Make it yours > Spacing, Normal: opened a dialog
-
-![Settings > Make it yours > About Spacing](shots/102-settings-make-it-yours-about-spacing.png)  
-Settings > Make it yours > About Spacing
-
-- Settings > Make it yours > About Spacing: opened a dialog
-
-![Settings > Make it yours > Names under the tabs, Always](shots/103-settings-make-it-yours-names-under-the-tabs-always.png)  
-Settings > Make it yours > Names under the tabs, Always
-
-- Settings > Make it yours > Names under the tabs, Always: opened a dialog
-
-![Settings > Make it yours > About Names under the tabs](shots/104-settings-make-it-yours-about-names-under-the-tabs.png)  
-Settings > Make it yours > About Names under the tabs
-
-- Settings > Make it yours > About Names under the tabs: opened a dialog
-
-![Settings > Accessibility](shots/105-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen
-
-- Settings > Accessibility > Bold text: changed something on the page
-
-![Settings > Accessibility > Bold text (changed)](shots/106-settings-accessibility-bold-text-changed.png)  
-Settings > Accessibility > Bold text (changed)
-
-![Settings > Accessibility > About Bold text](shots/107-settings-accessibility-about-bold-text.png)  
-Settings > Accessibility > About Bold text
-
-- Settings > Accessibility > About Bold text: opened a dialog
-
-- Settings > Accessibility > High contrast: changed something on the page
-
-![Settings > Accessibility > High contrast (changed)](shots/108-settings-accessibility-high-contrast-changed.png)  
-Settings > Accessibility > High contrast (changed)
-
-![Settings > Accessibility > About High contrast](shots/109-settings-accessibility-about-high-contrast.png)  
-Settings > Accessibility > About High contrast
-
-- Settings > Accessibility > About High contrast: opened a dialog
-
-- Settings > Accessibility > Easier reading spacing: changed something on the page
-
-![Settings > Accessibility > Easier reading spacing (changed)](shots/110-settings-accessibility-easier-reading-spacing-changed.png)  
-Settings > Accessibility > Easier reading spacing (changed)
-
-![Settings > Accessibility > About Easier reading spacing](shots/111-settings-accessibility-about-easier-reading-spacing.png)  
-Settings > Accessibility > About Easier reading spacing
-
-- Settings > Accessibility > About Easier reading spacing: opened a dialog
-
-- Settings > Accessibility > Show ticks on switches: changed something on the page
-
-![Settings > Accessibility > Show ticks on switches (changed)](shots/112-settings-accessibility-show-ticks-on-switches-changed.png)  
-Settings > Accessibility > Show ticks on switches (changed)
-
-![Settings > Accessibility > About Show ticks on switches](shots/113-settings-accessibility-about-show-ticks-on-switches.png)  
-Settings > Accessibility > About Show ticks on switches
-
-- Settings > Accessibility > About Show ticks on switches: opened a dialog
-
-- Settings > Accessibility > Bigger buttons: changed something on the page
-
-![Settings > Accessibility > Bigger buttons (changed)](shots/114-settings-accessibility-bigger-buttons-changed.png)  
-Settings > Accessibility > Bigger buttons (changed)
-
-![Settings > Accessibility > About Bigger buttons](shots/115-settings-accessibility-about-bigger-buttons.png)  
-Settings > Accessibility > About Bigger buttons
-
-- Settings > Accessibility > About Bigger buttons: opened a dialog
-
-- Settings > Accessibility > No swiping: changed something on the page
-
-![Settings > Accessibility > No swiping (changed)](shots/116-settings-accessibility-no-swiping-changed.png)  
-Settings > Accessibility > No swiping (changed)
-
-![Settings > Accessibility > About No swiping](shots/117-settings-accessibility-about-no-swiping.png)  
-Settings > Accessibility > About No swiping
-
-- Settings > Accessibility > About No swiping: opened a dialog
-
-- Settings > Accessibility > Less motion: changed something on the page
-
-![Settings > Accessibility > Less motion (changed)](shots/118-settings-accessibility-less-motion-changed.png)  
-Settings > Accessibility > Less motion (changed)
-
-![Settings > Accessibility > About Less motion](shots/119-settings-accessibility-about-less-motion.png)  
-Settings > Accessibility > About Less motion
-
-- Settings > Accessibility > About Less motion: opened a dialog
-
-- Settings > Accessibility > Messages stay longer: changed something on the page
-
-![Settings > Accessibility > Messages stay longer (changed)](shots/120-settings-accessibility-messages-stay-longer-changed.png)  
-Settings > Accessibility > Messages stay longer (changed)
-
-![Settings > Accessibility > About Messages stay longer](shots/121-settings-accessibility-about-messages-stay-longer.png)  
-Settings > Accessibility > About Messages stay longer
-
-- Settings > Accessibility > About Messages stay longer: opened a dialog
-
-- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-
-![Settings > Language and region](shots/122-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen
-
-![Settings > Language and region > Language, English](shots/123-settings-language-and-region-language-english.png)  
-Settings > Language and region > Language, English
-
-- Settings > Language and region > Language, English: opened a dialog
-
-![Settings > Language and region > About Language](shots/124-settings-language-and-region-about-language.png)  
-Settings > Language and region > About Language
-
-- Settings > Language and region > About Language: opened a dialog
-
-![Settings > Language and region > Region, As the phone: United States](shots/125-settings-language-and-region-region-as-the-phone-united-stat.png)  
-Settings > Language and region > Region, As the phone: United States
-
-- Settings > Language and region > Region, As the phone: United States: opened a dialog
-
-![Settings > Language and region > About Region](shots/126-settings-language-and-region-about-region.png)  
-Settings > Language and region > About Region
-
-- Settings > Language and region > About Region: opened a dialog
-
-![Settings > Language and region > Format](shots/127-settings-language-and-region-format.png)  
-Settings > Language and region > Format
-
-- Settings > Language and region > Format: opened a new screen
-
-![Settings > Format](shots/128-settings-format.png)  
-Settings > Format
-
-- Settings > Format: opened a new screen
-
-![Settings > Format > Units, Region default: Imperial](shots/129-settings-format-units-region-default-imperial.png)  
-Settings > Format > Units, Region default: Imperial
-
-- Settings > Format > Units, Region default: Imperial: opened a dialog
-
-![Settings > Format > About Units](shots/130-settings-format-about-units.png)  
-Settings > Format > About Units
-
-- Settings > Format > About Units: opened a dialog
-
-![Settings > Format > Temperature, Region default: Fahrenheit (°F)](shots/131-settings-format-temperature-region-default-fahrenheit-f.png)  
-Settings > Format > Temperature, Region default: Fahrenheit (°F)
-
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-
-![Settings > Format > About Temperature](shots/132-settings-format-about-temperature.png)  
-Settings > Format > About Temperature
-
-- Settings > Format > About Temperature: opened a dialog
-
-![Settings > Format > Currency, Region default: US Dollar (USD)](shots/133-settings-format-currency-region-default-us-dollar-usd.png)  
-Settings > Format > Currency, Region default: US Dollar (USD)
-
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
-
-![Settings > Format > About Currency](shots/134-settings-format-about-currency.png)  
-Settings > Format > About Currency
-
-- Settings > Format > About Currency: opened a dialog
-
-![Settings > Format > Date format, Region default: 12/14/2026](shots/135-settings-format-date-format-region-default-12-14-2026.png)  
-Settings > Format > Date format, Region default: 12/14/2026
-
-- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
-
-![Settings > Format > About Date format](shots/136-settings-format-about-date-format.png)  
-Settings > Format > About Date format
-
-- Settings > Format > About Date format: opened a dialog
-
-![Settings > Format > Time format, Region default: 12-hour](shots/137-settings-format-time-format-region-default-12-hour.png)  
-Settings > Format > Time format, Region default: 12-hour
-
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-
-![Settings > Format > About Time format](shots/138-settings-format-about-time-format.png)  
-Settings > Format > About Time format
-
-- Settings > Format > About Time format: opened a dialog
-
-![Settings > Format > First day of the week, Region default: Sunday](shots/139-settings-format-first-day-of-the-week-region-default-sunday.png)  
-Settings > Format > First day of the week, Region default: Sunday
-
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-
-![Settings > Format > About First day of the week](shots/140-settings-format-about-first-day-of-the-week.png)  
-Settings > Format > About First day of the week
-
-- Settings > Format > About First day of the week: opened a dialog
-
-![Settings > Privacy and security](shots/141-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen
-
-![Settings > Privacy and security > App lock, Off](shots/142-settings-privacy-and-security-app-lock-off.png)  
-Settings > Privacy and security > App lock, Off
-
-- Settings > Privacy and security > App lock, Off: opened a dialog
-
-![Settings > Privacy and security > About App lock](shots/143-settings-privacy-and-security-about-app-lock.png)  
-Settings > Privacy and security > About App lock
-
-- Settings > Privacy and security > About App lock: opened a dialog
-
-- Settings > Privacy and security > Hide from screenshots: changed something on the page
-
-![Settings > Privacy and security > Hide from screenshots (changed)](shots/144-settings-privacy-and-security-hide-from-screenshots-changed.png)  
-Settings > Privacy and security > Hide from screenshots (changed)
-
-![Settings > Privacy and security > About Hide from screenshots](shots/145-settings-privacy-and-security-about-hide-from-screenshots.png)  
-Settings > Privacy and security > About Hide from screenshots
-
-- Settings > Privacy and security > About Hide from screenshots: opened a dialog
-
-![Settings > Safe folder](shots/146-settings-safe-folder.png)  
+![Settings > Safe folder](shots/056-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
-![Settings > Safe folder > Open the safe folder](shots/147-settings-safe-folder-open-the-safe-folder.png)  
-Settings > Safe folder > Open the safe folder
+- Settings > Safe folder > Open the safe folder: changed something on the page
 
-- Settings > Safe folder > Open the safe folder: opened a dialog
+![Settings > Safe folder > Open the safe folder (changed)](shots/057-settings-safe-folder-open-the-safe-folder-changed.png)  
+Settings > Safe folder > Open the safe folder (changed)
 
-![Settings > Safe folder > Settings](shots/148-settings-safe-folder-settings.png)  
-Settings > Safe folder > Settings
+![Settings > Notifications](shots/058-settings-notifications.png)  
+Settings > Notifications
 
-- Settings > Safe folder > Settings: opened a new screen
+- Settings > Notifications: opened a new screen
 
-![Settings > Safe folder > Downloads, 0 B](shots/149-settings-safe-folder-downloads-0-b.png)  
-Settings > Safe folder > Downloads, 0 B
+- Settings > Notifications > Copying and moving. How a long copy or move is going: **nothing happened**
 
-- Settings > Safe folder > Downloads, 0 B: opened a new screen
+- Settings > Notifications > Copying and moving: **nothing happened**
 
-![Settings > Safe folder > Images, 0 B](shots/150-settings-safe-folder-images-0-b.png)  
-Settings > Safe folder > Images, 0 B
+- Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
 
-- Settings > Safe folder > Images, 0 B: opened a new screen
+- Settings > Notifications > File arrived: **nothing happened**
 
-![Settings > Safe folder > Videos, 0 B](shots/151-settings-safe-folder-videos-0-b.png)  
-Settings > Safe folder > Videos, 0 B
+- Settings > Notifications > Notification settings: opened another app (com.android.settings)
 
-- Settings > Safe folder > Videos, 0 B: opened a new screen
+![Settings > Privacy and security](shots/059-settings-privacy-and-security.png)  
+Settings > Privacy and security
 
-![Settings > Safe folder > Audio, 0 B](shots/152-settings-safe-folder-audio-0-b.png)  
-Settings > Safe folder > Audio, 0 B
+- Settings > Privacy and security: opened a new screen
 
-- Settings > Safe folder > Audio, 0 B: opened a new screen
+![Settings > Privacy and security > App lock, Off](shots/060-settings-privacy-and-security-app-lock-off.png)  
+Settings > Privacy and security > App lock, Off
 
-![Settings > Safe folder > Documents, 7.5 kB](shots/153-settings-safe-folder-documents-7-5-kb.png)  
-Settings > Safe folder > Documents, 7.5 kB
+- Settings > Privacy and security > App lock, Off: opened a new screen
 
-- Settings > Safe folder > Documents, 7.5 kB: opened a new screen
+- Settings > Privacy and security > Hide from screenshots: changed something on the page
 
-![Settings > Safe folder > Apps, 0 B](shots/154-settings-safe-folder-apps-0-b.png)  
-Settings > Safe folder > Apps, 0 B
-
-- Settings > Safe folder > Apps, 0 B: opened a new screen
-
-![Settings > Safe folder > Favourites](shots/155-settings-safe-folder-favourites.png)  
-Settings > Safe folder > Favourites
-
-- Settings > Safe folder > Favourites: opened a dialog
-
-![Settings > Safe folder > Bin](shots/156-settings-safe-folder-bin.png)  
-Settings > Safe folder > Bin
-
-- Settings > Safe folder > Bin: opened a new screen
-
-![Settings > Safe folder > Add](shots/157-settings-safe-folder-add.png)  
-Settings > Safe folder > Add
-
-- Settings > Safe folder > Add: opened a new screen
-
-![Settings > Safe folder > This phone, 5 GB free](shots/158-settings-safe-folder-this-phone-5-gb-free.png)  
-Settings > Safe folder > This phone, 5 GB free
-
-- Settings > Safe folder > This phone, 5 GB free: opened a new screen
-
-![Settings > Safe folder > Add a cloud or share](shots/159-settings-safe-folder-add-a-cloud-or-share.png)  
-Settings > Safe folder > Add a cloud or share
-
-- Settings > Safe folder > Add a cloud or share: opened a new screen
-
-![Settings > Safe folder > Clean, tab 1 of 4](shots/160-settings-safe-folder-clean-tab-1-of-4.png)  
-Settings > Safe folder > Clean, tab 1 of 4
-
-- Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
-
-![Settings > Safe folder > Scan, tab 3 of 4](shots/161-settings-safe-folder-scan-tab-3-of-4.png)  
-Settings > Safe folder > Scan, tab 3 of 4
-
-- Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
-
-![Settings > Safe folder > Share, tab 4 of 4](shots/162-settings-safe-folder-share-tab-4-of-4.png)  
-Settings > Safe folder > Share, tab 4 of 4
-
-- Settings > Safe folder > Share, tab 4 of 4: opened a new screen
+![Settings > Privacy and security > Hide from screenshots (changed)](shots/061-settings-privacy-and-security-hide-from-screenshots-changed.png)  
+Settings > Privacy and security > Hide from screenshots (changed)
 
 
 ## dark (true black)
 
 
-![dark (true black): first open 1](shots/163-dark-true-black-first-open-1.png)  
+![dark (true black): first open 1](shots/062-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): first open 2](shots/164-dark-true-black-first-open-2.png)  
-dark (true black): first open 2
-
-![dark (true black): first open 3](shots/165-dark-true-black-first-open-3.png)  
-dark (true black): first open 3
-
-![dark (true black): first open 4](shots/166-dark-true-black-first-open-4.png)  
-dark (true black): first open 4
-
-![dark (true black): main screen](shots/167-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/063-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): main screen: Downloads, 0 B](shots/168-dark-true-black-main-screen-downloads-0-b.png)  
+![dark (true black): main screen: Downloads, 0 B](shots/064-dark-true-black-main-screen-downloads-0-b.png)  
 dark (true black): main screen: Downloads, 0 B
 
 - dark (true black): main screen: opened Downloads, 0 B
 
-![dark (true black): main screen: Downloads, 0 B > Sort (changed)](shots/169-dark-true-black-main-screen-downloads-0-b-sort-changed.png)  
+![dark (true black): main screen: Downloads, 0 B > Sort (changed)](shots/065-dark-true-black-main-screen-downloads-0-b-sort-changed.png)  
 dark (true black): main screen: Downloads, 0 B > Sort (changed)
 
-![dark (true black): main screen: Downloads, 0 B > View (changed)](shots/170-dark-true-black-main-screen-downloads-0-b-view-changed.png)  
+![dark (true black): main screen: Downloads, 0 B > View (changed)](shots/066-dark-true-black-main-screen-downloads-0-b-view-changed.png)  
 dark (true black): main screen: Downloads, 0 B > View (changed)
 
-![dark (true black): main screen: Downloads, 0 B > Folder options (changed)](shots/171-dark-true-black-main-screen-downloads-0-b-folder-options-cha.png)  
-dark (true black): main screen: Downloads, 0 B > Folder options (changed)
+![dark (true black): main screen: Downloads, 0 B > More options (changed)](shots/067-dark-true-black-main-screen-downloads-0-b-more-options-chang.png)  
+dark (true black): main screen: Downloads, 0 B > More options (changed)
 
-![dark (true black): main screen: Downloads, 0 B > Internal (changed)](shots/172-dark-true-black-main-screen-downloads-0-b-internal-changed.png)  
-dark (true black): main screen: Downloads, 0 B > Internal (changed)
-
-![dark (true black): main screen: Downloads, 0 B > Download (changed)](shots/173-dark-true-black-main-screen-downloads-0-b-download-changed.png)  
-dark (true black): main screen: Downloads, 0 B > Download (changed)
-
-![dark (true black): main screen: Images, 0 B](shots/174-dark-true-black-main-screen-images-0-b.png)  
+![dark (true black): main screen: Images, 0 B](shots/068-dark-true-black-main-screen-images-0-b.png)  
 dark (true black): main screen: Images, 0 B
 
 - dark (true black): main screen: opened Images, 0 B
 
-![dark (true black): main screen: Images, 0 B > Sort by (changed)](shots/175-dark-true-black-main-screen-images-0-b-sort-by-changed.png)  
-dark (true black): main screen: Images, 0 B > Sort by (changed)
+![dark (true black): main screen: Images, 0 B > Sort (changed)](shots/069-dark-true-black-main-screen-images-0-b-sort-changed.png)  
+dark (true black): main screen: Images, 0 B > Sort (changed)
 
-![dark (true black): main screen: Images, 0 B > More options (changed)](shots/176-dark-true-black-main-screen-images-0-b-more-options-changed.png)  
+![dark (true black): main screen: Images, 0 B > View (changed)](shots/070-dark-true-black-main-screen-images-0-b-view-changed.png)  
+dark (true black): main screen: Images, 0 B > View (changed)
+
+![dark (true black): main screen: Images, 0 B > More options (changed)](shots/071-dark-true-black-main-screen-images-0-b-more-options-changed.png)  
 dark (true black): main screen: Images, 0 B > More options (changed)
 
-![dark (true black): tab Clean, tab 1 of 4](shots/177-dark-true-black-tab-clean-tab-1-of-4.png)  
-dark (true black): tab Clean, tab 1 of 4
+![dark (true black): main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)](shots/072-dark-true-black-main-screen-images-0-b-plenty-shot-png-0-b-1.png)  
+dark (true black): main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)
 
-![dark (true black): tab Clean, tab 1 of 4: App caches, Apps rebuild these when needed. Android asks you to confirm.](shots/178-dark-true-black-tab-clean-tab-1-of-4-app-caches-apps-rebuild.png)  
-dark (true black): tab Clean, tab 1 of 4: App caches, Apps rebuild these when needed. Android asks you to confirm.
+![dark (true black): tab Clean](shots/073-dark-true-black-tab-clean.png)  
+dark (true black): tab Clean
 
-- dark (true black): tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
+![dark (true black): tab Clean: Downloads, 0 B](shots/074-dark-true-black-tab-clean-downloads-0-b.png)  
+dark (true black): tab Clean: Downloads, 0 B
 
-![dark (true black): tab Browse, tab 2 of 4](shots/179-dark-true-black-tab-browse-tab-2-of-4.png)  
-dark (true black): tab Browse, tab 2 of 4
+- dark (true black): tab Clean: opened Downloads, 0 B
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B](shots/180-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b.png)  
-dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B
+![dark (true black): tab Clean: Downloads, 0 B > Sort (changed)](shots/075-dark-true-black-tab-clean-downloads-0-b-sort-changed.png)  
+dark (true black): tab Clean: Downloads, 0 B > Sort (changed)
 
-- dark (true black): tab Browse, tab 2 of 4: opened Downloads, 0 B
+![dark (true black): tab Clean: Downloads, 0 B > View (changed)](shots/076-dark-true-black-tab-clean-downloads-0-b-view-changed.png)  
+dark (true black): tab Clean: Downloads, 0 B > View (changed)
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)](shots/181-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-sort-cha.png)  
-dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Sort (changed)
+![dark (true black): tab Clean: Downloads, 0 B > More options (changed)](shots/077-dark-true-black-tab-clean-downloads-0-b-more-options-changed.png)  
+dark (true black): tab Clean: Downloads, 0 B > More options (changed)
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)](shots/182-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-view-cha.png)  
-dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > View (changed)
+![dark (true black): tab Browse](shots/078-dark-true-black-tab-browse.png)  
+dark (true black): tab Browse
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)](shots/183-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-folder-o.png)  
-dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Folder options (changed)
+![dark (true black): tab Scan](shots/079-dark-true-black-tab-scan.png)  
+dark (true black): tab Scan
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Internal (changed)](shots/184-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-internal.png)  
-dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Internal (changed)
+![dark (true black): tab Share](shots/080-dark-true-black-tab-share.png)  
+dark (true black): tab Share
 
-![dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Download (changed)](shots/185-dark-true-black-tab-browse-tab-2-of-4-downloads-0-b-download.png)  
-dark (true black): tab Browse, tab 2 of 4: Downloads, 0 B > Download (changed)
+![dark (true black): top bar Send](shots/081-dark-true-black-top-bar-send.png)  
+dark (true black): top bar Send
 
-![dark (true black): tab Scan, tab 3 of 4](shots/186-dark-true-black-tab-scan-tab-3-of-4.png)  
-dark (true black): tab Scan, tab 3 of 4
-
-![dark (true black): tab Share, tab 4 of 4](shots/187-dark-true-black-tab-share-tab-4-of-4.png)  
-dark (true black): tab Share, tab 4 of 4
-
-![dark (true black): top bar Receive](shots/188-dark-true-black-top-bar-receive.png)  
+![dark (true black): top bar Receive](shots/082-dark-true-black-top-bar-receive.png)  
 dark (true black): top bar Receive
 
-![dark (true black): settings](shots/189-dark-true-black-settings.png)  
+![dark (true black): settings](shots/083-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Plenty Connect](shots/190-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/084-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Other ways to sync](shots/191-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/085-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Your data](shots/192-settings-your-data.png)  
+![Settings > Your data](shots/086-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Recycle bin](shots/193-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/087-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen
 
-![Settings > Accounts and clouds](shots/194-settings-accounts-and-clouds.png)  
+![Settings > Accounts and clouds](shots/088-settings-accounts-and-clouds.png)  
 Settings > Accounts and clouds
 
 - Settings > Accounts and clouds: opened a new screen
 
-![Settings > Browsing](shots/195-settings-browsing.png)  
+![Settings > Browsing](shots/089-settings-browsing.png)  
 Settings > Browsing
 
 - Settings > Browsing: opened a new screen
 
-![Settings > Clean-up](shots/196-settings-clean-up.png)  
-Settings > Clean-up
+![Settings > Clean](shots/090-settings-clean.png)  
+Settings > Clean
 
-- Settings > Clean-up: opened a new screen
+- Settings > Clean: opened a new screen
 
-![Settings > Scanner](shots/197-settings-scanner.png)  
+![Settings > Scanner](shots/091-settings-scanner.png)  
 Settings > Scanner
 
 - Settings > Scanner: opened a new screen
 
-![Settings > Sharing](shots/198-settings-sharing.png)  
+![Settings > Sharing](shots/092-settings-sharing.png)  
 Settings > Sharing
 
 - Settings > Sharing: opened a new screen
 
-![Settings > Notifications](shots/199-settings-notifications.png)  
-Settings > Notifications
-
-- Settings > Notifications: opened a new screen
-
-![Settings > Permissions](shots/200-settings-permissions.png)  
-Settings > Permissions
-
-- Settings > Permissions: opened a new screen
-
-![Settings > Make it yours](shots/201-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen
-
-![Settings > Accessibility](shots/202-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen
-
-![Settings > Language and region](shots/203-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen
-
-![Settings > Format](shots/204-settings-format.png)  
-Settings > Format
-
-- Settings > Format: opened a new screen
-
-![Settings > Privacy and security](shots/205-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen
-
-![Settings > Safe folder](shots/206-settings-safe-folder.png)  
+![Settings > Safe folder](shots/093-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen
 
-- Settings > Help: opened another app (com.android.chrome)
+![Settings > Notifications](shots/094-settings-notifications.png)  
+Settings > Notifications
 
-![Settings > About](shots/207-settings-about.png)  
-Settings > About
+- Settings > Notifications: opened a new screen
 
-- Settings > About: opened a new screen
+![Settings > Format](shots/095-settings-format.png)  
+Settings > Format
+
+- Settings > Format: opened a new screen
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/208-app-drawer.png)  
+![app drawer](shots/096-app-drawer.png)  
 app drawer
