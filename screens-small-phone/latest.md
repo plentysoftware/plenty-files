@@ -1,133 +1,133 @@
 # screens-small-phone: success
 
-- commit: 22bc47998a23c10a4a6ef8684d0c5705759a915c
+- commit: 4f971bdd8419f805064cb5e4f2e9a17791710f2e
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/49176119099
-- time: 2026-12-14T04:55:13Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/49699451097
+- time: 2026-12-16T03:39:18Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Sharing > About Visible to phones nearby: opened a dialog
-- Settings > Sharing > Work with LocalSend: changed something on the page
-- Settings > Sharing > About Work with LocalSend: opened a dialog
-- Settings > Sharing > Save received files to, Internal/Download/Plenty Files: opened a dialog
+
+## light
+
+- light: main screen: opened Downloads, 0 B
+- light: main screen: opened Images, 0 B
+- light: tab Clean: opened Downloads, 0 B
+- Settings > Plenty Connect: opened a new screen
+- Settings > Plenty Connect > Scan the QR code: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Plenty Connect > Paste a join link: changed something on the page
+- Settings > Other ways to sync: opened a new screen
+- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
+- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
+- Settings > Your data: opened a new screen
+- Settings > Your data > Choose what to export: **nothing happened**
+- Settings > Your data > Choose what to import: **nothing happened**
+- Settings > Your data > Transfer between devices: opened a new screen
+- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
+- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
+- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
+- Settings > Your data > What's stored: changed something on the page
+- Settings > Recycle bin: opened a new screen
+- Settings > Recycle bin > Use the recycle bin: changed something on the page
+- Settings > Accounts and clouds: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share: opened a new screen
+- Settings > Browsing: opened a new screen
+- Settings > Browsing > Show hidden files: changed something on the page
+- Settings > Browsing > Home folder, This phone: opened a new screen
+- Settings > Browsing > Search inside documents: changed something on the page
+- Settings > Browsing > Open documents in Plenty Files: changed something on the page
+- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
+- Settings > Scanner: changed something on the page
 - Settings > Notifications: opened a new screen
+- Settings > Notifications > Copying and moving. How a long copy or move is going: **nothing happened**
+- Settings > Notifications > Copying and moving: **nothing happened**
+- Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
+- Settings > Notifications > File arrived: **nothing happened**
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Notifications > About Notification settings: opened a dialog
-- Settings > Permissions: opened a new screen
-- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Notifications: opened a dialog
-- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Camera: opened a dialog
-- Settings > Permissions > All files, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About All files: opened a dialog
-- Settings > Permissions > App permissions: opened another app (com.android.settings)
-- Settings > Permissions > About App permissions: opened a dialog
-- Settings > Make it yours: opened a new screen
-- Settings > Make it yours > Light or dark, Follow phone: opened a dialog
-- Settings > Make it yours > About Light or dark: opened a dialog
-- Settings > Make it yours > Style, Plenty: opened a dialog
-- Settings > Make it yours > About Style: opened a dialog
-- Settings > Make it yours > True black in dark mode: changed something on the page
-- Settings > Make it yours > About True black in dark mode: opened a dialog
-- Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
-- Settings > Make it yours > About Use the Plenty Apps colours: opened a dialog
-- Settings > Make it yours > Accent colour, Green #1E6B47: opened a dialog
-- Settings > Make it yours > About Accent colour: opened a dialog
-- Settings > Make it yours > Theme colour, Orange #8A5A14: opened a dialog
-- Settings > Make it yours > About Theme colour: opened a dialog
-- Settings > Make it yours > Corners, Round: opened a dialog
-- Settings > Make it yours > About Corners: opened a dialog
-- Settings > Make it yours > Spacing, Normal: opened a dialog
-- Settings > Make it yours > About Spacing: opened a dialog
-- Settings > Make it yours > Names under the tabs, Always: opened a dialog
-- Settings > Make it yours > About Names under the tabs: opened a dialog
 - Settings > Accessibility: opened a new screen
+- Settings > Accessibility > Bold text. Heavier letters everywhere, easier to read.: changed something on the page
 - Settings > Accessibility > Bold text: changed something on the page
-- Settings > Accessibility > About Bold text: opened a dialog
 - Settings > Accessibility > High contrast: changed something on the page
-- Settings > Accessibility > About High contrast: opened a dialog
+- Settings > Accessibility > Easier reading spacing. More space between letters and lines. Can help with dyslexia.: changed something on the page
 - Settings > Accessibility > Easier reading spacing: changed something on the page
-- Settings > Accessibility > About Easier reading spacing: opened a dialog
 - Settings > Accessibility > Show ticks on switches: changed something on the page
-- Settings > Accessibility > About Show ticks on switches: opened a dialog
+- Settings > Accessibility > Bigger buttons. Every button, tab and row at least finger-sized.: changed something on the page
 - Settings > Accessibility > Bigger buttons: changed something on the page
-- Settings > Accessibility > About Bigger buttons: opened a dialog
+- Settings > Accessibility > No swiping. Nothing happens by swiping; use the buttons instead.: changed something on the page
 - Settings > Accessibility > No swiping: changed something on the page
-- Settings > Accessibility > About No swiping: opened a dialog
 - Settings > Accessibility > Less motion: changed something on the page
-- Settings > Accessibility > About Less motion: opened a dialog
+- Settings > Accessibility > Messages stay longer. Short messages at the bottom of the screen stay longer.: changed something on the page
 - Settings > Accessibility > Messages stay longer: changed something on the page
-- Settings > Accessibility > About Messages stay longer: opened a dialog
 - Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-- Settings > Language and region: opened a new screen
-- Settings > Language and region > Language, English: opened a dialog
-- Settings > Language and region > About Language: opened a dialog
-- Settings > Language and region > Region, As the phone: United States: opened a dialog
-- Settings > Language and region > About Region: opened a dialog
-- Settings > Language and region > Format: opened a new screen
-- Settings > Format: opened a new screen
-- Settings > Format > Units, Region default: Imperial: opened a dialog
-- Settings > Format > About Units: opened a dialog
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-- Settings > Format > About Temperature: opened a dialog
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
-- Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
-- Settings > Format > About Date format: opened a dialog
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-- Settings > Format > About Time format: opened a dialog
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-- Settings > Format > About First day of the week: opened a dialog
-- Settings > Privacy and security: opened a new screen
-- Settings > Privacy and security > App lock, Off: opened a dialog
-- Settings > Privacy and security > About App lock: opened a dialog
-- Settings > Privacy and security > Hide from screenshots: changed something on the page
-- Settings > Privacy and security > About Hide from screenshots: opened a dialog
-- Settings > Safe folder: opened a new screen
-- Settings > Safe folder > Open the safe folder: opened a dialog
-- Settings > Safe folder > Settings: opened a new screen
-- Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Documents, 7.5 kB: opened a new screen
-- Settings > Safe folder > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Favourites: opened a dialog
-- Settings > Safe folder > Bin: opened a new screen
-- Settings > Safe folder > Add: opened a new screen
-- Settings > Safe folder > This phone, 5 GB free: opened a new screen
-- Settings > Safe folder > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Clean, tab 1 of 4: opened a new screen
-- Settings > Safe folder > Scan, tab 3 of 4: opened a new screen
-- Settings > Safe folder > Share, tab 4 of 4: opened a new screen
+- Settings > Favourites: opened a new screen
+- Settings > Recent files: opened a new screen
+- Settings > Recent files > ui.xml, 9 kB · 16 December: opened a new screen
+- Settings > Recent files > plenty-shot.png, 0 B · 16 December: opened a new screen
+- Settings > Bin: changed something on the page
+- Settings > New: opened a new screen
+- Settings > New > Settings: changed something on the page
+- Settings > New > Bin: opened a new screen
+- Settings > New > Scan: opened a new screen
+- Settings > New > Share: opened a new screen
+- Settings > New > This phone, 5 GB free: opened a new screen
+- Settings > Browse: opened a new screen
+- Settings > Browse > Settings: opened a new screen
+- Settings > Browse > See storage map: opened a new screen
+- Settings > Browse > Review: opened a new screen
+- Settings > Browse > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
+- Settings > Scan: opened a new screen
+- Settings > Scan > Settings: opened a new screen
+- Settings > Scan > Start scanning: **nothing happened**
+- Settings > Scan > From your photos: opened another app (com.google.android.documentsui)
+- Settings > Scan > Clean: opened a new screen
+- Settings > Scan > Browse: opened a new screen
+- Settings > Scan > Share: opened a new screen
+- Settings > Scan > Favourites: opened a new screen
+- Settings > Scan > Recent files: opened a new screen
+- Settings > Scan > Safe folder: changed something on the page
+- Settings > Scan > Bin: changed something on the page
+- Settings > Scan > New: opened a new screen
+- Settings > Share: opened a new screen
+- Settings > Share > Settings: opened a new screen
+- Settings > Share > QR code,: opened a dialog
+- Settings > Share > Bluetooth,: opened a new screen
+- Settings > Share > Other apps,: opened a new screen
+- Settings > Share > Send through Plenty Connect,: opened a new screen
+- Settings > Share > Clean: opened a new screen
+- Settings > Share > Browse: opened a new screen
+- Settings > Share > Scan: opened a new screen
+- Settings > Share > Favourites: opened a new screen
+- Settings > Share > Recent files: opened a new screen
+- Settings > Share > Safe folder: changed something on the page
+- Settings > Share > Bin: changed something on the page
+- Settings > Share > New: opened a new screen
 
 ## dark (true black)
 
 - dark (true black): main screen: opened Downloads, 0 B
 - dark (true black): main screen: opened Images, 0 B
-- dark (true black): tab Browse, tab 2 of 4: opened Downloads, 0 B
+- dark (true black): tab Clean: opened Downloads, 0 B
 - Settings > Plenty Connect: opened a new screen
 - Settings > Other ways to sync: opened a new screen
 - Settings > Your data: opened a new screen
 - Settings > Recycle bin: opened a new screen
 - Settings > Accounts and clouds: opened a new screen
 - Settings > Browsing: opened a new screen
-- Settings > Clean-up: opened a new screen
-- Settings > Scanner: opened a new screen
-- Settings > Sharing: opened a new screen
+- Settings > Scanner: changed something on the page
 - Settings > Notifications: opened a new screen
-- Settings > Permissions: opened a new screen
-- Settings > Make it yours: opened a new screen
 - Settings > Accessibility: opened a new screen
-- Settings > Language and region: opened a new screen
-- Settings > Format: opened a new screen
-- Settings > Privacy and security: opened a new screen
-- Settings > Safe folder: opened a new screen
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen
+- Settings > Favourites: opened a new screen
+- Settings > Recent files: opened a new screen
+- Settings > Bin: changed something on the page
+- Settings > New: opened a new screen
+- Settings > Browse: opened a new screen
+- Settings > Scan: opened a new screen
+- Settings > Share: opened a new screen
 
 ## The icon on the home screen
 
-0 problems
+138 problems
 ```
