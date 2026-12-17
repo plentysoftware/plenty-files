@@ -766,6 +766,8 @@ export component FilesWindow inherits PlentyWindow {
                                     c: root.b-cats[ln * 3 + j];
                                     tapped => { root.b-cat(ln * 3 + j); }
                                 }
+                                // an empty place in a short last row keeps its third
+                                if ln * 3 + j >= root.b-cats.length: Rectangle { horizontal-stretch: 1; }
                             }
                         }
                         HorizontalLayout {
