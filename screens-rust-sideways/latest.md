@@ -1,9 +1,9 @@
 # screens-rust-sideways: success
 
-- commit: 7beb60262c9fd07078e14c478db615c28e4f50b7
+- commit: 2facace85151f1a757500047d1d1df334063ef41
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50072560539
-- time: 2026-12-17T14:27:53Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50088358601
+- time: 2026-12-17T15:42:45Z
 
 ## Errors
 ```
@@ -26,36 +26,36 @@ Daemon will be stopped at the end of the build
 > Task :shell:generateDebugResources
 > Task :shell:packageDebugResources
 > Task :shell:javaPreCompileDebug
-> Task :app:javaPreCompileDebug
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :shell:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :shell:mergeDebugAssets
 > Task :shell:parseDebugLocalResources
 > Task :app:parseDebugLocalResources
-> Task :shell:mergeDebugAssets
+> Task :app:mergeDebugAssets
 > Task :shell:generateDebugRFile
 > Task :app:generateDebugRFile
-> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:generateDebugGlobalSynthetics
 > Task :shell:compileDebugKotlin NO-SOURCE
 
 > Task :shell:compileDebugJavaWithJavac
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 
+> Task :shell:compressDebugJavaRes NO-SOURCE
 > Task :shell:bundleLibCompileToJarDebug
-> Task :app:compressDebugAssets
-> Task :app:generateDebugGlobalSynthetics
+> Task :app:checkDebugDuplicateClasses
 > Task :app:compileDebugKotlin NO-SOURCE
 > Task :app:compileDebugJavaWithJavac
 > Task :app:compressDebugJavaRes NO-SOURCE
-> Task :shell:compressDebugJavaRes NO-SOURCE
 > Task :app:desugarDebugFileDependencies
-> Task :app:checkDebugDuplicateClasses
 > Task :app:mergeDebugJavaResource
+> Task :shell:writeDebugAarMetadata
 > Task :shell:bundleLibRuntimeToDirDebug
 > Task :app:mapDebugSourceSetPaths
-> Task :shell:writeDebugAarMetadata
-> Task :app:compileDebugNavigationResources
 > Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
 > Task :shell:extractDeepLinksDebug
@@ -84,28 +84,22 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectOnly
 > Task :app:mergeDebugNativeLibs
-> Task :app:processDebugResources
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libocrs.so, libplenty_files.so, librten.so, libsevenz_rust2.so. Run with --info option to learn more.
 
-> Task :app:dexBuilderDebug
+> Task :app:processDebugResources
 > Task :app:mergeExtDexDebug
-> Task :app:mergeProjectDexDebug
 > Task :app:validateSigningDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
-> Task :shell:checkDebugAarMetadata
 > Task :app:mergeLibDexDebug
+> Task :app:dexBuilderDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:mergeProjectDexDebug
+> Task :app:writeDebugSigningConfigVersions
+> Task :shell:checkDebugAarMetadata
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :shell:extractDebugAnnotations
-> Task :shell:extractDeepLinksForAarDebug
-> Task :shell:mergeDebugGeneratedProguardFiles
-> Task :shell:mergeDebugConsumerProguardFiles
-> Task :shell:prepareDebugArtProfile
-> Task :shell:mergeDebugJavaResource
-> Task :shell:prepareLintJarForPublish
 
 > Task :app:packageDebug
 There are no .so files available to package in the APK for arm64-v8a.
@@ -113,10 +107,16 @@ There are no .so files available to package in the APK for armeabi-v7a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
+> Task :shell:extractDeepLinksForAarDebug
+> Task :shell:mergeDebugGeneratedProguardFiles
+> Task :shell:mergeDebugConsumerProguardFiles
+> Task :shell:prepareDebugArtProfile
+> Task :shell:prepareLintJarForPublish
+> Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797516883094.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797521358460.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
 
@@ -126,7 +126,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 20s
+BUILD SUCCESSFUL in 23s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 30 screenshots, 0 problems: out/report.md
