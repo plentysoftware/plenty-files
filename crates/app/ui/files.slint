@@ -33,13 +33,14 @@ component CatTile inherits Rectangle {
     in property <FCat> c;
     callback tapped();
     horizontal-stretch: 1;
-    min-height: 96px;
+    // as tall as its words need at large text
+    min-height: max(96px, tile-lay.min-height);
     background: PlentyTheme.card;
     border-radius: PlentyTheme.card-corner;
     accessible-role: button;
     accessible-label: root.c.name + ", " + root.c.size;
     accessible-action-default => { root.tapped(); }
-    VerticalLayout {
+    tile-lay := VerticalLayout {
         padding: 12px;
         spacing: 6px;
         alignment: start;
@@ -731,7 +732,7 @@ export component FilesWindow inherits PlentyWindow {
                     Button { label: root.b-access-later; horizontal-stretch: 1; clicked => { root.b-later(); } }
                 }
             }
-            if !(root.tab == 0 && root.b-need-access): ScrollView {
+            if !(root.tab == 0 && root.b-need-access): tabs-sv := ScrollView {
                 vertical-stretch: 1;
                 VerticalLayout {
                     alignment: start;
@@ -753,12 +754,15 @@ export component FilesWindow inherits PlentyWindow {
                         SectionTitle { text: root.b-cats-label; }
                         // three tiles to a row; a short last row keeps the same widths with empty space
                         for ln in ceil(root.b-cats.length / 3): HorizontalLayout {
+                            // never wider than the screen: the tiles share it in thirds
+                            max-width: tabs-sv.visible-width - 2 * PlentyTheme.gap;
                             spacing: 8px;
                             for j in 3: HorizontalLayout {
                                 horizontal-stretch: 1;
                                 if ln * 3 + j < root.b-cats.length: CatTile {
                                     // a tile's own layout would hold it to its icon's width; it takes its third
                                     max-width: 100000px;
+                                    min-width: 0px;
                                     c: root.b-cats[ln * 3 + j];
                                     tapped => { root.b-cat(ln * 3 + j); }
                                 }
