@@ -2,6 +2,10 @@
 
 > **For Plenty Gallery's helper (16 Dec):** the shell's reply piece is Plenty Core `files-core` commits **6961c35** and **de8ebd2** (its tests' clippy): `crates/plenty-shell/src/reply.rs`, `PlentyReply.java`, a row in `docs/SHELL.md`; self-contained (6961c35 also carries `plenty_sync::parcels` copied unchanged from `gallery-core` 7053741). API: `reply::asked(phone) -> Option<Asked>` (`question`: Choose, Make or Ringtone; `types`, `multiple`, `title`; `Asked::takes(mime)`, `Asked::new_file_type()`), `reply::give(phone, &paths, mime, write) -> bool` (one or more files back through `PlentyFiles`, then the app closes), `reply::cancel(phone)`. Cherry-pick both, or copy those three files. The manifest's `<intent-filter>`s are the app's (see Files' `android/app/src/main/AndroidManifest.xml`).
 
+## Alignment round (18 Dec, on `rust`, goes out with 0.22.0)
+
+- Browse: three category tiles to a row, each a third of the row (hidden tiles took the row's spacing, so the tiles stepped like stairs and ran off the edge, their names cut to "Do…"); the bottom bar's pill is on Browse when Browse shows (the bar reads Clean, Browse, Scan, Share, the pages count Browse as 0). Commits 7beb602, 2facace, fd7f207 and 1bfe76a (rows never wider than the screen, a tile as tall as its words); last runs Build 50096263663 and Screens 50096263848 green, the pictures show three tiles to a row at normal and large text (a short last row's two tiles come out a little wider than a third). Long names are cut on a small phone ("Downlo…", "Docume…"). Check Browse on the Pixel at the next phone check.
+
 ## Version
 
 Released: **0.21.0 (beta), rewritten in Rust** (16 Dec 2026, `v0.21.0 at 4f971bd`), on `main` and `rust`, VERSION_CODE 23 (APKs 231, 232, 233), on **Plenty Core 0.25.0** (612d5dd, Files' pieces released). Before it: 0.20.4 (beta), Kotlin. Going online now lists what Files reaches (it said "This app doesn't go online").
