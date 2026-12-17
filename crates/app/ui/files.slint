@@ -757,6 +757,8 @@ export component FilesWindow inherits PlentyWindow {
                             for j in 3: HorizontalLayout {
                                 horizontal-stretch: 1;
                                 if ln * 3 + j < root.b-cats.length: CatTile {
+                                    // a tile's own layout would hold it to its icon's width; it takes its third
+                                    max-width: 100000px;
                                     c: root.b-cats[ln * 3 + j];
                                     tapped => { root.b-cat(ln * 3 + j); }
                                 }
