@@ -273,7 +273,7 @@ export component FilesWindow inherits PlentyWindow {
         else { root.screen-back(); }
     }
     changed screen => { self.take-back-focus(); }
-    changed tab => { self.take-back-focus(); }
+    changed tab => { self.bar-tab = self.tab == 0 ? 1 : (self.tab == 1 ? 0 : self.tab); self.take-back-focus(); }
     // 0 the tabs, 1 settings, 2 first open, 3 a folder, 5 the bin, 7 joining, 8 use Plenty Connect?, 9 blocked for
     // privacy, 10 a picture (or a PDF page), 11 a page, 13 a form, 15 the text editor, 16 the reading view, 17 the
     // scanner, 18 a list (inside an archive, a cloud, phones nearby, parcels, people)
@@ -324,6 +324,8 @@ export component FilesWindow inherits PlentyWindow {
     // ---------------------------------------------------------------- the tabs
     in property <[Tab]> tabs;
     in-out property <int> tab;
+    // where the bottom bar's pill is: Browse (tab 0) is the bar's second tab, Clean (tab 1) its first
+    property <int> bar-tab: 1;
     in property <bool> tab-labels: true;
     callback tab-chosen(int);
     in property <string> main-title;
@@ -749,14 +751,15 @@ export component FilesWindow inherits PlentyWindow {
                     if root.tab == 0 && root.main-search == "": VerticalLayout {
                         spacing: PlentyTheme.gap;
                         SectionTitle { text: root.b-cats-label; }
+                        // three tiles to a row; a short last row keeps the same widths with empty space
                         for ln in ceil(root.b-cats.length / 3): HorizontalLayout {
                             spacing: 8px;
-                            for c[i] in root.b-cats: CatTile {
-                                visible: i >= ln * 3 && i < ln * 3 + 3;
-                                horizontal-stretch: self.visible ? 1 : 0;
-                                max-width: self.visible ? 100000px : 0px;
-                                c: c;
-                                tapped => { root.b-cat(i); }
+                            for j in 3: HorizontalLayout {
+                                horizontal-stretch: 1;
+                                if ln * 3 + j < root.b-cats.length: CatTile {
+                                    c: root.b-cats[ln * 3 + j];
+                                    tapped => { root.b-cat(ln * 3 + j); }
+                                }
                             }
                         }
                         HorizontalLayout {
@@ -849,11 +852,12 @@ export component FilesWindow inherits PlentyWindow {
                     }
                 }
             }
+            // the bar reads Clean, Browse, Scan, Share (handover §5) while the pages count Browse as 0 and Clean as 1
             BottomBar {
                 tabs: root.tabs;
-                current <=> root.tab;
+                current <=> root.bar-tab;
                 labels-always: root.tab-labels;
-                chosen(i) => { root.tab = i; root.tab-chosen(i); }
+                chosen(i) => { root.tab = i == 0 ? 1 : (i == 1 ? 0 : i); root.tab-chosen(root.tab); }
             }
         }
         if root.tab == 0 && !root.b-need-access: MainAction {
