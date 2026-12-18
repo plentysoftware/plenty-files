@@ -553,6 +553,8 @@ pub(crate) fn show_folder_at(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhon
     st.d.wh = Some(wh);
     show_folder(win, st, phone);
     win.set_screen(3);
+    // two columns: the folder opened beside Browse is where Back goes
+    win.invoke_take_back_focus();
 }
 
 fn load(st: &Ui, phone: &dyn AppPhone, wh: &Where) -> Vec<Item> {

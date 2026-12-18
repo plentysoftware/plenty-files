@@ -64,7 +64,10 @@ android {
     }
 }
 
-dependencies { implementation(project(":shell")) }
+dependencies {
+    implementation(project(":shell"))
+    implementation(project(":shell-smb"))
+}
 
 tasks.register<Exec>("buildRust") {
     workingDir = rootProject.projectDir.parentFile

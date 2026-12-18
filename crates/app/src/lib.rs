@@ -308,6 +308,16 @@ pub trait AppPhone: Phone {
     fn tree(&self, _address: &str) -> Option<Arc<dyn plenty_store::tree::Tree + Send + Sync>> {
         None
     }
+    /// An SMB share (`smb://host[:port]/share[/folder]`) as a place to browse, logged on as `user` (a guest when
+    /// empty). None off the phone, or for an address that isn't one.
+    fn smb(
+        &self,
+        _address: &str,
+        _user: &str,
+        _password: &str,
+    ) -> Option<Box<dyn files_logic::places::Backend>> {
+        None
+    }
     /// Picks a folder through Android's picker (another app's folder, the sync folder): its address.
     fn pick_folder(&self, then: GotText) {
         then(None);
@@ -1200,7 +1210,7 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
         let app = move || st2.borrow().ctx(p1.as_ref()).app;
         let p2 = phone.clone();
         let open_link = move |u: &str| {
-            let _ = p2.open_link(u);
+            p2.open_link(u);
         };
         help::wire(win, app, open_link, |w: &FilesWindow, t: String| {
             say(w, Some(t))
