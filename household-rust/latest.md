@@ -1,133 +1,133 @@
-# household-rust: cancelled
+# household-rust: success
 
-- commit: 29a0dc668f159e06e99252298804659dc9ffb3e0
+- commit: cbb32aa3f6ea196d5da2fc085c4a2b9d36bd1cb8
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50258848189
-- time: 2026-12-18T09:03:28Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50262264339
+- time: 2026-12-18T10:38:35Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-   Compiling memmap2 v0.9.12
-   Compiling android_system_properties v0.1.7
-   Compiling base16ct v0.2.0
-   Compiling parlance v0.1.2
-   Compiling linux-raw-sys v0.12.1
-   Compiling thiserror v1.0.69
-   Compiling linebender_resource_handle v0.1.1
-   Compiling minimal-lexical v0.2.1
-   Compiling khronos_api v3.1.0
-   Compiling nom v7.1.3
-   Compiling fontique v0.13.0
-   Compiling sec1 v0.7.3
-   Compiling group v0.13.0
-   Compiling resvg v0.50.0
-   Compiling icu_decimal v2.3.0
-   Compiling group v0.14.0
-   Compiling hkdf v0.12.4
-   Compiling derive_more v2.1.1
-   Compiling sha2 v0.10.9
-   Compiling signature v3.0.0
-   Compiling crypto-bigint v0.5.5
-   Compiling inout v0.1.4
-   Compiling thiserror-impl v1.0.69
-   Compiling htmlparser v0.2.1
-   Compiling regex-lite v0.1.9
-   Compiling icu_segmenter_data v2.3.0
-   Compiling untrusted v0.9.0
-   Compiling typeid v1.0.3
-   Compiling rten-base v0.28.0
-   Compiling base16ct v1.0.0
-   Compiling either v1.19.0
-   Compiling bindgen v0.73.2
-   Compiling serde v1.0.230
-   Compiling rayon v1.12.0
-   Compiling sec1 v0.8.1
-   Compiling symphonia-metadata v0.6.1
-   Compiling i-slint-common v1.20.0 (/home/runner/work/plenty-files/slint/internal/common)
-   Compiling elliptic-curve v0.13.8
-   Compiling cipher v0.4.4
-   Compiling icu_normalizer v2.3.0
-   Compiling icu_properties v2.3.0
-   Compiling xattr v1.7.0
-   Compiling cexpr v0.6.0
-   Compiling aes v0.9.4
-   Compiling hkdf v0.13.0
-   Compiling field-offset v0.3.6
-   Compiling jni-macros v0.22.5
-   Compiling serde_spanned v1.1.3
-   Compiling universal-hash v0.5.1
-   Compiling rustls-pki-types v1.16.0
-   Compiling opaque-debug v0.3.1
-   Compiling pxfm v0.2.2
-   Compiling rustc-hash v2.1.4
-   Compiling raw-window-handle v0.6.2
-   Compiling pin-project-lite v0.2.19
-   Compiling xml-rs v0.8.29
-   Compiling simd_cesu8 v1.2.1
-   Compiling moxcms v0.8.2
-   Compiling gl_generator v0.14.0
-   Compiling polyval v0.6.2
-   Compiling toml v1.2.3+spec-1.1.0
-   Compiling elliptic-curve v0.14.3
-   Compiling idna_adapter v1.2.2
-   Compiling tar v0.4.47
-   Compiling rten-parallel v0.28.0
-   Compiling lyon_geom v1.0.20
-   Compiling primefield v0.14.0
-   Compiling rfc6979 v0.4.0
-   Compiling read-fonts v0.47.0
-   Compiling snafu-derive v0.8.9
-   Compiling signature v2.2.0
-   Compiling rspolib v0.1.2
-   Compiling vcpkg v0.2.15
-   Compiling percent-encoding v2.3.2
-   Compiling futures-sink v0.3.34
-   Compiling uuid v1.29.3
-   Compiling jni v0.22.5
-   Compiling futures-core v0.3.34
-   Compiling base64 v0.22.1
-   Compiling unicode-width v0.2.3
-   Compiling accesskit v0.25.2
-   Compiling futures-channel v0.3.34
-   Compiling libsqlite3-sys v0.35.0
-   Compiling form_urlencoded v1.2.3
-   Compiling snafu v0.8.9
-   Compiling ecdsa v0.16.9
-   Compiling lyon_path v1.0.19
-   Compiling wnaf v0.14.1
-   Compiling parley_data v0.13.0
-   Compiling skia-bindings v0.157.0
-   Compiling rten-tensor v0.28.0
-   Compiling icu_segmenter v2.3.0
-   Compiling idna v1.1.0
-   Compiling ghash v0.5.1
-   Compiling image v0.25.10
-   Compiling glutin_egl_sys v0.7.1
-   Compiling primeorder v0.13.6
-   Compiling aes v0.8.4
-   Compiling skrifa v0.50.0
-   Compiling ctr v0.9.2
-   Compiling symphonia-common v0.6.1
-   Compiling ndk-sys v0.6.0+11769913
-   Compiling num_enum v0.7.6
-   Compiling rfc6979 v0.6.0
-   Compiling combine v4.6.10
-   Compiling android-activity v0.6.1
-   Compiling aead v0.5.2
-   Compiling futures-macro v0.3.34
-   Compiling const-field-offset-macro v0.2.1 (/home/runner/work/plenty-files/slint/helper_crates/const-field-offset/macro)
-   Compiling zeno v0.3.3
-   Compiling futures-task v0.3.34
-   Compiling cesu8 v1.1.0
-   Compiling anstyle v1.0.15
-   Compiling httparse v1.10.1
-   Compiling yazi v0.2.2
-   Compiling futures-io v0.3.34
-   Compiling natord v1.0.9
-   Compiling parley_emoji v0.13.0
-   Compiling hashbrown v0.14.5
-   Compiling rustls v0.23.49
+- Settings > Safe folder > Downloads, 0 B > View: changed something on the page
+- Settings > Safe folder > Images, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Images, 0 B > View: changed something on the page
+- Settings > Safe folder > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Videos, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Videos, 0 B > View: changed something on the page
+- Settings > Safe folder > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Audio, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Audio, 0 B > View: changed something on the page
+- Settings > Safe folder > Documents, 5.4 kB: opened a new screen
+- Settings > Safe folder > Documents, 5.4 kB > Sort: opened a new screen
+- Settings > Safe folder > Documents, 5.4 kB > View: changed something on the page
+- Settings > Safe folder > Documents, 5.4 kB > ui.xml, 11.2 kB · 18 December: changed something on the page
+- Settings > Safe folder > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Apps, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Apps, 0 B > View: changed something on the page
+- Settings > Safe folder > Zip files, 0 B: opened a new screen
+- Settings > Safe folder > Zip files, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Zip files, 0 B > View: changed something on the page
+- Settings > Safe folder > Other, 0 B: opened a new screen
+- Settings > Safe folder > Other, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Other, 0 B > View: changed something on the page
+- Settings > Safe folder > Favourites: opened a new screen
+- Settings > Safe folder > Recent files: opened a new screen
+- Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 18 December: opened a new screen
+- Settings > Safe folder > Bin: opened a new screen
+- Settings > Safe folder > Bin > Use the recycle bin: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Sort: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > View: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > This phone: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > New: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
+- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
+- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
+- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > Add a cloud or share > rclone import: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > New: changed something on the page
+- Settings > Safe folder > Clean: opened a new screen
+- Settings > Safe folder > Clean > Settings: opened a new screen
+- Settings > Safe folder > Clean > See storage map: opened a new screen
+- Settings > Safe folder > Clean > Review: opened a new screen
+- Settings > Safe folder > Clean > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Browse: changed something on the page
+- Settings > Safe folder > Scan: opened a new screen
+- Settings > Safe folder > Scan > Settings: opened a new screen
+- Settings > Safe folder > Scan > Start scanning: **nothing happened**
+- Settings > Safe folder > Scan > From your photos: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Scan > Clean: opened a new screen
+- Settings > Safe folder > Scan > Browse: opened a new screen
+- Settings > Safe folder > Scan > Share: opened a new screen
+- Settings > Safe folder > Scan > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Images, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Documents, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Zip files, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Other, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Favourites: opened a new screen
+- Settings > Safe folder > Scan > Recent files: opened a new screen
+- Settings > Safe folder > Scan > Safe folder: changed something on the page
+- Settings > Safe folder > Scan > Bin: opened a new screen
+- Settings > Safe folder > Scan > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > Scan > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Scan > New: changed something on the page
+- Settings > Safe folder > Share: opened a new screen
+- Settings > Safe folder > Share > Settings: opened a new screen
+- Settings > Safe folder > Share > Send: opened a new screen
+- Settings > Safe folder > Share > Receive: opened a new screen
+- Settings > Safe folder > Share > QR code,: opened a dialog
+- Settings > Safe folder > Share > Bluetooth,: opened a new screen
+- Settings > Safe folder > Share > Other apps,: opened a new screen
+- Settings > Safe folder > Share > Send through Plenty Connect,: opened a new screen
+- Settings > Safe folder > Share > Clean: opened a new screen
+- Settings > Safe folder > Share > Browse: opened a new screen
+- Settings > Safe folder > Share > Scan: opened a new screen
+- Settings > Safe folder > Share > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Share > Images, 0 B: opened a new screen
+- Settings > Safe folder > Share > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Share > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Share > Documents, 0 B: opened a new screen
+- Settings > Safe folder > Share > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Share > Zip files, 0 B: opened a new screen
+- Settings > Safe folder > Share > Other, 0 B: opened a new screen
+- Settings > Safe folder > Share > Favourites: opened a new screen
+- Settings > Safe folder > Share > Recent files: opened a new screen
+- Settings > Safe folder > Share > Safe folder: changed something on the page
+- Settings > Safe folder > Share > Bin: opened a new screen
+- Settings > Safe folder > Share > This phone, 4.9 GB free: opened a new screen
+- Settings > Safe folder > Share > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Share > New: changed something on the page
+
+## Scenarios (checked on the server)
+
+- first install, after the Plenty Connect app: {"devices": [["s1:zLoQJxo3f8UBweDn5vfoNx6AO6E7rh3T48w2NHmbzlWzCM56Gw", "dev_pbIyjEAx.", "removed", null], ["s1:j6f5JTU1rM-ZJ5QJXalTz1a9rtpOt5bdWg2enK6QWAfJmSXTXvU", "dev_L8hPY_AX.", "on", null], ["s1:h4gGpuf_wIYAcS0Rf2QPbniLD7EO0JjnLd-y-TXj5xUDIOXh5qKshZPZvYWq9BynS0svbPDS", "dev_dnqla3LK.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- screenshots allowed in org.plentysoftware.files.debug before its first start (run-as)
+- uninstalled and installed again: {"devices": [["s1:zLoQJxo3f8UBweDn5vfoNx6AO6E7rh3T48w2NHmbzlWzCM56Gw", "dev_pbIyjEAx.", "removed", null], ["s1:j6f5JTU1rM-ZJ5QJXalTz1a9rtpOt5bdWg2enK6QWAfJmSXTXvU", "dev_L8hPY_AX.", "on", null], ["s1:h4gGpuf_wIYAcS0Rf2QPbniLD7EO0JjnLd-y-TXj5xUDIOXh5qKshZPZvYWq9BynS0svbPDS", "dev_dnqla3LK.", "on", null]], "records": {"settings": {"(other)": 1}}}
+7 problems
 ```
