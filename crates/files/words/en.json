@@ -316,7 +316,7 @@
     "fs_cloud_open": "Open",
     "fs_cloud_remove": "Remove from Plenty Files",
     "fs_cloud_remove_info": "Forgets the sign-in. Nothing in the cloud is touched.",
-    "fs_connect_note": "Plenty Files never keeps your files on Plenty Connect. Only its setup goes there: your settings and the clouds you added (their addresses and usernames, never passwords), so a new phone gets the same Plenty Files. Files you send to someone wait on the server, sealed so it can't open them, until they're picked up.",
+    "fs_connect_note": "Only your settings and clouds go to Plenty Connect (never passwords), not your files. Files you send someone wait there, sealed, until picked up.",
     "fs_data_note": "Your files are in your phone's own folders, so copying those folders copies your files. What's exported or moved from here is Plenty Files' own: its settings. Clouds you added come back on a new phone through Plenty Connect (you type each password again).",
     "fs_days": "%d days",
     "fs_default_apps": "Make Plenty Files the default",
