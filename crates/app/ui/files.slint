@@ -4,9 +4,11 @@
 // Share and Scan pages); the sign-in form; the text editor; pictures; and Plenty Core's shared screens (first open,
 // joining Plenty Connect, Settings, the recycle bin, App lock).
 
+import { PlentyJoin, JoinStart, HelpScreen, HelpItem, FeedbackScreen } from "@plenty/plenty.slint";
 import { PlentyTheme, PlentyWindow, ColourPicker, LockScreen, FirstOpen, TextBox, Chip, SettingsList, SettingsSectionData, SettingsRowData, TopBar, BottomBar, Tab, Card, Dialog, Choice, Message, SettingsPage, IconButton, PlentyMenu, MenuItem, RecycleBin, BinItem, ScreenshotBlocked, Row, Button, MainAction, SectionTitle, EmptyScreen, SendOnceDialog, JoinScreen, QrCode, ZoomPicture, Switch, SwitchRow, FormScreen, SelectBar, BarAction, MarkdownView, MdBlock, FindBar, ScanScreen, StepScreen } from "@plenty/plenty.slint";
 import { ScrollView, TextEdit } from "std-widgets.slint";
 export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, MenuItem, Tab, MdBlock }
+export { PlentyJoin, HelpItem }
 
 // a file or folder in a list: its name, the line under it, its icon in a coloured square, chosen while selecting
 export struct FItem { name: string, line: string, icon: image, tint: color, chosen: bool, thumb: image, has-thumb: bool }
@@ -245,16 +247,30 @@ component Fields inherits VerticalLayout {
     }
 }
 
+// Help and Send feedback (Plenty Core 0.33.0): the app's own Help page and the feedback form, over everything, filled
+// by crate::help (Help opened the GitHub README in another app before)
+export global HelpG {
+    in-out property <bool> help;
+    in-out property <bool> feedback;
+    in property <[HelpItem]> items;
+    in property <string> details;
+    callback web();
+    callback send(bool, string, bool);
+}
+
 export component FilesWindow inherits PlentyWindow {
     title: "Plenty Files";
     // Back: the lock, the menu, a dialog, a form's question, selecting, then the screen; on the tabs, back to Browse
-    depth: root.lock-shown ? (root.lock-can-cancel ? 1 : 0)
+    depth: (PlentyJoin.open ? 1 : 0) + (HelpG.help || HelpG.feedback ? 1 : 0) + (root.lock-shown ? (root.lock-can-cancel ? 1 : 0)
         : (root.menu != 0 ? 1 : 0) + (root.dialog != 0 ? 1 : 0) + (root.f-asking ? 1 : 0)
         + (root.screen == 0 && root.tab != 0 ? 1 : 0)
         + (root.screen != 0 && root.screen != 2 && root.screen != 9 ? 1 : 0)
-        + (root.screen == 0 && root.tab == 0 && root.back-twice ? 1 : 0);
+        + (root.screen == 0 && root.tab == 0 && root.back-twice ? 1 : 0));
     go-back => {
-        if (root.lock-shown) { root.lock-cancel(); }
+        if (PlentyJoin.open) { PlentyJoin.tapped("back"); }
+        else if (HelpG.feedback) { HelpG.feedback = false; HelpG.help = true; }
+        else if (HelpG.help) { HelpG.help = false; }
+        else if (root.lock-shown) { root.lock-cancel(); }
         else if (root.menu != 0) { root.menu = 0; }
         else if (root.f-asking) { root.f-asking = false; }
         else if (root.dialog != 0) { root.dialog-back(); }
@@ -1492,4 +1508,22 @@ export component FilesWindow inherits PlentyWindow {
         fingerprint => { root.lock-fingerprint(); }
         cancel => { root.lock-cancel(); }
     }
+    // Help and Send feedback, then Join Plenty Connect (Plenty Core 0.33.0's one join flow), over everything
+    if HelpG.help: HelpScreen {
+        width: parent.width;
+        height: parent.height;
+        items: HelpG.items;
+        go-back => { HelpG.help = false; }
+        web => { HelpG.web(); }
+        feedback => { HelpG.help = false; HelpG.feedback = true; }
+    }
+    if HelpG.feedback: FeedbackScreen {
+        width: parent.width;
+        height: parent.height;
+        details: HelpG.details;
+        go-back => { HelpG.feedback = false; }
+        email(m, d) => { HelpG.send(true, m, d); }
+        github(m, d) => { HelpG.send(false, m, d); }
+    }
+    if PlentyJoin.open: JoinStart { }
 }

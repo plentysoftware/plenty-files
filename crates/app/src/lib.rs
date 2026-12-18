@@ -31,12 +31,16 @@ mod ui {
 }
 pub use ui::*;
 
+// Join Plenty Connect, the one join flow (Plenty Core 0.33.0): join_open, join_back and join_close
+plenty_ui::join_glue!(FilesWindow);
+
 plenty_ui::slint_glue!(FilesWindow, app_icon);
 plenty_ui::colour_glue!(FilesWindow, 6);
 plenty_ui::lock_glue!(FilesWindow);
 
 #[cfg(target_os = "android")]
 mod android;
+mod help;
 pub mod kept;
 mod more;
 mod othersync;
@@ -116,6 +120,18 @@ pub type GotText = Box<dyn FnOnce(Option<String>) + Send>;
 
 /// What the screens need from the phone besides what Files' logic needs (the shell on Android).
 pub trait AppPhone: Phone {
+    /// Join Plenty Connect's host (Plenty Core 0.33.0): the shell's, with whether this app is joined, its own join
+    /// (`now`: "Yes, use Plenty Connect", joining straight away; else a scanned or pasted link, shown first) and what
+    /// it syncs. None off the phone.
+    fn join_host(
+        &self,
+        _app: &str,
+        _joined: Box<dyn Fn() -> bool>,
+        _join: Box<dyn Fn(plenty_sync::link::JoinLink, bool) -> Result<(), String>>,
+        _syncs: Vec<String>,
+    ) -> Option<Rc<dyn plenty_ui::join_start::Host>> {
+        None
+    }
     /// Is this app genuine? (About): Some(true) signed with the Plenty app key, Some(false) not, None unknown.
     fn genuine(&self) -> Option<bool> {
         None
@@ -853,7 +869,7 @@ fn set_value(
             || key.starts_with("plenty_share")
             || key == "plenty_plain_names"
         {
-            let problem = apply_outside(&st.t().state.shared);
+            let problem = plenty_shell::privacy_round::apply(&st.t().state.shared);
             if problem.is_some() {
                 say(win, problem);
             }
@@ -926,10 +942,20 @@ fn show_join(
 }
 
 fn start_join(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, text: &str) {
-    let Some(link) = plenty_sync::link::JoinLink::parse(text.trim()) else {
+    let Some(link) = plenty_sync::link::JoinLink::read(text) else {
         say(win, Some(w("plenty_connect_bad_link")));
         return;
     };
+    start_join_link(win, st, phone, link);
+}
+
+/// The join screen for a link (scanned, pasted, or opened from outside): who it joins as, then Join.
+fn start_join_link(
+    win: &FilesWindow,
+    st: &mut Ui,
+    phone: &dyn AppPhone,
+    link: plenty_sync::link::JoinLink,
+) {
     st.join_link = Some(link.clone());
     show_join(win, &link, None, &plenty_ui::join::State::Checking);
     win.set_screen(7);
@@ -951,6 +977,41 @@ fn start_join(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, text: &str) 
             }
         });
     });
+}
+
+/// Join Plenty Connect, the one join flow (Plenty Core 0.33.0): "Use Plenty Connect?" when another Plenty app here is
+/// joined, else Scan the QR code and Paste a join link; the camera is asked for only when Scan is tapped. From first
+/// open's Join Plenty Connect and Settings › Plenty Connect.
+pub(crate) fn open_join(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone>) {
+    let p1 = phone.clone();
+    let joined = Box::new(move || {
+        p1.client()
+            .is_some_and(|c| c.is_joined() && !c.needs_rejoin())
+    });
+    let weak = win.as_weak();
+    let st2 = st.clone();
+    let p2 = phone.clone();
+    let act = Box::new(
+        move |link: plenty_sync::link::JoinLink, now: bool| -> Result<(), String> {
+            let win = weak.upgrade().ok_or_else(String::new)?;
+            let Ok(mut s) = st2.try_borrow_mut() else {
+                return Err(String::new());
+            };
+            if now {
+                // "Yes, use Plenty Connect": joined straight away as the same person
+                s.join_link = Some(link.clone());
+                drop(s);
+                let first_open = win.get_screen() == 2;
+                join(&win, p2.as_ref(), link, None, first_open);
+            } else {
+                start_join_link(&win, &mut s, p2.as_ref(), link);
+            }
+            Ok(())
+        },
+    );
+    if let Some(host) = phone.join_host(&w("app_name"), joined, act, Vec::new()) {
+        join_open(win, host);
+    }
 }
 
 fn join(
@@ -1132,8 +1193,21 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
         m: more::More::default(),
         t3: third::Third::default(),
     }));
+    // Help and Send feedback
+    {
+        let st2 = st.clone();
+        let p1 = phone.clone();
+        let app = move || st2.borrow().ctx(p1.as_ref()).app;
+        let p2 = phone.clone();
+        let open_link = move |u: &str| {
+            let _ = p2.open_link(u);
+        };
+        help::wire(win, app, open_link, |w: &FilesWindow, t: String| {
+            say(w, Some(t))
+        });
+    }
     // offline mode, the proxy, What this app sent and the sharing switches, from the start
-    let _ = apply_outside(&st.borrow().t().state.shared);
+    let _ = plenty_shell::privacy_round::apply(&st.borrow().t().state.shared);
     {
         let mut t = kept::lock(&k);
         files_logic::fsops::sweep(&mut t, phone.as_ref(), phone.now(), false);
@@ -1154,29 +1228,8 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
     }
     welcome_words(win);
     if first {
-        let here = phone.joined_here().filter(|_| !Ui::joined(phone.as_ref()));
-        if let Some((pkg, status)) = here {
-            let jh = plenty_ui::first_open::JoinedHere {
-                app: phone
-                    .app_label(&pkg)
-                    .unwrap_or_else(|| "Plenty Connect".into()),
-                house: status.house.clone().unwrap_or_default(),
-                person: status.person.clone(),
-            };
-            let syncs = vec!["Settings and saved clouds".to_string()];
-            let uc = plenty_ui::first_open::use_connect(&jh, "Files", &syncs);
-            win.set_fo_title(uc.title.into());
-            win.set_fo_body(uc.body.into());
-            win.set_fo_tagline(uc.tagline.into());
-            win.set_fo_main(uc.main.into());
-            win.set_fo_second(uc.second.into());
-            win.set_fo_card_title(uc.card_title.into());
-            win.set_fo_card_lines(strings(uc.card_lines));
-            st.borrow_mut().welcome = Some((pkg, status));
-            win.set_screen(8);
-        } else {
-            win.set_screen(2);
-        }
+        // another Plenty app here joined: Join Plenty Connect's own "Use Plenty Connect?" asks (Plenty Core 0.33.0)
+        win.set_screen(2);
     } else {
         let mut s = st.borrow_mut();
         to_tabs(win, &mut s, phone.as_ref(), 0);
@@ -1499,6 +1552,9 @@ fn do_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: plenty_ui:
             System::Notifications => "notifications",
             System::AppDetails => "app",
         }),
+        // Help and Send feedback, the app's own pages (Plenty Core 0.33.0)
+        Do::Help => crate::help::open_help(win),
+        Do::Feedback => crate::help::open_feedback(win, &st.ctx(phone).app, &phone.android()),
         Do::Confirm {
             title,
             body,
@@ -1526,8 +1582,8 @@ fn do_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: plenty_ui:
 }
 
 fn settings_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
-    if id == plenty_ui::privacy::CLEAR_SENT {
-        clear_sent();
+    // What this app sent's Clear this list
+    if plenty_shell::privacy_round::action(id) {
         return;
     }
     if othersync::action(win, st, phone, id)
@@ -1537,30 +1593,6 @@ fn settings_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, id: &st
         return;
     }
     match id {
-        "scan" | "connect_scan" => {
-            let w3 = win.as_weak();
-            phone.scan_code(
-                &w("plenty_scan_join_prompt"),
-                Box::new(move |code| {
-                    let Some(code) = code else { return };
-                    let _ = slint::invoke_from_event_loop(move || {
-                        if let Some(win) = w3.upgrade() {
-                            win.invoke_file_in(format!("join:{code}").into());
-                        }
-                    });
-                }),
-            );
-        }
-        "paste" => ask_text(
-            win,
-            st,
-            "join",
-            &w("plenty_connect_paste"),
-            "",
-            &w("plenty_connect_paste"),
-            "",
-            &w("plenty_sync_offer_use"),
-        ),
         "connect_this" => {
             if let Some((pkg, _)) = st.welcome.clone() {
                 match phone.code_from(&pkg) {
@@ -1736,6 +1768,8 @@ fn wire_settings(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhon
             Tapped::Move(m) => settings_action(&win, &mut s, phone.as_ref(), m.id()),
             // Help and About's links (Plenty Software, Help, the privacy policy)
             Tapped::Open(url) => phone.open_link(&url),
+            // Plenty Connect's Join Plenty Connect: the one join flow
+            Tapped::Join => open_join(&win, &st, &phone),
             Tapped::Nothing => {}
         }
         if win.get_screen() == 1 {
@@ -1860,32 +1894,10 @@ fn wire_start(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone>)
         );
     });
     on!(win, st, phone, on_fo_join, || {
-        let mut s = take!(st);
-        settings_action(&win, &mut s, phone.as_ref(), "scan");
+        open_join(&win, &st, &phone);
     });
     on!(win, st, phone, on_fo_link_pressed, || {
         phone.open_link(plenty_ui::first_open::PRIVACY_URL);
-    });
-    on!(win, st, phone, on_uc_yes, || {
-        let mut s = take!(st);
-        let Some((pkg, _)) = s.welcome.clone() else {
-            return;
-        };
-        match phone.code_from(&pkg) {
-            Ok(link) => {
-                s.join_link = Some(link.clone());
-                join(&win, phone.as_ref(), link, None, true);
-            }
-            Err(e) => {
-                say(&win, Some(e));
-                welcome_words(&win);
-                win.set_screen(2);
-            }
-        }
-    });
-    on!(win, st, phone, on_uc_no, || {
-        welcome_words(&win);
-        win.set_screen(2);
     });
     on!(win, st, phone, on_join_back, || {
         let mut s = take!(st);
@@ -2069,70 +2081,16 @@ fn wire_start(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone>)
     });
 }
 
-// ---------------------------------------------------------------- the privacy round
+// ---------------------------------------------------------------- the privacy round (Plenty Core's privacy_round)
 
-/// What this app sent's list, in the app's files folder (never synced or sent).
-const SENT_FILE: &str = "privacy-sent.json";
-static SENT_DIR: std::sync::OnceLock<std::path::PathBuf> = std::sync::OnceLock::new();
-/// Share privately and plain file names, as last set (read where files are shared).
-static SHARE_SWITCHES: std::sync::Mutex<(bool, bool)> = std::sync::Mutex::new((true, true));
-
-/// Where What this app sent's list is kept: the app's files folder (from the phone, once).
-pub(crate) fn sent_dir(dir: Option<std::path::PathBuf>) {
-    if let Some(d) = dir {
-        let _ = SENT_DIR.set(d);
-    }
+/// The privacy round's pieces this app turns on (Plenty Core's docs/PRIVACY-ROUND.md): Files goes online for your clouds and Plenty Connect, and shares files.
+pub(crate) fn privacy_pieces() -> plenty_ui::privacy::Pieces {
+    plenty_shell::privacy_round::online_pieces(true)
 }
 
-/// Offline mode and the proxy from the settings, What this app sent's recorder, and the sharing switches: at the
-/// start, when they change, and before a background job. A proxy that can't be used is refused and said.
-pub(crate) fn apply_outside(shared: &plenty_ui::shared::Shared) -> Option<String> {
-    if let Ok(mut s) = SHARE_SWITCHES.lock() {
-        *s = (shared.share_privately, shared.plain_names);
-    }
-    let problem = plenty_sync::outside::set(shared.offline, &shared.proxy)
-        .err()
-        .map(|e| e.to_string());
-    plenty_sync::outside::set_recorder(SENT_DIR.get().map(|d| {
-        let p = d.join(SENT_FILE);
-        Box::new(move |address: &str| {
-            let now = std::time::SystemTime::now()
-                .duration_since(std::time::UNIX_EPOCH)
-                .map(|d| i64::try_from(d.as_millis()).unwrap_or(0))
-                .unwrap_or(0);
-            let _ = plenty_privacy::sent::record_in(&p, address, now);
-        }) as Box<dyn Fn(&str) + Send + Sync>
-    }));
-    problem
-}
-
-/// (Share privately, plain file names), as last set.
-#[allow(dead_code)]
-pub(crate) fn share_switches() -> (bool, bool) {
-    SHARE_SWITCHES.lock().map(|s| *s).unwrap_or((true, true))
-}
-
-/// What this app sent's Clear this list.
-fn clear_sent() {
-    if let Some(d) = SENT_DIR.get() {
-        let _ = std::fs::remove_file(d.join(SENT_FILE));
-    }
-}
-
-/// The privacy round's pieces this app turns on (Plenty Core's docs/PRIVACY-ROUND.md), Is this app genuine? and
-/// What this app sent: Files goes online for your clouds and Plenty Connect; it shares files.
+/// Settings' privacy round: the pieces, Is this app genuine? and What this app sent, with the phone's offset for its
+/// days.
 fn privacy_now(genuine: Option<bool>) -> plenty_ui::privacy::Privacy {
-    let sent = SENT_DIR
-        .get()
-        .map(|d| plenty_privacy::sent::SentLog::load(&d.join(SENT_FILE)).summary())
-        .unwrap_or_default()
-        .into_iter()
-        .map(|x| plenty_ui::privacy::SentLine {
-            host: x.host,
-            times: x.times,
-            last: x.last,
-        })
-        .collect();
     let now = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
         .map(|d| i64::try_from(d.as_millis()).unwrap_or(0))
@@ -2146,22 +2104,10 @@ fn privacy_now(genuine: Option<bool>) -> plenty_ui::privacy::Privacy {
         })
         .map(|z| i64::from(z.offset().seconds()) * 1000)
         .unwrap_or(0);
-    plenty_ui::privacy::Privacy {
-        pieces: plenty_ui::privacy::Pieces {
-            offline: true,
-            proxy: true,
-            sent: true,
-            share_privately: true,
-            plain_names: true,
-            ..Default::default()
-        },
-        genuine,
-        sent,
-        now: (now, offset),
-    }
+    plenty_shell::privacy_round::privacy(privacy_pieces(), genuine, now, offset)
 }
 
-#[allow(non_snake_case)]
+/// The phone's time zone, as the app noted it at the start.
 fn zone_name() -> Option<String> {
     None
 }
