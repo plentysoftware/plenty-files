@@ -1,133 +1,141 @@
-# household-rust: success
+# household-rust: failure
 
-- commit: cbb32aa3f6ea196d5da2fc085c4a2b9d36bd1cb8
+- commit: d49b1e7e7b56c054c2b181469887c44200ff4764
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50262264339
-- time: 2026-12-18T10:38:35Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50382216384
+- time: 2026-12-18T20:55:02Z
 
 ## Errors
 ```
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugNavigationResources' (registered by plugin 'com.android.internal.application').
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Could not resolve com.google.guava:guava:31.1-android.
+     Required by:
+         project ':app' > project ':shell' > androidx.health.connect:connect-client:1.1.0
 ```
 ## End of the log
 ```
-- Settings > Safe folder > Downloads, 0 B > View: changed something on the page
-- Settings > Safe folder > Images, 0 B: opened a new screen
-- Settings > Safe folder > Images, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Images, 0 B > View: changed something on the page
-- Settings > Safe folder > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Videos, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Videos, 0 B > View: changed something on the page
-- Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Audio, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Audio, 0 B > View: changed something on the page
-- Settings > Safe folder > Documents, 5.4 kB: opened a new screen
-- Settings > Safe folder > Documents, 5.4 kB > Sort: opened a new screen
-- Settings > Safe folder > Documents, 5.4 kB > View: changed something on the page
-- Settings > Safe folder > Documents, 5.4 kB > ui.xml, 11.2 kB · 18 December: changed something on the page
-- Settings > Safe folder > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Apps, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Apps, 0 B > View: changed something on the page
-- Settings > Safe folder > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Zip files, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Zip files, 0 B > View: changed something on the page
-- Settings > Safe folder > Other, 0 B: opened a new screen
-- Settings > Safe folder > Other, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Other, 0 B > View: changed something on the page
-- Settings > Safe folder > Favourites: opened a new screen
-- Settings > Safe folder > Recent files: opened a new screen
-- Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 18 December: opened a new screen
-- Settings > Safe folder > Bin: opened a new screen
-- Settings > Safe folder > Bin > Use the recycle bin: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free: opened a new screen
-- Settings > Safe folder > This phone, 5 GB free > Sort: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > View: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > This phone: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > New: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
-- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
-- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
-- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
-- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
-- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
-- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
-- Settings > Safe folder > Add a cloud or share > rclone import: opened another app (com.google.android.documentsui)
-- Settings > Safe folder > New: changed something on the page
-- Settings > Safe folder > Clean: opened a new screen
-- Settings > Safe folder > Clean > Settings: opened a new screen
-- Settings > Safe folder > Clean > See storage map: opened a new screen
-- Settings > Safe folder > Clean > Review: opened a new screen
-- Settings > Safe folder > Clean > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
-- Settings > Safe folder > Browse: changed something on the page
-- Settings > Safe folder > Scan: opened a new screen
-- Settings > Safe folder > Scan > Settings: opened a new screen
-- Settings > Safe folder > Scan > Start scanning: **nothing happened**
-- Settings > Safe folder > Scan > From your photos: opened another app (com.google.android.providers.media.module)
-- Settings > Safe folder > Scan > Clean: opened a new screen
-- Settings > Safe folder > Scan > Browse: opened a new screen
-- Settings > Safe folder > Scan > Share: opened a new screen
-- Settings > Safe folder > Scan > Downloads, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Images, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Documents, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Other, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Favourites: opened a new screen
-- Settings > Safe folder > Scan > Recent files: opened a new screen
-- Settings > Safe folder > Scan > Safe folder: changed something on the page
-- Settings > Safe folder > Scan > Bin: opened a new screen
-- Settings > Safe folder > Scan > This phone, 5 GB free: opened a new screen
-- Settings > Safe folder > Scan > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Scan > New: changed something on the page
-- Settings > Safe folder > Share: opened a new screen
-- Settings > Safe folder > Share > Settings: opened a new screen
-- Settings > Safe folder > Share > Send: opened a new screen
-- Settings > Safe folder > Share > Receive: opened a new screen
-- Settings > Safe folder > Share > QR code,: opened a dialog
-- Settings > Safe folder > Share > Bluetooth,: opened a new screen
-- Settings > Safe folder > Share > Other apps,: opened a new screen
-- Settings > Safe folder > Share > Send through Plenty Connect,: opened a new screen
-- Settings > Safe folder > Share > Clean: opened a new screen
-- Settings > Safe folder > Share > Browse: opened a new screen
-- Settings > Safe folder > Share > Scan: opened a new screen
-- Settings > Safe folder > Share > Downloads, 0 B: opened a new screen
-- Settings > Safe folder > Share > Images, 0 B: opened a new screen
-- Settings > Safe folder > Share > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Share > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Share > Documents, 0 B: opened a new screen
-- Settings > Safe folder > Share > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Share > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Share > Other, 0 B: opened a new screen
-- Settings > Safe folder > Share > Favourites: opened a new screen
-- Settings > Safe folder > Share > Recent files: opened a new screen
-- Settings > Safe folder > Share > Safe folder: changed something on the page
-- Settings > Safe folder > Share > Bin: opened a new screen
-- Settings > Safe folder > Share > This phone, 4.9 GB free: opened a new screen
-- Settings > Safe folder > Share > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Share > New: changed something on the page
+   Compiling i-slint-backend-selector v1.20.0 (/home/runner/work/plenty-files/slint/internal/backends/selector)
+   Compiling plenty-protocol v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-protocol)
+   Compiling lazy-regex-proc_macros v3.6.2
+   Compiling md-5 v0.10.6
+   Compiling csv-core v0.1.13
+   Compiling num-integer v0.1.47
+   Compiling num_cpus v1.17.0
+warning: i-slint-backend-android-activity@1.20.0: ANDROID_BUILD_TOOLS_VERSION environment variable is not set, using '37.0.0'.
+   Compiling byteorder v1.5.1
+   Compiling qrcode v0.15.0
+   Compiling rten-onnx v0.28.0
+   Compiling crc-catalog v2.5.0
+   Compiling libbz2-rs-sys v0.2.7
+   Compiling plenty-photo v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-photo)
+   Compiling plenty-privacy v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-privacy)
+   Compiling rten v0.28.0
+   Compiling dashmap v6.2.1
+   Compiling bzip2 v0.6.1
+   Compiling crc v3.4.0
+   Compiling plenty-ui v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-ui)
+   Compiling num-bigint v0.5.1
+   Compiling csv v1.4.0
+   Compiling plenty-audio v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-audio)
+   Compiling lazy-regex v3.6.2
+   Compiling plenty-sync v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-sync)
+   Compiling ssh-key v0.7.0-rc.13
+   Compiling russh-cryptovec v0.66.0
+   Compiling yasna v0.6.0
+   Compiling slint-build v1.20.0 (/home/runner/work/plenty-files/slint/api/rs/build)
+   Compiling plenty-backup v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-backup)
+   Compiling tokio-util v0.7.20
+   Compiling russh-util v0.66.0
+   Compiling rten-imageproc v0.28.0
+   Compiling rten-sequence v0.28.0
+   Compiling enum_dispatch v0.3.13
+   Compiling ctr v0.10.1
+   Compiling delegate v0.13.5
+   Compiling quick-xml v0.37.5
+   Compiling serde_bytes v0.11.19
+   Compiling jiff-core v0.1.8
+   Compiling jiff-tzdb v0.1.10
+   Compiling data-encoding v2.11.1
+   Compiling ppmd-rust v1.6.0
+   Compiling hex-literal v1.1.0
+   Compiling lzma-rust2 v0.26.1
+   Compiling twox-hash v2.1.5
+   Compiling ruzstd v0.8.3
+   Compiling sevenz-rust2 v0.28.0
+   Compiling russh v0.66.1
+   Compiling jiff v0.2.46
+   Compiling russh-sftp v4.0.0
+   Compiling files v0.22.0 (/home/runner/work/plenty-files/plenty-files/crates/files)
+   Compiling plenty-shell v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-shell)
+   Compiling plenty-files v0.22.0 (/home/runner/work/plenty-files/plenty-files/crates/app)
+   Compiling rcgen v0.14.12
+   Compiling suppaftp v13.1.0
+   Compiling lzma-rs v0.3.0
+   Compiling slint-macros v1.20.0 (/home/runner/work/plenty-files/slint/api/rs/macros)
+   Compiling files-logic v0.22.0 (/home/runner/work/plenty-files/plenty-files/crates/logic)
+   Compiling slint v1.20.0 (/home/runner/work/plenty-files/slint/api/rs/slint)
+   Compiling ocrs v0.14.0
+   Compiling plenty-ocr v0.33.0 (/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-ocr)
+warning: plenty-files@0.22.0: The property 'rotation-angle' has been deprecated: Please use 'transform-rotation' instead
+warning: plenty-files@0.22.0:     --> /home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-ui/ui/plenty.slint:6304:175
+warning: plenty-files@0.22.0:      |
+warning: plenty-files@0.22.0: 6304 | ...px; height: 16px; y: (parent.height - self.height) / 2; rotation-angle: 90deg; accessible-role: none; }
+warning: plenty-files@0.22.0:      |                                                            ^^^^^^^^^^^^^^
+warning: plenty-files@0.22.0:      |
+warning: plenty-files@0.22.0: The property 'viewport-height' has been deprecated: Please use 'content-height' instead
+warning: plenty-files@0.22.0:     --> /home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-ui/ui/plenty.slint:6377:13
+warning: plenty-files@0.22.0:      |
+warning: plenty-files@0.22.0: 6377 |             viewport-height: rows.preferred-height;
+warning: plenty-files@0.22.0:      |             ^^^^^^^^^^^^^^^
+    Finished `release` profile [optimized] target(s) in 4m 22s
+     Copying libraries to /home/runner/work/plenty-files/plenty-files/crates/app/jniLibs
 
-## Scenarios (checked on the server)
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :shell:preBuild UP-TO-DATE
+> Task :shell:preDebugBuild UP-TO-DATE
+> Task :shell:processDebugNavigationResources
+> Task :shell-smb:preBuild UP-TO-DATE
+> Task :shell-smb:preDebugBuild UP-TO-DATE
+> Task :shell-smb:processDebugNavigationResources
+> Task :app:processDebugNavigationResources FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797626936239.json
 
-- first install, after the Plenty Connect app: {"devices": [["s1:zLoQJxo3f8UBweDn5vfoNx6AO6E7rh3T48w2NHmbzlWzCM56Gw", "dev_pbIyjEAx.", "removed", null], ["s1:j6f5JTU1rM-ZJ5QJXalTz1a9rtpOt5bdWg2enK6QWAfJmSXTXvU", "dev_L8hPY_AX.", "on", null], ["s1:h4gGpuf_wIYAcS0Rf2QPbniLD7EO0JjnLd-y-TXj5xUDIOXh5qKshZPZvYWq9BynS0svbPDS", "dev_dnqla3LK.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- screenshots allowed in org.plentysoftware.files.debug before its first start (run-as)
-- uninstalled and installed again: {"devices": [["s1:zLoQJxo3f8UBweDn5vfoNx6AO6E7rh3T48w2NHmbzlWzCM56Gw", "dev_pbIyjEAx.", "removed", null], ["s1:j6f5JTU1rM-ZJ5QJXalTz1a9rtpOt5bdWg2enK6QWAfJmSXTXvU", "dev_L8hPY_AX.", "on", null], ["s1:h4gGpuf_wIYAcS0Rf2QPbniLD7EO0JjnLd-y-TXj5xUDIOXh5qKshZPZvYWq9BynS0svbPDS", "dev_dnqla3LK.", "on", null]], "records": {"settings": {"(other)": 1}}}
-7 problems
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugNavigationResources' (registered by plugin 'com.android.internal.application').
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Could not resolve com.google.guava:guava:31.1-android.
+     Required by:
+         project ':app' > project ':shell' > androidx.health.connect:connect-client:1.1.0
+      > Could not resolve com.google.guava:guava:31.1-android.
+         > Could not get resource 'https://repo.maven.apache.org/maven2/com/google/guava/guava/31.1-android/guava-31.1-android.pom'.
+            > Could not GET 'https://repo.maven.apache.org/maven2/com/google/guava/guava/31.1-android/guava-31.1-android.pom'.
+               > Received status code 429 from server: Too Many Requests
+> There are 2 more failures with identical causes.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 5m 14s
+6 actionable tasks: 6 executed
 ```
