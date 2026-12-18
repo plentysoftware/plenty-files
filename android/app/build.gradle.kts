@@ -24,6 +24,15 @@ android {
 
     // releases are signed with the Plenty Apps key, in GitHub Actions only (its secrets)
     signingConfigs {
+        // debug builds (GitHub's and any computer's) signed with one key kept here (the same as Plenty Talk's), so each
+        // new debug build installs over the last on the test phone (each GitHub runner made its own key, and Android
+        // refused the update). A debug key is no secret: it signs only the .debug apps, never a release
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
         create("release") {
             System.getenv("SIGNING_STORE_FILE")?.let { storeFile = file(it) }
             storePassword = System.getenv("SIGNING_STORE_PASSWORD")

@@ -7,6 +7,8 @@ local.properties
 .kotlin/
 *.jks
 *.keystore
+# the debug key (debug builds only, the same in every Plenty app; never a release key)
+!android/app/debug.keystore
 
 # Rust
 /target
