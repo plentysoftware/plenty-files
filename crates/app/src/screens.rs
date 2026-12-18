@@ -2593,6 +2593,10 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
     // the sign-in form
     on!(win, st, phone, on_f_back, || {
         let mut s = take!(st);
+        // the PDF's form (marks.rs's Fill in)
+        if crate::marks::form_back(&win, &mut s, phone.as_ref()) {
+            return;
+        }
         if s.form.as_ref().is_some_and(|f| f.changed) {
             win.set_f_asking(true);
             return;
@@ -2602,15 +2606,24 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
     });
     on!(win, st, phone, on_form_thrown, || {
         let mut s = take!(st);
+        if crate::marks::form_thrown(&win, &mut s, phone.as_ref()) {
+            return;
+        }
         s.form = None;
         go_back(&win, &mut s, phone.as_ref());
     });
     on!(win, st, phone, on_f_save, || {
         let mut s = take!(st);
+        if crate::marks::form_save(&win, &mut s, phone.as_ref()) {
+            return;
+        }
         save_form(&win, &mut s, phone.as_ref());
     });
     on!(win, st, phone, on_f_edited, |i, t| {
         let mut s = take!(st);
+        if crate::marks::form_edited(&mut s, i, &t) {
+            return;
+        }
         if let Some(f) = s.form.as_mut() {
             if let Some(field) = f.fields.get_mut(usize::try_from(i).unwrap_or(usize::MAX)) {
                 field.3 = t.to_string();
@@ -2620,6 +2633,9 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
     });
     on!(win, st, phone, on_f_toggled, |i, on| {
         let mut s = take!(st);
+        if crate::marks::form_toggled(&win, &mut s, i, on) {
+            return;
+        }
         if let Some(f) = s.form.as_mut() {
             if let Some(field) = f.fields.get_mut(usize::try_from(i).unwrap_or(usize::MAX)) {
                 field.3 = if on { "1".into() } else { String::new() };
@@ -2627,7 +2643,10 @@ pub(crate) fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPh
             }
         }
     });
-    on!(win, st, phone, on_f_row, |_i| {});
+    on!(win, st, phone, on_f_row, |i| {
+        let mut s = take!(st);
+        crate::marks::form_row(&win, &mut s, i);
+    });
     // the text editor
     on!(win, st, phone, on_te_edited, |_t| {});
     on!(win, st, phone, on_te_save, || {

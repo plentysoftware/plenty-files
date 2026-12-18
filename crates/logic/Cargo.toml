@@ -31,6 +31,12 @@ russh-sftp = "4"
 tokio = { version = "1", default-features = false, features = ["rt", "net", "time", "io-util"] }
 suppaftp = { version = "13", default-features = false, features = ["rustls-ring"] }
 webpki-roots = "1"
+# PDF marking up (0.20.4's PdfDoc on PDFBox): lopdf as Plenty Core's plenty-pdf uses it (MIT, pure Rust; drawing,
+# forms, a password on and off), plenty-pdf's Helvetica letters, and ttf-parser (MIT or Apache-2.0) to carry the
+# phone's own font for words Helvetica hasn't the letters for
+lopdf = { version = "0.48", default-features = false }
+plenty-pdf = { path = "../../plenty-core/crates/plenty-pdf", features = ["pages"] }
+ttf-parser = { version = "0.25", default-features = false, features = ["std"] }
 plenty-crypto = { path = "../../plenty-core/crates/plenty-crypto" }
 plenty-store = { path = "../../plenty-core/crates/plenty-store" }
 plenty-backup = { path = "../../plenty-core/crates/plenty-backup" }

@@ -113,6 +113,10 @@ struct PdfWork {
     work: String,
     history: Vec<String>,
     dirty: bool,
+    /// The password it goes back out with (the one it was opened with, or one added; marks.rs's Password).
+    password: Option<String>,
+    /// The password was added or taken off since it was saved.
+    password_changed: bool,
 }
 
 enum Done {
@@ -1186,9 +1190,69 @@ fn work_of(st: &mut Ui) -> Option<(String, usize, usize)> {
             work: path.clone(),
             history: Vec::new(),
             dirty: false,
+            password: None,
+            password_changed: false,
         });
     }
     Some((path, page, n))
+}
+
+/// The PDF being worked on: its working copy, the page shown and how many (marks.rs).
+pub(crate) fn work_now(st: &mut Ui) -> Option<(String, usize, usize)> {
+    work_of(st)
+}
+
+/// A PDF opened unlocked from `original` (it had a password): `work` is its working copy, `password` goes back on
+/// when it's saved or shared.
+pub(crate) fn start_work(st: &mut Ui, original: &str, work: &str, password: Option<String>) {
+    st.t3.pdf = Some(PdfWork {
+        original: original.to_string(),
+        work: work.to_string(),
+        history: Vec::new(),
+        dirty: false,
+        password,
+        password_changed: false,
+    });
+}
+
+/// The PDF's file, its working copy and its password.
+pub(crate) fn pdf_parts(st: &Ui) -> Option<(String, String, Option<String>)> {
+    st.t3
+        .pdf
+        .as_ref()
+        .map(|p| (p.original.clone(), p.work.clone(), p.password.clone()))
+}
+
+/// The password the PDF goes out with.
+pub(crate) fn pdf_password(st: &Ui) -> Option<String> {
+    st.t3.pdf.as_ref().and_then(|p| p.password.clone())
+}
+
+/// A password added to the PDF, or taken off (None): a change to save.
+pub(crate) fn set_pdf_password(st: &mut Ui, password: Option<String>) {
+    if work_of(st).is_none() {
+        return;
+    }
+    if let Some(p) = st.t3.pdf.as_mut() {
+        p.password = password;
+        p.password_changed = true;
+        p.dirty = true;
+    }
+}
+
+/// A new working copy made away from the screen (marks, a filled form): kept, with the old one for Undo.
+pub(crate) fn changed(weak: &slint::Weak<FilesWindow>, got: Result<String, String>, page: usize) {
+    finish(weak, Done::PdfChanged(got, page));
+}
+
+/// New files made from the PDF (pages as pictures): said, and the phone's gallery told.
+pub(crate) fn made(weak: &slint::Weak<FilesWindow>, got: Result<Vec<String>, String>) {
+    finish(weak, Done::Made(got));
+}
+
+/// A new working copy's file.
+pub(crate) fn scratch(phone: &dyn AppPhone) -> PathBuf {
+    scratch_pdf(phone)
 }
 
 fn pdf_tools(win: &FilesWindow, st: &mut Ui) {
@@ -1198,14 +1262,17 @@ fn pdf_tools(win: &FilesWindow, st: &mut Ui) {
         .pdf
         .as_ref()
         .map_or((false, false), |p| (!p.history.is_empty(), p.dirty));
-    let mut items = vec![
+    // 0.20.4's Tools (Mark it up, Text, Pages), then its More
+    let mut items = crate::marks::mark_items();
+    items.extend([
         (w("pdf_find"), "find".to_string(), false),
         (w("pdf_pages"), "pages".into(), false),
         (w("pdf_rotate_page"), "turn".into(), false),
         (w("pdf_remove_page"), "remove".into(), true),
         (w("pdf_merge"), "merge".into(), false),
         (w("pdf_split"), "split".into(), false),
-    ];
+    ]);
+    items.extend(crate::marks::more_items(st));
     if undo {
         items.push((w("pdf_undo"), "undo".into(), false));
     }
@@ -1402,7 +1469,7 @@ pub(crate) fn menu_picked(
             let back = st.t3.pdf.as_mut().and_then(|p| {
                 let b = p.history.pop()?;
                 p.work = b.clone();
-                p.dirty = !p.history.is_empty();
+                p.dirty = !p.history.is_empty() || p.password_changed;
                 Some(b)
             });
             if let (Some(b), Some((_, page, _))) = (back, st.m.pdf.clone()) {
@@ -1425,7 +1492,7 @@ fn show_work(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, path: String,
     }
 }
 
-fn out_dir(st: &Ui, phone: &dyn AppPhone) -> PathBuf {
+pub(crate) fn out_dir(st: &Ui, phone: &dyn AppPhone) -> PathBuf {
     let original = st
         .t3
         .pdf
@@ -1443,7 +1510,7 @@ fn out_dir(st: &Ui, phone: &dyn AppPhone) -> PathBuf {
     }
 }
 
-fn base_name(st: &Ui) -> String {
+pub(crate) fn base_name(st: &Ui) -> String {
     let original = st
         .t3
         .pdf
@@ -1516,7 +1583,7 @@ fn split(
 
 fn save_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, copy: bool) {
     let Some(p) = st.t3.pdf.as_ref() else { return };
-    let (work, original) = (p.work.clone(), p.original.clone());
+    let (work, original, password) = (p.work.clone(), p.original.clone(), p.password.clone());
     let to = if copy {
         let dir = Path::new(&original)
             .parent()
@@ -1537,7 +1604,14 @@ fn save_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, copy: bool) {
     std::thread::spawn(move || {
         // written beside it first, then put in its place, so a failed save never leaves half a file
         let tmp = to.with_extension("pdf.part");
-        let got = std::fs::copy(&work, &tmp)
+        // locked again when it was, or a password was added (0.20.4's sealed())
+        let got = std::fs::read(&work)
+            .and_then(|b| match password.as_deref() {
+                Some(pw) => files_logic::pdfedit::protect(&b, pw)
+                    .map_err(|_| std::io::Error::other("locking")),
+                None => Ok(b),
+            })
+            .and_then(|b| std::fs::write(&tmp, b))
             .and_then(|_| std::fs::rename(&tmp, &to))
             .map(|_| to.to_string_lossy().into_owned())
             .map_err(|_| {
@@ -1850,6 +1924,7 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
                 if let Some(p) = st.t3.pdf.as_mut() {
                     p.dirty = false;
                     p.history.clear();
+                    p.password_changed = false;
                 }
                 say(win, Some(fill("pdf_saved_as", &[&name_of(&path)])));
                 if leaving {

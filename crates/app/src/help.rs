@@ -9,9 +9,17 @@ use slint::{ComponentHandle, ModelRc, VecModel};
 
 use crate::{FilesWindow, HelpG, HelpItem};
 
-/// The app's own questions for Help, before Plenty Core's shared ones.
+/// The app's own questions for Help, before Plenty Core's shared ones: marking up a PDF (marks.rs).
 fn own_questions() -> Vec<(String, String)> {
-    Vec::new()
+    ["mark", "sign", "form", "more", "save"]
+        .iter()
+        .map(|k| {
+            (
+                files_logic::w(&format!("fh_{k}_q")),
+                files_logic::w(&format!("fh_{k}_a")),
+            )
+        })
+        .collect()
 }
 
 /// Opens Help.
