@@ -2,9 +2,7 @@
 
 ## Problems
 
-- tablet: Settings › About was never opened
-- tablet: Settings › Privacy and security was never opened
-- tablet: the walk ended before Settings' last row: never reached Browsing, Clean, Scanner, Sharing, Safe folder and 10 more
+None.
 
 The app's language: en-AU.
 
@@ -12,76 +10,275 @@ The app's language: en-AU.
 
 - `001.png` tablet: first open 1
 - `002.png` tablet: first open 2
-- `003.png` tablet: main screen
-- `004.png` tablet: the Clean tab
+- `003.png` tablet: Join Plenty Connect
+- `004.png` tablet: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `005.png` tablet: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `006.png` tablet: first open 1
+- `007.png` tablet: first open 2
+- `008.png` tablet: main screen
+- `009.png` tablet: the Clean tab
   - Clean tab: pictured
-- `005.png` tablet: the Scan tab
+- `010.png` tablet: the Scan tab
   - Scan tab: pictured
-- `006.png` tablet: the Share tab
+- `011.png` tablet: the Share tab
   - Share tab: pictured
-- `007.png` tablet: Settings
-- `008.png` tablet: Settings › Plenty Connect
+- `012.png` tablet: Settings
+- `013.png` tablet: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `009.png` tablet: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `010.png` tablet: Settings › Other ways to sync
+- `014.png` tablet: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `015.png` tablet: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `011.png` tablet: Settings › Other ways to sync › Sync with another device, Off
+- `016.png` tablet: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `012.png` tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `017.png` tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `013.png` tablet: Settings › Other ways to sync › Sync through a folder, Off
+- `018.png` tablet: Settings › Other ways to sync › Sync through a folder, Off
   - Sync through a folder, Off: opened Sync through a folder
   - Choose folder, None: opened another app or Android's own screen
-- `014.png` tablet: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+- `019.png` tablet: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
   - Lock the sync files, With the backup password: opened a dialog
-- `015.png` tablet: Settings › Your data
+- `020.png` tablet: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: did nothing on screen
   - Choose what to import: did nothing on screen
-- `016.png` tablet: Settings › Your data › Transfer between devices
+- `021.png` tablet: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `017.png` tablet: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `022.png` tablet: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: opened another app or Android's own screen
-- `018.png` tablet: Settings › Your data › Transfer between devices › OK (over the page)
-  - OK: changed the page
   - Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app or Android's own screen
   - Bring in saved clouds. From a Plenty Files clouds file: opened another app or Android's own screen
   - rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app or Android's own screen
   - What's stored: did nothing on screen
-- `019.png` tablet: Settings › Recycle bin
+- `023.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `020.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
+- `024.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `021.png` tablet: Settings › Recycle bin › Cancel (over the page)
+- `025.png` tablet: Settings › Recycle bin › Cancel (over the page)
   - Cancel: changed the page
-- `022.png` tablet: Settings › Accounts and clouds
+- `026.png` tablet: Settings › Accounts and clouds
   - Accounts and clouds: opened Accounts and clouds
-- `023.png` tablet: Settings › Accounts and clouds › Add a cloud or share
+- `027.png` tablet: Settings › Accounts and clouds › Add a cloud or share
   - Add a cloud or share: opened Add a cloud or share
-- `024.png` tablet: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+- `028.png` tablet: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
   - Nextcloud: opened Nextcloud
-- `025.png` tablet: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+- `029.png` tablet: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
   - OpenCloud: opened OpenCloud
-- `026.png` tablet: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+- `030.png` tablet: Settings › Accounts and clouds › Add a cloud or share › ownCloud
   - ownCloud: opened ownCloud
-- `027.png` tablet: Settings › Accounts and clouds › Add a cloud or share › Seafile
+- `031.png` tablet: Settings › Accounts and clouds › Add a cloud or share › Seafile
   - Seafile: opened Seafile
-- `028.png` tablet: Settings › Accounts and clouds › Add a cloud or share › SMB share
+- `032.png` tablet: Settings › Accounts and clouds › Add a cloud or share › SMB share
   - SMB share: opened SMB share
-- `029.png` tablet: Settings › Accounts and clouds › Add a cloud or share › SFTP
+- `033.png` tablet: Settings › Accounts and clouds › Add a cloud or share › SFTP
   - SFTP: opened SFTP
-- `030.png` tablet: Settings › Accounts and clouds › Add a cloud or share › FTP
+- `034.png` tablet: Settings › Accounts and clouds › Add a cloud or share › FTP
   - FTP: opened FTP
-- `031.png` tablet: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+- `035.png` tablet: Settings › Accounts and clouds › Add a cloud or share › WebDAV
   - WebDAV: opened WebDAV
-- `032.png` tablet: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+- `036.png` tablet: Settings › Accounts and clouds › Add a cloud or share › S3 storage
   - S3 storage: opened S3 storage
   - A folder from another app: opened another app or Android's own screen
   - rclone import: opened another app or Android's own screen
-  - (came back to Recycle bin, not Accounts and clouds)
-  - (came back to Accounts and clouds, not Settings)
+- `037.png` tablet: Settings › Browsing
+  - Browsing: opened Browsing
+- `038.png` tablet: Settings › Browsing › Show hidden files (switched)
+  - Show hidden files: switched on, then back
+- `039.png` tablet: Settings › Browsing › Home folder, This phone
+  - Home folder, This phone: opened This phone
+- `040.png` tablet: Settings › Browsing › Home folder, This phone › Sort (a list of 9)
+  - Sort: opened a list of 9 choices
+- `041.png` tablet: Settings › Browsing › Home folder, This phone › View (over the page)
+  - View: opened a dialog
+- `042.png` tablet: Settings › Browsing › Home folder, This phone › More options (over the page)
+  - More options: changed the page
+- `043.png` tablet: Settings › Browsing › Home folder, This phone › Add to favourites (over the page)
+  - Add to favourites: changed the page
+- `044.png` tablet: Settings › Browsing › Home folder, This phone › This phone (switched)
+  - This phone: switched (no change shown), then back
+- `045.png` tablet: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
+  - Alarms, 0 items · 18 December: opened Alarms
+- `046.png` tablet: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
+  - Android, 3 items · 18 December: opened Android
+- `047.png` tablet: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
+  - Audiobooks, 0 items · 18 December: opened Audiobooks
+- `048.png` tablet: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
+  - DCIM, 0 items · 18 December: opened DCIM
+- `049.png` tablet: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
+  - Documents, 0 items · 18 December: opened Documents
+- `050.png` tablet: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
+  - Download, 0 items · 18 December: opened Download
+- `051.png` tablet: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
+  - Movies, 1 item · 18 December: opened Movies
+- `052.png` tablet: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
+  - Music, 1 item · 18 December: opened Music
+- `053.png` tablet: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
+  - Notifications, 0 items · 18 December: opened Notifications
+- `054.png` tablet: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
+  - Pictures, 1 item · 18 December: opened Pictures
+- `055.png` tablet: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
+  - Podcasts, 0 items · 18 December: opened Podcasts
+- `056.png` tablet: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
+  - Recordings, 0 items · 18 December: opened Recordings
+- `057.png` tablet: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
+  - Use this folder: closed This phone, back to Browsing
+  - (opened This phone again to carry on)
+- `058.png` tablet: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+  - Ringtones, 0 items · 18 December: opened Ringtones
+- `059.png` tablet: Settings › Browsing › Search inside documents (switched)
+  - Search inside documents: switched on, then back
+- `060.png` tablet: Settings › Browsing › Open documents in Plenty Files (switched)
+  - Open documents in Plenty Files: switched on, then back
+  - Make Plenty Files the default: opened another app or Android's own screen
+- `061.png` tablet: Settings › Clean
+  - Clean: opened Clean
+- `062.png` tablet: Settings › Clean › Large file size, 100 MB (over the page)
+  - Large file size, 100 MB: opened a dialog
+- `063.png` tablet: Settings › Clean › Old screenshots after, 30 days (over the page)
+  - Old screenshots after, 30 days: opened a dialog
+- `064.png` tablet: Settings › Clean › Old downloads after, 90 days (over the page)
+  - Old downloads after, 90 days: opened a dialog
+- `065.png` tablet: Settings › Scanner
+  - Scanner: opened Scanner
+- `066.png` tablet: Settings › Scanner › Take the picture by itself (switched)
+  - Take the picture by itself: switched on, then back
+- `067.png` tablet: Settings › Scanner › Look, Auto (over the page)
+  - Look, Auto: opened a dialog
+- `068.png` tablet: Settings › Scanner › Save as, PDF (over the page)
+  - Save as, PDF: opened a dialog
+- `069.png` tablet: Settings › Scanner › Searchable text (switched)
+  - Searchable text: switched on, then back
+- `070.png` tablet: Settings › Scanner › Page size, A4 (over the page)
+  - Page size, A4: opened a dialog
+- `071.png` tablet: Settings › Scanner › Save scans to, This phone › Documents › Scans
+  - Save scans to, This phone › Documents › Scans: opened This phone
+- `072.png` tablet: Settings › Sharing
+  - Sharing: opened Sharing
+- `073.png` tablet: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
+  - This phone's name, Google sdk_gphone64_x86_64: opened a dialog
+- `074.png` tablet: Settings › Sharing › Visible to phones nearby (switched)
+  - Visible to phones nearby: switched on, then back
+- `075.png` tablet: Settings › Sharing › Work with LocalSend (switched)
+  - Work with LocalSend: switched on, then back
+- `076.png` tablet: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+  - Save received files to, This phone › Download › Plenty Files: opened This phone
+- `077.png` tablet: Settings › Safe folder
+  - Safe folder: opened Safe folder
+- `078.png` tablet: Settings › Safe folder › Open the safe folder (over the page)
+  - Open the safe folder: changed the page
+  - Notifications: did nothing on screen
+- `079.png` tablet: Settings › Permissions
+  - Permissions: opened Permissions
+  - All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.: opened another app or Android's own screen
+  - Camera, Not allowed. For the document scanner. Only used while you're scanning.: opened another app or Android's own screen
+  - Notifications, Allowed. Shows how a long copy or move is going.: opened another app or Android's own screen
+  - App permissions: opened another app or Android's own screen
+- `080.png` tablet: Settings › Make it yours
+  - Make it yours: opened Make it yours
+- `081.png` tablet: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `082.png` tablet: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `083.png` tablet: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `084.png` tablet: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `085.png` tablet: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `086.png` tablet: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `087.png` tablet: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `088.png` tablet: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `089.png` tablet: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `090.png` tablet: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `091.png` tablet: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `092.png` tablet: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `093.png` tablet: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `094.png` tablet: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `095.png` tablet: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `096.png` tablet: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `097.png` tablet: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `098.png` tablet: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `099.png` tablet: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `100.png` tablet: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `101.png` tablet: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `102.png` tablet: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `103.png` tablet: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: opened another app or Android's own screen
+- `104.png` tablet: Settings › Language and region
+  - Language and region: opened Language and region
+- `105.png` tablet: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `106.png` tablet: Settings › Language and region › Region, As the phone: Australia (a list of 14)
+  - Region, As the phone: Australia: opened a list of 14 choices
+- `107.png` tablet: Settings › Language and region › Format
+  - Format: opened Format
+- `108.png` tablet: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `109.png` tablet: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `110.png` tablet: Settings › Language and region › Format › Currency, Region default: AUD (a list of 14)
+  - Currency, Region default: AUD: opened a list of 14 choices
+- `111.png` tablet: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `112.png` tablet: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `113.png` tablet: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (a list of 10)
+  - Date format, Region default: 18/12/2026: opened a list of 10 choices
+- `114.png` tablet: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `115.png` tablet: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `116.png` tablet: Settings › Format
+  - Format: opened Format
+- `117.png` tablet: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `118.png` tablet: Settings › Privacy and security › App lock, Off (a list of 16)
+  - App lock, Off: opened a list of 16 choices
+- `119.png` tablet: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `120.png` tablet: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `121.png` tablet: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `122.png` tablet: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `123.png` tablet: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `124.png` tablet: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+- `125.png` tablet: Settings › Help (over the page)
+  - Help: opened a dialog
+- `126.png` tablet: Settings › About
+  - About: opened About
+- `127.png` tablet: Settings › About › App version, 0.22.0 (over the page)
+  - App version, 0.22.0: changed the page
+- `128.png` tablet: Settings › About › Core version, 0.33.0 (over the page)
+  - Core version, 0.33.0: changed the page
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: opened another app or Android's own screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen
