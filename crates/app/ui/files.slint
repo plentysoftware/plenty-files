@@ -262,7 +262,9 @@ export component FilesWindow inherits PlentyWindow {
         else if (root.screen == 0) { root.leave-pressed(); }
         else if (root.screen == 1) { root.settings-back(); }
         else if (root.screen == 3) { root.d-back(); }
-        else if (root.screen == 5) { root.screen = 1; }
+        // the bin: back the way it came (Settings, or Browse), so the app's own way back stays in step (it showed
+        // Settings but kept the bin as where it was, and a page opened later came back to the bin)
+        else if (root.screen == 5) { root.screen-back(); }
         else if (root.screen == 7) { root.join-back(); }
         else if (root.screen == 10) { root.pv-back(); }
         else if (root.screen == 11) { root.pg-back(); }
