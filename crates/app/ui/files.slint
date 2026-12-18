@@ -301,6 +301,8 @@ export component FilesWindow inherits PlentyWindow {
     // folder is open on the right
     property <bool> wide: root.width >= 840px || (root.width >= 600px && root.width > root.height);
     property <length> list-w: clamp(root.width * 0.38, 300px, 420px);
+    // the window's own way to give Back the focus (PlentyWindow's take-back-focus isn't reachable from Rust)
+    public function back-focus() { root.take-back-focus(); }
     property <bool> two-col: root.wide && root.screen == 3;
     callback screen-back();
     // 0 none, 1 a choice, 5 confirm, 6 colour, 9 a QR code, 13 send once, 14 a password, 22 words, 30 sort, 31 view
@@ -745,19 +747,26 @@ export component FilesWindow inherits PlentyWindow {
                 searched(t) => { root.main-searched(t); }
                 IconButton { icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/gear.svg"); label: root.w-settings; clicked => { root.open-settings(); } }
             }
+            // All files access asked for in a card over Browse, not a page before anything shows (the phone check)
             if root.tab == 0 && root.b-need-access: Rectangle {
-                vertical-stretch: 1;
                 VerticalLayout {
-                    alignment: center;
-                    padding: 24px;
-                    spacing: 12px;
-                    Text { text: root.b-access-title; color: PlentyTheme.text; font-size: 1.571rem; font-weight: 700; horizontal-alignment: center; wrap: word-wrap; accessible-role: AccessibleRole.text; }
-                    Text { text: root.b-access-line; color: PlentyTheme.quiet; font-size: 1.071rem; horizontal-alignment: center; wrap: word-wrap; accessible-role: AccessibleRole.text; }
-                    Button { label: root.b-access-allow; main: true; horizontal-stretch: 1; clicked => { root.b-allow(); } }
-                    Button { label: root.b-access-later; horizontal-stretch: 1; clicked => { root.b-later(); } }
+                    padding: PlentyTheme.gap;
+                    Card {
+                        VerticalLayout {
+                            padding: 16px;
+                            spacing: 10px;
+                            Text { text: root.b-access-title; color: PlentyTheme.text; font-size: 1.214rem; font-weight: 700; wrap: word-wrap; accessible-role: AccessibleRole.text; }
+                            Text { text: root.b-access-line; color: PlentyTheme.quiet; font-size: 1.0rem; wrap: word-wrap; accessible-role: AccessibleRole.text; }
+                            HorizontalLayout {
+                                spacing: 8px;
+                                Button { label: root.b-access-allow; main: true; horizontal-stretch: 1; clicked => { root.b-allow(); } }
+                                Button { label: root.b-access-later; horizontal-stretch: 1; clicked => { root.b-later(); } }
+                            }
+                        }
+                    }
                 }
             }
-            if !(root.tab == 0 && root.b-need-access): tabs-sv := ScrollView {
+            tabs-sv := ScrollView {
                 vertical-stretch: 1;
                 VerticalLayout {
                     alignment: start;
