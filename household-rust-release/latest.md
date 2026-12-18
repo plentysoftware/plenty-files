@@ -1,133 +1,141 @@
-# household-rust-release: success
+# household-rust-release: failure
 
-- commit: cbb32aa3f6ea196d5da2fc085c4a2b9d36bd1cb8
+- commit: d49b1e7e7b56c054c2b181469887c44200ff4764
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50262264339
-- time: 2026-12-18T10:46:00Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50382216384
+- time: 2026-12-18T20:40:13Z
 
 ## Errors
 ```
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:minifyReleaseWithR8' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing com.android.build.gradle.internal.tasks.R8Task$R8Runnable
+   > Compilation failed to complete
+
+* Try:
 ```
 ## End of the log
 ```
-- Settings > Safe folder > Downloads, 0 B > View: changed something on the page
-- Settings > Safe folder > Images, 0 B: opened a new screen
-- Settings > Safe folder > Images, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Images, 0 B > View: changed something on the page
-- Settings > Safe folder > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Videos, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Videos, 0 B > View: changed something on the page
-- Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Audio, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Audio, 0 B > View: changed something on the page
-- Settings > Safe folder > Documents, 5.3 kB: opened a new screen
-- Settings > Safe folder > Documents, 5.3 kB > Sort: opened a new screen
-- Settings > Safe folder > Documents, 5.3 kB > View: changed something on the page
-- Settings > Safe folder > Documents, 5.3 kB > ui.xml, 11 kB · 18 December: changed something on the page
-- Settings > Safe folder > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Apps, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Apps, 0 B > View: changed something on the page
-- Settings > Safe folder > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Zip files, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Zip files, 0 B > View: changed something on the page
-- Settings > Safe folder > Other, 0 B: opened a new screen
-- Settings > Safe folder > Other, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Other, 0 B > View: changed something on the page
-- Settings > Safe folder > Favourites: opened a new screen
-- Settings > Safe folder > Recent files: opened a new screen
-- Settings > Safe folder > Recent files > ui.xml, 11 kB · 18 December: opened a new screen
-- Settings > Safe folder > Bin: opened a new screen
-- Settings > Safe folder > Bin > Use the recycle bin: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free: opened a new screen
-- Settings > Safe folder > This phone, 5.1 GB free > Sort: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > View: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > This phone: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Alarms, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Android, 3 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Audiobooks, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > DCIM, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Documents, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Download, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Movies, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Music, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Notifications, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Pictures, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Podcasts, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > New: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Recordings, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.1 GB free > Ringtones, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
-- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
-- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
-- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
-- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
-- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
-- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
-- Settings > Safe folder > Add a cloud or share > rclone import: opened another app (com.google.android.documentsui)
-- Settings > Safe folder > New: changed something on the page
-- Settings > Safe folder > Clean: opened a new screen
-- Settings > Safe folder > Clean > Settings: opened a new screen
-- Settings > Safe folder > Clean > See storage map: opened a new screen
-- Settings > Safe folder > Clean > Review: opened a new screen
-- Settings > Safe folder > Clean > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
-- Settings > Safe folder > Browse: changed something on the page
-- Settings > Safe folder > Scan: opened a new screen
-- Settings > Safe folder > Scan > Settings: opened a new screen
-- Settings > Safe folder > Scan > Start scanning: **nothing happened**
-- Settings > Safe folder > Scan > From your photos: opened another app (com.google.android.providers.media.module)
-- Settings > Safe folder > Scan > Clean: opened a new screen
-- Settings > Safe folder > Scan > Browse: opened a new screen
-- Settings > Safe folder > Scan > Share: opened a new screen
-- Settings > Safe folder > Scan > Downloads, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Images, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Documents, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Other, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Favourites: opened a new screen
-- Settings > Safe folder > Scan > Recent files: opened a new screen
-- Settings > Safe folder > Scan > Safe folder: changed something on the page
-- Settings > Safe folder > Scan > Bin: opened a new screen
-- Settings > Safe folder > Scan > This phone, 5.1 GB free: opened a new screen
-- Settings > Safe folder > Scan > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Scan > New: changed something on the page
-- Settings > Safe folder > Share: opened a new screen
-- Settings > Safe folder > Share > Settings: opened a new screen
-- Settings > Safe folder > Share > Send: opened a new screen
-- Settings > Safe folder > Share > Receive: opened a new screen
-- Settings > Safe folder > Share > QR code,: opened a dialog
-- Settings > Safe folder > Share > Bluetooth,: opened a new screen
-- Settings > Safe folder > Share > Other apps,: opened a new screen
-- Settings > Safe folder > Share > Send through Plenty Connect,: opened a new screen
-- Settings > Safe folder > Share > Clean: opened a new screen
-- Settings > Safe folder > Share > Browse: opened a new screen
-- Settings > Safe folder > Share > Scan: opened a new screen
-- Settings > Safe folder > Share > Downloads, 0 B: opened a new screen
-- Settings > Safe folder > Share > Images, 0 B: opened a new screen
-- Settings > Safe folder > Share > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Share > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Share > Documents, 0 B: opened a new screen
-- Settings > Safe folder > Share > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Share > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Share > Other, 0 B: opened a new screen
-- Settings > Safe folder > Share > Favourites: opened a new screen
-- Settings > Safe folder > Share > Recent files: opened a new screen
-- Settings > Safe folder > Share > Safe folder: changed something on the page
-- Settings > Safe folder > Share > Bin: opened a new screen
-- Settings > Safe folder > Share > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Share > New: changed something on the page
-- Settings > Safe folder > Share > This phone, 4.9 GB free: opened a new screen
 
-## Scenarios (checked on the server)
+> Task :app:processReleaseManifest
+> Task :app:mergeReleaseStartupProfile
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :shell:generateReleaseAssets UP-TO-DATE
+> Task :shell:mergeReleaseAssets
+> Task :shell-smb:generateReleaseAssets UP-TO-DATE
+> Task :shell-smb:mergeReleaseAssets
+> Task :app:mergeReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :shell:createFullJarRelease
+> Task :shell:extractProguardFiles
+> Task :app:compressReleaseAssets
+> Task :shell:generateReleaseLintModel
+> Task :shell:prepareLintJarForPublish
+> Task :shell-smb:createFullJarRelease
+> Task :shell-smb:extractProguardFiles
+> Task :shell-smb:generateReleaseLintModel
+> Task :shell-smb:prepareLintJarForPublish
+> Task :shell:checkReleaseAarMetadata
+> Task :app:generateReleaseLintVitalReportModel
+> Task :shell:extractDeepLinksForAarRelease
+> Task :shell:extractReleaseAnnotations
+> Task :shell:mergeReleaseConsumerProguardFiles
+> Task :shell:mergeReleaseJavaResource
+> Task :shell-smb:checkReleaseAarMetadata
+> Task :shell:syncReleaseLibJars
+> Task :shell:bundleReleaseLocalLintAar
+> Task :app:processReleaseManifestForPackage
+> Task :shell-smb:extractDeepLinksForAarRelease
+> Task :shell-smb:extractReleaseAnnotations
+> Task :shell-smb:mergeReleaseConsumerProguardFiles
+> Task :shell-smb:mergeReleaseJavaResource
+> Task :shell-smb:syncReleaseLibJars
+> Task :shell-smb:bundleReleaseLocalLintAar
+> Task :shell:writeReleaseLintModelMetadata
+> Task :shell-smb:writeReleaseLintModelMetadata
+> Task :shell:generateReleaseLintVitalModel
+> Task :shell-smb:generateReleaseLintVitalModel
+> Task :app:processReleaseResources
+> Task :app:collectReleaseDependencies
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:sdkReleaseDependencyData
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:expandReleaseArtProfileWildcards
+> Task :shell:lintVitalAnalyzeRelease
+> Task :app:minifyReleaseWithR8
+> Task :shell-smb:lintVitalAnalyzeRelease
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+The Daemon will expire after the build after running out of JVM Metaspace.
+The project memory settings are likely not configured or are configured to an insufficient value.
+The daemon will restart for the next build, which may increase subsequent build times.
+These settings can be adjusted by setting 'org.gradle.jvmargs' in 'gradle.properties'.
+The currently configured max heap space is '512 MiB' and the configured max metaspace is '384 MiB'.
+For more information on how to set these values, please refer to https://docs.gradle.org/9.8.2/userguide/build_environment.html#sec:configuring_jvm_memory in the Gradle documentation.
+To disable this warning, set 'org.gradle.daemon.performance.disable-logging=true'.
 
-- first install, after the Plenty Connect app: {"devices": [["s1:_oISdxI5Z8aAn4adD6WcRp4yQuCkp_-bXeY_uUfLTra7pnSgXg", "dev_hZhOnHBy.", "removed", null], ["s1:pwHoga3-aFN8y8j4gj7ePTbEdUgf-sCmEewqdubR6ZYGEPmMPhU", "dev_2q2W7Mg_.", "on", null], ["s1:sXJpD6377KK6mUrnRM-aXYYYa7CT0ShWWdfQxCLp6F-R0zfgviJSOh4XDts6bcEPl3aR2i9T", "dev_57-l_GI3.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- screenshots allowed in org.plentysoftware.files before its first start (su)
-- uninstalled and installed again: {"devices": [["s1:_oISdxI5Z8aAn4adD6WcRp4yQuCkp_-bXeY_uUfLTra7pnSgXg", "dev_hZhOnHBy.", "removed", null], ["s1:pwHoga3-aFN8y8j4gj7ePTbEdUgf-sCmEewqdubR6ZYGEPmMPhU", "dev_2q2W7Mg_.", "on", null], ["s1:sXJpD6377KK6mUrnRM-aXYYYa7CT0ShWWdfQxCLp6F-R0zfgviJSOh4XDts6bcEPl3aR2i9T", "dev_57-l_GI3.", "on", null]], "records": {"settings": {"(other)": 1}}}
-7 problems
+> Task :app:minifyReleaseWithR8 FAILED
+ERROR: R8: java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.lang.StringUTF16.newBytesFor(StringUTF16.java:53)
+	at java.base/java.lang.StringUTF16.replace(StringUTF16.java:737)
+	at java.base/java.lang.String.replace(String.java:2978)
+	at com.android.tools.r8.keepradius.KeepRadiusHtmlReportGenerator.generateHtmlReport(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:6)
+	at com.android.tools.r8.R8Command.a(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:12)
+	at com.android.tools.r8.R8Command$$Lambda$4270/0x00007f1269c877a8.accept(Unknown Source)
+	at com.android.tools.r8.shaking.m0.a(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:1718)
+	at com.android.tools.r8.R8.a(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:1357)
+	at com.android.tools.r8.R8.a(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:225)
+	at com.android.tools.r8.R8.c(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:21)
+	at com.android.tools.r8.R8.a(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:66)
+	at com.android.tools.r8.R8$$Lambda$4278/0x00007f1269c89378.run(Unknown Source)
+	at com.android.tools.r8.internal.zq0$$Lambda$4167/0x00007f1269baeac8.run(Unknown Source)
+	at com.android.tools.r8.internal.zq0.a(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:29)
+	at com.android.tools.r8.R8.run(R8_9.5.29_448fc88b2e1e1454a58e153c34e186eefdbb08ea62a6ecd8cac2398449934d89:8)
+	at com.android.builder.dexing.R8Tool.runR8(r8Tool.kt:426)
+	at com.android.build.gradle.internal.tasks.BaseR8TaskKt.invokeRunR8(BaseR8Task.kt:506)
+	at com.android.build.gradle.internal.tasks.R8Task$Companion.shrink(R8Task.kt:439)
+	at com.android.build.gradle.internal.tasks.R8Task$R8Runnable.execute(R8Task.kt:533)
+	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:68)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:64)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:61)
+	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:103)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.lambda$execute$0(NoIsolationWorkerFactory.java:61)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$$Lambda$3450/0x00007f12696dfc58.execute(Unknown Source)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:44)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:41)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797625887551.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:minifyReleaseWithR8' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing com.android.build.gradle.internal.tasks.R8Task$R8Runnable
+   > Compilation failed to complete
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 8m 8s
+109 actionable tasks: 109 executed
 ```
