@@ -170,13 +170,7 @@ impl crate::AppPhone for Android<'static> {
         join: Box<dyn Fn(plenty_sync::link::JoinLink, bool) -> Result<(), String>>,
         syncs: Vec<String>,
     ) -> Option<Rc<dyn plenty_ui::join_start::Host>> {
-        let host = plenty_shell::join::ShellJoin::new(
-            self.0,
-            app,
-            move || joined(),
-            move |l, now| join(l, now),
-        )
-        .with_syncs(syncs);
+        let host = plenty_shell::join::ShellJoin::new(self.0, app, joined, join).with_syncs(syncs);
         Some(Rc::new(host))
     }
     fn genuine(&self) -> Option<bool> {
@@ -429,6 +423,20 @@ impl crate::AppPhone for Android<'static> {
     }
     fn tree(&self, address: &str) -> Option<Arc<dyn plenty_store::tree::Tree + Send + Sync>> {
         Some(Arc::new(plenty_shell::files::DocTree::new(self.0, address)))
+    }
+    fn smb(
+        &self,
+        address: &str,
+        user: &str,
+        password: &str,
+    ) -> Option<Box<dyn files_logic::places::Backend>> {
+        let address = plenty_shell::smb::Address::parse(address)?;
+        Some(Box::new(SmbPlace {
+            phone: self.0,
+            address,
+            user: user.to_string(),
+            password: password.to_string(),
+        }))
     }
     fn pick_folder(&self, then: crate::GotText) {
         let _ = plenty_shell::files::pick(self.0, &plenty_shell::files::Pick::Folder, then);
@@ -871,4 +879,112 @@ plenty_shell::app_hooks! {
     background: background_hook,
     door: door_hook,
     notification: notification_hook,
+}
+
+/// An SMB share as one of Files' places (Plenty Core 0.33.0's SMB client): opened for each call, so nothing is held
+/// between them; every call blocks on the network and runs off the screen's thread, as the other places do.
+struct SmbPlace {
+    phone: &'static ShellPhone,
+    address: plenty_shell::smb::Address,
+    user: String,
+    password: String,
+}
+
+impl SmbPlace {
+    fn share(&self) -> Result<plenty_shell::smb::Share<'static>, String> {
+        plenty_shell::smb::Share::open(self.phone, &self.address, &self.user, &self.password, false)
+            .map_err(|e| e.words().to_string())
+    }
+}
+
+fn smb_join(folder: &str, name: &str) -> String {
+    let f = folder.trim_matches('/');
+    if f.is_empty() {
+        name.to_string()
+    } else {
+        format!("{f}/{name}")
+    }
+}
+
+impl files_logic::places::Backend for SmbPlace {
+    fn root(&self) -> String {
+        self.address.folder.clone()
+    }
+    fn list(&self, folder: &str) -> Result<Vec<files::remote::RemoteItem>, String> {
+        let items = self
+            .share()?
+            .list(folder)
+            .map_err(|e| e.words().to_string())?;
+        Ok(items
+            .into_iter()
+            .map(|i| files::remote::RemoteItem {
+                id: i.path,
+                name: i.name,
+                folder: i.folder,
+                size: i.size,
+                modified: i.modified,
+            })
+            .collect())
+    }
+    fn read(
+        &self,
+        item: &files::remote::RemoteItem,
+        out: &mut dyn std::io::Write,
+    ) -> Result<u64, String> {
+        let share = self.share()?;
+        let mut done: u64 = 0;
+        loop {
+            let chunk = share
+                .read(&item.id, done, 1 << 20)
+                .map_err(|e| e.words().to_string())?;
+            if chunk.is_empty() {
+                break;
+            }
+            out.write_all(&chunk).map_err(|e| e.to_string())?;
+            done += chunk.len() as u64;
+            if chunk.len() < 1 << 20 {
+                break;
+            }
+        }
+        Ok(done)
+    }
+    fn write(
+        &self,
+        folder: &str,
+        name: &str,
+        _size: u64,
+        input: &mut (dyn std::io::Read + Send),
+    ) -> Result<(), String> {
+        // through a file in the app's cache, as the client sends from a file
+        let dir = self
+            .phone
+            .cache()
+            .ok_or_else(|| "There's no room to send it from.".to_string())?;
+        let local = dir.join(format!("smb-up-{}", now()));
+        let mut f = std::fs::File::create(&local).map_err(|e| e.to_string())?;
+        std::io::copy(input, &mut f).map_err(|e| e.to_string())?;
+        drop(f);
+        let r = self.share().and_then(|s| {
+            s.upload(&local, &smb_join(folder, name))
+                .map_err(|e| e.words().to_string())
+        });
+        let _ = std::fs::remove_file(&local);
+        r
+    }
+    fn make_folder(&self, parent: &str, name: &str) -> Result<(), String> {
+        self.share()?
+            .make_folder(&smb_join(parent, name))
+            .map_err(|e| e.words().to_string())
+    }
+    fn delete(&self, item: &files::remote::RemoteItem) -> Result<(), String> {
+        self.share()?
+            .delete(&item.id, item.folder)
+            .map_err(|e| e.words().to_string())
+    }
+    fn rename(&self, item: &files::remote::RemoteItem, new_name: &str) -> Result<(), String> {
+        let parent = item.id.rsplit_once('/').map(|(p, _)| p).unwrap_or("");
+        self.share()?
+            .rename(&item.id, &smb_join(parent, new_name), item.folder)
+            .map_err(|e| e.words().to_string())
+    }
 }

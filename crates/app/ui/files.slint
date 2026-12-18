@@ -297,6 +297,11 @@ export component FilesWindow inherits PlentyWindow {
     // privacy, 10 a picture (or a PDF page), 11 a page, 13 a form, 15 the text editor, 16 the reading view, 17 the
     // scanner, 18 a list (inside an archive, a cloud, phones nearby, parcels, people)
     in-out property <int> screen: 2;
+    // two columns on a tablet or sideways (Plenty Core 0.33.0's ListDetail sizes): Browse stays on the left while a
+    // folder is open on the right
+    property <bool> wide: root.width >= 840px || (root.width >= 600px && root.width > root.height);
+    property <length> list-w: clamp(root.width * 0.38, 300px, 420px);
+    property <bool> two-col: root.wide && root.screen == 3;
     callback screen-back();
     // 0 none, 1 a choice, 5 confirm, 6 colour, 9 a QR code, 13 send once, 14 a password, 22 words, 30 sort, 31 view
     in-out property <int> dialog;
@@ -727,7 +732,9 @@ export component FilesWindow inherits PlentyWindow {
     callback ls-more();
 
     // ---------------------------------------------------------------- the tabs
-    if root.screen == 0: Rectangle {
+    if root.screen == 0 || root.two-col: Rectangle {
+        x: 0px;
+        width: root.two-col ? root.list-w : parent.width;
         background: PlentyTheme.page;
         VerticalLayout {
             TopBar {
@@ -905,7 +912,14 @@ export component FilesWindow inherits PlentyWindow {
     }
 
     // ---------------------------------------------------------------- a folder
+    if root.two-col: Rectangle {
+        x: root.list-w;
+        width: 1px;
+        background: PlentyTheme.card;
+    }
     if root.screen == 3: Rectangle {
+        x: root.two-col ? root.list-w + 1px : 0px;
+        width: root.two-col ? parent.width - root.list-w - 1px : parent.width;
         background: PlentyTheme.page;
         VerticalLayout {
             if !root.d-selecting: TopBar {

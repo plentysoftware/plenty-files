@@ -54,6 +54,8 @@ pub struct Reach {
     pub known_key: Option<String>,
     /// The picked folder (another app's), from the shell.
     pub tree: Option<Arc<dyn plenty_store::tree::Tree + Send + Sync>>,
+    /// An SMB share, as the shell reaches it (Plenty Core 0.33.0's SMB client).
+    pub smb: Option<Box<dyn Backend>>,
 }
 
 /// Words for a place that doesn't open yet.
@@ -139,7 +141,10 @@ pub fn open_with(
             .ok_or_else(|| {
                 "Files may no longer use that folder. Remove it and add it again.".into()
             }),
-        CloudType::Smb => Err(NOT_YET.into()),
+        CloudType::Smb => reach
+            .smb
+            .map(Place::Other)
+            .ok_or_else(|| "SMB shares open on the phone.".into()),
     }
 }
 
@@ -617,7 +622,7 @@ mod tests {
             open(&account(CloudType::Smb, "x"), None, http, Arc::new(|| 0))
                 .err()
                 .as_deref(),
-            Some(NOT_YET)
+            Some("SMB shares open on the phone.")
         );
     }
 

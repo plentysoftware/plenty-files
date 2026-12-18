@@ -1087,6 +1087,23 @@ pub(crate) fn password(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, tex
 // ---------------------------------------------------------------- clouds
 
 /// Opens a saved cloud or share for browsing.
+/// An SMB account's address as the client reads it: the server (or a whole `smb://` address), its port, and the
+/// share (with any folder in it).
+fn smb_address(a: &files::clouds::CloudAccount) -> String {
+    let server = a
+        .address
+        .trim()
+        .trim_start_matches("smb://")
+        .trim_start_matches(r"\\");
+    let server = server.trim_end_matches(['/', '\\']);
+    let share = a.folder.trim().trim_matches(['/', '\\']);
+    if share.is_empty() {
+        return format!("smb://{server}");
+    }
+    let port = a.port_or_default();
+    format!("smb://{server}:{port}/{share}")
+}
+
 pub(crate) fn open_cloud(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
     let Some(a) = st.t().cloud(id).cloned() else {
         return;
@@ -1100,6 +1117,11 @@ pub(crate) fn open_cloud(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i
         known_key: st.t().state.host_keys.get(id).cloned(),
         tree: if a.kind == files::clouds::CloudType::Saf {
             phone.tree(&a.address)
+        } else {
+            None
+        },
+        smb: if a.kind == files::clouds::CloudType::Smb {
+            phone.smb(&smb_address(&a), &a.user, secret.as_deref().unwrap_or(""))
         } else {
             None
         },
