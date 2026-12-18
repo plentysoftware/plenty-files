@@ -238,9 +238,16 @@ impl crate::AppPhone for Android<'static> {
     }
     fn pick_file(&self, mime: &str, then: Box<dyn FnOnce(Option<Picked>) + Send>) {
         let p = self.0;
+        // photos only through Android's photo picker (Plenty Core 0.32.0), never the file picker, whose Recents shows
+        // people's own file names (the scanner's From photos)
+        let pick = if mime.starts_with("image/") {
+            plenty_shell::files::Pick::Image
+        } else {
+            plenty_shell::files::Pick::Open(mime.into())
+        };
         let _ = plenty_shell::files::pick(
             p,
-            &plenty_shell::files::Pick::Open(mime.into()),
+            &pick,
             move |got| {
                 then(got.and_then(|address| read_picked(p, &address)));
             },

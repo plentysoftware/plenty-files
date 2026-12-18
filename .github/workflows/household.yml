@@ -6,7 +6,7 @@ name: Household
 on:
   workflow_dispatch:
   push:
-    branches: [main, 'p2-*', 'p3-*']
+    branches: [main, rust, 'p2-*', 'p3-*']
 concurrency:
   group: household-${{ github.ref }}
   cancel-in-progress: true

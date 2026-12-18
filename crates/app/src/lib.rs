@@ -445,13 +445,14 @@ impl Ui {
             accent: ACCENT,
             phone_country: self.country.clone(),
             today: today(),
-            licence: "GPL-3.0".into(),
+            licence: "GPL-3.0-only".into(),
             credits: files_logic::pages::credits(),
             internet: true,
             your_data: files_logic::pages::your_data(),
             lock: (t.state.lock.on, t.state.lock.after_ms),
             online: files_logic::pages::online(),
             phone_first_day: self.first_day.get(),
+            privacy: Default::default(),
         }
     }
 }
@@ -1708,6 +1709,10 @@ fn wire_settings(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhon
                     open_colour(&win, &title, key, &palette, chosen);
                 }
             }
+            // Transfer between devices' buttons and What's stored (Plenty Core 0.32.0): Files' answers
+            Tapped::Move(m) => settings_action(&win, &mut s, phone.as_ref(), m.id()),
+            // Help and About's links (Plenty Software, Help, the privacy policy)
+            Tapped::Open(url) => phone.open_link(&url),
             Tapped::Nothing => {}
         }
         if win.get_screen() == 1 {

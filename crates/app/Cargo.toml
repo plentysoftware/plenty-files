@@ -1,11 +1,11 @@
 # Plenty Files in Rust: the screens (Slint on plenty-ui), the phone (plenty-shell) and the shell's hooks. Its own
-# workspace: it builds against Slint's screen-reader branch (the pinned download in ~/plenty/trial-deps, and in GitHub
+# workspace: it builds against Slint's screen-reader branch (from Plenty Core's one pinned source, plenty-core/tools/slint.sh; before, a download in GitHub
 # Actions), as Plenty Core's sample and the other released apps do, until those changes are released.
 [package]
 name = "plenty-files"
-version = "0.21.0"
+version = "0.22.0"
 edition = "2021"
-license = "GPL-3.0-or-later"
+license = "GPL-3.0-only"
 publish = false
 
 [lib]
@@ -28,10 +28,10 @@ plenty-audio = { path = "../../plenty-core/crates/plenty-audio" }
 # PDF page work and find (Plenty Core's lopdf pages)
 plenty-pdf = { path = "../../plenty-core/crates/plenty-pdf", features = ["pages"] }
 serde_json = { version = "1", features = ["preserve_order"] }
-slint = { path = "/home/plentydev/plenty/trial-deps/slint-a11y-a7e339888/api/rs/slint", default-features = false, features = ["std", "compat-1-2", "backend-android-activity-06", "accessibility", "renderer-femtovg"] }
+slint = { path = "../../../slint/api/rs/slint", default-features = false, features = ["std", "compat-1-2", "backend-android-activity-06", "accessibility", "renderer-femtovg"] }
 
 [build-dependencies]
-slint-build = { path = "/home/plentydev/plenty/trial-deps/slint-a11y-a7e339888/api/rs/build" }
+slint-build = { path = "../../../slint/api/rs/build" }
 plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
 
 [lints.rust]

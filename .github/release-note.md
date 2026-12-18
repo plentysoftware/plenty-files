@@ -1,17 +1,20 @@
-**Plenty Files 0.21.0 (beta)**
+**Plenty Files 0.22.0 (beta)**
 
-Plenty Files has been rebuilt from the ground up. Everything you had stays where it was: your settings, favourites, saved clouds (no passwords to type again), the bin and the safe folder.
+A fix-up release, on the same shared code as every other Plenty app. Your files, clouds, favourites, Safe folder and settings stay as they are when you update.
 
-- The same Browse, Clean, Scan and Share tabs, in the family's new look.
-- Recent files are back, beside Favourites, the safe folder and the bin.
-- Deleting goes straight to the bin, with Undo.
-- Word, Excel, PowerPoint, OpenDocument, e-books, web pages and Markdown open in Files to read, with Find.
-- PDFs open in Files: find words, reorder, turn or remove pages, add another PDF, and split one into several. Undo works until you save.
-- Songs play in Files. Videos open in your phone's player.
-- Zip, 7z, tar and other archives open in Files, and zips can have a password.
-- Phones nearby: send to and receive from Plenty Files and LocalSend on the same Wi-Fi, or by scanning the code on the other phone's Receive screen. Each sender is asked about first.
-- Browse Nextcloud, ownCloud, OpenCloud, Seafile, WebDAV, S3, SFTP, FTP and FTPS, and folders other apps share (Google Drive, OneDrive and others) through Android's picker.
-- Sync your settings with your other phone, or through a shared folder, without a server (Settings › Other ways to sync).
-- The scanner can read the words in a scan and save them beside it.
+Fixed:
 
-Still coming: network shares (SMB) and marking up PDFs (drawing, highlighting, signing).
+- **Browse** is laid out properly: three category tiles to a row, never running off the screen, and the bottom bar shows Browse when you're on Browse.
+- **Category tiles** no longer show "…" for ever when Files isn't allowed to see all your files.
+- **Find in a document** shows where each match is, and an SFTP server's key fingerprint wraps instead of being cut off.
+- **Transfer between devices** and What's stored do what they say, and Help, Plenty Software and the privacy policy in Settings open their pages.
+- Long rows no longer overlap the next one, pages no longer run under the gesture bar on small phones, and swiping over a text box no longer brings up the keyboard.
+
+Changed:
+
+- **Scan › From photos** opens Android's photo picker, so only the photo you choose is shared with Files and your file names stay private.
+
+New:
+
+- **About** shows the version of the shared Plenty code, and Privacy is the last row.
+- **Backups** keep the recycle bin.

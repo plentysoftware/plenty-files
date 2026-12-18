@@ -50,7 +50,7 @@ pub const APP: &str = "files";
 /// The app's ID.
 pub const APP_ID: &str = "org.plentysoftware.files";
 /// The version.
-pub const VERSION: &str = "0.21.0";
+pub const VERSION: &str = "0.22.0";
 
 /// A word: Files' own (0.20.4's, the handover's changes, the new ones), else Plenty Core's.
 pub fn w(key: &str) -> String {
