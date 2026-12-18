@@ -5,9 +5,9 @@ members = ["crates/files", "crates/logic"]
 exclude = ["crates/app", "plenty-core", "plenty-apps"]
 
 [workspace.package]
-version = "0.21.0"
+version = "0.22.0"
 edition = "2021"
-license = "GPL-3.0-or-later"
+license = "GPL-3.0-only"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

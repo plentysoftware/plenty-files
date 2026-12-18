@@ -266,6 +266,7 @@ fn show_browse(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
             kept::refresh_ui();
         });
     }
+    let all_files = phone.all_files();
     let cat_tiles: Vec<FCat> = browse_cats()
         .into_iter()
         .map(|c| {
@@ -314,7 +315,10 @@ fn show_browse(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
                     .find(|(x, _)| *x == cat)
                     .map(|(_, s)| files::size::words(*s as i64))
                     .unwrap_or_default(),
-                _ => "…".into(),
+                // still being counted; without All files access they're never counted, so nothing is shown (the
+                // tiles said "…" for ever)
+                _ if all_files => "…".into(),
+                _ => String::new(),
             };
             FCat {
                 name: name.into(),
