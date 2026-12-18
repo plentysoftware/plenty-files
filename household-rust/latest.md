@@ -1,133 +1,133 @@
 # household-rust: cancelled
 
-- commit: 2868e0142a6db5f101ae5a12bd3c79dcd8a41797
+- commit: 29a0dc668f159e06e99252298804659dc9ffb3e0
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50247934931
-- time: 2026-12-18T08:40:45Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50258848189
+- time: 2026-12-18T09:03:28Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:72 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:417:60 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:59 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:62 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:419:63 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:419:66 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1040:84 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1040:87 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1050:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1182:50 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1343:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Converters.kt:41:34 Condition is always 'false'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:28 'static field PROTOCOL_MSN: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:28 'static field PROTOCOL_ICQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:28 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:28 'static field PROTOCOL_GOOGLE_TALK: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:28 'static field PROTOCOL_QQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:28 'static field PROTOCOL_JABBER: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:171:66 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:40 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:64 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:68:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:253:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:266:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/FamilyContacts.kt:332:24 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:54:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ConnectPage.kt:221:37 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsFile.kt:247:25 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:489:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:574:13 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyEverything.kt:590:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyTransferActivity.kt:333:52 Condition is always 'true'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:436:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-
-> Task :plenty-apps:commons:compileDebugJavaWithJavac
-> Task :plenty-apps:commons:compressDebugJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
-> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-
-> Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:114:19 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:116:112 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:124:51 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:127:53 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/JoinQr.kt:167:18 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
-
-> Task :app:compileFossDebugJavaWithJavac
-> Task :app:compressFossDebugJavaRes
-> Task :app:mergeFossDebugJavaResource
-> Task :app:dexBuilderFossDebug
-> Task :app:mergeProjectDexFossDebug
-> Task :app:mergeLibDexFossDebug
-> Task :app:packageFossDebug
-> Task :app:createFossDebugApkListingFileRedirect
-> Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797579193292.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 2m 35s
-62 actionable tasks: 62 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+   Compiling memmap2 v0.9.12
+   Compiling android_system_properties v0.1.7
+   Compiling base16ct v0.2.0
+   Compiling parlance v0.1.2
+   Compiling linux-raw-sys v0.12.1
+   Compiling thiserror v1.0.69
+   Compiling linebender_resource_handle v0.1.1
+   Compiling minimal-lexical v0.2.1
+   Compiling khronos_api v3.1.0
+   Compiling nom v7.1.3
+   Compiling fontique v0.13.0
+   Compiling sec1 v0.7.3
+   Compiling group v0.13.0
+   Compiling resvg v0.50.0
+   Compiling icu_decimal v2.3.0
+   Compiling group v0.14.0
+   Compiling hkdf v0.12.4
+   Compiling derive_more v2.1.1
+   Compiling sha2 v0.10.9
+   Compiling signature v3.0.0
+   Compiling crypto-bigint v0.5.5
+   Compiling inout v0.1.4
+   Compiling thiserror-impl v1.0.69
+   Compiling htmlparser v0.2.1
+   Compiling regex-lite v0.1.9
+   Compiling icu_segmenter_data v2.3.0
+   Compiling untrusted v0.9.0
+   Compiling typeid v1.0.3
+   Compiling rten-base v0.28.0
+   Compiling base16ct v1.0.0
+   Compiling either v1.19.0
+   Compiling bindgen v0.73.2
+   Compiling serde v1.0.230
+   Compiling rayon v1.12.0
+   Compiling sec1 v0.8.1
+   Compiling symphonia-metadata v0.6.1
+   Compiling i-slint-common v1.20.0 (/home/runner/work/plenty-files/slint/internal/common)
+   Compiling elliptic-curve v0.13.8
+   Compiling cipher v0.4.4
+   Compiling icu_normalizer v2.3.0
+   Compiling icu_properties v2.3.0
+   Compiling xattr v1.7.0
+   Compiling cexpr v0.6.0
+   Compiling aes v0.9.4
+   Compiling hkdf v0.13.0
+   Compiling field-offset v0.3.6
+   Compiling jni-macros v0.22.5
+   Compiling serde_spanned v1.1.3
+   Compiling universal-hash v0.5.1
+   Compiling rustls-pki-types v1.16.0
+   Compiling opaque-debug v0.3.1
+   Compiling pxfm v0.2.2
+   Compiling rustc-hash v2.1.4
+   Compiling raw-window-handle v0.6.2
+   Compiling pin-project-lite v0.2.19
+   Compiling xml-rs v0.8.29
+   Compiling simd_cesu8 v1.2.1
+   Compiling moxcms v0.8.2
+   Compiling gl_generator v0.14.0
+   Compiling polyval v0.6.2
+   Compiling toml v1.2.3+spec-1.1.0
+   Compiling elliptic-curve v0.14.3
+   Compiling idna_adapter v1.2.2
+   Compiling tar v0.4.47
+   Compiling rten-parallel v0.28.0
+   Compiling lyon_geom v1.0.20
+   Compiling primefield v0.14.0
+   Compiling rfc6979 v0.4.0
+   Compiling read-fonts v0.47.0
+   Compiling snafu-derive v0.8.9
+   Compiling signature v2.2.0
+   Compiling rspolib v0.1.2
+   Compiling vcpkg v0.2.15
+   Compiling percent-encoding v2.3.2
+   Compiling futures-sink v0.3.34
+   Compiling uuid v1.29.3
+   Compiling jni v0.22.5
+   Compiling futures-core v0.3.34
+   Compiling base64 v0.22.1
+   Compiling unicode-width v0.2.3
+   Compiling accesskit v0.25.2
+   Compiling futures-channel v0.3.34
+   Compiling libsqlite3-sys v0.35.0
+   Compiling form_urlencoded v1.2.3
+   Compiling snafu v0.8.9
+   Compiling ecdsa v0.16.9
+   Compiling lyon_path v1.0.19
+   Compiling wnaf v0.14.1
+   Compiling parley_data v0.13.0
+   Compiling skia-bindings v0.157.0
+   Compiling rten-tensor v0.28.0
+   Compiling icu_segmenter v2.3.0
+   Compiling idna v1.1.0
+   Compiling ghash v0.5.1
+   Compiling image v0.25.10
+   Compiling glutin_egl_sys v0.7.1
+   Compiling primeorder v0.13.6
+   Compiling aes v0.8.4
+   Compiling skrifa v0.50.0
+   Compiling ctr v0.9.2
+   Compiling symphonia-common v0.6.1
+   Compiling ndk-sys v0.6.0+11769913
+   Compiling num_enum v0.7.6
+   Compiling rfc6979 v0.6.0
+   Compiling combine v4.6.10
+   Compiling android-activity v0.6.1
+   Compiling aead v0.5.2
+   Compiling futures-macro v0.3.34
+   Compiling const-field-offset-macro v0.2.1 (/home/runner/work/plenty-files/slint/helper_crates/const-field-offset/macro)
+   Compiling zeno v0.3.3
+   Compiling futures-task v0.3.34
+   Compiling cesu8 v1.1.0
+   Compiling anstyle v1.0.15
+   Compiling httparse v1.10.1
+   Compiling yazi v0.2.2
+   Compiling futures-io v0.3.34
+   Compiling natord v1.0.9
+   Compiling parley_emoji v0.13.0
+   Compiling hashbrown v0.14.5
+   Compiling rustls v0.23.49
 ```
