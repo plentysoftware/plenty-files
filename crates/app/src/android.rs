@@ -245,13 +245,9 @@ impl crate::AppPhone for Android<'static> {
         } else {
             plenty_shell::files::Pick::Open(mime.into())
         };
-        let _ = plenty_shell::files::pick(
-            p,
-            &pick,
-            move |got| {
-                then(got.and_then(|address| read_picked(p, &address)));
-            },
-        );
+        let _ = plenty_shell::files::pick(p, &pick, move |got| {
+            then(got.and_then(|address| read_picked(p, &address)));
+        });
     }
     fn scan_code(&self, prompt: &str, then: crate::GotText) {
         let _ = plenty_shell::files::pick(
