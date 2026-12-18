@@ -13,6 +13,7 @@
 //! - [`pages`]: Files' own Settings pages.
 //! - [`archives`]: Zip and Unzip, and looking inside other archives. [`remote`]: browsing clouds (WebDAV, S3).
 //! - [`parcels`]: Send through Plenty Connect and parcels waiting. [`docsearch`]: search inside documents.
+//! - [`pdfedit`]: marking up a PDF (drawing, highlighting, typing, signing), its form, a password, a smaller copy.
 
 #![cfg_attr(
     test,
@@ -36,6 +37,7 @@ pub mod keep;
 pub mod nearby;
 pub mod pages;
 pub mod parcels;
+pub mod pdfedit;
 pub mod phone;
 pub mod places;
 pub mod remote;

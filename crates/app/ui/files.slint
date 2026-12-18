@@ -18,6 +18,12 @@ export struct FCat { name: string, size: string, icon: image, tint: color }
 export struct FPlace { title: string, line: string, icon: image, used: float, has-used: bool, eject: bool }
 // a row with an icon, a title, a line and (on Clean) its Review button
 export struct CRow { title: string, line: string, icon: image, button: string }
+// a mark on a PDF page while it's marked up (0 a line drawn, 1 a highlight, 2 words, 3 a picture): its place and size
+// as fractions of the page, a line's path (0 to 1000 across and down) and thickness (a fraction of the page's width),
+// words' size (a fraction of the page's width); chosen: it's the one being moved
+export struct PMark { kind: int, x: float, y: float, w: float, h: float, colour: color, path: string, stroke: float, text: string, size: float, picture: image, chosen: bool }
+// a row in the PDF dialogs (Make it smaller's choices, your signatures): words, or a picture, and a Forget button
+export struct PmRow { title: string, line: string, picture: image, has-picture: bool, forget: bool }
 // a field in the sign-in form (0 words, 1 a number, 2 a row that opens, 3 a switch, 5 a note, 10 a label, 11 a password)
 export struct FField { kind: int, label: string, text: string, value: string, on: bool, line: string, problem: string, hint: string }
 
@@ -289,13 +295,14 @@ export component FilesWindow inherits PlentyWindow {
         else if (root.screen == 16) { root.rd-back(); }
         else if (root.screen == 17) { root.sc-back(); }
         else if (root.screen == 18) { root.ls-back(); }
+        else if (root.screen == 19) { root.mk-back(); }
         else { root.screen-back(); }
     }
     changed screen => { self.take-back-focus(); }
     changed tab => { self.bar-tab = self.tab == 0 ? 1 : (self.tab == 1 ? 0 : self.tab); self.take-back-focus(); }
     // 0 the tabs, 1 settings, 2 first open, 3 a folder, 5 the bin, 7 joining, 8 use Plenty Connect?, 9 blocked for
     // privacy, 10 a picture (or a PDF page), 11 a page, 13 a form, 15 the text editor, 16 the reading view, 17 the
-    // scanner, 18 a list (inside an archive, a cloud, phones nearby, parcels, people)
+    // scanner, 18 a list (inside an archive, a cloud, phones nearby, parcels, people), 19 marking up a PDF page
     in-out property <int> screen: 2;
     // two columns on a tablet or sideways (Plenty Core 0.33.0's ListDetail sizes): Browse stays on the left while a
     // folder is open on the right
@@ -303,7 +310,8 @@ export component FilesWindow inherits PlentyWindow {
     property <length> list-w: clamp(root.width * 0.38, 300px, 420px);
     property <bool> two-col: root.wide && root.screen == 3;
     callback screen-back();
-    // 0 none, 1 a choice, 5 confirm, 6 colour, 9 a QR code, 13 send once, 14 a password, 22 words, 30 sort, 31 view
+    // 0 none, 1 a choice, 5 confirm, 6 colour, 9 a QR code, 13 send once, 14 a password, 22 words, 30 sort, 31 view,
+    // 40 signing (the pad), 41 a PDF choice (Make it smaller, your signatures, leaving the marks)
     in-out property <int> dialog;
     callback dialog-back();
     in-out property <int> menu;
@@ -730,6 +738,67 @@ export component FilesWindow inherits PlentyWindow {
     callback ls-held(int);
     callback ls-action(int);
     callback ls-more();
+
+    // ---------------------------------------------------------------- marking up a PDF page (0.20.4's Draw, Highlight, Text, Sign)
+    in property <string> mk-title;
+    in property <image> mk-page;
+    in property <bool> mk-has-page;
+    // the page's height over its width
+    in property <float> mk-ratio: 1.414;
+    in property <[PMark]> mk-marks;
+    // the line being drawn, and the highlight being dragged out
+    in property <string> mk-live;
+    in property <color> mk-live-colour;
+    in property <float> mk-live-stroke;
+    in property <bool> mk-boxing;
+    in property <float> mk-bx;
+    in property <float> mk-by;
+    in property <float> mk-bw;
+    in property <float> mk-bh;
+    in property <[Tab]> mk-tools;
+    in-out property <int> mk-tool;
+    in property <[color]> mk-colours;
+    in property <int> mk-colour;
+    in property <[string]> mk-sizes;
+    in property <int> mk-size;
+    in property <string> mk-note;
+    in property <bool> mk-can-undo;
+    in property <string> mk-undo-label: "Undo";
+    in property <string> mk-done-label: "Done";
+    in property <string> mk-colour-label: "Colour";
+    in property <string> mk-page-label;
+    callback mk-back();
+    callback mk-undo();
+    callback mk-done();
+    callback mk-tool-chosen(int);
+    callback mk-colour-chosen(int);
+    callback mk-size-chosen(int);
+    // 0 down, 1 moved, 2 up, 3 cancelled; where, as fractions of the page
+    callback mk-touch(int, float, float);
+    // ---------------------------------------------------------------- signing (0.20.4's signature pad)
+    in property <string> sg-title;
+    in property <string> sg-hint;
+    in property <string> sg-path;
+    in property <color> sg-ink;
+    in property <string> sg-ink-label;
+    in property <string> sg-clear-label;
+    in property <string> sg-keep-label;
+    in-out property <bool> sg-keep: true;
+    in property <string> sg-use-label;
+    callback sg-touch(int, float, float);
+    callback sg-ink-tapped();
+    callback sg-clear-tapped();
+    // the pad's height over its width
+    callback sg-used(float);
+    // ---------------------------------------------------------------- a PDF choice (Make it smaller, your signatures)
+    in property <string> pm-title;
+    in property <string> pm-body;
+    in property <[PmRow]> pm-rows;
+    in property <string> pm-main;
+    in property <string> pm-forget-label;
+    callback pm-row(int);
+    callback pm-forget(int);
+    callback pm-main-tapped();
 
     // ---------------------------------------------------------------- the tabs
     if root.screen == 0 || root.two-col: Rectangle {
@@ -1368,6 +1437,146 @@ export component FilesWindow inherits PlentyWindow {
         }
     }
 
+    // ---------------------------------------------------------------- marking up a PDF page
+    if root.screen == 19: Rectangle {
+        background: PlentyTheme.page;
+        VerticalLayout {
+            TopBar {
+                title: root.mk-title;
+                back: true;
+                go-back => { root.mk-back(); }
+                if root.mk-can-undo: IconButton { icon: @image-url("icons/fl-undo.svg"); label: root.mk-undo-label; clicked => { root.mk-undo(); } }
+                IconButton { icon: @image-url("icons/fl-tick.svg"); label: root.mk-done-label; clicked => { root.mk-done(); } }
+            }
+            room := Rectangle {
+                vertical-stretch: 1;
+                background: PlentyTheme.text.with-alpha(0.08);
+                clip: true;
+                property <length> pw: max(10px, min(self.width - 24px, (self.height - 24px) / max(0.05, root.mk-ratio)));
+                property <length> ph: self.pw * root.mk-ratio;
+                Rectangle {
+                    x: (parent.width - room.pw) / 2;
+                    y: (parent.height - room.ph) / 2;
+                    width: room.pw;
+                    height: room.ph;
+                    background: white;
+                    drop-shadow-blur: 4px;
+                    drop-shadow-color: #00000040;
+                    accessible-role: AccessibleRole.image;
+                    accessible-label: root.mk-page-label;
+                    if root.mk-has-page: Image { source: root.mk-page; width: parent.width; height: parent.height; image-fit: fill; accessible-role: none; }
+                    for m in root.mk-marks: Rectangle {
+                        width: parent.width;
+                        height: parent.height;
+                        if m.kind == 0: Path {
+                            width: parent.width;
+                            height: parent.height;
+                            viewbox-width: 1000;
+                            viewbox-height: 1000;
+                            fit: fill;
+                            commands: m.path;
+                            stroke: m.colour;
+                            stroke-width: max(1px, m.stroke * parent.width);
+                            stroke-line-cap: round;
+                            stroke-line-join: round;
+                            fill: transparent;
+                            accessible-role: none;
+                        }
+                        if m.kind == 1: Rectangle { x: m.x * parent.width; y: m.y * parent.height; width: m.w * parent.width; height: m.h * parent.height; background: m.colour.with-alpha(0.4); }
+                        if m.kind == 2: Text { x: m.x * parent.width; y: m.y * parent.height; text: m.text; color: m.colour; font-size: max(4px, m.size * parent.width); accessible-role: none; }
+                        if m.kind == 3: Image { x: m.x * parent.width; y: m.y * parent.height; width: m.w * parent.width; height: m.h * parent.height; source: m.picture; image-fit: fill; accessible-role: none; }
+                        if m.chosen: Rectangle {
+                            x: m.x * parent.width - 4px;
+                            y: m.y * parent.height - 4px;
+                            width: m.w * parent.width + 8px;
+                            height: m.h * parent.height + 8px;
+                            border-width: 1.5px;
+                            border-color: #1E6B47;
+                        }
+                        if m.chosen && m.kind == 3: Rectangle {
+                            x: (m.x + m.w) * parent.width - 14px;
+                            y: (m.y + m.h) * parent.height - 14px;
+                            width: 28px;
+                            height: 28px;
+                            border-radius: 14px;
+                            background: #1E6B47;
+                        }
+                    }
+                    if root.mk-live != "": Path {
+                        width: parent.width;
+                        height: parent.height;
+                        viewbox-width: 1000;
+                        viewbox-height: 1000;
+                        fit: fill;
+                        commands: root.mk-live;
+                        stroke: root.mk-live-colour;
+                        stroke-width: max(1px, root.mk-live-stroke * parent.width);
+                        stroke-line-cap: round;
+                        stroke-line-join: round;
+                        fill: transparent;
+                        accessible-role: none;
+                    }
+                    if root.mk-boxing: Rectangle { x: root.mk-bx * parent.width; y: root.mk-by * parent.height; width: root.mk-bw * parent.width; height: root.mk-bh * parent.height; background: root.mk-live-colour.with-alpha(0.4); }
+                    mk-ta := TouchArea {
+                        pointer-event(e) => {
+                            if (e.kind == PointerEventKind.down) { root.mk-touch(0, self.mouse-x / self.width, self.mouse-y / self.height); }
+                            if (e.kind == PointerEventKind.up) { root.mk-touch(2, self.mouse-x / self.width, self.mouse-y / self.height); }
+                            if (e.kind == PointerEventKind.cancel) { root.mk-touch(3, 0, 0); }
+                        }
+                        moved => { root.mk-touch(1, self.mouse-x / self.width, self.mouse-y / self.height); }
+                    }
+                }
+            }
+            Rectangle {
+                background: PlentyTheme.card;
+                vertical-stretch: 0;
+                VerticalLayout {
+                    padding-left: 12px;
+                    padding-right: 12px;
+                    padding-top: 6px;
+                    spacing: 4px;
+                    if root.mk-note != "": Text { text: root.mk-note; color: PlentyTheme.quiet; font-size: 0.929rem; wrap: word-wrap; accessible-role: AccessibleRole.text; accessible-live-region: polite; }
+                    if root.mk-colours.length > 0 || root.mk-sizes.length > 0: HorizontalLayout {
+                        spacing: 10px;
+                        alignment: start;
+                        for c[i] in root.mk-colours: Rectangle {
+                            width: PlentyTheme.touch;
+                            height: PlentyTheme.touch;
+                            accessible-role: AccessibleRole.button;
+                            accessible-label: root.mk-colour-label;
+                            accessible-checkable: true;
+                            accessible-checked: root.mk-colour == i;
+                            accessible-action-default => { root.mk-colour-chosen(i); }
+                            Rectangle {
+                                width: 30px;
+                                height: 30px;
+                                border-radius: 15px;
+                                background: c;
+                                border-width: root.mk-colour == i ? 3px : 1px;
+                                border-color: root.mk-colour == i ? PlentyTheme.text : PlentyTheme.text.with-alpha(0.25);
+                            }
+                            TouchArea { clicked => { root.mk-colour-chosen(i); } }
+                        }
+                        for z[i] in root.mk-sizes: Chip { label: z; chosen: root.mk-size == i; clicked => { root.mk-size-chosen(i); } }
+                    }
+                }
+            }
+            BottomBar {
+                tabs: root.mk-tools;
+                current <=> root.mk-tool;
+                chosen(i) => { root.mk-tool-chosen(i); }
+            }
+        }
+        if root.message != "": Message {
+            text: root.message;
+            stays: root.long-messages ? 10s : 4s;
+            x: 12px;
+            width: parent.width - 24px;
+            y: parent.height - self.height - 150px - PlentyTheme.inset-bottom;
+            gone => { root.message = ""; }
+        }
+    }
+
     // a screenshot tried while the app is open (Android 14 and newer say so): asked about once
     Timer {
         interval: 1500ms;
@@ -1485,6 +1694,107 @@ export component FilesWindow inherits PlentyWindow {
             code-typed(t) => { root.colour-code-typed(t); }
         }
         main => { root.colour-use(); root.dialog = 0; }
+        cancel => { root.dialog = 0; }
+    }
+
+    // signing: 0.20.4's pad, a finger's line on white, kept for next time unless the switch is off
+    if root.dialog == 40: Rectangle {
+        background: #00000099;
+        TouchArea { }
+        Rectangle {
+            x: 24px;
+            width: parent.width - 48px;
+            y: PlentyTheme.inset-top + max(0px, (parent.height - PlentyTheme.inset-top - PlentyTheme.inset-bottom - self.height) / 2);
+            height: sig-box.preferred-height;
+            background: PlentyTheme.card;
+            border-radius: 24px * PlentyTheme.corner;
+            sig-box := VerticalLayout {
+                padding: 20px;
+                spacing: 12px;
+                Text { text: root.sg-title; color: PlentyTheme.text; font-size: 1.571rem; font-weight: 700; wrap: word-wrap; accessible-role: AccessibleRole.text; }
+                sig-pad := Rectangle {
+                    height: 200px;
+                    background: white;
+                    border-radius: 8px;
+                    clip: true;
+                    accessible-role: AccessibleRole.image;
+                    accessible-label: root.sg-hint;
+                    Rectangle { x: parent.width * 0.08; width: parent.width * 0.84; y: parent.height * 0.75; height: 1px; background: #00000033; }
+                    if root.sg-path != "": Path {
+                        width: parent.width;
+                        height: parent.height;
+                        viewbox-width: 1000;
+                        viewbox-height: 1000;
+                        fit: fill;
+                        commands: root.sg-path;
+                        stroke: root.sg-ink;
+                        stroke-width: 3.2px;
+                        stroke-line-cap: round;
+                        stroke-line-join: round;
+                        fill: transparent;
+                        accessible-role: none;
+                    }
+                    TouchArea {
+                        pointer-event(e) => {
+                            if (e.kind == PointerEventKind.down) { root.sg-touch(0, self.mouse-x / self.width, self.mouse-y / self.height); }
+                            if (e.kind == PointerEventKind.up) { root.sg-touch(2, self.mouse-x / self.width, self.mouse-y / self.height); }
+                        }
+                        moved => { root.sg-touch(1, self.mouse-x / self.width, self.mouse-y / self.height); }
+                    }
+                }
+                Text { text: root.sg-hint; color: PlentyTheme.quiet; font-size: 0.929rem; horizontal-alignment: center; wrap: word-wrap; accessible-role: none; }
+                HorizontalLayout {
+                    spacing: 8px;
+                    alignment: start;
+                    Button { label: root.sg-ink-label; clicked => { root.sg-ink-tapped(); } }
+                    Button { label: root.sg-clear-label; clicked => { root.sg-clear-tapped(); } }
+                }
+                SwitchRow { label: root.sg-keep-label; on <=> root.sg-keep; }
+                HorizontalLayout {
+                    alignment: end;
+                    spacing: 12px;
+                    Button { label: root.w-cancel; clicked => { root.dialog = 0; } }
+                    Button { label: root.sg-use-label; main: true; clicked => { root.sg-used(sig-pad.height / max(1px, sig-pad.width)); } }
+                }
+            }
+        }
+    }
+
+    if root.dialog == 41: Dialog {
+        title: root.pm-title;
+        main-label: root.pm-main;
+        cancel-label: root.w-cancel;
+        if root.pm-body != "": Text { text: root.pm-body; color: PlentyTheme.text; font-size: 1.071rem; wrap: word-wrap; }
+        for r[i] in root.pm-rows: Rectangle {
+            min-height: max(PlentyTheme.touch + 8px, pm-lay.min-height);
+            border-radius: 8px;
+            background: pm-ta.pressed ? PlentyTheme.text.with-alpha(0.06) : transparent;
+            accessible-role: AccessibleRole.button;
+            accessible-label: r.line == "" ? r.title : r.title + ", " + r.line;
+            accessible-action-default => { root.pm-row(i); }
+            pm-ta := TouchArea { clicked => { root.pm-row(i); } }
+            pm-lay := HorizontalLayout {
+                spacing: 8px;
+                padding-top: 4px;
+                padding-bottom: 4px;
+                if r.has-picture: Rectangle {
+                    horizontal-stretch: 1;
+                    height: 64px;
+                    background: white;
+                    border-radius: 8px;
+                    Image { source: r.picture; width: parent.width - 16px; height: parent.height - 8px; image-fit: contain; accessible-role: none; }
+                }
+                if !r.has-picture: VerticalLayout {
+                    horizontal-stretch: 1;
+                    alignment: center;
+                    spacing: 2px;
+                    Text { text: r.title; color: PlentyTheme.text; font-size: 1.143rem; wrap: word-wrap; accessible-role: none; }
+                    if r.line != "": Text { text: r.line; color: PlentyTheme.quiet; font-size: 0.929rem; wrap: word-wrap; accessible-role: none; }
+                }
+                if r.forget: IconButton { icon: @image-url("icons/fl-bin.svg"); label: root.pm-forget-label; tint: PlentyTheme.quiet; clicked => { root.pm-forget(i); } }
+            }
+        }
+        main => { root.pm-main-tapped(); }
         cancel => { root.dialog = 0; }
     }
 
