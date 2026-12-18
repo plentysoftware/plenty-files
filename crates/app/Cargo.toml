@@ -17,6 +17,7 @@ files = { path = "../files" }
 files-logic = { path = "../logic" }
 jiff = { version = "0.2", default-features = false, features = ["std", "tzdb-bundle-always"] }
 plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
+plenty-privacy = { path = "../../plenty-core/crates/plenty-privacy" }
 plenty-shell = { path = "../../plenty-core/crates/plenty-shell" }
 plenty-store = { path = "../../plenty-core/crates/plenty-store" }
 plenty-sync = { path = "../../plenty-core/crates/plenty-sync", features = ["http"] }
