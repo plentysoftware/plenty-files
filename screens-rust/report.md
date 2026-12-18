@@ -2,9 +2,7 @@
 
 ## Problems
 
-- normal: Settings › About was never opened
-- normal: Settings › Privacy and security was never opened
-- normal: the walk ended before Settings' last row: never reached Browsing, Clean, Scanner, Sharing, Safe folder and 10 more
+None.
 
 The app's language: en-AU.
 
@@ -12,76 +10,267 @@ The app's language: en-AU.
 
 - `001.png` normal: first open 1
 - `002.png` normal: first open 2
-- `003.png` normal: main screen
-- `004.png` normal: the Clean tab
+- `003.png` normal: Join Plenty Connect
+- `004.png` normal: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `005.png` normal: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `006.png` normal: first open 1
+- `007.png` normal: first open 2
+- `008.png` normal: main screen
+- `009.png` normal: the Clean tab
   - Clean tab: pictured
-- `005.png` normal: the Scan tab
+- `010.png` normal: the Scan tab
   - Scan tab: pictured
-- `006.png` normal: the Share tab
+- `011.png` normal: the Share tab
   - Share tab: pictured
-- `007.png` normal: Settings
-- `008.png` normal: Settings › Plenty Connect
+- `012.png` normal: Settings
+- `013.png` normal: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `009.png` normal: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `010.png` normal: Settings › Other ways to sync
+- `014.png` normal: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `015.png` normal: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `011.png` normal: Settings › Other ways to sync › Sync with another device, Off
+- `016.png` normal: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `012.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `017.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `013.png` normal: Settings › Other ways to sync › Sync through a folder, Off
+- `018.png` normal: Settings › Other ways to sync › Sync through a folder, Off
   - Sync through a folder, Off: opened Sync through a folder
   - Choose folder, None: opened another app or Android's own screen
-- `014.png` normal: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+- `019.png` normal: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
   - Lock the sync files, With the backup password: opened a dialog
-- `015.png` normal: Settings › Your data
+- `020.png` normal: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: did nothing on screen
   - Choose what to import: did nothing on screen
-- `016.png` normal: Settings › Your data › Transfer between devices
+- `021.png` normal: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `017.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `022.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: opened another app or Android's own screen
-- `018.png` normal: Settings › Your data › Transfer between devices › OK (over the page)
-  - OK: changed the page
   - Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app or Android's own screen
   - Bring in saved clouds. From a Plenty Files clouds file: opened another app or Android's own screen
   - rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app or Android's own screen
   - What's stored: did nothing on screen
-- `019.png` normal: Settings › Recycle bin
+- `023.png` normal: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `020.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
+- `024.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `021.png` normal: Settings › Recycle bin › Cancel (over the page)
+- `025.png` normal: Settings › Recycle bin › Cancel (over the page)
   - Cancel: changed the page
-- `022.png` normal: Settings › Accounts and clouds
+- `026.png` normal: Settings › Accounts and clouds
   - Accounts and clouds: opened Accounts and clouds
-- `023.png` normal: Settings › Accounts and clouds › Add a cloud or share
+- `027.png` normal: Settings › Accounts and clouds › Add a cloud or share
   - Add a cloud or share: opened Add a cloud or share
-- `024.png` normal: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+- `028.png` normal: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
   - Nextcloud: opened Nextcloud
-- `025.png` normal: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+- `029.png` normal: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
   - OpenCloud: opened OpenCloud
-- `026.png` normal: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+- `030.png` normal: Settings › Accounts and clouds › Add a cloud or share › ownCloud
   - ownCloud: opened ownCloud
-- `027.png` normal: Settings › Accounts and clouds › Add a cloud or share › Seafile
+- `031.png` normal: Settings › Accounts and clouds › Add a cloud or share › Seafile
   - Seafile: opened Seafile
-- `028.png` normal: Settings › Accounts and clouds › Add a cloud or share › SMB share
+- `032.png` normal: Settings › Accounts and clouds › Add a cloud or share › SMB share
   - SMB share: opened SMB share
-- `029.png` normal: Settings › Accounts and clouds › Add a cloud or share › SFTP
+- `033.png` normal: Settings › Accounts and clouds › Add a cloud or share › SFTP
   - SFTP: opened SFTP
-- `030.png` normal: Settings › Accounts and clouds › Add a cloud or share › FTP
+- `034.png` normal: Settings › Accounts and clouds › Add a cloud or share › FTP
   - FTP: opened FTP
-- `031.png` normal: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+- `035.png` normal: Settings › Accounts and clouds › Add a cloud or share › WebDAV
   - WebDAV: opened WebDAV
-- `032.png` normal: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+- `036.png` normal: Settings › Accounts and clouds › Add a cloud or share › S3 storage
   - S3 storage: opened S3 storage
   - A folder from another app: opened another app or Android's own screen
   - rclone import: opened another app or Android's own screen
-  - (came back to Recycle bin, not Accounts and clouds)
-  - (came back to Accounts and clouds, not Settings)
+- `037.png` normal: Settings › Browsing
+  - Browsing: opened Browsing
+- `038.png` normal: Settings › Browsing › Show hidden files (switched)
+  - Show hidden files: switched on, then back
+- `039.png` normal: Settings › Browsing › Home folder, This phone
+  - Home folder, This phone: opened This phone
+- `040.png` normal: Settings › Browsing › Home folder, This phone › Sort (over the page)
+  - Sort: opened a dialog
+- `041.png` normal: Settings › Browsing › Home folder, This phone › View (over the page)
+  - View: opened a dialog
+- `042.png` normal: Settings › Browsing › Home folder, This phone › More options (over the page)
+  - More options: opened a dialog
+- `043.png` normal: Settings › Browsing › Home folder, This phone › This phone (switched)
+  - This phone: switched (no change shown), then back
+- `044.png` normal: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
+  - Alarms, 0 items · 18 December: opened Alarms
+- `045.png` normal: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
+  - Android, 3 items · 18 December: opened Android
+- `046.png` normal: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
+  - Audiobooks, 0 items · 18 December: opened Audiobooks
+- `047.png` normal: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
+  - DCIM, 0 items · 18 December: opened DCIM
+- `048.png` normal: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
+  - Documents, 0 items · 18 December: opened Documents
+- `049.png` normal: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
+  - Download, 0 items · 18 December: opened Download
+- `050.png` normal: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
+  - Movies, 1 item · 18 December: opened Movies
+- `051.png` normal: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
+  - Use this folder: closed This phone, back to Browsing
+  - (opened This phone again to carry on)
+- `052.png` normal: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
+  - Music, 1 item · 18 December: opened Music
+- `053.png` normal: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
+  - Notifications, 0 items · 18 December: opened Notifications
+- `054.png` normal: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
+  - Pictures, 1 item · 18 December: opened Pictures
+- `055.png` normal: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
+  - Podcasts, 0 items · 18 December: opened Podcasts
+- `056.png` normal: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
+  - Recordings, 0 items · 18 December: opened Recordings
+- `057.png` normal: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+  - Ringtones, 0 items · 18 December: opened Ringtones
+- `058.png` normal: Settings › Browsing › Search inside documents (switched)
+  - Search inside documents: switched on, then back
+- `059.png` normal: Settings › Browsing › Open documents in Plenty Files (switched)
+  - Open documents in Plenty Files: switched (no change shown), then back
+  - Make Plenty Files the default: opened another app or Android's own screen
+- `060.png` normal: Settings › Clean
+  - Clean: opened Clean
+- `061.png` normal: Settings › Clean › Large file size, 100 MB (over the page)
+  - Large file size, 100 MB: opened a dialog
+- `062.png` normal: Settings › Clean › Old screenshots after, 30 days (over the page)
+  - Old screenshots after, 30 days: opened a dialog
+- `063.png` normal: Settings › Clean › Old downloads after, 90 days (over the page)
+  - Old downloads after, 90 days: opened a dialog
+- `064.png` normal: Settings › Scanner
+  - Scanner: opened Scanner
+- `065.png` normal: Settings › Scanner › Take the picture by itself (switched)
+  - Take the picture by itself: switched on, then back
+- `066.png` normal: Settings › Scanner › Look, Auto (over the page)
+  - Look, Auto: opened a dialog
+- `067.png` normal: Settings › Scanner › Save as, PDF (over the page)
+  - Save as, PDF: opened a dialog
+- `068.png` normal: Settings › Scanner › Searchable text (switched)
+  - Searchable text: switched on, then back
+- `069.png` normal: Settings › Scanner › Page size, A4 (over the page)
+  - Page size, A4: opened a dialog
+- `070.png` normal: Settings › Scanner › Save scans to, This phone › Documents › Scans
+  - Save scans to, This phone › Documents › Scans: opened This phone
+- `071.png` normal: Settings › Sharing
+  - Sharing: opened Sharing
+- `072.png` normal: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
+  - This phone's name, Google sdk_gphone64_x86_64: opened a dialog
+- `073.png` normal: Settings › Sharing › Visible to phones nearby (switched)
+  - Visible to phones nearby: switched on, then back
+- `074.png` normal: Settings › Sharing › Work with LocalSend (switched)
+  - Work with LocalSend: switched on, then back
+- `075.png` normal: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+  - Save received files to, This phone › Download › Plenty Files: opened This phone
+- `076.png` normal: Settings › Safe folder
+  - Safe folder: opened Safe folder
+- `077.png` normal: Settings › Safe folder › Open the safe folder (over the page)
+  - Open the safe folder: changed the page
+- `078.png` normal: Settings › Notifications
+  - Notifications: opened Notifications
+- `079.png` normal: Settings › Notifications › Copying and moving. How a long copy or move is going (switched)
+  - Copying and moving. How a long copy or move is going: switched (no change shown), then back
+- `080.png` normal: Settings › Notifications › Copying and moving (switched)
+  - Copying and moving: switched (no change shown), then back
+- `081.png` normal: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby (switched)
+  - File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: switched (no change shown), then back
+- `082.png` normal: Settings › Notifications › File arrived (switched)
+  - File arrived: switched (no change shown), then back
+  - Notification settings: opened another app or Android's own screen
+- `083.png` normal: Settings › Permissions
+  - Permissions: opened Permissions
+  - All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.: opened another app or Android's own screen
+  - Camera, Not allowed. For the document scanner. Only used while you're scanning.: opened another app or Android's own screen
+  - Notifications, Allowed. Shows how a long copy or move is going.: opened another app or Android's own screen
+  - App permissions: opened another app or Android's own screen
+- `084.png` normal: Settings › Make it yours
+  - Make it yours: opened Make it yours
+- `085.png` normal: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+  - App colour: did nothing on screen
+- `086.png` normal: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `087.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `088.png` normal: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `089.png` normal: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `090.png` normal: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `091.png` normal: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `092.png` normal: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `093.png` normal: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `094.png` normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `095.png` normal: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `096.png` normal: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `097.png` normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `098.png` normal: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `099.png` normal: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `100.png` normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `101.png` normal: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `102.png` normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `103.png` normal: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `104.png` normal: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `105.png` normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `106.png` normal: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: opened another app or Android's own screen
+- `107.png` normal: Settings › Language and region
+  - Language and region: opened Language and region
+- `108.png` normal: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `109.png` normal: Settings › Language and region › Region, As the phone: Australia (a list of 9)
+  - Region, As the phone: Australia: opened a list of 9 choices
+- `110.png` normal: Settings › Language and region › Format
+  - Format: opened Format
+- `111.png` normal: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `112.png` normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `113.png` normal: Settings › Language and region › Format › Currency, Region default: AUD (a list of 9)
+  - Currency, Region default: AUD: opened a list of 9 choices
+- `114.png` normal: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `115.png` normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `116.png` normal: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (a list of 9)
+  - Date format, Region default: 18/12/2026: opened a list of 9 choices
+- `117.png` normal: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `118.png` normal: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `119.png` normal: Settings › Format
+  - Format: opened Format
+  - Privacy and security: did nothing on screen
+- `120.png` normal: Settings › Help (over the page)
+  - Help: opened a dialog
+- `121.png` normal: Settings › About
+  - About: opened About
+- `122.png` normal: Settings › About › App version, 0.22.0 (over the page)
+  - App version, 0.22.0: changed the page
+- `123.png` normal: Settings › About › Core version, 0.33.0 (over the page)
+  - Core version, 0.33.0: changed the page
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: did nothing on screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: did nothing on screen
