@@ -1,72 +1,48 @@
 # screens-rust: failure
 
-- commit: 2868e0142a6db5f101ae5a12bd3c79dcd8a41797
+- commit: d49b1e7e7b56c054c2b181469887c44200ff4764
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50247934231
-- time: 2026-12-18T08:21:45Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50382215956
+- time: 2026-12-18T20:49:27Z
 
 ## Errors
 ```
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:packageDebug' (registered by plugin 'com.android.internal.application').
+> Multiple task action failures occurred:
+   > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+   > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+   > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
 ```
 ## End of the log
 ```
-     Copying libraries to /home/runner/work/plenty-files/plenty-files/crates/app/jniLibs
-plenty-ocr models ready in android/app/src/main/assets
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-Daemon will be stopped at the end of the build 
-> Task :app:preBuild UP-TO-DATE
-> Task :app:preDebugBuild UP-TO-DATE
-> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:generateDebugResources
-> Task :app:packageDebugResources
-> Task :shell:preBuild UP-TO-DATE
-> Task :shell:preDebugBuild UP-TO-DATE
-> Task :shell:processDebugNavigationResources
-> Task :app:processDebugNavigationResources
-> Task :shell:generateDebugResources
-> Task :shell:packageDebugResources
-> Task :shell:javaPreCompileDebug
-> Task :app:generateDebugAssets UP-TO-DATE
-> Task :shell:generateDebugAssets UP-TO-DATE
-> Task :app:javaPreCompileDebug
-> Task :app:parseDebugLocalResources
-> Task :shell:parseDebugLocalResources
-> Task :shell:mergeDebugAssets
-> Task :app:generateDebugRFile
-> Task :shell:generateDebugRFile
-> Task :app:mergeDebugAssets
-> Task :shell:compileDebugKotlin NO-SOURCE
-
-> Task :shell:compileDebugJavaWithJavac
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :shell:bundleLibCompileToJarDebug
-> Task :app:compressDebugAssets
 > Task :app:generateDebugGlobalSynthetics
-> Task :app:compileDebugKotlin NO-SOURCE
-> Task :app:compileDebugJavaWithJavac
 > Task :app:compressDebugJavaRes NO-SOURCE
 > Task :shell:compressDebugJavaRes NO-SOURCE
+> Task :shell-smb:compressDebugJavaRes NO-SOURCE
 > Task :app:mergeDebugJavaResource
 > Task :app:desugarDebugFileDependencies
 > Task :app:checkDebugDuplicateClasses
+> Task :shell-smb:bundleLibRuntimeToDirDebug
 > Task :shell:bundleLibRuntimeToDirDebug
 > Task :shell:writeDebugAarMetadata
-> Task :app:mapDebugSourceSetPaths
+> Task :shell-smb:writeDebugAarMetadata
 > Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
 > Task :app:compileDebugNavigationResources
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
 > Task :shell:extractDeepLinksDebug
-> Task :app:mergeDebugResources
-> Task :shell:mapDebugSourceSetPaths
 
 > Task :shell:processDebugManifest
-/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
-	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
+/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:108:9-109:96 Warning:
+	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:108 to replace other declarations but no other declaration present
 
-> Task :shell:compileDebugLibraryResources
+> Task :shell-smb:extractDeepLinksDebug
+> Task :shell-smb:processDebugManifest
+> Task :app:mergeDebugResources
 
 > Task :app:processDebugMainManifest
 /home/runner/work/plenty-files/plenty-files/android/app/src/main/AndroidManifest.xml:25:37-70 Warning:
@@ -78,47 +54,81 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
 > Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :shell:mapDebugSourceSetPaths
+> Task :shell-smb:mapDebugSourceSetPaths
+> Task :shell:compileDebugLibraryResources
+> Task :shell-smb:compileDebugLibraryResources
+> Task :app:mergeLibDexDebug
 > Task :app:mergeDebugJniLibFolders
 > Task :shell:mergeDebugJniLibFolders
-> Task :app:processDebugManifestForPackage
-> Task :app:mergeLibDexDebug
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :shell-smb:mergeDebugJniLibFolders
+> Task :shell-smb:mergeDebugNativeLibs NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:processDebugResources
-> Task :app:mergeExtDexDebug
+> Task :shell-smb:copyDebugJniLibsProjectOnly
 > Task :app:validateSigningDebug
-> Task :app:dexBuilderDebug
-> Task :app:mergeProjectDexDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
 > Task :shell:checkDebugAarMetadata
 > Task :shell:stripDebugDebugSymbols NO-SOURCE
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :app:mergeDebugNativeLibs
-> Task :shell:extractDebugAnnotations
-> Task :shell:extractDeepLinksForAarDebug
-> Task :shell:mergeDebugGeneratedProguardFiles
-> Task :shell:mergeDebugConsumerProguardFiles
-> Task :shell:prepareDebugArtProfile
-> Task :shell:prepareLintJarForPublish
+> Task :shell:copyDebugJniLibsProjectAndLocalJars
+> Task :app:processDebugResources
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libocrs.so, libplenty_files.so, librten.so, libsevenz_rust2.so. Run with --info option to learn more.
 
+> Task :app:mergeExtDexDebug
+> Task :shell:extractDebugAnnotations
+> Task :app:dexBuilderDebug
+> Task :shell:extractDeepLinksForAarDebug
+> Task :app:mergeProjectDexDebug
+> Task :shell:mergeDebugGeneratedProguardFiles
+> Task :shell:mergeDebugConsumerProguardFiles
+> Task :shell:prepareDebugArtProfile
 > Task :shell:mergeDebugJavaResource
+> Task :shell-smb:checkDebugAarMetadata
+> Task :shell:prepareLintJarForPublish
 > Task :shell:syncDebugLibJars
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
+> Task :shell-smb:stripDebugDebugSymbols NO-SOURCE
+> Task :shell-smb:extractDebugAnnotations
+> Task :shell-smb:extractDeepLinksForAarDebug
+> Task :shell-smb:mergeDebugGeneratedProguardFiles
+> Task :shell-smb:mergeDebugConsumerProguardFiles
+> Task :shell-smb:prepareDebugArtProfile
+> Task :shell-smb:prepareLintJarForPublish
+> Task :shell-smb:copyDebugJniLibsProjectAndLocalJars
+> Task :shell-smb:mergeDebugJavaResource
+> Task :shell-smb:syncDebugLibJars
+> Task :shell-smb:bundleDebugAar
+> Task :shell-smb:assembleDebug
 
 > Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
 There are no .so files available to package in the APK for armeabi-v7a.
+There are no .so files available to package in the APK for arm64-v8a.
 
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797579012422.json
+> Task :app:packageDebug FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797626880512.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:packageDebug' (registered by plugin 'com.android.internal.application').
+> Multiple task action failures occurred:
+   > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+   > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+   > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -126,8 +136,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 53s
-63 actionable tasks: 63 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-32 screenshots, 3 problems: out/report.md
+BUILD FAILED in 45s
+90 actionable tasks: 90 executed
 ```
