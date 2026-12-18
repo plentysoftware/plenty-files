@@ -17,6 +17,7 @@ Changed:
 New:
 
 - **SMB shares** (a Windows or NAS folder on your network) open in Files: browse, open, upload, make folders, rename and delete.
+- **Marking up PDFs**, as before the rewrite: draw, highlight, type and sign on a page, fill in a PDF's form, make it smaller, put a password on it (or take one off), save its pages as pictures and print it. Your signatures from before are still there. A PDF with a password asks for it and opens.
 - **Privacy and security**: offline mode (nothing leaves the phone), a proxy or Tor for outside services, and What this app sent (every outside address this month, how often and when). **About** says whether this is Plenty Software's own build (Is this app genuine?).
 - **Privacy and security**: Share privately (on to start) takes the location and hidden details out of what you share, and plain file names send "photo-1.jpg" rather than the file's own name.
 - **About** shows the version of the shared Plenty code, and Privacy is the last row.

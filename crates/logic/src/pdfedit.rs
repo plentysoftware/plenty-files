@@ -384,7 +384,7 @@ pub fn western(text: &str) -> bool {
 /// The font typed words are written in.
 enum Font<'f> {
     Helvetica,
-    Carried(ObjectId, ttf_parser::Face<'f>),
+    Carried(ObjectId, Box<ttf_parser::Face<'f>>),
 }
 
 impl Font<'_> {
@@ -442,7 +442,7 @@ fn font_for<'f>(doc: &mut Document, words: &[&str], phone: Option<&'f [u8]>) -> 
         return Font::Helvetica;
     };
     match carried(doc, &face, data) {
-        Some(id) => Font::Carried(id, face),
+        Some(id) => Font::Carried(id, Box::new(face)),
         None => Font::Helvetica,
     }
 }
