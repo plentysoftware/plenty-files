@@ -1,8 +1,39 @@
 # Plenty Files: status
 
+## Alignment round (18 Dec): 0.22.0 ready on `rust` (not released)
+
+**0.22.0 ready:** on Plenty Core 0.32.0 (Core `main` 43bf3ad), `VERSION_CODE` 24, release note `.github/release-note.md`. Runs on `rust`: Build 50247934282 green at 2868e01. Screens 50247934231 ended every walk at Accounts and clouds: Back from the recycle bin showed Settings but kept the bin as where it was, so Back from Add a cloud or share came to the bin; fixed at 29a0dc6 (runs not seen yet). **Paused (18 Dec, the laptop's drive at 58°C).** Screens then needs Core v0.32.0 with the screens check's dialog fix (Plenty Clock's STATUS)..
+
+- **Core 0.32.0 (from 0.25.0):** Transfer between devices' buttons and What's stored through `Tapped::Move` (Files answered each in `more.rs`); Help, Plenty Software and the privacy policy through `Tapped::Open`; the scanner's From photos through Android's photo picker (`Pick::Image`), never the file picker; licence `GPL-3.0-only`; Slint from `plenty-core/tools/slint.sh` (Build, Release, Screens, `tools/build-rust.sh`); Household on `rust` too; Screens with 180 minutes a screen. With it, Core's walk carries on after Android's picker comes back (the walks ended at Accounts and clouds; alignment 2). With the move come Plenty Core's fixes for every app: About shows the Core version and Privacy is last; wrapped rows no longer drawn over the next; scrolling shared pages keep clear of the gesture bar; tap to type (a swipe over a text box no longer opens the keyboard); first open's buttons scroll with the words at large text; bottom-bar labels keep their room; the screens walk reaches Settings' end and reports one that stops early.
+- **Browse's category tiles** show nothing for their size without All files access (they said "…" for ever; finding 3). With access, "…" while they're counted, as before.
+
+### Feature parity (0.22.0)
+
+Against 0.20.4 (Fossify File Manager) and everything agreed since (part A's passes and part B below).
+
+- [x] Browse (categories, favourites, recent files, the Safe folder, the bin), folders, search (inside documents too); copy, move, rename, delete with Undo; root (Advanced)
+- [x] Archives: zip and unzip, 7z, tar, gz, bz2, xz, zst, AES-256 zips with a password
+- [x] Clouds: Nextcloud, OpenCloud, ownCloud, Seafile, WebDAV, S3, SFTP (Check this server), FTP and FTPS, another app's folder, rclone import
+- [x] The reading view (text, Markdown, Word, Excel, PowerPoint, OpenDocument, EPUB, RTF, CSV, web pages) with find; PDF pages and PDF tools; songs and videos
+- [x] The scanner into PDF, JPEG or PNG with the words as text; Clean
+- [x] Phones nearby (LocalSend), Send through Plenty Connect, Waiting for you, QR sending; choosing files for another app; files shared into Files
+- [x] Plenty Connect, Sync with another device and through a folder; Your data, Backups, Transfer between devices; App lock
+- [ ] **SMB shares:** one SMB client in Plenty Core for Files and Music (family answer 81): Core.
+- [ ] **PDF marking up** (PDFium, family answer 48): held until reading, find and pages are checked on the Pixel.
+- [ ] **Progress notifications for long copies:** not built in this round.
+
+### Left, and why
+
+- The three above.
+- The full-screen All files request after Start fresh (finding 2) is how Files starts: it can't show files without it; Not now goes on.
+- "Add a cloud or share" lists 15 kinds with no search (finding 5): a design question for the phone round.
+- The Kotlin `app/` stays while `walkthrough.yml` opens 0.20.4's viewers by activity (alignment 5).
+- Join with the camera denied (finding 1): Core 0.33.0's flow.
+- Open question for Declan (alignment 3): a file chosen for another app, Share into Files and Move/Copy open at the phone's top folder; suggested: the Home folder setting.
+
 > **For Plenty Gallery's helper (16 Dec):** the shell's reply piece is Plenty Core `files-core` commits **6961c35** and **de8ebd2** (its tests' clippy): `crates/plenty-shell/src/reply.rs`, `PlentyReply.java`, a row in `docs/SHELL.md`; self-contained (6961c35 also carries `plenty_sync::parcels` copied unchanged from `gallery-core` 7053741). API: `reply::asked(phone) -> Option<Asked>` (`question`: Choose, Make or Ringtone; `types`, `multiple`, `title`; `Asked::takes(mime)`, `Asked::new_file_type()`), `reply::give(phone, &paths, mime, write) -> bool` (one or more files back through `PlentyFiles`, then the app closes), `reply::cancel(phone)`. Cherry-pick both, or copy those three files. The manifest's `<intent-filter>`s are the app's (see Files' `android/app/src/main/AndroidManifest.xml`).
 
-## Alignment round (18 Dec, on `rust`, goes out with 0.22.0)
+## Alignment round, first pass (18 Dec)
 
 - Browse: three category tiles to a row, each a third of the row (hidden tiles took the row's spacing, so the tiles stepped like stairs and ran off the edge, their names cut to "Do…"); the bottom bar's pill is on Browse when Browse shows (the bar reads Clean, Browse, Scan, Share, the pages count Browse as 0). Commits 7beb602, 2facace, fd7f207 and 1bfe76a (rows never wider than the screen, a tile as tall as its words); last runs Build 50096263663 and Screens 50096263848 green, the pictures show three tiles to a row at normal and large text (a short last row's two tiles come out a little wider than a third). Long names are cut on a small phone ("Downlo…", "Docume…"). Check Browse on the Pixel at the next phone check.
 
