@@ -1,133 +1,133 @@
-# screens-rust-large-text: cancelled
+# screens-rust-large-text: success
 
-- commit: cbb32aa3f6ea196d5da2fc085c4a2b9d36bd1cb8
+- commit: 367312c2cde4226773502cbf7cebf08a305fffa5
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50262264005
-- time: 2026-12-18T09:22:32Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50388676054
+- time: 2026-12-18T23:20:35Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-    Finished `release` profile [optimized] target(s) in 2m 32s
-     Copying libraries to /home/runner/work/plenty-files/plenty-files/crates/app/jniLibs
-plenty-ocr models ready in android/app/src/main/assets
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-Daemon will be stopped at the end of the build 
-> Task :app:preBuild UP-TO-DATE
-> Task :app:preDebugBuild UP-TO-DATE
-> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:generateDebugResources
-> Task :app:packageDebugResources
-> Task :shell:preBuild UP-TO-DATE
-> Task :shell:preDebugBuild UP-TO-DATE
-> Task :shell:processDebugNavigationResources
-> Task :app:processDebugNavigationResources
-> Task :shell:generateDebugResources
-> Task :shell:packageDebugResources
-> Task :shell:javaPreCompileDebug
-> Task :app:generateDebugAssets UP-TO-DATE
-> Task :app:javaPreCompileDebug
-> Task :shell:generateDebugAssets UP-TO-DATE
-> Task :shell:parseDebugLocalResources
-> Task :app:parseDebugLocalResources
-> Task :shell:mergeDebugAssets
-> Task :shell:generateDebugRFile
-> Task :app:generateDebugRFile
-> Task :app:mergeDebugAssets
-> Task :shell:compileDebugKotlin NO-SOURCE
-
-> Task :shell:compileDebugJavaWithJavac
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :shell:bundleLibCompileToJarDebug
-> Task :app:compressDebugAssets
-> Task :app:generateDebugGlobalSynthetics
-> Task :app:compileDebugKotlin NO-SOURCE
-> Task :app:compileDebugJavaWithJavac
-> Task :app:compressDebugJavaRes NO-SOURCE
-> Task :shell:compressDebugJavaRes NO-SOURCE
-> Task :app:mergeDebugJavaResource
-> Task :app:desugarDebugFileDependencies
-> Task :app:checkDebugDuplicateClasses
-> Task :shell:writeDebugAarMetadata
-> Task :shell:bundleLibRuntimeToDirDebug
-> Task :app:checkDebugAarMetadata
-> Task :app:mapDebugSourceSetPaths
-> Task :app:compileDebugNavigationResources
-> Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug
-> Task :shell:extractDeepLinksDebug
-
-> Task :shell:processDebugManifest
-/home/runner/work/plenty-files/plenty-files/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
-	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
-
-> Task :app:mergeDebugResources
-
-> Task :app:processDebugMainManifest
-/home/runner/work/plenty-files/plenty-files/android/app/src/main/AndroidManifest.xml:25:37-70 Warning:
-	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
-The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
-/home/runner/work/plenty-files/plenty-files/android/app/src/debug/AndroidManifest.xml Warning:
-	uses-permission#android.permission.USE_FINGERPRINT was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
-/home/runner/work/plenty-files/plenty-files/android/app/src/debug/AndroidManifest.xml Warning:
-	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
-
-> Task :app:processDebugManifest
-> Task :shell:mapDebugSourceSetPaths
-> Task :app:processDebugManifestForPackage
-> Task :shell:compileDebugLibraryResources
-> Task :app:mergeLibDexDebug
-> Task :app:mergeDebugJniLibFolders
-> Task :shell:mergeDebugJniLibFolders
-> Task :shell:mergeDebugNativeLibs NO-SOURCE
-> Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:processDebugResources
-> Task :app:validateSigningDebug
-> Task :app:dexBuilderDebug
-> Task :app:mergeProjectDexDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
-> Task :shell:checkDebugAarMetadata
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
-> Task :app:mergeDebugNativeLibs
-> Task :app:mergeExtDexDebug
-> Task :shell:extractDebugAnnotations
-> Task :shell:extractDeepLinksForAarDebug
-> Task :shell:mergeDebugGeneratedProguardFiles
-> Task :shell:mergeDebugConsumerProguardFiles
-> Task :shell:prepareDebugArtProfile
-> Task :shell:prepareLintJarForPublish
-> Task :shell:mergeDebugJavaResource
-
-> Task :app:stripDebugDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libocrs.so, libplenty_files.so, librten.so, libsevenz_rust2.so. Run with --info option to learn more.
-
-> Task :shell:syncDebugLibJars
-> Task :shell:bundleDebugAar
-> Task :shell:assembleDebug
-
-> Task :app:packageDebug
-There are no .so files available to package in the APK for armeabi-v7a.
-There are no .so files available to package in the APK for arm64-v8a.
-
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797584756896.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 43s
-63 actionable tasks: 63 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+walk: large-text: Settings › Your data › Transfer between devices › Send to a device nearby
+walk: large-text: Settings › Your data › Transfer between devices › From a file
+walk: large-text: Settings › Your data › Saved clouds as a file. Names, addresses and usernames, never passwords
+walk: large-text: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
+walk: large-text: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
+walk: large-text: Settings › Your data › What's stored
+walk: large-text: Settings › Recycle bin
+walk: large-text: Settings › Recycle bin › Use the recycle bin
+walk: large-text: Settings › Recycle bin › Cancel
+walk: large-text: Settings › Accounts and clouds
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › Seafile
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › SMB share
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › SFTP
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › FTP
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › A folder from another app
+walk: large-text: Settings › Accounts and clouds › Add a cloud or share › rclone import
+walk: large-text: Settings › Browsing
+walk: large-text: Settings › Browsing › Show hidden files
+walk: large-text: Settings › Browsing › Home folder, This phone
+walk: large-text: Settings › Browsing › Home folder, This phone › Sort
+walk: large-text: Settings › Browsing › Home folder, This phone › View
+walk: large-text: Settings › Browsing › Home folder, This phone › More options
+walk: large-text: Settings › Browsing › Home folder, This phone › This phone
+walk: large-text: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Use this folder
+walk: large-text: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+walk: large-text: Settings › Browsing › Search inside documents
+walk: large-text: Settings › Browsing › Open documents in Plenty Files
+walk: large-text: Settings › Browsing › Make Plenty Files the default
+walk: large-text: Settings › Clean
+walk: large-text: Settings › Scanner
+walk: large-text: Settings › Scanner › Take the picture by itself
+walk: large-text: Settings › Scanner › Look, Auto
+walk: large-text: Settings › Scanner › Save as, PDF
+walk: large-text: Settings › Scanner › Searchable text
+walk: large-text: Settings › Scanner › Page size, A4
+walk: large-text: Settings › Scanner › Save scans to, This phone › Documents › Scans
+walk: large-text: Settings › Sharing
+walk: large-text: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64
+walk: large-text: Settings › Sharing › Visible to phones nearby
+walk: large-text: Settings › Sharing › Work with LocalSend
+walk: large-text: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+walk: large-text: Settings › Safe folder
+walk: large-text: Settings › Safe folder › Open the safe folder
+walk: large-text: Settings › Notifications
+walk: large-text: Settings › Notifications › Copying and moving. How a long copy or move is going
+walk: large-text: Settings › Notifications › Copying and moving
+walk: large-text: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby
+walk: large-text: Settings › Notifications › File arrived
+walk: large-text: Settings › Notifications › Notification settings
+walk: large-text: Settings › Permissions
+walk: large-text: Settings › Permissions › All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.
+walk: large-text: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
+walk: large-text: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
+walk: large-text: Settings › Permissions › App permissions
+walk: large-text: Settings › Make it yours
+walk: large-text: Settings › Accessibility
+walk: large-text: Settings › Accessibility › Text size, Normal
+walk: large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: large-text: Settings › Accessibility › Bold text
+walk: large-text: Settings › Accessibility › High contrast
+walk: large-text: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: large-text: Settings › Accessibility › Easier reading spacing
+walk: large-text: Settings › Accessibility › Show ticks on switches
+walk: large-text: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: large-text: Settings › Accessibility › Bigger buttons
+walk: large-text: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: large-text: Settings › Accessibility › No swiping
+walk: large-text: Settings › Accessibility › Less motion
+walk: large-text: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: large-text: Settings › Accessibility › Messages stay longer
+walk: large-text: Settings › Accessibility › Phone's accessibility settings
+walk: large-text: Settings › Language and region
+walk: large-text: Settings › Language and region › Language, English
+walk: large-text: Settings › Language and region › Region, As the phone: Australia
+walk: large-text: Settings › Language and region › Format
+walk: large-text: Settings › Language and region › Format › Units, Region default: Metric
+walk: large-text: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: large-text: Settings › Language and region › Format › Currency, Region default: AUD
+walk: large-text: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: large-text: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: large-text: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: large-text: Settings › Language and region › Format › First day of the week, Region default: Monday
+walk: large-text: Settings › Format
+walk: large-text: Settings › Privacy and security
+walk: large-text: Settings › Privacy and security › App lock, Off
+walk: large-text: Settings › Privacy and security › Hide from screenshots
+walk: large-text: Settings › Privacy and security › Offline mode
+walk: large-text: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: large-text: Settings › Privacy and security › What this app sent. Nothing this month
+walk: large-text: Settings › Privacy and security › Share privately
+walk: large-text: Settings › Privacy and security › Plain file names
+walk: large-text: Settings › Help
+walk: large-text: Settings › About
+walk: large-text: Settings › About › App version, 0.22.0
+walk: large-text: Settings › About › Core version, 0.33.0
+walk: large-text: Settings › About › Made by, Plenty Software
+walk: large-text: Settings › About › What's new
+walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: large-text: Settings › About › Privacy
+walk: large-text: Settings › Plenty Software
+119 screenshots, 0 problems: out/report.md
 ```
