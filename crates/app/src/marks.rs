@@ -1394,12 +1394,12 @@ pub(crate) fn password(
     true
 }
 
-/// A PDF Android couldn't open: when it's locked with a password, asks for it (true: it asked).
-pub(crate) fn opened_locked(win: &FilesWindow, st: &mut Ui, path: &str) -> bool {
-    let Ok(b) = std::fs::read(path) else {
-        return false;
-    };
-    if !pe::needs_password(&b) {
+/// A PDF Android couldn't open (`problem` is what it said): when it's locked with a password, asks for it (true:
+/// it asked).
+pub(crate) fn opened_locked(win: &FilesWindow, st: &mut Ui, path: &str, problem: &str) -> bool {
+    let locked = problem == plenty_shell::pdf::Problem::Locked.words()
+        || std::fs::read(path).is_ok_and(|b| pe::needs_password(&b));
+    if !locked {
         return false;
     }
     st.pm.locked = Some(path.to_string());

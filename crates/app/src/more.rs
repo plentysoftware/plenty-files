@@ -681,7 +681,7 @@ fn open_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, path: &str) ->
         Ok(_) => false,
         Err(e) => {
             // locked with a password: asked for (0.20.4's Locked PDF), then opened unlocked
-            if !crate::marks::opened_locked(win, st, path) {
+            if !crate::marks::opened_locked(win, st, path, &e) {
                 say(win, Some(e));
             }
             true
