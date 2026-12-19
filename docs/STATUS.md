@@ -1,8 +1,33 @@
 # Plenty Files: status
 
+## PDF marking up (`pdf-edit`, 19 Dec): built, merged into `rust`
+
+**Green on `pdf-edit` 8ff37a8 (19 Dec):** Build 50418466297, Screens 50421135372 (all six screens; re-run once after Maven Central's 429), Household 50421139244 (debug and release). Merged into `rust` with a merge commit; `rust`'s own checks run on the merge.
+
+On branch `pdf-edit` (from `rust` 16ae641), pull request #1 into `rust`, merged once green. Everything 0.20.4's PDF screens did (`app/src/main/kotlin/…/pdf/`), with its words:
+
+| 0.20.4 | How it's built now |
+|---|---|
+| Draw | `marks.rs`: one page full screen (screen 19); the line follows the finger (Slint `Path`), 4 inks, Thin/Medium/Thick; written into the page as a PDF line (`files_logic::pdfedit::draw_marks`, lopdf) |
+| Highlight | dragged across; 4 highlighters; written as a see-through box (40%, Multiply), as PDFBox did |
+| Text | tap where the words go, type them (the words dialog), Small/Medium/Large and the inks; drag to move, tap to change or remove; Helvetica when it has every letter, else the phone's Roboto carried in the PDF (once, with its letters so they can be found) |
+| Sign | tap where it goes: your signatures (pictures) or New signature: a pad (dialog 40), Black ink/Blue ink, Clear, Keep it for next time (only on this phone, 0.20.4's `files/signatures/*.png`, so 0.20.4's kept signatures still show); drag to move, the dot to resize; forget one from the list |
+| Undo, Done, leaving | Undo takes back the last mark; Done writes them as a new working copy (Undo in Tools has it); Back with marks asks Keep what I added / Throw away changes |
+| Fill in | the PDF's form (`pdfedit::fields`, `fill`): words, switches, choices (a menu of its options), Lock the answers in (flattened: each box's look drawn on the page, the form taken away); each answer gets its own look, so it shows in every reader; no form: Add text instead |
+| Make it smaller | Smaller (150 dpi, JPEG 72) or Smallest (110 dpi, JPEG 55): every page drawn by Android's renderer, kept as JPEG, made into "Name (smaller).pdf" beside it (`pdfedit::from_pictures`); "already about as small as it can be" when it isn't smaller |
+| Password | typed twice, at least 4 characters; AES-256 (lopdf, the same password to open and change it) when the PDF is saved or shared; Take the password off. A locked PDF asks for its password (Locked PDF), opens unlocked as the working copy and is locked again when saved or shared |
+| Save pages as pictures | each page a PNG at 150 dpi in a new folder "Name pages" |
+| Print | Android's print screen through Plenty Core's `plenty_shell::print` (nothing missing in Core) |
+| Share, Open in another app | a changed or locked PDF goes out as a copy with the file's own name, its password back on |
+
+Help has five new questions (marking up, signing, forms, the More tools, saving). Tests: `pdfedit` (password on and off, wrong password, marks on a turned page, a form read, filled and locked in, a smaller copy, signatures kept newest first) and `marks.rs` (paths, simplifying a line, finding words under a finger).
+
+Not as 0.20.4: words are typed on one line (the words dialog has one line; 0.20.4's box took several); the page can't be pinched bigger while marking it up (one finger draws; Slint's touch area has no pinch here); text dragged near a turned page's edge may sit a little differently than on screen.
+
+
 ## Alignment round (18 Dec): 0.22.0 ready on `rust` (not released)
 
-**0.22.0 ready:** on Plenty Core v0.33.0 (the submodule at the tag, b75dbcd), `VERSION_CODE` 24, release note `.github/release-note.md`. **All green on `rust` e18dbad (19 Dec):** Build 50409762502, Screens 50409762389 (all six screens), Household 50409762790 (debug and release). 367312c added `android/gradle.properties` (Gradle 4 GB): Files had none, so with `-p android` packaging and R8 ran on Gradle's 512 MB default and failed. e18dbad shortened Settings › Plenty Connect's note so Join Plenty Connect shows on a small phone. **Not released yet: it waits for the PDF marking-up branch `pdf-edit` to be merged into `rust` and green.**
+**0.22.0 ready:** on Plenty Core v0.33.0 (the submodule at the tag, b75dbcd), `VERSION_CODE` 24, release note `.github/release-note.md`. **All green on `rust` e18dbad (19 Dec):** Build 50409762502, Screens 50409762389 (all six screens), Household 50409762790 (debug and release). 367312c added `android/gradle.properties` (Gradle 4 GB): Files had none, so with `-p android` packaging and R8 ran on Gradle's 512 MB default and failed. e18dbad shortened Settings › Plenty Connect's note so Join Plenty Connect shows on a small phone. **PDF marking up (`pdf-edit`) merged into `rust` (19 Dec); `rust`'s Build, Screens and Household run again on the merge before release.**
 
 - **Core 0.32.0 (from 0.25.0):** Transfer between devices' buttons and What's stored through `Tapped::Move` (Files answered each in `more.rs`); Help, Plenty Software and the privacy policy through `Tapped::Open`; the scanner's From photos through Android's photo picker (`Pick::Image`), never the file picker; licence `GPL-3.0-only`; Slint from `plenty-core/tools/slint.sh` (Build, Release, Screens, `tools/build-rust.sh`); Household on `rust` too; Screens with 180 minutes a screen. With it, Core's walk carries on after Android's picker comes back (the walks ended at Accounts and clouds; alignment 2). With the move come Plenty Core's fixes for every app: About shows the Core version and Privacy is last; wrapped rows no longer drawn over the next; scrolling shared pages keep clear of the gesture bar; tap to type (a swipe over a text box no longer opens the keyboard); first open's buttons scroll with the words at large text; bottom-bar labels keep their room; the screens walk reaches Settings' end and reports one that stops early.
 - **Browse's category tiles** show nothing for their size without All files access (they said "…" for ever; finding 3). With access, "…" while they're counted, as before.
@@ -19,7 +44,7 @@ Against 0.20.4 (Fossify File Manager) and everything agreed since (part A's pass
 - [x] Phones nearby (LocalSend), Send through Plenty Connect, Waiting for you, QR sending; choosing files for another app; files shared into Files
 - [x] Plenty Connect, Sync with another device and through a folder; Your data, Backups, Transfer between devices; App lock
 - [ ] **SMB shares:** one SMB client in Plenty Core for Files and Music (family answer 81): Core.
-- [ ] **PDF marking up** (PDFium, family answer 48): held until reading, find and pages are checked on the Pixel.
+- [x] **PDF marking up**: Draw, Highlight, Text, Sign, Fill in, Make it smaller, Password, Save pages as pictures, Print (branch `pdf-edit`, see the top)
 - [ ] **Progress notifications for long copies:** not built in this round.
 
 ### Left, and why

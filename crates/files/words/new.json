@@ -207,6 +207,16 @@
     "f3_online_clouds": "The clouds and servers you add (Nextcloud and other WebDAV, S3, SFTP, FTP), only the ones you added. Your files go only there.",
     "f3_online_nearby": "Phones on your own Wi-Fi, only while you send or Receive is open (phones nearby, encrypted).",
     "f3_online_connect": "Your own Plenty Connect server, once you join it, for sending files to your family.",
-    "f3_online_ocr": "Nothing else: words in scans are read on the phone."
+    "f3_online_ocr": "Nothing else: words in scans are read on the phone.",
+    "fh_mark_q": "How do I draw, highlight or type on a PDF?",
+    "fh_mark_a": "Open the PDF, tap Tools, then Draw, Highlight, Text or Sign. Pick a colour and size at the bottom. Draw with your finger, drag across words to highlight them, or tap where words or your signature go. Drag words or a signature to move them, and tap words to change or remove them. Undo takes back the last thing; the tick puts them on the page.",
+    "fh_sign_q": "How do I sign a PDF?",
+    "fh_sign_a": "Tools, then Sign, then tap where your signature goes. Draw it with your finger the first time, in black or blue ink. It's kept only on this phone (never backed up or synced) unless you turn off Keep it for next time, and you can forget it from the list. Drag the dot at its corner to make it bigger or smaller.",
+    "fh_form_q": "How do I fill in a PDF form?",
+    "fh_form_a": "Tools, then Fill in, shows the form's boxes as questions: type in them, tick them or pick from a list. Turn on Lock the answers in to make them part of the page, so they can't be changed after. A PDF without a form can still have words typed anywhere with Text.",
+    "fh_more_q": "How do I make a PDF smaller, put a password on it, save its pages as pictures or print it?",
+    "fh_more_a": "They're all in the PDF's Tools. Make it smaller puts a copy beside it with its pages redrawn as pictures: Smaller is still sharp to read and print, Smallest is fine on a screen. Password locks the PDF when it's saved or shared, so anyone opening it needs the password. Save pages as pictures puts each page in a new folder as a PNG. Print opens your phone's print screen.",
+    "fh_save_q": "Are my changes to a PDF saved straight away?",
+    "fh_save_a": "No. Your changes stay on a working copy until you tap Save changes (the old version goes to the bin for 30 days) or Save as a copy, both in Tools. Undo takes back the last change, and leaving asks whether to save."
   }
 }
