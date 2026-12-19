@@ -1304,10 +1304,10 @@ Settings > Safe folder > Scan > Bin
 
 - Settings > Safe folder > Scan > Bin: opened a new screen
 
-![Settings > Safe folder > Scan > This phone, 5 GB free](shots/260-settings-safe-folder-scan-this-phone-5-gb-free.png)  
-Settings > Safe folder > Scan > This phone, 5 GB free
+![Settings > Safe folder > Scan > This phone, 5.1 GB free](shots/260-settings-safe-folder-scan-this-phone-5-1-gb-free.png)  
+Settings > Safe folder > Scan > This phone, 5.1 GB free
 
-- Settings > Safe folder > Scan > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > Scan > This phone, 5.1 GB free: opened a new screen
 
 ![Settings > Safe folder > Scan > Add a cloud or share](shots/261-settings-safe-folder-scan-add-a-cloud-or-share.png)  
 Settings > Safe folder > Scan > Add a cloud or share
@@ -1434,30 +1434,30 @@ Settings > Safe folder > Share > Bin
 
 - Settings > Safe folder > Share > Bin: opened a new screen
 
-![Settings > Safe folder > Share > This phone, 5 GB free](shots/286-settings-safe-folder-share-this-phone-5-gb-free.png)  
-Settings > Safe folder > Share > This phone, 5 GB free
-
-- Settings > Safe folder > Share > This phone, 5 GB free: opened a new screen
-
-![Settings > Safe folder > Share > Add a cloud or share](shots/287-settings-safe-folder-share-add-a-cloud-or-share.png)  
+![Settings > Safe folder > Share > Add a cloud or share](shots/286-settings-safe-folder-share-add-a-cloud-or-share.png)  
 Settings > Safe folder > Share > Add a cloud or share
 
 - Settings > Safe folder > Share > Add a cloud or share: opened a new screen
 
 - Settings > Safe folder > Share > New: changed something on the page
 
-![Settings > Safe folder > Share > New (changed)](shots/288-settings-safe-folder-share-new-changed.png)  
+![Settings > Safe folder > Share > New (changed)](shots/287-settings-safe-folder-share-new-changed.png)  
 Settings > Safe folder > Share > New (changed)
+
+![Settings > Safe folder > Share > This phone, 5 GB free](shots/288-settings-safe-folder-share-this-phone-5-gb-free.png)  
+Settings > Safe folder > Share > This phone, 5 GB free
+
+- Settings > Safe folder > Share > This phone, 5 GB free: opened a new screen
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:--w-QHhO25PWusj6lwYy5gyORgkZpq1rlX7jRE2tjo_3ZjSLwg", "dev_M96x8JMn.", "removed", null], ["s1:Lfn4zXlCA9uv2Gf0y3d_dGhQ80YqZot4_W9vrYzfx4ThSkIxa64", "dev_sTOmGBOG.", "on", null], ["s1:ka_a89O5eHkYMRF7phTRxuFI_6d2T3CoHWM7Z1pxPsIdrDHC3hN4u4sSvgmJy2Ntv4d81KlJ", "dev_DbfLOvyD.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:fCE2XTZQdSifaq91fUw3tejWbW2HBCkd0yA6ZUIPui1mBxreZw", "dev__tt9gX8z.", "removed", null], ["s1:EAzcqmstZW73TRc1k3auFvUqJf63HQDspwz32kJZee9D-os_wD0", "dev_1JtVAcbJ.", "on", null], ["s1:KM1OvalXwEVuciT1UK47gndpC7lsvK1Ve4DcTNISgrCjM87udIKTgafvQY12LpAMR7M2Htry", "dev_UucdGoSO.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
 - screenshots allowed in org.plentysoftware.files before its first start (su)
 
-- uninstalled and installed again: {"devices": [["s1:--w-QHhO25PWusj6lwYy5gyORgkZpq1rlX7jRE2tjo_3ZjSLwg", "dev_M96x8JMn.", "removed", null], ["s1:Lfn4zXlCA9uv2Gf0y3d_dGhQ80YqZot4_W9vrYzfx4ThSkIxa64", "dev_sTOmGBOG.", "on", null], ["s1:ka_a89O5eHkYMRF7phTRxuFI_6d2T3CoHWM7Z1pxPsIdrDHC3hN4u4sSvgmJy2Ntv4d81KlJ", "dev_DbfLOvyD.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:fCE2XTZQdSifaq91fUw3tejWbW2HBCkd0yA6ZUIPui1mBxreZw", "dev__tt9gX8z.", "removed", null], ["s1:EAzcqmstZW73TRc1k3auFvUqJf63HQDspwz32kJZee9D-os_wD0", "dev_1JtVAcbJ.", "on", null], ["s1:KM1OvalXwEVuciT1UK47gndpC7lsvK1Ve4DcTNISgrCjM87udIKTgafvQY12LpAMR7M2Htry", "dev_UucdGoSO.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
 ![reinstalled: main screen](shots/289-reinstalled-main-screen.png)  
 reinstalled: main screen
@@ -1484,5 +1484,5 @@ Plenty Connect page: no Disconnect this app
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.34.0 on port 8787, data in /tmp/household-2WLWUo
+Plenty Connect 0.34.0 on port 8787, data in /tmp/household-KIJzbQ
 ```

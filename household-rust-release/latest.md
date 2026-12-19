@@ -1,9 +1,9 @@
 # household-rust-release: success
 
-- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
+- commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762790
-- time: 2026-12-19T01:19:18Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50448190404
+- time: 2026-12-19T06:54:15Z
 
 ## Errors
 ```
@@ -94,7 +94,7 @@
 - Settings > Safe folder > Scan > Recent files: opened a new screen
 - Settings > Safe folder > Scan > Safe folder: changed something on the page
 - Settings > Safe folder > Scan > Bin: opened a new screen
-- Settings > Safe folder > Scan > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > Scan > This phone, 5.1 GB free: opened a new screen
 - Settings > Safe folder > Scan > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Scan > New: changed something on the page
 - Settings > Safe folder > Share: opened a new screen
@@ -120,14 +120,14 @@
 - Settings > Safe folder > Share > Recent files: opened a new screen
 - Settings > Safe folder > Share > Safe folder: changed something on the page
 - Settings > Safe folder > Share > Bin: opened a new screen
-- Settings > Safe folder > Share > This phone, 5 GB free: opened a new screen
 - Settings > Safe folder > Share > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Share > New: changed something on the page
+- Settings > Safe folder > Share > This phone, 5 GB free: opened a new screen
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:--w-QHhO25PWusj6lwYy5gyORgkZpq1rlX7jRE2tjo_3ZjSLwg", "dev_M96x8JMn.", "removed", null], ["s1:Lfn4zXlCA9uv2Gf0y3d_dGhQ80YqZot4_W9vrYzfx4ThSkIxa64", "dev_sTOmGBOG.", "on", null], ["s1:ka_a89O5eHkYMRF7phTRxuFI_6d2T3CoHWM7Z1pxPsIdrDHC3hN4u4sSvgmJy2Ntv4d81KlJ", "dev_DbfLOvyD.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:fCE2XTZQdSifaq91fUw3tejWbW2HBCkd0yA6ZUIPui1mBxreZw", "dev__tt9gX8z.", "removed", null], ["s1:EAzcqmstZW73TRc1k3auFvUqJf63HQDspwz32kJZee9D-os_wD0", "dev_1JtVAcbJ.", "on", null], ["s1:KM1OvalXwEVuciT1UK47gndpC7lsvK1Ve4DcTNISgrCjM87udIKTgafvQY12LpAMR7M2Htry", "dev_UucdGoSO.", "on", null]], "records": {"settings": {"(other)": 1}}}
 - screenshots allowed in org.plentysoftware.files before its first start (su)
-- uninstalled and installed again: {"devices": [["s1:--w-QHhO25PWusj6lwYy5gyORgkZpq1rlX7jRE2tjo_3ZjSLwg", "dev_M96x8JMn.", "removed", null], ["s1:Lfn4zXlCA9uv2Gf0y3d_dGhQ80YqZot4_W9vrYzfx4ThSkIxa64", "dev_sTOmGBOG.", "on", null], ["s1:ka_a89O5eHkYMRF7phTRxuFI_6d2T3CoHWM7Z1pxPsIdrDHC3hN4u4sSvgmJy2Ntv4d81KlJ", "dev_DbfLOvyD.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["s1:fCE2XTZQdSifaq91fUw3tejWbW2HBCkd0yA6ZUIPui1mBxreZw", "dev__tt9gX8z.", "removed", null], ["s1:EAzcqmstZW73TRc1k3auFvUqJf63HQDspwz32kJZee9D-os_wD0", "dev_1JtVAcbJ.", "on", null], ["s1:KM1OvalXwEVuciT1UK47gndpC7lsvK1Ve4DcTNISgrCjM87udIKTgafvQY12LpAMR7M2Htry", "dev_UucdGoSO.", "on", null]], "records": {"settings": {"(other)": 1}}}
 7 problems
 ```
