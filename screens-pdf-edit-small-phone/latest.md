@@ -1,15 +1,17 @@
-# screens-pdf-edit-small-phone: failure
+# screens-pdf-edit-small-phone: success
 
-- commit: c6422bc161196b8a4be8195f0185d077dc0bea4c
+- commit: 8ff37a885fe391f5158b646d6730f5a48076dc40
 - ref: pdf-edit
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50396760114
-- time: 2026-12-18T23:30:22Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50421135372
+- time: 2026-12-19T05:12:18Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
 walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › ownCloud
 walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › Seafile
 walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › SMB share
@@ -26,20 +28,20 @@ walk: small-phone: Settings › Browsing › Home folder, This phone › Sort
 walk: small-phone: Settings › Browsing › Home folder, This phone › View
 walk: small-phone: Settings › Browsing › Home folder, This phone › More options
 walk: small-phone: Settings › Browsing › Home folder, This phone › This phone
-walk: small-phone: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
 walk: small-phone: Settings › Browsing › Home folder, This phone › Use this folder
-walk: small-phone: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-walk: small-phone: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
 walk: small-phone: Settings › Browsing › Search inside documents
 walk: small-phone: Settings › Browsing › Open documents in Plenty Files
 walk: small-phone: Settings › Browsing › Make Plenty Files the default
@@ -106,7 +108,7 @@ walk: small-phone: Settings › Language and region › Format › Temperature, 
 walk: small-phone: Settings › Language and region › Format › Currency, Region default: AUD
 walk: small-phone: Settings › Language and region › Format › Thousands marks, $1,234.00
 walk: small-phone: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: small-phone: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: small-phone: Settings › Language and region › Format › Date format, Region default: 19/12/2026
 walk: small-phone: Settings › Language and region › Format › Time format, Region default: 12-hour
 walk: small-phone: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: small-phone: Settings › Format
@@ -127,7 +129,5 @@ walk: small-phone: Settings › About › What's new
 walk: small-phone: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: small-phone: Settings › About › Privacy
 walk: small-phone: Settings › Plenty Software
-132 screenshots, 1 problems: out/report.md
-Every problem found (1, each printed as PROBLEM when found):
-  1. small-phone: Join Plenty Connect hasn't Scan the QR code, Paste, Join (Scan and Paste go together) (picture 004.png)
+131 screenshots, 0 problems: out/report.md
 ```
