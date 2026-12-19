@@ -1,9 +1,9 @@
 # screens-pdf-edit-tablet: success
 
-- commit: c6422bc161196b8a4be8195f0185d077dc0bea4c
+- commit: 8ff37a885fe391f5158b646d6730f5a48076dc40
 - ref: pdf-edit
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50396760114
-- time: 2026-12-18T23:20:02Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50421135372
+- time: 2026-12-19T05:03:06Z
 
 ## Errors
 ```
@@ -33,20 +33,20 @@ walk: tablet: Settings › Browsing › Home folder, This phone › View
 walk: tablet: Settings › Browsing › Home folder, This phone › More options
 walk: tablet: Settings › Browsing › Home folder, This phone › Add to favourites
 walk: tablet: Settings › Browsing › Home folder, This phone › This phone
-walk: tablet: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-walk: tablet: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
 walk: tablet: Settings › Browsing › Home folder, This phone › Use this folder
-walk: tablet: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+walk: tablet: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
 walk: tablet: Settings › Browsing › Search inside documents
 walk: tablet: Settings › Browsing › Open documents in Plenty Files
 walk: tablet: Settings › Browsing › Make Plenty Files the default
@@ -108,7 +108,7 @@ walk: tablet: Settings › Language and region › Format › Temperature, Regio
 walk: tablet: Settings › Language and region › Format › Currency, Region default: AUD
 walk: tablet: Settings › Language and region › Format › Thousands marks, $1,234.00
 walk: tablet: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: tablet: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: tablet: Settings › Language and region › Format › Date format, Region default: 19/12/2026
 walk: tablet: Settings › Language and region › Format › Time format, Region default: 12-hour
 walk: tablet: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: tablet: Settings › Format
@@ -129,5 +129,5 @@ walk: tablet: Settings › About › What's new
 walk: tablet: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: tablet: Settings › About › Privacy
 walk: tablet: Settings › Plenty Software
-128 screenshots, 0 problems: out/report.md
+127 screenshots, 0 problems: out/report.md
 ```
