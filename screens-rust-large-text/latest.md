@@ -1,19 +1,15 @@
 # screens-rust-large-text: success
 
-- commit: 367312c2cde4226773502cbf7cebf08a305fffa5
+- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50388676054
-- time: 2026-12-18T23:20:35Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
+- time: 2026-12-19T01:00:46Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: large-text: Settings › Your data › Transfer between devices › Send to a device nearby
-walk: large-text: Settings › Your data › Transfer between devices › From a file
-walk: large-text: Settings › Your data › Saved clouds as a file. Names, addresses and usernames, never passwords
-walk: large-text: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
 walk: large-text: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
 walk: large-text: Settings › Your data › What's stored
 walk: large-text: Settings › Recycle bin
@@ -78,11 +74,15 @@ walk: large-text: Settings › Notifications › File arrived. When someone send
 walk: large-text: Settings › Notifications › File arrived
 walk: large-text: Settings › Notifications › Notification settings
 walk: large-text: Settings › Permissions
-walk: large-text: Settings › Permissions › All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.
-walk: large-text: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
-walk: large-text: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
-walk: large-text: Settings › Permissions › App permissions
 walk: large-text: Settings › Make it yours
+walk: large-text: Settings › Make it yours › Theme, Follow phone
+walk: large-text: Settings › Make it yours › App colour
+walk: large-text: Settings › Make it yours › Accent
+walk: large-text: Settings › Make it yours › Same colours in every Plenty app
+walk: large-text: Settings › Make it yours › Style, Plenty
+walk: large-text: Settings › Make it yours › Corners, Round
+walk: large-text: Settings › Make it yours › Spacing, Normal
+walk: large-text: Settings › Make it yours › Names under the tabs, Always
 walk: large-text: Settings › Accessibility
 walk: large-text: Settings › Accessibility › Text size, Normal
 walk: large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
@@ -108,7 +108,7 @@ walk: large-text: Settings › Language and region › Format › Temperature, R
 walk: large-text: Settings › Language and region › Format › Currency, Region default: AUD
 walk: large-text: Settings › Language and region › Format › Thousands marks, $1,234.00
 walk: large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: large-text: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: large-text: Settings › Language and region › Format › Date format, Region default: 19/12/2026
 walk: large-text: Settings › Language and region › Format › Time format, Region default: 12-hour
 walk: large-text: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: large-text: Settings › Format
@@ -129,5 +129,5 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-119 screenshots, 0 problems: out/report.md
+125 screenshots, 0 problems: out/report.md
 ```
