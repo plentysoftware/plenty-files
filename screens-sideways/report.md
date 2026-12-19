@@ -1,665 +1,266 @@
-# Screen check: org.plentysoftware.files.debug
+# Screens check: org.plentysoftware.files.debug
 
 ## Problems
 
-- The screenshot for **light: first open 1** came out empty
-- The screenshot for **light: main screen** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B > Sort (changed)** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B > View (changed)** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B > More options (changed)** came out empty
-- The screenshot for **light: main screen: Images, 0 B** came out empty
-- The screenshot for **light: main screen: Images, 0 B > Sort (changed)** came out empty
-- The screenshot for **light: main screen: Images, 0 B > View (changed)** came out empty
-- The screenshot for **light: main screen: Images, 0 B > More options (changed)** came out empty
-- The screenshot for **light: settings** came out empty
-- The screenshot for **Settings > Plenty Connect** came out empty
-- The screenshot for **Settings > Plenty Connect > Paste a join link (changed)** came out empty
-- The screenshot for **Settings > Other ways to sync** came out empty
-- The screenshot for **Settings > Other ways to sync > Sync with another device, Off** came out empty
-- The screenshot for **Settings > Other ways to sync > Sync through a folder, Off** came out empty
-- The screenshot for **Settings > Your data** came out empty
-- Nothing happened after tapping **Settings > Your data > Choose what to export**
-- Nothing happened after tapping **Settings > Your data > Choose what to import**
-- The screenshot for **Settings > Your data > Transfer between devices** came out empty
-- The screenshot for **Settings > Your data > What's stored (changed)** came out empty
-- The screenshot for **Settings > Browsing** came out empty
-- The screenshot for **Settings > Browsing > Show hidden files (changed)** came out empty
-- The screenshot for **Settings > Browsing > Home folder, This phone** came out empty
-- The screenshot for **Settings > Browsing > Search inside documents (changed)** came out empty
-- The screenshot for **Settings > Browsing > Open documents in Plenty Files (changed)** came out empty
-- The screenshot for **Settings > Clean** came out empty
-- The screenshot for **Settings > Clean > Settings** came out empty
-- The screenshot for **Settings > Clean > Downloads, 0 B** came out empty
-- The screenshot for **Settings > Clean > Images, 0 B** came out empty
-- The screenshot for **Settings > Clean > Videos, 0 B** came out empty
-- The screenshot for **Settings > Clean > New (changed)** came out empty
-- Nothing happened after tapping **Settings > Clean > Audio, 0 B**
-- Nothing happened after tapping **Settings > Clean > Documents, 8.7 kB**
-- Nothing happened after tapping **Settings > Clean > Apps, 0 B**
-- The screenshot for **Settings > Clean > Browse** came out empty
-- The screenshot for **Settings > Clean > Scan** came out empty
-- The screenshot for **Settings > Clean > Share** came out empty
-- The screenshot for **Settings > Clean > Zip files, 0 B** came out empty
-- The screenshot for **Settings > Clean > Favourites** came out empty
-- The screenshot for **Settings > Clean > Add a cloud or share** came out empty
-- The screenshot for **Settings > This phone, 5 GB free** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Sort (changed)** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > View (changed)** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > This phone (changed)** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Alarms, 0 items · 16 December (changed)** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Android, 3 items · 16 December (changed)** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > New (changed)** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Music, 1 item · 16 December** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Podcasts, 0 items · 16 December** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Ringtones, 0 items · 16 December** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Notifications, 0 items · 16 December** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Movies, 1 item · 16 December** came out empty
-- The screenshot for **Settings > This phone, 5 GB free > Documents, 0 items · 16 December** came out empty
-- The screenshot for **Settings > New** came out empty
-- The screenshot for **Settings > New > Settings (changed)** came out empty
-- The screenshot for **Settings > New > Scan** came out empty
-- The screenshot for **Settings > New > Share** came out empty
-- The screenshot for **Settings > New > Zip files, 0 B** came out empty
-- The screenshot for **Settings > New > Favourites** came out empty
-- The screenshot for **Settings > New > Add a cloud or share** came out empty
-- The screenshot for **Settings > Browse** came out empty
-- The screenshot for **Settings > Browse > Settings** came out empty
-- The screenshot for **Settings > Browse > Review** came out empty
-- The screenshot for **Settings > Browse > Clean** came out empty
-- The screenshot for **Settings > Browse > Scan** came out empty
-- The screenshot for **Settings > Browse > Share** came out empty
-- The screenshot for **Settings > Browse > Audio, 0 B** came out empty
-- The screenshot for **Settings > Browse > Documents, 8.7 kB (changed)** came out empty
-- The screenshot for **Settings > Browse > Apps, 0 B (changed)** came out empty
-- The screenshot for **Settings > Browse > New (changed)** came out empty
-- The screenshot for **Settings > Browse > Favourites** came out empty
-- The screenshot for **Settings > Browse > Add a cloud or share** came out empty
-- The screenshot for **Settings > Scan** came out empty
-- The screenshot for **Settings > Scan > Settings** came out empty
-- The screenshot for **Settings > Scan > Start scanning (changed)** came out empty
-- The screenshot for **Settings > Share** came out empty
-- The screenshot for **Settings > Share > Settings** came out empty
-- The screenshot for **Settings > Share > Send** came out empty
-- The screenshot for **Settings > Share > Receive** came out empty
-- The screenshot for **Settings > Share > Clean** came out empty
-- The screenshot for **Settings > Share > Browse** came out empty
-- The screenshot for **Settings > Share > Scan** came out empty
-- The screenshot for **Settings > Share > Audio, 0 B** came out empty
-- The screenshot for **Settings > Share > Documents, 8.7 kB (changed)** came out empty
-- The screenshot for **Settings > Share > Apps, 0 B (changed)** came out empty
-- The screenshot for **Settings > Share > New (changed)** came out empty
-- The screenshot for **Settings > Share > Favourites** came out empty
-- The screenshot for **Settings > Share > Add a cloud or share** came out empty
-- The screenshot for **dark (true black): first open 1** came out empty
-- The screenshot for **dark (true black): main screen** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B > Sort (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B > View (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B > More options (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B > Sort (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B > View (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B > More options (changed)** came out empty
-- The screenshot for **dark (true black): settings** came out empty
-- The screenshot for **Settings > Plenty Connect** came out empty
-- The screenshot for **Settings > Other ways to sync** came out empty
-- The screenshot for **Settings > Your data** came out empty
-- The screenshot for **Settings > Browsing** came out empty
-- The screenshot for **Settings > Clean** came out empty
-- The screenshot for **Settings > Audio, 0 B** came out empty
-- The screenshot for **Settings > Documents, 8.7 kB (changed)** came out empty
-- The screenshot for **Settings > Apps, 0 B (changed)** came out empty
-- The screenshot for **Settings > New (changed)** came out empty
-- The screenshot for **Settings > Browse** came out empty
-- The screenshot for **Settings > Scan** came out empty
-- The screenshot for **Settings > Share** came out empty
-- The screenshot for **Settings > Favourites** came out empty
-Screen: sideways, 2400x1080, text 1x
-
-
-## light
-
-
-![light: first open 1](shots/001-light-first-open-1.png)  
-light: first open 1
-
-![light: main screen](shots/002-light-main-screen.png)  
-light: main screen
-
-![light: main screen: Downloads, 0 B](shots/003-light-main-screen-downloads-0-b.png)  
-light: main screen: Downloads, 0 B
-
-- light: main screen: opened Downloads, 0 B
-
-![light: main screen: Downloads, 0 B > Sort (changed)](shots/004-light-main-screen-downloads-0-b-sort-changed.png)  
-light: main screen: Downloads, 0 B > Sort (changed)
-
-![light: main screen: Downloads, 0 B > View (changed)](shots/005-light-main-screen-downloads-0-b-view-changed.png)  
-light: main screen: Downloads, 0 B > View (changed)
-
-![light: main screen: Downloads, 0 B > More options (changed)](shots/006-light-main-screen-downloads-0-b-more-options-changed.png)  
-light: main screen: Downloads, 0 B > More options (changed)
-
-![light: main screen: Images, 0 B](shots/007-light-main-screen-images-0-b.png)  
-light: main screen: Images, 0 B
-
-- light: main screen: opened Images, 0 B
-
-![light: main screen: Images, 0 B > Sort (changed)](shots/008-light-main-screen-images-0-b-sort-changed.png)  
-light: main screen: Images, 0 B > Sort (changed)
-
-![light: main screen: Images, 0 B > View (changed)](shots/009-light-main-screen-images-0-b-view-changed.png)  
-light: main screen: Images, 0 B > View (changed)
-
-![light: main screen: Images, 0 B > More options (changed)](shots/010-light-main-screen-images-0-b-more-options-changed.png)  
-light: main screen: Images, 0 B > More options (changed)
-
-![light: settings](shots/011-light-settings.png)  
-light: settings
-
-![Settings > Plenty Connect](shots/012-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen
-
-![Settings > Plenty Connect > Scan the QR code](shots/013-settings-plenty-connect-scan-the-qr-code.png)  
-Settings > Plenty Connect > Scan the QR code
-
-- Settings > Plenty Connect > Scan the QR code: opened a dialog
-
-- Settings > Plenty Connect > Paste a join link: changed something on the page
-
-![Settings > Plenty Connect > Paste a join link (changed)](shots/014-settings-plenty-connect-paste-a-join-link-changed.png)  
-Settings > Plenty Connect > Paste a join link (changed)
-
-![Settings > Other ways to sync](shots/015-settings-other-ways-to-sync.png)  
-Settings > Other ways to sync
-
-- Settings > Other ways to sync: opened a new screen
-
-![Settings > Other ways to sync > Sync with another device, Off](shots/016-settings-other-ways-to-sync-sync-with-another-device-off.png)  
-Settings > Other ways to sync > Sync with another device, Off
-
-- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
-
-![Settings > Other ways to sync > Sync through a folder, Off](shots/017-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
-Settings > Other ways to sync > Sync through a folder, Off
-
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-
-![Settings > Your data](shots/018-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen
-
-- Settings > Your data > Choose what to export: **nothing happened**
-
-- Settings > Your data > Choose what to import: **nothing happened**
-
-![Settings > Your data > Transfer between devices](shots/019-settings-your-data-transfer-between-devices.png)  
-Settings > Your data > Transfer between devices
-
-- Settings > Your data > Transfer between devices: opened a new screen
-
-- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
-
-- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
-
-- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
-
-- Settings > Your data > What's stored: changed something on the page
-
-![Settings > Your data > What's stored (changed)](shots/020-settings-your-data-what-s-stored-changed.png)  
-Settings > Your data > What's stored (changed)
-
-![Settings > Browsing](shots/021-settings-browsing.png)  
-Settings > Browsing
-
-- Settings > Browsing: opened a new screen
-
-- Settings > Browsing > Show hidden files: changed something on the page
-
-![Settings > Browsing > Show hidden files (changed)](shots/022-settings-browsing-show-hidden-files-changed.png)  
-Settings > Browsing > Show hidden files (changed)
-
-![Settings > Browsing > Home folder, This phone](shots/023-settings-browsing-home-folder-this-phone.png)  
-Settings > Browsing > Home folder, This phone
-
-- Settings > Browsing > Home folder, This phone: opened a new screen
-
-- Settings > Browsing > Search inside documents: changed something on the page
-
-![Settings > Browsing > Search inside documents (changed)](shots/024-settings-browsing-search-inside-documents-changed.png)  
-Settings > Browsing > Search inside documents (changed)
-
-- Settings > Browsing > Open documents in Plenty Files: changed something on the page
-
-![Settings > Browsing > Open documents in Plenty Files (changed)](shots/025-settings-browsing-open-documents-in-plenty-files-changed.png)  
-Settings > Browsing > Open documents in Plenty Files (changed)
-
-- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
-
-![Settings > Clean](shots/026-settings-clean.png)  
-Settings > Clean
-
-- Settings > Clean: opened a new screen
-
-![Settings > Clean > Settings](shots/027-settings-clean-settings.png)  
-Settings > Clean > Settings
-
-- Settings > Clean > Settings: opened a new screen
-
-![Settings > Clean > Downloads, 0 B](shots/028-settings-clean-downloads-0-b.png)  
-Settings > Clean > Downloads, 0 B
-
-- Settings > Clean > Downloads, 0 B: opened a new screen
-
-![Settings > Clean > Images, 0 B](shots/029-settings-clean-images-0-b.png)  
-Settings > Clean > Images, 0 B
-
-- Settings > Clean > Images, 0 B: opened a new screen
-
-![Settings > Clean > Videos, 0 B](shots/030-settings-clean-videos-0-b.png)  
-Settings > Clean > Videos, 0 B
-
-- Settings > Clean > Videos, 0 B: opened a new screen
-
-- Settings > Clean > New: changed something on the page
-
-![Settings > Clean > New (changed)](shots/031-settings-clean-new-changed.png)  
-Settings > Clean > New (changed)
-
-- Settings > Clean > Audio, 0 B: **nothing happened**
-
-- Settings > Clean > Documents, 8.7 kB: **nothing happened**
-
-- Settings > Clean > Apps, 0 B: **nothing happened**
-
-![Settings > Clean > Browse](shots/032-settings-clean-browse.png)  
-Settings > Clean > Browse
-
-- Settings > Clean > Browse: opened a new screen
-
-![Settings > Clean > Scan](shots/033-settings-clean-scan.png)  
-Settings > Clean > Scan
-
-- Settings > Clean > Scan: opened a new screen
-
-![Settings > Clean > Share](shots/034-settings-clean-share.png)  
-Settings > Clean > Share
-
-- Settings > Clean > Share: opened a new screen
-
-![Settings > Clean > Zip files, 0 B](shots/035-settings-clean-zip-files-0-b.png)  
-Settings > Clean > Zip files, 0 B
-
-- Settings > Clean > Zip files, 0 B: opened a new screen
-
-![Settings > Clean > Favourites](shots/036-settings-clean-favourites.png)  
-Settings > Clean > Favourites
-
-- Settings > Clean > Favourites: opened a new screen
-
-![Settings > Clean > Add a cloud or share](shots/037-settings-clean-add-a-cloud-or-share.png)  
-Settings > Clean > Add a cloud or share
-
-- Settings > Clean > Add a cloud or share: opened a new screen
-
-![Settings > This phone, 5 GB free](shots/038-settings-this-phone-5-gb-free.png)  
-Settings > This phone, 5 GB free
-
-- Settings > This phone, 5 GB free: opened a new screen
-
-- Settings > This phone, 5 GB free > Sort: changed something on the page
-
-![Settings > This phone, 5 GB free > Sort (changed)](shots/039-settings-this-phone-5-gb-free-sort-changed.png)  
-Settings > This phone, 5 GB free > Sort (changed)
-
-- Settings > This phone, 5 GB free > View: changed something on the page
-
-![Settings > This phone, 5 GB free > View (changed)](shots/040-settings-this-phone-5-gb-free-view-changed.png)  
-Settings > This phone, 5 GB free > View (changed)
-
-- Settings > This phone, 5 GB free > This phone: changed something on the page
-
-![Settings > This phone, 5 GB free > This phone (changed)](shots/041-settings-this-phone-5-gb-free-this-phone-changed.png)  
-Settings > This phone, 5 GB free > This phone (changed)
-
-- Settings > This phone, 5 GB free > Alarms, 0 items · 16 December: changed something on the page
-
-![Settings > This phone, 5 GB free > Alarms, 0 items · 16 December (changed)](shots/042-settings-this-phone-5-gb-free-alarms-0-items-16-december-cha.png)  
-Settings > This phone, 5 GB free > Alarms, 0 items · 16 December (changed)
-
-- Settings > This phone, 5 GB free > Android, 3 items · 16 December: changed something on the page
-
-![Settings > This phone, 5 GB free > Android, 3 items · 16 December (changed)](shots/043-settings-this-phone-5-gb-free-android-3-items-16-december-ch.png)  
-Settings > This phone, 5 GB free > Android, 3 items · 16 December (changed)
-
-- Settings > This phone, 5 GB free > New: changed something on the page
-
-![Settings > This phone, 5 GB free > New (changed)](shots/044-settings-this-phone-5-gb-free-new-changed.png)  
-Settings > This phone, 5 GB free > New (changed)
-
-![Settings > This phone, 5 GB free > Music, 1 item · 16 December](shots/045-settings-this-phone-5-gb-free-music-1-item-16-december.png)  
-Settings > This phone, 5 GB free > Music, 1 item · 16 December
-
-- Settings > This phone, 5 GB free > Music, 1 item · 16 December: opened a new screen
-
-![Settings > This phone, 5 GB free > Podcasts, 0 items · 16 December](shots/046-settings-this-phone-5-gb-free-podcasts-0-items-16-december.png)  
-Settings > This phone, 5 GB free > Podcasts, 0 items · 16 December
-
-- Settings > This phone, 5 GB free > Podcasts, 0 items · 16 December: opened a new screen
-
-![Settings > This phone, 5 GB free > Ringtones, 0 items · 16 December](shots/047-settings-this-phone-5-gb-free-ringtones-0-items-16-december.png)  
-Settings > This phone, 5 GB free > Ringtones, 0 items · 16 December
-
-- Settings > This phone, 5 GB free > Ringtones, 0 items · 16 December: opened a new screen
-
-![Settings > This phone, 5 GB free > Notifications, 0 items · 16 December](shots/048-settings-this-phone-5-gb-free-notifications-0-items-16-decem.png)  
-Settings > This phone, 5 GB free > Notifications, 0 items · 16 December
-
-- Settings > This phone, 5 GB free > Notifications, 0 items · 16 December: opened a new screen
-
-![Settings > This phone, 5 GB free > Movies, 1 item · 16 December](shots/049-settings-this-phone-5-gb-free-movies-1-item-16-december.png)  
-Settings > This phone, 5 GB free > Movies, 1 item · 16 December
-
-- Settings > This phone, 5 GB free > Movies, 1 item · 16 December: opened a new screen
-
-![Settings > This phone, 5 GB free > Documents, 0 items · 16 December](shots/050-settings-this-phone-5-gb-free-documents-0-items-16-december.png)  
-Settings > This phone, 5 GB free > Documents, 0 items · 16 December
-
-- Settings > This phone, 5 GB free > Documents, 0 items · 16 December: opened a new screen
-
-![Settings > New](shots/051-settings-new.png)  
-Settings > New
-
-- Settings > New: opened a new screen
-
-- Settings > New > Settings: changed something on the page
-
-![Settings > New > Settings (changed)](shots/052-settings-new-settings-changed.png)  
-Settings > New > Settings (changed)
-
-![Settings > New > Scan](shots/053-settings-new-scan.png)  
-Settings > New > Scan
-
-- Settings > New > Scan: opened a new screen
-
-![Settings > New > Share](shots/054-settings-new-share.png)  
-Settings > New > Share
-
-- Settings > New > Share: opened a new screen
-
-![Settings > New > Zip files, 0 B](shots/055-settings-new-zip-files-0-b.png)  
-Settings > New > Zip files, 0 B
-
-- Settings > New > Zip files, 0 B: opened a new screen
-
-![Settings > New > Favourites](shots/056-settings-new-favourites.png)  
-Settings > New > Favourites
-
-- Settings > New > Favourites: opened a new screen
-
-![Settings > New > Add a cloud or share](shots/057-settings-new-add-a-cloud-or-share.png)  
-Settings > New > Add a cloud or share
-
-- Settings > New > Add a cloud or share: opened a new screen
-
-![Settings > Browse](shots/058-settings-browse.png)  
-Settings > Browse
-
-- Settings > Browse: opened a new screen
-
-![Settings > Browse > Settings](shots/059-settings-browse-settings.png)  
-Settings > Browse > Settings
-
-- Settings > Browse > Settings: opened a new screen
-
-![Settings > Browse > Review](shots/060-settings-browse-review.png)  
-Settings > Browse > Review
-
-- Settings > Browse > Review: opened a new screen
-
-![Settings > Browse > Clean](shots/061-settings-browse-clean.png)  
-Settings > Browse > Clean
-
-- Settings > Browse > Clean: opened a new screen
-
-![Settings > Browse > Scan](shots/062-settings-browse-scan.png)  
-Settings > Browse > Scan
-
-- Settings > Browse > Scan: opened a new screen
-
-![Settings > Browse > Share](shots/063-settings-browse-share.png)  
-Settings > Browse > Share
-
-- Settings > Browse > Share: opened a new screen
-
-![Settings > Browse > Audio, 0 B](shots/064-settings-browse-audio-0-b.png)  
-Settings > Browse > Audio, 0 B
-
-- Settings > Browse > Audio, 0 B: opened a new screen
-
-- Settings > Browse > Documents, 8.7 kB: changed something on the page
-
-![Settings > Browse > Documents, 8.7 kB (changed)](shots/065-settings-browse-documents-8-7-kb-changed.png)  
-Settings > Browse > Documents, 8.7 kB (changed)
-
-- Settings > Browse > Apps, 0 B: changed something on the page
-
-![Settings > Browse > Apps, 0 B (changed)](shots/066-settings-browse-apps-0-b-changed.png)  
-Settings > Browse > Apps, 0 B (changed)
-
-- Settings > Browse > New: changed something on the page
-
-![Settings > Browse > New (changed)](shots/067-settings-browse-new-changed.png)  
-Settings > Browse > New (changed)
-
-![Settings > Browse > Favourites](shots/068-settings-browse-favourites.png)  
-Settings > Browse > Favourites
-
-- Settings > Browse > Favourites: opened a new screen
-
-![Settings > Browse > Add a cloud or share](shots/069-settings-browse-add-a-cloud-or-share.png)  
-Settings > Browse > Add a cloud or share
-
-- Settings > Browse > Add a cloud or share: opened a new screen
-
-![Settings > Scan](shots/070-settings-scan.png)  
-Settings > Scan
-
-- Settings > Scan: opened a new screen
-
-![Settings > Scan > Settings](shots/071-settings-scan-settings.png)  
-Settings > Scan > Settings
-
-- Settings > Scan > Settings: opened a new screen
-
-- Settings > Scan > Start scanning: changed something on the page
-
-![Settings > Scan > Start scanning (changed)](shots/072-settings-scan-start-scanning-changed.png)  
-Settings > Scan > Start scanning (changed)
-
-![Settings > Share](shots/073-settings-share.png)  
-Settings > Share
-
-- Settings > Share: opened a new screen
-
-![Settings > Share > Settings](shots/074-settings-share-settings.png)  
-Settings > Share > Settings
-
-- Settings > Share > Settings: opened a new screen
-
-![Settings > Share > Send](shots/075-settings-share-send.png)  
-Settings > Share > Send
-
-- Settings > Share > Send: opened a new screen
-
-![Settings > Share > Receive](shots/076-settings-share-receive.png)  
-Settings > Share > Receive
-
-- Settings > Share > Receive: opened a new screen
-
-![Settings > Share > QR code,](shots/077-settings-share-qr-code.png)  
-Settings > Share > QR code,
-
-- Settings > Share > QR code,: opened a dialog
-
-![Settings > Share > Clean](shots/078-settings-share-clean.png)  
-Settings > Share > Clean
-
-- Settings > Share > Clean: opened a new screen
-
-![Settings > Share > Browse](shots/079-settings-share-browse.png)  
-Settings > Share > Browse
-
-- Settings > Share > Browse: opened a new screen
-
-![Settings > Share > Scan](shots/080-settings-share-scan.png)  
-Settings > Share > Scan
-
-- Settings > Share > Scan: opened a new screen
-
-![Settings > Share > Audio, 0 B](shots/081-settings-share-audio-0-b.png)  
-Settings > Share > Audio, 0 B
-
-- Settings > Share > Audio, 0 B: opened a new screen
-
-- Settings > Share > Documents, 8.7 kB: changed something on the page
-
-![Settings > Share > Documents, 8.7 kB (changed)](shots/082-settings-share-documents-8-7-kb-changed.png)  
-Settings > Share > Documents, 8.7 kB (changed)
-
-- Settings > Share > Apps, 0 B: changed something on the page
-
-![Settings > Share > Apps, 0 B (changed)](shots/083-settings-share-apps-0-b-changed.png)  
-Settings > Share > Apps, 0 B (changed)
-
-- Settings > Share > New: changed something on the page
-
-![Settings > Share > New (changed)](shots/084-settings-share-new-changed.png)  
-Settings > Share > New (changed)
-
-![Settings > Share > Favourites](shots/085-settings-share-favourites.png)  
-Settings > Share > Favourites
-
-- Settings > Share > Favourites: opened a new screen
-
-![Settings > Share > Add a cloud or share](shots/086-settings-share-add-a-cloud-or-share.png)  
-Settings > Share > Add a cloud or share
-
-- Settings > Share > Add a cloud or share: opened a new screen
-
-
-## dark (true black)
-
-
-![dark (true black): first open 1](shots/087-dark-true-black-first-open-1.png)  
-dark (true black): first open 1
-
-![dark (true black): main screen](shots/088-dark-true-black-main-screen.png)  
-dark (true black): main screen
-
-![dark (true black): main screen: Downloads, 0 B](shots/089-dark-true-black-main-screen-downloads-0-b.png)  
-dark (true black): main screen: Downloads, 0 B
-
-- dark (true black): main screen: opened Downloads, 0 B
-
-![dark (true black): main screen: Downloads, 0 B > Sort (changed)](shots/090-dark-true-black-main-screen-downloads-0-b-sort-changed.png)  
-dark (true black): main screen: Downloads, 0 B > Sort (changed)
-
-![dark (true black): main screen: Downloads, 0 B > View (changed)](shots/091-dark-true-black-main-screen-downloads-0-b-view-changed.png)  
-dark (true black): main screen: Downloads, 0 B > View (changed)
-
-![dark (true black): main screen: Downloads, 0 B > More options (changed)](shots/092-dark-true-black-main-screen-downloads-0-b-more-options-chang.png)  
-dark (true black): main screen: Downloads, 0 B > More options (changed)
-
-![dark (true black): main screen: Images, 0 B](shots/093-dark-true-black-main-screen-images-0-b.png)  
-dark (true black): main screen: Images, 0 B
-
-- dark (true black): main screen: opened Images, 0 B
-
-![dark (true black): main screen: Images, 0 B > Sort (changed)](shots/094-dark-true-black-main-screen-images-0-b-sort-changed.png)  
-dark (true black): main screen: Images, 0 B > Sort (changed)
-
-![dark (true black): main screen: Images, 0 B > View (changed)](shots/095-dark-true-black-main-screen-images-0-b-view-changed.png)  
-dark (true black): main screen: Images, 0 B > View (changed)
-
-![dark (true black): main screen: Images, 0 B > More options (changed)](shots/096-dark-true-black-main-screen-images-0-b-more-options-changed.png)  
-dark (true black): main screen: Images, 0 B > More options (changed)
-
-![dark (true black): settings](shots/097-dark-true-black-settings.png)  
-dark (true black): settings
-
-![Settings > Plenty Connect](shots/098-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen
-
-![Settings > Other ways to sync](shots/099-settings-other-ways-to-sync.png)  
-Settings > Other ways to sync
-
-- Settings > Other ways to sync: opened a new screen
-
-![Settings > Your data](shots/100-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen
-
-![Settings > Browsing](shots/101-settings-browsing.png)  
-Settings > Browsing
-
-- Settings > Browsing: opened a new screen
-
-![Settings > Clean](shots/102-settings-clean.png)  
-Settings > Clean
-
-- Settings > Clean: opened a new screen
-
-![Settings > Audio, 0 B](shots/103-settings-audio-0-b.png)  
-Settings > Audio, 0 B
-
-- Settings > Audio, 0 B: opened a new screen
-
-- Settings > Documents, 8.7 kB: changed something on the page
-
-![Settings > Documents, 8.7 kB (changed)](shots/104-settings-documents-8-7-kb-changed.png)  
-Settings > Documents, 8.7 kB (changed)
-
-- Settings > Apps, 0 B: changed something on the page
-
-![Settings > Apps, 0 B (changed)](shots/105-settings-apps-0-b-changed.png)  
-Settings > Apps, 0 B (changed)
-
-- Settings > New: changed something on the page
-
-![Settings > New (changed)](shots/106-settings-new-changed.png)  
-Settings > New (changed)
-
-![Settings > Browse](shots/107-settings-browse.png)  
-Settings > Browse
-
-- Settings > Browse: opened a new screen
-
-![Settings > Scan](shots/108-settings-scan.png)  
-Settings > Scan
-
-- Settings > Scan: opened a new screen
-
-![Settings > Share](shots/109-settings-share.png)  
-Settings > Share
-
-- Settings > Share: opened a new screen
-
-![Settings > Favourites](shots/110-settings-favourites.png)  
-Settings > Favourites
-
-- Settings > Favourites: opened a new screen
-
-
-## The icon on the home screen
-
-
-![app drawer](shots/111-app-drawer.png)  
-app drawer
+None.
+
+The app's language: en-AU.
+
+(sideways: Android didn't turn the screen; it's made 2400 × 1080 instead)
+
+## sideways
+
+- `001.png` sideways: first open 1
+- `002.png` sideways: first open 2
+- `003.png` sideways: Join Plenty Connect
+- `004.png` sideways: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `005.png` sideways: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `006.png` sideways: first open 1
+- `007.png` sideways: first open 2
+- `008.png` sideways: main screen
+- `009.png` sideways: the Clean tab
+  - Clean tab: pictured
+- `010.png` sideways: the Scan tab
+  - Scan tab: pictured
+- `011.png` sideways: the Share tab
+  - Share tab: pictured
+- `012.png` sideways: Settings
+- `013.png` sideways: Settings › Plenty Connect
+  - Plenty Connect: opened Plenty Connect
+- `014.png` sideways: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `015.png` sideways: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+- `016.png` sideways: Settings › Other ways to sync › Sync with another device, Off
+  - Sync with another device, Off: opened Sync with another device
+- `017.png` sideways: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+  - Pair a device: opened Pair a device
+- `018.png` sideways: Settings › Other ways to sync › Sync through a folder, Off
+  - Sync through a folder, Off: opened Sync through a folder
+  - Choose folder, None: opened another app or Android's own screen
+  - Lock the sync files, With the backup password: did nothing on screen
+- `019.png` sideways: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: did nothing on screen
+  - Choose what to import: did nothing on screen
+- `020.png` sideways: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: opened another app or Android's own screen
+  - Share: opened another app or Android's own screen
+- `021.png` sideways: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
+  - From a file: opened another app or Android's own screen
+  - Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app or Android's own screen
+  - Bring in saved clouds. From a Plenty Files clouds file: opened another app or Android's own screen
+  - rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app or Android's own screen
+- `022.png` sideways: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `023.png` sideways: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `024.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `025.png` sideways: Settings › Recycle bin › Cancel (over the page)
+  - Cancel: changed the page
+- `026.png` sideways: Settings › Accounts and clouds
+  - Accounts and clouds: opened Accounts and clouds
+- `027.png` sideways: Settings › Accounts and clouds › Add a cloud or share
+  - Add a cloud or share: opened Add a cloud or share
+- `028.png` sideways: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+  - Nextcloud: opened Nextcloud
+- `029.png` sideways: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+  - OpenCloud: opened OpenCloud
+- `030.png` sideways: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+  - ownCloud: opened ownCloud
+- `031.png` sideways: Settings › Accounts and clouds › Add a cloud or share › Seafile
+  - Seafile: opened Seafile
+- `032.png` sideways: Settings › Accounts and clouds › Add a cloud or share › SMB share
+  - SMB share: opened SMB share
+- `033.png` sideways: Settings › Accounts and clouds › Add a cloud or share › SFTP
+  - SFTP: opened SFTP
+- `034.png` sideways: Settings › Accounts and clouds › Add a cloud or share › FTP
+  - FTP: opened FTP
+- `035.png` sideways: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+  - WebDAV: opened WebDAV
+- `036.png` sideways: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+  - S3 storage: opened S3 storage
+  - A folder from another app: opened another app or Android's own screen
+  - rclone import: opened another app or Android's own screen
+- `037.png` sideways: Settings › Browsing
+  - Browsing: opened Browsing
+- `038.png` sideways: Settings › Browsing › Show hidden files (switched)
+  - Show hidden files: switched on, then back
+  - Home folder, This phone: did nothing on screen
+- `039.png` sideways: Settings › Browsing › Search inside documents (switched)
+  - Search inside documents: switched on, then back
+- `040.png` sideways: Settings › Browsing › Open documents in Plenty Files (switched)
+  - Open documents in Plenty Files: switched on, then back
+  - Make Plenty Files the default: opened another app or Android's own screen
+- `041.png` sideways: Settings › Clean
+  - Clean: opened Clean
+- `042.png` sideways: Settings › Clean › Large file size, 100 MB (over the page)
+  - Large file size, 100 MB: opened a dialog
+- `043.png` sideways: Settings › Clean › Old screenshots after, 30 days (over the page)
+  - Old screenshots after, 30 days: opened a dialog
+- `044.png` sideways: Settings › Clean › Old downloads after, 90 days (over the page)
+  - Old downloads after, 90 days: opened a dialog
+- `045.png` sideways: Settings › Scanner
+  - Scanner: opened Scanner
+- `046.png` sideways: Settings › Scanner › Take the picture by itself (switched)
+  - Take the picture by itself: switched on, then back
+  - Look, Auto: did nothing on screen
+- `047.png` sideways: Settings › Scanner › Save as, PDF (over the page)
+  - Save as, PDF: opened a dialog
+- `048.png` sideways: Settings › Scanner › Searchable text (switched)
+  - Searchable text: switched on, then back
+- `049.png` sideways: Settings › Scanner › Page size, A4 (over the page)
+  - Page size, A4: opened a dialog
+- `050.png` sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans
+  - Save scans to, This phone › Documents › Scans: opened Browse
+- `051.png` sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans › Settings
+  - Settings: opened Settings
+  - (came back to Settings, not Browse)
+  - (came back to Settings, not Scanner)
+- `052.png` sideways: Settings › Sharing
+  - Sharing: opened Sharing
+- `053.png` sideways: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
+  - This phone's name, Google sdk_gphone64_x86_64: opened a dialog
+- `054.png` sideways: Settings › Sharing › Visible to phones nearby (switched)
+  - Visible to phones nearby: switched on, then back
+- `055.png` sideways: Settings › Sharing › Work with LocalSend (switched)
+  - Work with LocalSend: switched on, then back
+- `056.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+  - Save received files to, This phone › Download › Plenty Files: opened Browse
+- `057.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Sort (over the page)
+  - Sort: opened a dialog
+- `058.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › View (over the page)
+  - View: opened a dialog
+- `059.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › More options (over the page)
+  - More options: opened a dialog
+- `060.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › This phone (switched)
+  - This phone: switched (no change shown), then back
+- `061.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Downloads, (over the page)
+  - Downloads,: changed the page
+- `062.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Images, (over the page)
+  - Images,: changed the page
+- `063.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Videos, (over the page)
+  - Videos,: changed the page
+- `064.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › New (over the page)
+  - New: opened a dialog
+  - Documents,: did nothing on screen
+  - Use this folder: did nothing on screen
+  - (came back to Browse, not Sharing)
+  - (came back to Browse, not Settings)
+  - (Back brought the walk to Settings again: carrying on)
+  - Safe folder: did nothing on screen
+- `065.png` sideways: Settings › Notifications
+  - Notifications: opened Notifications
+- `066.png` sideways: Settings › Notifications › Copying and moving. How a long copy or move is going (switched)
+  - Copying and moving. How a long copy or move is going: switched (no change shown), then back
+- `067.png` sideways: Settings › Notifications › Copying and moving (switched)
+  - Copying and moving: switched (no change shown), then back
+- `068.png` sideways: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby (switched)
+  - File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: switched (no change shown), then back
+- `069.png` sideways: Settings › Notifications › File arrived (switched)
+  - File arrived: switched (no change shown), then back
+  - Notification settings: opened another app or Android's own screen
+- `070.png` sideways: Settings › Permissions
+  - Permissions: opened Permissions
+  - All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.: opened another app or Android's own screen
+  - Camera, Not allowed. For the document scanner. Only used while you're scanning.: did nothing on screen
+  - Notifications, Allowed. Shows how a long copy or move is going.: opened another app or Android's own screen
+  - App permissions: opened another app or Android's own screen
+- `071.png` sideways: Settings › Make it yours
+  - Make it yours: opened Make it yours
+- `072.png` sideways: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `073.png` sideways: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `074.png` sideways: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `075.png` sideways: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `076.png` sideways: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `077.png` sideways: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `078.png` sideways: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `079.png` sideways: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `080.png` sideways: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `081.png` sideways: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `082.png` sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched (no change shown), then back
+- `083.png` sideways: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched (no change shown), then back
+- `084.png` sideways: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `085.png` sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `086.png` sideways: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `087.png` sideways: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `088.png` sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `089.png` sideways: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `090.png` sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `091.png` sideways: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `092.png` sideways: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `093.png` sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `094.png` sideways: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: opened another app or Android's own screen
+  - Language and region: did nothing on screen
+- `095.png` sideways: Settings › Format
+  - Format: opened Format
+- `096.png` sideways: Settings › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+  - Temperature, Region default: Celsius (°C): did nothing on screen
+- `097.png` sideways: Settings › Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `098.png` sideways: Settings › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `099.png` sideways: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `100.png` sideways: Settings › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
+  - Time format, Region default: 12-hour: did nothing on screen
+- `101.png` sideways: Settings › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `102.png` sideways: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `103.png` sideways: Settings › Privacy and security › App lock, Off (a list of 12)
+  - App lock, Off: opened a list of 12 choices
+- `104.png` sideways: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `105.png` sideways: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+  - Use a proxy or Tor, Off: did nothing on screen
+- `106.png` sideways: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `107.png` sideways: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `108.png` sideways: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched (no change shown), then back
+  - Help: did nothing on screen
+- `109.png` sideways: Settings › About
+  - About: opened About
+- `110.png` sideways: Settings › About › App version, 0.22.0 (over the page)
+  - App version, 0.22.0: changed the page
+- `111.png` sideways: Settings › About › Core version, 0.33.0 (over the page)
+  - Core version, 0.33.0: changed the page
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: opened another app or Android's own screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen

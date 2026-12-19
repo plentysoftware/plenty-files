@@ -1,133 +1,133 @@
 # screens-sideways: success
 
-- commit: 4f971bdd8419f805064cb5e4f2e9a17791710f2e
+- commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/49699451097
-- time: 2026-12-16T03:33:46Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50463161381
+- time: 2026-12-19T09:03:17Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 7m 20s
-53 actionable tasks: 53 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-Screen: sideways, 2400x1080, text 1x
-
-## light
-
-- light: main screen: opened Downloads, 0 B
-- light: main screen: opened Images, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Plenty Connect > Scan the QR code: opened a dialog
-- Settings > Plenty Connect > Paste a join link: changed something on the page
-- Settings > Other ways to sync: opened a new screen
-- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Your data > Choose what to export: **nothing happened**
-- Settings > Your data > Choose what to import: **nothing happened**
-- Settings > Your data > Transfer between devices: opened a new screen
-- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
-- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
-- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
-- Settings > Your data > What's stored: changed something on the page
-- Settings > Browsing: opened a new screen
-- Settings > Browsing > Show hidden files: changed something on the page
-- Settings > Browsing > Home folder, This phone: opened a new screen
-- Settings > Browsing > Search inside documents: changed something on the page
-- Settings > Browsing > Open documents in Plenty Files: changed something on the page
-- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
-- Settings > Clean: opened a new screen
-- Settings > Clean > Settings: opened a new screen
-- Settings > Clean > Downloads, 0 B: opened a new screen
-- Settings > Clean > Images, 0 B: opened a new screen
-- Settings > Clean > Videos, 0 B: opened a new screen
-- Settings > Clean > New: changed something on the page
-- Settings > Clean > Audio, 0 B: **nothing happened**
-- Settings > Clean > Documents, 8.7 kB: **nothing happened**
-- Settings > Clean > Apps, 0 B: **nothing happened**
-- Settings > Clean > Browse: opened a new screen
-- Settings > Clean > Scan: opened a new screen
-- Settings > Clean > Share: opened a new screen
-- Settings > Clean > Zip files, 0 B: opened a new screen
-- Settings > Clean > Favourites: opened a new screen
-- Settings > Clean > Add a cloud or share: opened a new screen
-- Settings > This phone, 5 GB free: opened a new screen
-- Settings > This phone, 5 GB free > Sort: changed something on the page
-- Settings > This phone, 5 GB free > View: changed something on the page
-- Settings > This phone, 5 GB free > This phone: changed something on the page
-- Settings > This phone, 5 GB free > Alarms, 0 items · 16 December: changed something on the page
-- Settings > This phone, 5 GB free > Android, 3 items · 16 December: changed something on the page
-- Settings > This phone, 5 GB free > New: changed something on the page
-- Settings > This phone, 5 GB free > Music, 1 item · 16 December: opened a new screen
-- Settings > This phone, 5 GB free > Podcasts, 0 items · 16 December: opened a new screen
-- Settings > This phone, 5 GB free > Ringtones, 0 items · 16 December: opened a new screen
-- Settings > This phone, 5 GB free > Notifications, 0 items · 16 December: opened a new screen
-- Settings > This phone, 5 GB free > Movies, 1 item · 16 December: opened a new screen
-- Settings > This phone, 5 GB free > Documents, 0 items · 16 December: opened a new screen
-- Settings > New: opened a new screen
-- Settings > New > Settings: changed something on the page
-- Settings > New > Scan: opened a new screen
-- Settings > New > Share: opened a new screen
-- Settings > New > Zip files, 0 B: opened a new screen
-- Settings > New > Favourites: opened a new screen
-- Settings > New > Add a cloud or share: opened a new screen
-- Settings > Browse: opened a new screen
-- Settings > Browse > Settings: opened a new screen
-- Settings > Browse > Review: opened a new screen
-- Settings > Browse > Clean: opened a new screen
-- Settings > Browse > Scan: opened a new screen
-- Settings > Browse > Share: opened a new screen
-- Settings > Browse > Audio, 0 B: opened a new screen
-- Settings > Browse > Documents, 8.7 kB: changed something on the page
-- Settings > Browse > Apps, 0 B: changed something on the page
-- Settings > Browse > New: changed something on the page
-- Settings > Browse > Favourites: opened a new screen
-- Settings > Browse > Add a cloud or share: opened a new screen
-- Settings > Scan: opened a new screen
-- Settings > Scan > Settings: opened a new screen
-- Settings > Scan > Start scanning: changed something on the page
-- Settings > Share: opened a new screen
-- Settings > Share > Settings: opened a new screen
-- Settings > Share > Send: opened a new screen
-- Settings > Share > Receive: opened a new screen
-- Settings > Share > QR code,: opened a dialog
-- Settings > Share > Clean: opened a new screen
-- Settings > Share > Browse: opened a new screen
-- Settings > Share > Scan: opened a new screen
-- Settings > Share > Audio, 0 B: opened a new screen
-- Settings > Share > Documents, 8.7 kB: changed something on the page
-- Settings > Share > Apps, 0 B: changed something on the page
-- Settings > Share > New: changed something on the page
-- Settings > Share > Favourites: opened a new screen
-- Settings > Share > Add a cloud or share: opened a new screen
-
-## dark (true black)
-
-- dark (true black): main screen: opened Downloads, 0 B
-- dark (true black): main screen: opened Images, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Other ways to sync: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Browsing: opened a new screen
-- Settings > Clean: opened a new screen
-- Settings > Audio, 0 B: opened a new screen
-- Settings > Documents, 8.7 kB: changed something on the page
-- Settings > Apps, 0 B: changed something on the page
-- Settings > New: changed something on the page
-- Settings > Browse: opened a new screen
-- Settings > Scan: opened a new screen
-- Settings > Share: opened a new screen
-- Settings > Favourites: opened a new screen
-
-## The icon on the home screen
-
-113 problems
+walk: sideways: Settings › Your data › Transfer between devices › Send to a device nearby
+walk: sideways: Settings › Your data › Transfer between devices › From a file
+walk: sideways: Settings › Your data › Saved clouds as a file. Names, addresses and usernames, never passwords
+walk: sideways: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
+walk: sideways: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
+walk: sideways: Settings › Your data › What's stored
+walk: sideways: Settings › Recycle bin
+walk: sideways: Settings › Recycle bin › Use the recycle bin
+walk: sideways: Settings › Recycle bin › Cancel
+walk: sideways: Settings › Accounts and clouds
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › Seafile
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › SMB share
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › SFTP
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › FTP
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › A folder from another app
+walk: sideways: Settings › Accounts and clouds › Add a cloud or share › rclone import
+walk: sideways: Settings › Browsing
+walk: sideways: Settings › Browsing › Show hidden files
+walk: sideways: Settings › Browsing › Home folder, This phone
+walk: sideways: Settings › Browsing › Search inside documents
+walk: sideways: Settings › Browsing › Open documents in Plenty Files
+walk: sideways: Settings › Browsing › Make Plenty Files the default
+walk: sideways: Settings › Clean
+walk: sideways: Settings › Clean › Large file size, 100 MB
+walk: sideways: Settings › Clean › Old screenshots after, 30 days
+walk: sideways: Settings › Clean › Old downloads after, 90 days
+walk: sideways: Settings › Scanner
+walk: sideways: Settings › Scanner › Take the picture by itself
+walk: sideways: Settings › Scanner › Look, Auto
+walk: sideways: Settings › Scanner › Save as, PDF
+walk: sideways: Settings › Scanner › Searchable text
+walk: sideways: Settings › Scanner › Page size, A4
+walk: sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans
+walk: sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans › Settings
+walk: sideways: Settings › Sharing
+walk: sideways: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64
+walk: sideways: Settings › Sharing › Visible to phones nearby
+walk: sideways: Settings › Sharing › Work with LocalSend
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Sort
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › View
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › More options
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › This phone
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Downloads,
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Images,
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Videos,
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › New
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Documents,
+walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Use this folder
+walk: sideways: Settings › Safe folder
+walk: sideways: Settings › Notifications
+walk: sideways: Settings › Notifications › Copying and moving. How a long copy or move is going
+walk: sideways: Settings › Notifications › Copying and moving
+walk: sideways: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby
+walk: sideways: Settings › Notifications › File arrived
+walk: sideways: Settings › Notifications › Notification settings
+walk: sideways: Settings › Permissions
+walk: sideways: Settings › Permissions › All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.
+walk: sideways: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
+walk: sideways: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
+walk: sideways: Settings › Permissions › App permissions
+walk: sideways: Settings › Make it yours
+walk: sideways: Settings › Make it yours › Theme, Follow phone
+walk: sideways: Settings › Make it yours › App colour
+walk: sideways: Settings › Make it yours › Accent
+walk: sideways: Settings › Make it yours › Same colours in every Plenty app
+walk: sideways: Settings › Make it yours › Style, Plenty
+walk: sideways: Settings › Make it yours › Corners, Round
+walk: sideways: Settings › Make it yours › Spacing, Normal
+walk: sideways: Settings › Make it yours › Names under the tabs, Always
+walk: sideways: Settings › Accessibility
+walk: sideways: Settings › Accessibility › Text size, Normal
+walk: sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: sideways: Settings › Accessibility › Bold text
+walk: sideways: Settings › Accessibility › High contrast
+walk: sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: sideways: Settings › Accessibility › Easier reading spacing
+walk: sideways: Settings › Accessibility › Show ticks on switches
+walk: sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: sideways: Settings › Accessibility › Bigger buttons
+walk: sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: sideways: Settings › Accessibility › No swiping
+walk: sideways: Settings › Accessibility › Less motion
+walk: sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: sideways: Settings › Accessibility › Messages stay longer
+walk: sideways: Settings › Accessibility › Phone's accessibility settings
+walk: sideways: Settings › Language and region
+walk: sideways: Settings › Format
+walk: sideways: Settings › Format › Units, Region default: Metric
+walk: sideways: Settings › Format › Temperature, Region default: Celsius (°C)
+walk: sideways: Settings › Format › Currency, Region default: AUD
+walk: sideways: Settings › Format › Thousands marks, $1,234.00
+walk: sideways: Settings › Format › Energy, Region default: Kilojoules (kJ)
+walk: sideways: Settings › Format › Date format, Region default: 19/12/2026
+walk: sideways: Settings › Format › Time format, Region default: 12-hour
+walk: sideways: Settings › Format › First day of the week, Region default: Monday
+walk: sideways: Settings › Privacy and security
+walk: sideways: Settings › Privacy and security › App lock, Off
+walk: sideways: Settings › Privacy and security › Hide from screenshots
+walk: sideways: Settings › Privacy and security › Offline mode
+walk: sideways: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: sideways: Settings › Privacy and security › What this app sent. Nothing this month
+walk: sideways: Settings › Privacy and security › Share privately
+walk: sideways: Settings › Privacy and security › Plain file names
+walk: sideways: Settings › Help
+walk: sideways: Settings › About
+walk: sideways: Settings › About › App version, 0.22.0
+walk: sideways: Settings › About › Core version, 0.33.0
+walk: sideways: Settings › About › Made by, Plenty Software
+walk: sideways: Settings › About › What's new
+walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: sideways: Settings › About › Privacy
+walk: sideways: Settings › Plenty Software
+111 screenshots, 0 problems: out/report.md
 ```
