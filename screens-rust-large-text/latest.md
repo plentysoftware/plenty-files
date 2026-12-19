@@ -1,15 +1,21 @@
-# screens-rust-large-text: failure
+# screens-rust-large-text: success
 
 - commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: rust
 - run: https://github.com/plentysoftware/plenty-files/actions/runs/50448190181
-- time: 2026-12-19T06:29:20Z
+- time: 2026-12-19T08:03:57Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: large-text: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
+walk: large-text: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
+walk: large-text: Settings › Your data › What's stored
+walk: large-text: Settings › Recycle bin
+walk: large-text: Settings › Recycle bin › Use the recycle bin
+walk: large-text: Settings › Recycle bin › Cancel
 walk: large-text: Settings › Accounts and clouds
 walk: large-text: Settings › Accounts and clouds › Add a cloud or share
 walk: large-text: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
@@ -72,15 +78,11 @@ walk: large-text: Settings › Notifications › File arrived. When someone send
 walk: large-text: Settings › Notifications › File arrived
 walk: large-text: Settings › Notifications › Notification settings
 walk: large-text: Settings › Permissions
+walk: large-text: Settings › Permissions › All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.
+walk: large-text: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
+walk: large-text: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
+walk: large-text: Settings › Permissions › App permissions
 walk: large-text: Settings › Make it yours
-walk: large-text: Settings › Make it yours › Theme, Follow phone
-walk: large-text: Settings › Make it yours › App colour
-walk: large-text: Settings › Make it yours › Accent
-walk: large-text: Settings › Make it yours › Same colours in every Plenty app
-walk: large-text: Settings › Make it yours › Style, Plenty
-walk: large-text: Settings › Make it yours › Corners, Round
-walk: large-text: Settings › Make it yours › Spacing, Normal
-walk: large-text: Settings › Make it yours › Names under the tabs, Always
 walk: large-text: Settings › Accessibility
 walk: large-text: Settings › Accessibility › Text size, Normal
 walk: large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
@@ -127,7 +129,5 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-129 screenshots, 1 problems: out/report.md
-Every problem found (1, each printed as PROBLEM when found):
-  1. large-text: Join Plenty Connect hasn't Scan the QR code, Paste, Join (Scan and Paste go together) (picture 004.png)
+124 screenshots, 0 problems: out/report.md
 ```
