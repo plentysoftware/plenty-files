@@ -54,80 +54,80 @@ The app's language: en-AU.
   - Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app or Android's own screen
   - Bring in saved clouds. From a Plenty Files clouds file: opened another app or Android's own screen
   - rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app or Android's own screen
-- `023.png` dark: Settings › Your data › What's stored (over the page)
-  - What's stored: opened a dialog
-- `024.png` dark: Settings › Recycle bin
+  - What's stored: did nothing on screen
+- `023.png` dark: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `025.png` dark: Settings › Recycle bin › Use the recycle bin (switched)
+- `024.png` dark: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `026.png` dark: Settings › Recycle bin › Cancel (over the page)
+- `025.png` dark: Settings › Recycle bin › Cancel (over the page)
   - Cancel: changed the page
-- `027.png` dark: Settings › Accounts and clouds
+- `026.png` dark: Settings › Accounts and clouds
   - Accounts and clouds: opened Accounts and clouds
-- `028.png` dark: Settings › Accounts and clouds › Add a cloud or share
+- `027.png` dark: Settings › Accounts and clouds › Add a cloud or share
   - Add a cloud or share: opened Add a cloud or share
-- `029.png` dark: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+- `028.png` dark: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
   - Nextcloud: opened Nextcloud
-- `030.png` dark: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+- `029.png` dark: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
   - OpenCloud: opened OpenCloud
-- `031.png` dark: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+- `030.png` dark: Settings › Accounts and clouds › Add a cloud or share › ownCloud
   - ownCloud: opened ownCloud
-- `032.png` dark: Settings › Accounts and clouds › Add a cloud or share › Seafile
+- `031.png` dark: Settings › Accounts and clouds › Add a cloud or share › Seafile
   - Seafile: opened Seafile
-- `033.png` dark: Settings › Accounts and clouds › Add a cloud or share › SMB share
+- `032.png` dark: Settings › Accounts and clouds › Add a cloud or share › SMB share
   - SMB share: opened SMB share
-- `034.png` dark: Settings › Accounts and clouds › Add a cloud or share › SFTP
+- `033.png` dark: Settings › Accounts and clouds › Add a cloud or share › SFTP
   - SFTP: opened SFTP
-- `035.png` dark: Settings › Accounts and clouds › Add a cloud or share › FTP
+- `034.png` dark: Settings › Accounts and clouds › Add a cloud or share › FTP
   - FTP: opened FTP
-- `036.png` dark: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+- `035.png` dark: Settings › Accounts and clouds › Add a cloud or share › WebDAV
   - WebDAV: opened WebDAV
-- `037.png` dark: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+- `036.png` dark: Settings › Accounts and clouds › Add a cloud or share › S3 storage
   - S3 storage: opened S3 storage
   - A folder from another app: opened another app or Android's own screen
   - rclone import: opened another app or Android's own screen
-- `038.png` dark: Settings › Browsing
+- `037.png` dark: Settings › Browsing
   - Browsing: opened Browsing
-- `039.png` dark: Settings › Browsing › Show hidden files (switched)
+- `038.png` dark: Settings › Browsing › Show hidden files (switched)
   - Show hidden files: switched on, then back
-- `040.png` dark: Settings › Browsing › Home folder, This phone
+- `039.png` dark: Settings › Browsing › Home folder, This phone
   - Home folder, This phone: opened This phone
-- `041.png` dark: Settings › Browsing › Home folder, This phone › Sort (over the page)
+- `040.png` dark: Settings › Browsing › Home folder, This phone › Sort (over the page)
   - Sort: opened a dialog
-- `042.png` dark: Settings › Browsing › Home folder, This phone › View (over the page)
+- `041.png` dark: Settings › Browsing › Home folder, This phone › View (over the page)
   - View: opened a dialog
-- `043.png` dark: Settings › Browsing › Home folder, This phone › More options (over the page)
+- `042.png` dark: Settings › Browsing › Home folder, This phone › More options (over the page)
   - More options: opened a dialog
-- `044.png` dark: Settings › Browsing › Home folder, This phone › This phone (switched)
+- `043.png` dark: Settings › Browsing › Home folder, This phone › This phone (switched)
   - This phone: switched (no change shown), then back
-- `045.png` dark: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-  - Alarms, 0 items · 18 December: opened Alarms
-- `046.png` dark: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-  - Android, 3 items · 18 December: opened Android
-- `047.png` dark: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-  - Audiobooks, 0 items · 18 December: opened Audiobooks
-- `048.png` dark: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-  - DCIM, 0 items · 18 December: opened DCIM
-- `049.png` dark: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-  - Documents, 0 items · 18 December: opened Documents
-- `050.png` dark: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
-  - Download, 0 items · 18 December: opened Download
-- `051.png` dark: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
-  - Movies, 1 item · 18 December: opened Movies
-- `052.png` dark: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
+- `044.png` dark: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+  - Alarms, 0 items · 19 December: opened Alarms
+- `045.png` dark: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+  - Android, 3 items · 19 December: opened Android
+- `046.png` dark: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+  - Audiobooks, 0 items · 19 December: opened Audiobooks
+- `047.png` dark: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+  - DCIM, 0 items · 19 December: opened DCIM
+- `048.png` dark: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+  - Documents, 0 items · 19 December: opened Documents
+- `049.png` dark: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+  - Download, 0 items · 19 December: opened Download
+- `050.png` dark: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+  - Movies, 1 item · 19 December: opened Movies
+- `051.png` dark: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
   - Use this folder: closed This phone, back to Browsing
   - (opened This phone again to carry on)
-- `053.png` dark: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-  - Music, 1 item · 18 December: opened Music
-- `054.png` dark: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-  - Notifications, 0 items · 18 December: opened Notifications
-- `055.png` dark: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-  - Pictures, 1 item · 18 December: opened Pictures
-  - Podcasts, 0 items · 18 December: did nothing on screen
-- `056.png` dark: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-  - Recordings, 0 items · 18 December: opened Recordings
-- `057.png` dark: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
-  - Ringtones, 0 items · 18 December: opened Ringtones
+- `052.png` dark: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+  - Music, 1 item · 19 December: opened Music
+- `053.png` dark: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+  - Notifications, 0 items · 19 December: opened Notifications
+- `054.png` dark: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+  - Pictures, 1 item · 19 December: opened Pictures
+- `055.png` dark: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+  - Podcasts, 0 items · 19 December: opened Podcasts
+- `056.png` dark: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+  - Recordings, 0 items · 19 December: opened Recordings
+- `057.png` dark: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
+  - Ringtones, 0 items · 19 December: opened Ringtones
 - `058.png` dark: Settings › Browsing › Search inside documents (switched)
   - Search inside documents: switched on, then back
 - `059.png` dark: Settings › Browsing › Open documents in Plenty Files (switched)
@@ -257,32 +257,17 @@ The app's language: en-AU.
   - First day of the week, Region default: Monday: opened a dialog
 - `117.png` dark: Settings › Format
   - Format: opened Format
-- `118.png` dark: Settings › Privacy and security
-  - Privacy and security: opened Privacy and security
-- `119.png` dark: Settings › Privacy and security › App lock, Off (a list of 16)
-  - App lock, Off: opened a list of 16 choices
-- `120.png` dark: Settings › Privacy and security › Hide from screenshots (switched)
-  - Hide from screenshots: switched on, then back
-- `121.png` dark: Settings › Privacy and security › Offline mode (switched)
-  - Offline mode: switched on, then back
-- `122.png` dark: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
-  - Use a proxy or Tor, Off: opened a dialog
-- `123.png` dark: Settings › Privacy and security › What this app sent. Nothing this month
-  - What this app sent. Nothing this month: opened What this app sent
-- `124.png` dark: Settings › Privacy and security › Share privately (switched)
-  - Share privately: switched on, then back
-- `125.png` dark: Settings › Privacy and security › Plain file names (switched)
-  - Plain file names: switched on, then back
-- `126.png` dark: Settings › Help (over the page)
-  - Help: opened a dialog
-- `127.png` dark: Settings › About
+  - Privacy and security: did nothing on screen
+- `118.png` dark: Settings › Help (a list of 10)
+  - Help: opened a list of 10 choices
+- `119.png` dark: Settings › About
   - About: opened About
-- `128.png` dark: Settings › About › App version, 0.22.0 (over the page)
+- `120.png` dark: Settings › About › App version, 0.22.0 (over the page)
   - App version, 0.22.0: changed the page
-- `129.png` dark: Settings › About › Core version, 0.33.0 (over the page)
+- `121.png` dark: Settings › About › Core version, 0.33.0 (over the page)
   - Core version, 0.33.0: changed the page
   - Made by, Plenty Software: opened another app or Android's own screen
-  - What's new: opened another app or Android's own screen
+  - What's new: did nothing on screen
   - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
   - Privacy: opened another app or Android's own screen
   - Plenty Software: did nothing on screen
