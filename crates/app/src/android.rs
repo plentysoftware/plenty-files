@@ -373,6 +373,9 @@ impl crate::AppPhone for Android<'static> {
             .ok()
             .map(|p| (p.width, p.height, p.pixels))
     }
+    fn print_pdf(&self, path: &std::path::Path, title: &str) -> Result<(), String> {
+        plenty_shell::print::print(self.0, path, title)
+    }
     fn take_photo(&self, then: Box<dyn FnOnce(Option<Vec<u8>>) + Send>) {
         let _ = plenty_shell::files::pick(self.0, &plenty_shell::files::Pick::Photo, move |got| {
             let bytes = got.as_deref().and_then(|path| {

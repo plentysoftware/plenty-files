@@ -5,6 +5,8 @@
 //! - this file: the phone, what's on screen, going back, Settings, the dialogs, Plenty Connect, App lock and the start;
 //! - [`screens`]: Browse, Clean, Scan and Share; a folder, Selecting, Sort and View; the pages (Review, Storage map,
 //!   File info, Add a cloud or share); the sign-in form; the text editor; pictures.
+//! - [`marks`]: marking up a PDF (Draw, Highlight, Text, Sign, Fill in, Make it smaller, Password, Save pages as
+//!   pictures, Print).
 
 use std::cell::RefCell;
 use std::rc::Rc;
@@ -42,6 +44,7 @@ plenty_ui::lock_glue!(FilesWindow);
 mod android;
 mod help;
 pub mod kept;
+mod marks;
 mod more;
 mod othersync;
 mod screens;
@@ -61,6 +64,9 @@ pub(crate) fn app_icon(name: &str) -> Option<&'static [u8]> {
         "fl-cloud-add" => include_bytes!("../ui/icons/fl-cloud-add.svg"),
         "fl-copy" => include_bytes!("../ui/icons/fl-copy.svg"),
         "fl-document" => include_bytes!("../ui/icons/fl-document.svg"),
+        "fl-draw" => include_bytes!("../ui/icons/fl-draw.svg"),
+        "fl-highlight" => include_bytes!("../ui/icons/fl-highlight.svg"),
+        "fl-sign" => include_bytes!("../ui/icons/fl-sign.svg"),
         "fl-download" => include_bytes!("../ui/icons/fl-download.svg"),
         "fl-duplicate" => include_bytes!("../ui/icons/fl-duplicate.svg"),
         "fl-folder" => include_bytes!("../ui/icons/fl-folder.svg"),
@@ -282,6 +288,11 @@ pub trait AppPhone: Phone {
     fn pdf_page(&self, _path: &str, _index: usize, _width: u32) -> Option<(u32, u32, Vec<u32>)> {
         None
     }
+    /// Opens Android's print screen for a PDF of the app's own, named `title` (0.20.4's Print; Plenty Core's
+    /// `plenty_shell::print`).
+    fn print_pdf(&self, _path: &std::path::Path, _title: &str) -> Result<(), String> {
+        Err("Printing isn't available here.".into())
+    }
     /// Takes a photo with the phone's camera app (the scanner).
     fn take_photo(&self, then: Box<dyn FnOnce(Option<Vec<u8>>) + Send>) {
         then(None);
@@ -441,6 +452,8 @@ pub(crate) struct Ui {
     pub(crate) access_later: bool,
     pub(crate) m: more::More,
     pub(crate) t3: third::Third,
+    /// Marking up a PDF (marks.rs).
+    pub(crate) pm: marks::Marks,
 }
 
 impl Ui {
@@ -1202,6 +1215,7 @@ pub fn run(win: &FilesWindow, phone: Rc<dyn AppPhone>, opened_at: Option<String>
         access_later: false,
         m: more::More::default(),
         t3: third::Third::default(),
+        pm: marks::Marks::default(),
     }));
     // Help and Send feedback
     {
@@ -1361,6 +1375,7 @@ pub(crate) fn refresh(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone) {
 fn wire(win: &FilesWindow, st: &Rc<RefCell<Ui>>, phone: &Rc<dyn AppPhone>) {
     screens::wire(win, st, phone);
     more::wire(win, st, phone);
+    marks::wire(win, st, phone);
     wire_dialogs(win, st, phone);
     wire_settings(win, st, phone);
     wire_start(win, st, phone);
@@ -1486,14 +1501,18 @@ fn text_done(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, what: &str, t
         start_join(win, st, phone, text);
         return;
     }
-    if third::text_done(win, st, phone, what, text) || more::text_done(win, st, phone, what, text) {
+    if marks::text_done(win, st, what, text)
+        || third::text_done(win, st, phone, what, text)
+        || more::text_done(win, st, phone, what, text)
+    {
         return;
     }
     screens::text_done(win, st, phone, what, text);
 }
 
 fn confirmed(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, what: &str) {
-    if third::confirmed(win, st, phone, what)
+    if marks::confirmed(win, st, phone, what)
+        || third::confirmed(win, st, phone, what)
         || othersync::confirmed(win, st, phone, what)
         || more::confirmed(win, st, phone, what)
         || screens::confirmed(win, st, phone, what)
@@ -2136,6 +2155,7 @@ mod tests {
             include_str!("lib.rs"),
             include_str!("screens.rs"),
             include_str!("more.rs"),
+            include_str!("marks.rs"),
             include_str!("../../logic/src/pages.rs"),
         ];
         let mut missing = Vec::new();

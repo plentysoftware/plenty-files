@@ -680,7 +680,10 @@ fn open_pdf(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, path: &str) ->
         }
         Ok(_) => false,
         Err(e) => {
-            say(win, Some(e));
+            // locked with a password: asked for (0.20.4's Locked PDF), then opened unlocked
+            if !crate::marks::opened_locked(win, st, path, &e) {
+                say(win, Some(e));
+            }
             true
         }
     }
@@ -748,10 +751,19 @@ pub(crate) fn pv_action(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, i:
             &(page + 1).to_string(),
             &w("f2_go"),
         ),
+        // a changed or locked PDF goes out as a copy named as the file, its password back on (0.20.4's sealed())
         3 => {
-            let _ = phone.share_paths(std::slice::from_ref(&path), "application/pdf");
+            let out = crate::marks::outgoing(st, phone, &path);
+            let _ = phone.share_paths(std::slice::from_ref(&out), "application/pdf");
         }
-        4 if !phone.open_file(&path, "application/pdf", true) => say(win, Some(w("fn_no_app"))),
+        4 if !phone.open_file(
+            &crate::marks::outgoing(st, phone, &path),
+            "application/pdf",
+            true,
+        ) =>
+        {
+            say(win, Some(w("fn_no_app")))
+        }
         _ => {}
     }
     true
@@ -1068,6 +1080,7 @@ pub(crate) fn password(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, tex
                 open_archive(win, st, phone, &p, Some(text.to_string()));
             }
         }
+        p if crate::marks::password(win, st, phone, p, text) => {}
         "zip" => {
             let files = std::mem::take(&mut st.m.pending);
             let name = files.last().cloned().unwrap_or_default();
@@ -1882,7 +1895,9 @@ pub(crate) fn menu_picked(
     what: &str,
     v: &str,
 ) -> bool {
-    if crate::third::menu_picked(win, st, phone, what, v) {
+    if crate::marks::menu_picked(win, st, phone, what, v)
+        || crate::third::menu_picked(win, st, phone, what, v)
+    {
         return true;
     }
     match (what, v) {
@@ -2413,7 +2428,7 @@ fn done_one(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, d: Done) {
 
 /// Shows one of these places again (Back landed on it).
 pub(crate) fn show_again(win: &FilesWindow, st: &mut Ui, phone: &dyn AppPhone, key: &str) {
-    if crate::third::show_again(win, st, phone, key) {
+    if crate::third::show_again(win, st, phone, key) || crate::marks::show_again(win, st, key) {
         return;
     }
     if key.starts_with("reader:") && st.m.reader.is_some() {
