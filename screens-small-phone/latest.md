@@ -1,133 +1,133 @@
 # screens-small-phone: success
 
-- commit: 4f971bdd8419f805064cb5e4f2e9a17791710f2e
+- commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/49699451097
-- time: 2026-12-16T03:39:18Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50463161381
+- time: 2026-12-19T09:09:29Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-
-## light
-
-- light: main screen: opened Downloads, 0 B
-- light: main screen: opened Images, 0 B
-- light: tab Clean: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Plenty Connect > Scan the QR code: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Plenty Connect > Paste a join link: changed something on the page
-- Settings > Other ways to sync: opened a new screen
-- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Your data > Choose what to export: **nothing happened**
-- Settings > Your data > Choose what to import: **nothing happened**
-- Settings > Your data > Transfer between devices: opened a new screen
-- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
-- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
-- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
-- Settings > Your data > What's stored: changed something on the page
-- Settings > Recycle bin: opened a new screen
-- Settings > Recycle bin > Use the recycle bin: changed something on the page
-- Settings > Accounts and clouds: opened a new screen
-- Settings > Accounts and clouds > Add a cloud or share: opened a new screen
-- Settings > Browsing: opened a new screen
-- Settings > Browsing > Show hidden files: changed something on the page
-- Settings > Browsing > Home folder, This phone: opened a new screen
-- Settings > Browsing > Search inside documents: changed something on the page
-- Settings > Browsing > Open documents in Plenty Files: changed something on the page
-- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
-- Settings > Scanner: changed something on the page
-- Settings > Notifications: opened a new screen
-- Settings > Notifications > Copying and moving. How a long copy or move is going: **nothing happened**
-- Settings > Notifications > Copying and moving: **nothing happened**
-- Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
-- Settings > Notifications > File arrived: **nothing happened**
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Accessibility: opened a new screen
-- Settings > Accessibility > Bold text. Heavier letters everywhere, easier to read.: changed something on the page
-- Settings > Accessibility > Bold text: changed something on the page
-- Settings > Accessibility > High contrast: changed something on the page
-- Settings > Accessibility > Easier reading spacing. More space between letters and lines. Can help with dyslexia.: changed something on the page
-- Settings > Accessibility > Easier reading spacing: changed something on the page
-- Settings > Accessibility > Show ticks on switches: changed something on the page
-- Settings > Accessibility > Bigger buttons. Every button, tab and row at least finger-sized.: changed something on the page
-- Settings > Accessibility > Bigger buttons: changed something on the page
-- Settings > Accessibility > No swiping. Nothing happens by swiping; use the buttons instead.: changed something on the page
-- Settings > Accessibility > No swiping: changed something on the page
-- Settings > Accessibility > Less motion: changed something on the page
-- Settings > Accessibility > Messages stay longer. Short messages at the bottom of the screen stay longer.: changed something on the page
-- Settings > Accessibility > Messages stay longer: changed something on the page
-- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-- Settings > Favourites: opened a new screen
-- Settings > Recent files: opened a new screen
-- Settings > Recent files > ui.xml, 9 kB · 16 December: opened a new screen
-- Settings > Recent files > plenty-shot.png, 0 B · 16 December: opened a new screen
-- Settings > Bin: changed something on the page
-- Settings > New: opened a new screen
-- Settings > New > Settings: changed something on the page
-- Settings > New > Bin: opened a new screen
-- Settings > New > Scan: opened a new screen
-- Settings > New > Share: opened a new screen
-- Settings > New > This phone, 5 GB free: opened a new screen
-- Settings > Browse: opened a new screen
-- Settings > Browse > Settings: opened a new screen
-- Settings > Browse > See storage map: opened a new screen
-- Settings > Browse > Review: opened a new screen
-- Settings > Browse > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
-- Settings > Scan: opened a new screen
-- Settings > Scan > Settings: opened a new screen
-- Settings > Scan > Start scanning: **nothing happened**
-- Settings > Scan > From your photos: opened another app (com.google.android.documentsui)
-- Settings > Scan > Clean: opened a new screen
-- Settings > Scan > Browse: opened a new screen
-- Settings > Scan > Share: opened a new screen
-- Settings > Scan > Favourites: opened a new screen
-- Settings > Scan > Recent files: opened a new screen
-- Settings > Scan > Safe folder: changed something on the page
-- Settings > Scan > Bin: changed something on the page
-- Settings > Scan > New: opened a new screen
-- Settings > Share: opened a new screen
-- Settings > Share > Settings: opened a new screen
-- Settings > Share > QR code,: opened a dialog
-- Settings > Share > Bluetooth,: opened a new screen
-- Settings > Share > Other apps,: opened a new screen
-- Settings > Share > Send through Plenty Connect,: opened a new screen
-- Settings > Share > Clean: opened a new screen
-- Settings > Share > Browse: opened a new screen
-- Settings > Share > Scan: opened a new screen
-- Settings > Share > Favourites: opened a new screen
-- Settings > Share > Recent files: opened a new screen
-- Settings > Share > Safe folder: changed something on the page
-- Settings > Share > Bin: changed something on the page
-- Settings > Share > New: opened a new screen
-
-## dark (true black)
-
-- dark (true black): main screen: opened Downloads, 0 B
-- dark (true black): main screen: opened Images, 0 B
-- dark (true black): tab Clean: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Other ways to sync: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Recycle bin: opened a new screen
-- Settings > Accounts and clouds: opened a new screen
-- Settings > Browsing: opened a new screen
-- Settings > Scanner: changed something on the page
-- Settings > Notifications: opened a new screen
-- Settings > Accessibility: opened a new screen
-- Settings > Favourites: opened a new screen
-- Settings > Recent files: opened a new screen
-- Settings > Bin: changed something on the page
-- Settings > New: opened a new screen
-- Settings > Browse: opened a new screen
-- Settings > Scan: opened a new screen
-- Settings > Share: opened a new screen
-
-## The icon on the home screen
-
-138 problems
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › Seafile
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › SMB share
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › SFTP
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › FTP
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › A folder from another app
+walk: small-phone: Settings › Accounts and clouds › Add a cloud or share › rclone import
+walk: small-phone: Settings › Browsing
+walk: small-phone: Settings › Browsing › Show hidden files
+walk: small-phone: Settings › Browsing › Home folder, This phone
+walk: small-phone: Settings › Browsing › Home folder, This phone › Sort
+walk: small-phone: Settings › Browsing › Home folder, This phone › View
+walk: small-phone: Settings › Browsing › Home folder, This phone › More options
+walk: small-phone: Settings › Browsing › Home folder, This phone › This phone
+walk: small-phone: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Use this folder
+walk: small-phone: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
+walk: small-phone: Settings › Browsing › Search inside documents
+walk: small-phone: Settings › Browsing › Open documents in Plenty Files
+walk: small-phone: Settings › Browsing › Make Plenty Files the default
+walk: small-phone: Settings › Clean
+walk: small-phone: Settings › Clean › Large file size, 100 MB
+walk: small-phone: Settings › Clean › Old screenshots after, 30 days
+walk: small-phone: Settings › Clean › Old downloads after, 90 days
+walk: small-phone: Settings › Scanner
+walk: small-phone: Settings › Scanner › Take the picture by itself
+walk: small-phone: Settings › Scanner › Look, Auto
+walk: small-phone: Settings › Scanner › Save as, PDF
+walk: small-phone: Settings › Scanner › Searchable text
+walk: small-phone: Settings › Scanner › Page size, A4
+walk: small-phone: Settings › Scanner › Save scans to, This phone › Documents › Scans
+walk: small-phone: Settings › Sharing
+walk: small-phone: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64
+walk: small-phone: Settings › Sharing › Visible to phones nearby
+walk: small-phone: Settings › Sharing › Work with LocalSend
+walk: small-phone: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+walk: small-phone: Settings › Safe folder
+walk: small-phone: Settings › Safe folder › Open the safe folder
+walk: small-phone: Settings › Notifications
+walk: small-phone: Settings › Notifications › Copying and moving. How a long copy or move is going
+walk: small-phone: Settings › Notifications › Copying and moving
+walk: small-phone: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby
+walk: small-phone: Settings › Notifications › File arrived
+walk: small-phone: Settings › Notifications › Notification settings
+walk: small-phone: Settings › Permissions
+walk: small-phone: Settings › Permissions › All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.
+walk: small-phone: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
+walk: small-phone: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
+walk: small-phone: Settings › Permissions › App permissions
+walk: small-phone: Settings › Make it yours
+walk: small-phone: Settings › Make it yours › Theme, Follow phone
+walk: small-phone: Settings › Make it yours › App colour
+walk: small-phone: Settings › Make it yours › Accent
+walk: small-phone: Settings › Make it yours › Same colours in every Plenty app
+walk: small-phone: Settings › Make it yours › Style, Plenty
+walk: small-phone: Settings › Make it yours › Corners, Round
+walk: small-phone: Settings › Make it yours › Spacing, Normal
+walk: small-phone: Settings › Make it yours › Names under the tabs, Always
+walk: small-phone: Settings › Accessibility
+walk: small-phone: Settings › Accessibility › Text size, Normal
+walk: small-phone: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: small-phone: Settings › Accessibility › Bold text
+walk: small-phone: Settings › Accessibility › High contrast
+walk: small-phone: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: small-phone: Settings › Accessibility › Easier reading spacing
+walk: small-phone: Settings › Accessibility › Show ticks on switches
+walk: small-phone: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: small-phone: Settings › Accessibility › Bigger buttons
+walk: small-phone: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: small-phone: Settings › Accessibility › No swiping
+walk: small-phone: Settings › Accessibility › Less motion
+walk: small-phone: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: small-phone: Settings › Accessibility › Messages stay longer
+walk: small-phone: Settings › Accessibility › Phone's accessibility settings
+walk: small-phone: Settings › Language and region
+walk: small-phone: Settings › Language and region › Language, English
+walk: small-phone: Settings › Language and region › Region, As the phone: Australia
+walk: small-phone: Settings › Language and region › Format
+walk: small-phone: Settings › Language and region › Format › Units, Region default: Metric
+walk: small-phone: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: small-phone: Settings › Language and region › Format › Currency, Region default: AUD
+walk: small-phone: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: small-phone: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: small-phone: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: small-phone: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: small-phone: Settings › Language and region › Format › First day of the week, Region default: Monday
+walk: small-phone: Settings › Format
+walk: small-phone: Settings › Privacy and security
+walk: small-phone: Settings › Privacy and security › App lock, Off
+walk: small-phone: Settings › Privacy and security › Hide from screenshots
+walk: small-phone: Settings › Privacy and security › Offline mode
+walk: small-phone: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: small-phone: Settings › Privacy and security › What this app sent. Nothing this month
+walk: small-phone: Settings › Privacy and security › Share privately
+walk: small-phone: Settings › Privacy and security › Plain file names
+walk: small-phone: Settings › Help
+walk: small-phone: Settings › About
+walk: small-phone: Settings › About › App version, 0.22.0
+walk: small-phone: Settings › About › Core version, 0.33.0
+walk: small-phone: Settings › About › Made by, Plenty Software
+walk: small-phone: Settings › About › What's new
+walk: small-phone: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: small-phone: Settings › About › Privacy
+walk: small-phone: Settings › Plenty Software
+130 screenshots, 0 problems: out/report.md
 ```

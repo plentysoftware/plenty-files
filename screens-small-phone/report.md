@@ -1,774 +1,290 @@
-# Screen check: org.plentysoftware.files.debug
+# Screens check: org.plentysoftware.files.debug
 
 ## Problems
 
-- The screenshot for **light: first open 1** came out empty
-- The screenshot for **light: main screen** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B > Sort (changed)** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B > View (changed)** came out empty
-- The screenshot for **light: main screen: Downloads, 0 B > More options (changed)** came out empty
-- The screenshot for **light: main screen: Images, 0 B** came out empty
-- The screenshot for **light: main screen: Images, 0 B > Sort (changed)** came out empty
-- The screenshot for **light: main screen: Images, 0 B > View (changed)** came out empty
-- The screenshot for **light: main screen: Images, 0 B > More options (changed)** came out empty
-- The screenshot for **light: main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)** came out empty
-- The screenshot for **light: tab Clean** came out empty
-- The screenshot for **light: tab Clean: Downloads, 0 B** came out empty
-- The screenshot for **light: tab Clean: Downloads, 0 B > Sort (changed)** came out empty
-- The screenshot for **light: tab Clean: Downloads, 0 B > View (changed)** came out empty
-- The screenshot for **light: tab Clean: Downloads, 0 B > More options (changed)** came out empty
-- The screenshot for **light: tab Browse** came out empty
-- The screenshot for **light: tab Scan** came out empty
-- The screenshot for **light: tab Share** came out empty
-- The screenshot for **light: top bar Send** came out empty
-- The screenshot for **light: top bar Receive** came out empty
-- The screenshot for **light: settings** came out empty
-- The screenshot for **Settings > Plenty Connect** came out empty
-- The screenshot for **Settings > Plenty Connect > Paste a join link (changed)** came out empty
-- The screenshot for **Settings > Other ways to sync** came out empty
-- The screenshot for **Settings > Other ways to sync > Sync with another device, Off** came out empty
-- The screenshot for **Settings > Other ways to sync > Sync through a folder, Off** came out empty
-- The screenshot for **Settings > Your data** came out empty
-- Nothing happened after tapping **Settings > Your data > Choose what to export**
-- Nothing happened after tapping **Settings > Your data > Choose what to import**
-- The screenshot for **Settings > Your data > Transfer between devices** came out empty
-- The screenshot for **Settings > Your data > What's stored (changed)** came out empty
-- The screenshot for **Settings > Recycle bin** came out empty
-- The screenshot for **Settings > Recycle bin > Use the recycle bin (changed)** came out empty
-- The screenshot for **Settings > Accounts and clouds** came out empty
-- The screenshot for **Settings > Accounts and clouds > Add a cloud or share** came out empty
-- The screenshot for **Settings > Browsing** came out empty
-- The screenshot for **Settings > Browsing > Show hidden files (changed)** came out empty
-- The screenshot for **Settings > Browsing > Home folder, This phone** came out empty
-- The screenshot for **Settings > Browsing > Search inside documents (changed)** came out empty
-- The screenshot for **Settings > Browsing > Open documents in Plenty Files (changed)** came out empty
-- The screenshot for **Settings > Scanner (changed)** came out empty
-- The screenshot for **Settings > Notifications** came out empty
-- Nothing happened after tapping **Settings > Notifications > Copying and moving. How a long copy or move is going**
-- Nothing happened after tapping **Settings > Notifications > Copying and moving**
-- Nothing happened after tapping **Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby**
-- Nothing happened after tapping **Settings > Notifications > File arrived**
-- The screenshot for **Settings > Accessibility** came out empty
-- The screenshot for **Settings > Accessibility > Bold text. Heavier letters everywhere, easier to read. (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Bold text (changed)** came out empty
-- The screenshot for **Settings > Accessibility > High contrast (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Easier reading spacing. More space between letters and lines. Can help with dyslexia. (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Easier reading spacing (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Show ticks on switches (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Bigger buttons. Every button, tab and row at least finger-sized. (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Bigger buttons (changed)** came out empty
-- The screenshot for **Settings > Accessibility > No swiping. Nothing happens by swiping; use the buttons instead. (changed)** came out empty
-- The screenshot for **Settings > Accessibility > No swiping (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Less motion (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Messages stay longer. Short messages at the bottom of the screen stay longer. (changed)** came out empty
-- The screenshot for **Settings > Accessibility > Messages stay longer (changed)** came out empty
-- The screenshot for **Settings > Favourites** came out empty
-- The screenshot for **Settings > Recent files** came out empty
-- The screenshot for **Settings > Recent files > ui.xml, 9 kB · 16 December** came out empty
-- The screenshot for **Settings > Recent files > plenty-shot.png, 0 B · 16 December** came out empty
-- The screenshot for **Settings > Bin (changed)** came out empty
-- The screenshot for **Settings > New** came out empty
-- The screenshot for **Settings > New > Settings (changed)** came out empty
-- The screenshot for **Settings > New > Bin** came out empty
-- The screenshot for **Settings > New > Scan** came out empty
-- The screenshot for **Settings > New > Share** came out empty
-- The screenshot for **Settings > New > This phone, 5 GB free** came out empty
-- The screenshot for **Settings > Browse** came out empty
-- The screenshot for **Settings > Browse > Settings** came out empty
-- The screenshot for **Settings > Browse > See storage map** came out empty
-- The screenshot for **Settings > Browse > Review** came out empty
-- The screenshot for **Settings > Scan** came out empty
-- The screenshot for **Settings > Scan > Settings** came out empty
-- Nothing happened after tapping **Settings > Scan > Start scanning**
-- The screenshot for **Settings > Scan > Clean** came out empty
-- The screenshot for **Settings > Scan > Browse** came out empty
-- The screenshot for **Settings > Scan > Share** came out empty
-- The screenshot for **Settings > Scan > Favourites** came out empty
-- The screenshot for **Settings > Scan > Recent files** came out empty
-- The screenshot for **Settings > Scan > Safe folder (changed)** came out empty
-- The screenshot for **Settings > Scan > Bin (changed)** came out empty
-- The screenshot for **Settings > Scan > New** came out empty
-- The screenshot for **Settings > Share** came out empty
-- The screenshot for **Settings > Share > Settings** came out empty
-- The screenshot for **Settings > Share > Bluetooth,** came out empty
-- The screenshot for **Settings > Share > Other apps,** came out empty
-- The screenshot for **Settings > Share > Send through Plenty Connect,** came out empty
-- The screenshot for **Settings > Share > Clean** came out empty
-- The screenshot for **Settings > Share > Browse** came out empty
-- The screenshot for **Settings > Share > Scan** came out empty
-- The screenshot for **Settings > Share > Favourites** came out empty
-- The screenshot for **Settings > Share > Recent files** came out empty
-- The screenshot for **Settings > Share > Safe folder (changed)** came out empty
-- The screenshot for **Settings > Share > Bin (changed)** came out empty
-- The screenshot for **Settings > Share > New** came out empty
-- The screenshot for **dark (true black): first open 1** came out empty
-- The screenshot for **dark (true black): main screen** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B > Sort (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B > View (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Downloads, 0 B > More options (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B > Sort (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B > View (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B > More options (changed)** came out empty
-- The screenshot for **dark (true black): main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)** came out empty
-- The screenshot for **dark (true black): tab Clean** came out empty
-- The screenshot for **dark (true black): tab Clean: Downloads, 0 B** came out empty
-- The screenshot for **dark (true black): tab Clean: Downloads, 0 B > Sort (changed)** came out empty
-- The screenshot for **dark (true black): tab Clean: Downloads, 0 B > View (changed)** came out empty
-- The screenshot for **dark (true black): tab Clean: Downloads, 0 B > More options (changed)** came out empty
-- The screenshot for **dark (true black): tab Browse** came out empty
-- The screenshot for **dark (true black): tab Scan** came out empty
-- The screenshot for **dark (true black): tab Share** came out empty
-- The screenshot for **dark (true black): top bar Send** came out empty
-- The screenshot for **dark (true black): top bar Receive** came out empty
-- The screenshot for **dark (true black): settings** came out empty
-- The screenshot for **Settings > Plenty Connect** came out empty
-- The screenshot for **Settings > Other ways to sync** came out empty
-- The screenshot for **Settings > Your data** came out empty
-- The screenshot for **Settings > Recycle bin** came out empty
-- The screenshot for **Settings > Accounts and clouds** came out empty
-- The screenshot for **Settings > Browsing** came out empty
-- The screenshot for **Settings > Scanner (changed)** came out empty
-- The screenshot for **Settings > Notifications** came out empty
-- The screenshot for **Settings > Accessibility** came out empty
-- The screenshot for **Settings > Favourites** came out empty
-- The screenshot for **Settings > Recent files** came out empty
-- The screenshot for **Settings > Bin (changed)** came out empty
-- The screenshot for **Settings > New** came out empty
-- The screenshot for **Settings > Browse** came out empty
-- The screenshot for **Settings > Scan** came out empty
-- The screenshot for **Settings > Share** came out empty
-Screen: small-phone, 720x1280, text 1x
-
-
-## light
-
-
-![light: first open 1](shots/001-light-first-open-1.png)  
-light: first open 1
-
-![light: main screen](shots/002-light-main-screen.png)  
-light: main screen
-
-![light: main screen: Downloads, 0 B](shots/003-light-main-screen-downloads-0-b.png)  
-light: main screen: Downloads, 0 B
-
-- light: main screen: opened Downloads, 0 B
-
-![light: main screen: Downloads, 0 B > Sort (changed)](shots/004-light-main-screen-downloads-0-b-sort-changed.png)  
-light: main screen: Downloads, 0 B > Sort (changed)
-
-![light: main screen: Downloads, 0 B > View (changed)](shots/005-light-main-screen-downloads-0-b-view-changed.png)  
-light: main screen: Downloads, 0 B > View (changed)
-
-![light: main screen: Downloads, 0 B > More options (changed)](shots/006-light-main-screen-downloads-0-b-more-options-changed.png)  
-light: main screen: Downloads, 0 B > More options (changed)
-
-![light: main screen: Images, 0 B](shots/007-light-main-screen-images-0-b.png)  
-light: main screen: Images, 0 B
-
-- light: main screen: opened Images, 0 B
-
-![light: main screen: Images, 0 B > Sort (changed)](shots/008-light-main-screen-images-0-b-sort-changed.png)  
-light: main screen: Images, 0 B > Sort (changed)
-
-![light: main screen: Images, 0 B > View (changed)](shots/009-light-main-screen-images-0-b-view-changed.png)  
-light: main screen: Images, 0 B > View (changed)
-
-![light: main screen: Images, 0 B > More options (changed)](shots/010-light-main-screen-images-0-b-more-options-changed.png)  
-light: main screen: Images, 0 B > More options (changed)
-
-![light: main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)](shots/011-light-main-screen-images-0-b-plenty-shot-png-0-b-16-december.png)  
-light: main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)
-
-![light: tab Clean](shots/012-light-tab-clean.png)  
-light: tab Clean
-
-![light: tab Clean: Downloads, 0 B](shots/013-light-tab-clean-downloads-0-b.png)  
-light: tab Clean: Downloads, 0 B
-
-- light: tab Clean: opened Downloads, 0 B
-
-![light: tab Clean: Downloads, 0 B > Sort (changed)](shots/014-light-tab-clean-downloads-0-b-sort-changed.png)  
-light: tab Clean: Downloads, 0 B > Sort (changed)
-
-![light: tab Clean: Downloads, 0 B > View (changed)](shots/015-light-tab-clean-downloads-0-b-view-changed.png)  
-light: tab Clean: Downloads, 0 B > View (changed)
-
-![light: tab Clean: Downloads, 0 B > More options (changed)](shots/016-light-tab-clean-downloads-0-b-more-options-changed.png)  
-light: tab Clean: Downloads, 0 B > More options (changed)
-
-![light: tab Browse](shots/017-light-tab-browse.png)  
-light: tab Browse
-
-![light: tab Scan](shots/018-light-tab-scan.png)  
-light: tab Scan
-
-![light: tab Share](shots/019-light-tab-share.png)  
-light: tab Share
-
-![light: top bar Send](shots/020-light-top-bar-send.png)  
-light: top bar Send
-
-![light: top bar Receive](shots/021-light-top-bar-receive.png)  
-light: top bar Receive
-
-![light: settings](shots/022-light-settings.png)  
-light: settings
-
-![Settings > Plenty Connect](shots/023-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen
-
-- Settings > Plenty Connect > Scan the QR code: opened another app (com.google.android.apps.nexuslauncher)
-
-- Settings > Plenty Connect > Paste a join link: changed something on the page
-
-![Settings > Plenty Connect > Paste a join link (changed)](shots/024-settings-plenty-connect-paste-a-join-link-changed.png)  
-Settings > Plenty Connect > Paste a join link (changed)
-
-![Settings > Other ways to sync](shots/025-settings-other-ways-to-sync.png)  
-Settings > Other ways to sync
-
-- Settings > Other ways to sync: opened a new screen
-
-![Settings > Other ways to sync > Sync with another device, Off](shots/026-settings-other-ways-to-sync-sync-with-another-device-off.png)  
-Settings > Other ways to sync > Sync with another device, Off
-
-- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
-
-![Settings > Other ways to sync > Sync through a folder, Off](shots/027-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
-Settings > Other ways to sync > Sync through a folder, Off
-
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-
-![Settings > Your data](shots/028-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen
-
-- Settings > Your data > Choose what to export: **nothing happened**
-
-- Settings > Your data > Choose what to import: **nothing happened**
-
-![Settings > Your data > Transfer between devices](shots/029-settings-your-data-transfer-between-devices.png)  
-Settings > Your data > Transfer between devices
-
-- Settings > Your data > Transfer between devices: opened a new screen
-
-- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
-
-- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
-
-- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
-
-- Settings > Your data > What's stored: changed something on the page
-
-![Settings > Your data > What's stored (changed)](shots/030-settings-your-data-what-s-stored-changed.png)  
-Settings > Your data > What's stored (changed)
-
-![Settings > Recycle bin](shots/031-settings-recycle-bin.png)  
-Settings > Recycle bin
-
-- Settings > Recycle bin: opened a new screen
-
-- Settings > Recycle bin > Use the recycle bin: changed something on the page
-
-![Settings > Recycle bin > Use the recycle bin (changed)](shots/032-settings-recycle-bin-use-the-recycle-bin-changed.png)  
-Settings > Recycle bin > Use the recycle bin (changed)
-
-![Settings > Accounts and clouds](shots/033-settings-accounts-and-clouds.png)  
-Settings > Accounts and clouds
-
-- Settings > Accounts and clouds: opened a new screen
-
-![Settings > Accounts and clouds > Add a cloud or share](shots/034-settings-accounts-and-clouds-add-a-cloud-or-share.png)  
-Settings > Accounts and clouds > Add a cloud or share
-
-- Settings > Accounts and clouds > Add a cloud or share: opened a new screen
-
-![Settings > Browsing](shots/035-settings-browsing.png)  
-Settings > Browsing
-
-- Settings > Browsing: opened a new screen
-
-- Settings > Browsing > Show hidden files: changed something on the page
-
-![Settings > Browsing > Show hidden files (changed)](shots/036-settings-browsing-show-hidden-files-changed.png)  
-Settings > Browsing > Show hidden files (changed)
-
-![Settings > Browsing > Home folder, This phone](shots/037-settings-browsing-home-folder-this-phone.png)  
-Settings > Browsing > Home folder, This phone
-
-- Settings > Browsing > Home folder, This phone: opened a new screen
-
-- Settings > Browsing > Search inside documents: changed something on the page
-
-![Settings > Browsing > Search inside documents (changed)](shots/038-settings-browsing-search-inside-documents-changed.png)  
-Settings > Browsing > Search inside documents (changed)
-
-- Settings > Browsing > Open documents in Plenty Files: changed something on the page
-
-![Settings > Browsing > Open documents in Plenty Files (changed)](shots/039-settings-browsing-open-documents-in-plenty-files-changed.png)  
-Settings > Browsing > Open documents in Plenty Files (changed)
-
-- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
-
-- Settings > Scanner: changed something on the page
-
-![Settings > Scanner (changed)](shots/040-settings-scanner-changed.png)  
-Settings > Scanner (changed)
-
-![Settings > Notifications](shots/041-settings-notifications.png)  
-Settings > Notifications
-
-- Settings > Notifications: opened a new screen
-
-- Settings > Notifications > Copying and moving. How a long copy or move is going: **nothing happened**
-
-- Settings > Notifications > Copying and moving: **nothing happened**
-
-- Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
-
-- Settings > Notifications > File arrived: **nothing happened**
-
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-
-![Settings > Accessibility](shots/042-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen
-
-- Settings > Accessibility > Bold text. Heavier letters everywhere, easier to read.: changed something on the page
-
-![Settings > Accessibility > Bold text. Heavier letters everywhere, easier to read. (changed)](shots/043-settings-accessibility-bold-text-heavier-letters-everywhere-.png)  
-Settings > Accessibility > Bold text. Heavier letters everywhere, easier to read. (changed)
-
-- Settings > Accessibility > Bold text: changed something on the page
-
-![Settings > Accessibility > Bold text (changed)](shots/044-settings-accessibility-bold-text-changed.png)  
-Settings > Accessibility > Bold text (changed)
-
-- Settings > Accessibility > High contrast: changed something on the page
-
-![Settings > Accessibility > High contrast (changed)](shots/045-settings-accessibility-high-contrast-changed.png)  
-Settings > Accessibility > High contrast (changed)
-
-- Settings > Accessibility > Easier reading spacing. More space between letters and lines. Can help with dyslexia.: changed something on the page
-
-![Settings > Accessibility > Easier reading spacing. More space between letters and lines. Can help with dyslexia. (changed)](shots/046-settings-accessibility-easier-reading-spacing-more-space-bet.png)  
-Settings > Accessibility > Easier reading spacing. More space between letters and lines. Can help with dyslexia. (changed)
-
-- Settings > Accessibility > Easier reading spacing: changed something on the page
-
-![Settings > Accessibility > Easier reading spacing (changed)](shots/047-settings-accessibility-easier-reading-spacing-changed.png)  
-Settings > Accessibility > Easier reading spacing (changed)
-
-- Settings > Accessibility > Show ticks on switches: changed something on the page
-
-![Settings > Accessibility > Show ticks on switches (changed)](shots/048-settings-accessibility-show-ticks-on-switches-changed.png)  
-Settings > Accessibility > Show ticks on switches (changed)
-
-- Settings > Accessibility > Bigger buttons. Every button, tab and row at least finger-sized.: changed something on the page
-
-![Settings > Accessibility > Bigger buttons. Every button, tab and row at least finger-sized. (changed)](shots/049-settings-accessibility-bigger-buttons-every-button-tab-and-r.png)  
-Settings > Accessibility > Bigger buttons. Every button, tab and row at least finger-sized. (changed)
-
-- Settings > Accessibility > Bigger buttons: changed something on the page
-
-![Settings > Accessibility > Bigger buttons (changed)](shots/050-settings-accessibility-bigger-buttons-changed.png)  
-Settings > Accessibility > Bigger buttons (changed)
-
-- Settings > Accessibility > No swiping. Nothing happens by swiping; use the buttons instead.: changed something on the page
-
-![Settings > Accessibility > No swiping. Nothing happens by swiping; use the buttons instead. (changed)](shots/051-settings-accessibility-no-swiping-nothing-happens-by-swiping.png)  
-Settings > Accessibility > No swiping. Nothing happens by swiping; use the buttons instead. (changed)
-
-- Settings > Accessibility > No swiping: changed something on the page
-
-![Settings > Accessibility > No swiping (changed)](shots/052-settings-accessibility-no-swiping-changed.png)  
-Settings > Accessibility > No swiping (changed)
-
-- Settings > Accessibility > Less motion: changed something on the page
-
-![Settings > Accessibility > Less motion (changed)](shots/053-settings-accessibility-less-motion-changed.png)  
-Settings > Accessibility > Less motion (changed)
-
-- Settings > Accessibility > Messages stay longer. Short messages at the bottom of the screen stay longer.: changed something on the page
-
-![Settings > Accessibility > Messages stay longer. Short messages at the bottom of the screen stay longer. (changed)](shots/054-settings-accessibility-messages-stay-longer-short-messages-a.png)  
-Settings > Accessibility > Messages stay longer. Short messages at the bottom of the screen stay longer. (changed)
-
-- Settings > Accessibility > Messages stay longer: changed something on the page
-
-![Settings > Accessibility > Messages stay longer (changed)](shots/055-settings-accessibility-messages-stay-longer-changed.png)  
-Settings > Accessibility > Messages stay longer (changed)
-
-- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-
-![Settings > Favourites](shots/056-settings-favourites.png)  
-Settings > Favourites
-
-- Settings > Favourites: opened a new screen
-
-![Settings > Recent files](shots/057-settings-recent-files.png)  
-Settings > Recent files
-
-- Settings > Recent files: opened a new screen
-
-![Settings > Recent files > ui.xml, 9 kB · 16 December](shots/058-settings-recent-files-ui-xml-9-kb-16-december.png)  
-Settings > Recent files > ui.xml, 9 kB · 16 December
-
-- Settings > Recent files > ui.xml, 9 kB · 16 December: opened a new screen
-
-![Settings > Recent files > plenty-shot.png, 0 B · 16 December](shots/059-settings-recent-files-plenty-shot-png-0-b-16-december.png)  
-Settings > Recent files > plenty-shot.png, 0 B · 16 December
-
-- Settings > Recent files > plenty-shot.png, 0 B · 16 December: opened a new screen
-
-- Settings > Bin: changed something on the page
-
-![Settings > Bin (changed)](shots/060-settings-bin-changed.png)  
-Settings > Bin (changed)
-
-![Settings > New](shots/061-settings-new.png)  
-Settings > New
-
-- Settings > New: opened a new screen
-
-- Settings > New > Settings: changed something on the page
-
-![Settings > New > Settings (changed)](shots/062-settings-new-settings-changed.png)  
-Settings > New > Settings (changed)
-
-![Settings > New > Bin](shots/063-settings-new-bin.png)  
-Settings > New > Bin
-
-- Settings > New > Bin: opened a new screen
-
-![Settings > New > Scan](shots/064-settings-new-scan.png)  
-Settings > New > Scan
-
-- Settings > New > Scan: opened a new screen
-
-![Settings > New > Share](shots/065-settings-new-share.png)  
-Settings > New > Share
-
-- Settings > New > Share: opened a new screen
-
-![Settings > New > This phone, 5 GB free](shots/066-settings-new-this-phone-5-gb-free.png)  
-Settings > New > This phone, 5 GB free
-
-- Settings > New > This phone, 5 GB free: opened a new screen
-
-![Settings > Browse](shots/067-settings-browse.png)  
-Settings > Browse
-
-- Settings > Browse: opened a new screen
-
-![Settings > Browse > Settings](shots/068-settings-browse-settings.png)  
-Settings > Browse > Settings
-
-- Settings > Browse > Settings: opened a new screen
-
-![Settings > Browse > See storage map](shots/069-settings-browse-see-storage-map.png)  
-Settings > Browse > See storage map
-
-- Settings > Browse > See storage map: opened a new screen
-
-![Settings > Browse > Review](shots/070-settings-browse-review.png)  
-Settings > Browse > Review
-
-- Settings > Browse > Review: opened a new screen
-
-- Settings > Browse > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
-
-![Settings > Scan](shots/071-settings-scan.png)  
-Settings > Scan
-
-- Settings > Scan: opened a new screen
-
-![Settings > Scan > Settings](shots/072-settings-scan-settings.png)  
-Settings > Scan > Settings
-
-- Settings > Scan > Settings: opened a new screen
-
-- Settings > Scan > Start scanning: **nothing happened**
-
-- Settings > Scan > From your photos: opened another app (com.google.android.documentsui)
-
-![Settings > Scan > Clean](shots/073-settings-scan-clean.png)  
-Settings > Scan > Clean
-
-- Settings > Scan > Clean: opened a new screen
-
-![Settings > Scan > Browse](shots/074-settings-scan-browse.png)  
-Settings > Scan > Browse
-
-- Settings > Scan > Browse: opened a new screen
-
-![Settings > Scan > Share](shots/075-settings-scan-share.png)  
-Settings > Scan > Share
-
-- Settings > Scan > Share: opened a new screen
-
-![Settings > Scan > Favourites](shots/076-settings-scan-favourites.png)  
-Settings > Scan > Favourites
-
-- Settings > Scan > Favourites: opened a new screen
-
-![Settings > Scan > Recent files](shots/077-settings-scan-recent-files.png)  
-Settings > Scan > Recent files
-
-- Settings > Scan > Recent files: opened a new screen
-
-- Settings > Scan > Safe folder: changed something on the page
-
-![Settings > Scan > Safe folder (changed)](shots/078-settings-scan-safe-folder-changed.png)  
-Settings > Scan > Safe folder (changed)
-
-- Settings > Scan > Bin: changed something on the page
-
-![Settings > Scan > Bin (changed)](shots/079-settings-scan-bin-changed.png)  
-Settings > Scan > Bin (changed)
-
-![Settings > Scan > New](shots/080-settings-scan-new.png)  
-Settings > Scan > New
-
-- Settings > Scan > New: opened a new screen
-
-![Settings > Share](shots/081-settings-share.png)  
-Settings > Share
-
-- Settings > Share: opened a new screen
-
-![Settings > Share > Settings](shots/082-settings-share-settings.png)  
-Settings > Share > Settings
-
-- Settings > Share > Settings: opened a new screen
-
-![Settings > Share > QR code,](shots/083-settings-share-qr-code.png)  
-Settings > Share > QR code,
-
-- Settings > Share > QR code,: opened a dialog
-
-![Settings > Share > Bluetooth,](shots/084-settings-share-bluetooth.png)  
-Settings > Share > Bluetooth,
-
-- Settings > Share > Bluetooth,: opened a new screen
-
-![Settings > Share > Other apps,](shots/085-settings-share-other-apps.png)  
-Settings > Share > Other apps,
-
-- Settings > Share > Other apps,: opened a new screen
-
-![Settings > Share > Send through Plenty Connect,](shots/086-settings-share-send-through-plenty-connect.png)  
-Settings > Share > Send through Plenty Connect,
-
-- Settings > Share > Send through Plenty Connect,: opened a new screen
-
-![Settings > Share > Clean](shots/087-settings-share-clean.png)  
-Settings > Share > Clean
-
-- Settings > Share > Clean: opened a new screen
-
-![Settings > Share > Browse](shots/088-settings-share-browse.png)  
-Settings > Share > Browse
-
-- Settings > Share > Browse: opened a new screen
-
-![Settings > Share > Scan](shots/089-settings-share-scan.png)  
-Settings > Share > Scan
-
-- Settings > Share > Scan: opened a new screen
-
-![Settings > Share > Favourites](shots/090-settings-share-favourites.png)  
-Settings > Share > Favourites
-
-- Settings > Share > Favourites: opened a new screen
-
-![Settings > Share > Recent files](shots/091-settings-share-recent-files.png)  
-Settings > Share > Recent files
-
-- Settings > Share > Recent files: opened a new screen
-
-- Settings > Share > Safe folder: changed something on the page
-
-![Settings > Share > Safe folder (changed)](shots/092-settings-share-safe-folder-changed.png)  
-Settings > Share > Safe folder (changed)
-
-- Settings > Share > Bin: changed something on the page
-
-![Settings > Share > Bin (changed)](shots/093-settings-share-bin-changed.png)  
-Settings > Share > Bin (changed)
-
-![Settings > Share > New](shots/094-settings-share-new.png)  
-Settings > Share > New
-
-- Settings > Share > New: opened a new screen
-
-
-## dark (true black)
-
-
-![dark (true black): first open 1](shots/095-dark-true-black-first-open-1.png)  
-dark (true black): first open 1
-
-![dark (true black): main screen](shots/096-dark-true-black-main-screen.png)  
-dark (true black): main screen
-
-![dark (true black): main screen: Downloads, 0 B](shots/097-dark-true-black-main-screen-downloads-0-b.png)  
-dark (true black): main screen: Downloads, 0 B
-
-- dark (true black): main screen: opened Downloads, 0 B
-
-![dark (true black): main screen: Downloads, 0 B > Sort (changed)](shots/098-dark-true-black-main-screen-downloads-0-b-sort-changed.png)  
-dark (true black): main screen: Downloads, 0 B > Sort (changed)
-
-![dark (true black): main screen: Downloads, 0 B > View (changed)](shots/099-dark-true-black-main-screen-downloads-0-b-view-changed.png)  
-dark (true black): main screen: Downloads, 0 B > View (changed)
-
-![dark (true black): main screen: Downloads, 0 B > More options (changed)](shots/100-dark-true-black-main-screen-downloads-0-b-more-options-chang.png)  
-dark (true black): main screen: Downloads, 0 B > More options (changed)
-
-![dark (true black): main screen: Images, 0 B](shots/101-dark-true-black-main-screen-images-0-b.png)  
-dark (true black): main screen: Images, 0 B
-
-- dark (true black): main screen: opened Images, 0 B
-
-![dark (true black): main screen: Images, 0 B > Sort (changed)](shots/102-dark-true-black-main-screen-images-0-b-sort-changed.png)  
-dark (true black): main screen: Images, 0 B > Sort (changed)
-
-![dark (true black): main screen: Images, 0 B > View (changed)](shots/103-dark-true-black-main-screen-images-0-b-view-changed.png)  
-dark (true black): main screen: Images, 0 B > View (changed)
-
-![dark (true black): main screen: Images, 0 B > More options (changed)](shots/104-dark-true-black-main-screen-images-0-b-more-options-changed.png)  
-dark (true black): main screen: Images, 0 B > More options (changed)
-
-![dark (true black): main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)](shots/105-dark-true-black-main-screen-images-0-b-plenty-shot-png-0-b-1.png)  
-dark (true black): main screen: Images, 0 B > plenty-shot.png, 0 B · 16 December (changed)
-
-![dark (true black): tab Clean](shots/106-dark-true-black-tab-clean.png)  
-dark (true black): tab Clean
-
-![dark (true black): tab Clean: Downloads, 0 B](shots/107-dark-true-black-tab-clean-downloads-0-b.png)  
-dark (true black): tab Clean: Downloads, 0 B
-
-- dark (true black): tab Clean: opened Downloads, 0 B
-
-![dark (true black): tab Clean: Downloads, 0 B > Sort (changed)](shots/108-dark-true-black-tab-clean-downloads-0-b-sort-changed.png)  
-dark (true black): tab Clean: Downloads, 0 B > Sort (changed)
-
-![dark (true black): tab Clean: Downloads, 0 B > View (changed)](shots/109-dark-true-black-tab-clean-downloads-0-b-view-changed.png)  
-dark (true black): tab Clean: Downloads, 0 B > View (changed)
-
-![dark (true black): tab Clean: Downloads, 0 B > More options (changed)](shots/110-dark-true-black-tab-clean-downloads-0-b-more-options-changed.png)  
-dark (true black): tab Clean: Downloads, 0 B > More options (changed)
-
-![dark (true black): tab Browse](shots/111-dark-true-black-tab-browse.png)  
-dark (true black): tab Browse
-
-![dark (true black): tab Scan](shots/112-dark-true-black-tab-scan.png)  
-dark (true black): tab Scan
-
-![dark (true black): tab Share](shots/113-dark-true-black-tab-share.png)  
-dark (true black): tab Share
-
-![dark (true black): top bar Send](shots/114-dark-true-black-top-bar-send.png)  
-dark (true black): top bar Send
-
-![dark (true black): top bar Receive](shots/115-dark-true-black-top-bar-receive.png)  
-dark (true black): top bar Receive
-
-![dark (true black): settings](shots/116-dark-true-black-settings.png)  
-dark (true black): settings
-
-![Settings > Plenty Connect](shots/117-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen
-
-![Settings > Other ways to sync](shots/118-settings-other-ways-to-sync.png)  
-Settings > Other ways to sync
-
-- Settings > Other ways to sync: opened a new screen
-
-![Settings > Your data](shots/119-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen
-
-![Settings > Recycle bin](shots/120-settings-recycle-bin.png)  
-Settings > Recycle bin
-
-- Settings > Recycle bin: opened a new screen
-
-![Settings > Accounts and clouds](shots/121-settings-accounts-and-clouds.png)  
-Settings > Accounts and clouds
-
-- Settings > Accounts and clouds: opened a new screen
-
-![Settings > Browsing](shots/122-settings-browsing.png)  
-Settings > Browsing
-
-- Settings > Browsing: opened a new screen
-
-- Settings > Scanner: changed something on the page
-
-![Settings > Scanner (changed)](shots/123-settings-scanner-changed.png)  
-Settings > Scanner (changed)
-
-![Settings > Notifications](shots/124-settings-notifications.png)  
-Settings > Notifications
-
-- Settings > Notifications: opened a new screen
-
-![Settings > Accessibility](shots/125-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen
-
-![Settings > Favourites](shots/126-settings-favourites.png)  
-Settings > Favourites
-
-- Settings > Favourites: opened a new screen
-
-![Settings > Recent files](shots/127-settings-recent-files.png)  
-Settings > Recent files
-
-- Settings > Recent files: opened a new screen
-
-- Settings > Bin: changed something on the page
-
-![Settings > Bin (changed)](shots/128-settings-bin-changed.png)  
-Settings > Bin (changed)
-
-![Settings > New](shots/129-settings-new.png)  
-Settings > New
-
-- Settings > New: opened a new screen
-
-![Settings > Browse](shots/130-settings-browse.png)  
-Settings > Browse
-
-- Settings > Browse: opened a new screen
-
-![Settings > Scan](shots/131-settings-scan.png)  
-Settings > Scan
-
-- Settings > Scan: opened a new screen
-
-![Settings > Share](shots/132-settings-share.png)  
-Settings > Share
-
-- Settings > Share: opened a new screen
-
-
-## The icon on the home screen
-
-
-![app drawer](shots/133-app-drawer.png)  
-app drawer
+None.
+
+The app's language: en-AU.
+
+## small-phone
+
+- `001.png` small-phone: first open 1
+- `002.png` small-phone: first open 2
+- `003.png` small-phone: Join Plenty Connect
+- `004.png` small-phone: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `005.png` small-phone: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `006.png` small-phone: first open 1
+- `007.png` small-phone: first open 2
+- `008.png` small-phone: main screen
+- `009.png` small-phone: the Clean tab
+  - Clean tab: pictured
+- `010.png` small-phone: the Scan tab
+  - Scan tab: pictured
+- `011.png` small-phone: the Share tab
+  - Share tab: pictured
+- `012.png` small-phone: Settings
+- `013.png` small-phone: Settings › Plenty Connect
+  - Plenty Connect: opened Plenty Connect
+- `014.png` small-phone: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `015.png` small-phone: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+- `016.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
+  - Sync with another device, Off: opened Sync with another device
+- `017.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+  - Pair a device: opened Pair a device
+- `018.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off
+  - Sync through a folder, Off: opened Sync through a folder
+  - Choose folder, None: opened another app or Android's own screen
+- `019.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+  - Lock the sync files, With the backup password: opened a dialog
+- `020.png` small-phone: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: did nothing on screen
+  - Choose what to import: did nothing on screen
+- `021.png` small-phone: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: opened another app or Android's own screen
+  - Share: opened another app or Android's own screen
+- `022.png` small-phone: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
+  - From a file: opened another app or Android's own screen
+  - Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app or Android's own screen
+  - Bring in saved clouds. From a Plenty Files clouds file: opened another app or Android's own screen
+  - rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app or Android's own screen
+- `023.png` small-phone: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `024.png` small-phone: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `025.png` small-phone: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `026.png` small-phone: Settings › Recycle bin › Cancel (over the page)
+  - Cancel: changed the page
+- `027.png` small-phone: Settings › Accounts and clouds
+  - Accounts and clouds: opened Accounts and clouds
+- `028.png` small-phone: Settings › Accounts and clouds › Add a cloud or share
+  - Add a cloud or share: opened Add a cloud or share
+- `029.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+  - Nextcloud: opened Nextcloud
+- `030.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+  - OpenCloud: opened OpenCloud
+- `031.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+  - ownCloud: opened ownCloud
+- `032.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › Seafile
+  - Seafile: opened Seafile
+- `033.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › SMB share
+  - SMB share: opened SMB share
+- `034.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › SFTP
+  - SFTP: opened SFTP
+- `035.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › FTP
+  - FTP: opened FTP
+- `036.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+  - WebDAV: opened WebDAV
+- `037.png` small-phone: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+  - S3 storage: opened S3 storage
+  - A folder from another app: opened another app or Android's own screen
+  - rclone import: opened another app or Android's own screen
+- `038.png` small-phone: Settings › Browsing
+  - Browsing: opened Browsing
+- `039.png` small-phone: Settings › Browsing › Show hidden files (switched)
+  - Show hidden files: switched on, then back
+- `040.png` small-phone: Settings › Browsing › Home folder, This phone
+  - Home folder, This phone: opened This phone
+- `041.png` small-phone: Settings › Browsing › Home folder, This phone › Sort (over the page)
+  - Sort: opened a dialog
+- `042.png` small-phone: Settings › Browsing › Home folder, This phone › View (over the page)
+  - View: opened a dialog
+- `043.png` small-phone: Settings › Browsing › Home folder, This phone › More options (over the page)
+  - More options: opened a dialog
+- `044.png` small-phone: Settings › Browsing › Home folder, This phone › This phone (switched)
+  - This phone: switched (no change shown), then back
+- `045.png` small-phone: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+  - Alarms, 0 items · 19 December: opened Alarms
+- `046.png` small-phone: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+  - Android, 3 items · 19 December: opened Android
+- `047.png` small-phone: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+  - Audiobooks, 0 items · 19 December: opened Audiobooks
+- `048.png` small-phone: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+  - DCIM, 0 items · 19 December: opened DCIM
+- `049.png` small-phone: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+  - Documents, 0 items · 19 December: opened Documents
+- `050.png` small-phone: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+  - Download, 0 items · 19 December: opened Download
+- `051.png` small-phone: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+  - Movies, 1 item · 19 December: opened Movies
+- `052.png` small-phone: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
+  - Use this folder: closed This phone, back to Browsing
+  - (opened This phone again to carry on)
+- `053.png` small-phone: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+  - Music, 1 item · 19 December: opened Music
+- `054.png` small-phone: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+  - Notifications, 0 items · 19 December: opened Notifications
+- `055.png` small-phone: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+  - Pictures, 1 item · 19 December: opened Pictures
+  - Podcasts, 0 items · 19 December: did nothing on screen
+- `056.png` small-phone: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+  - Recordings, 0 items · 19 December: opened Recordings
+- `057.png` small-phone: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
+  - Ringtones, 0 items · 19 December: opened Ringtones
+- `058.png` small-phone: Settings › Browsing › Search inside documents (switched)
+  - Search inside documents: switched on, then back
+- `059.png` small-phone: Settings › Browsing › Open documents in Plenty Files (switched)
+  - Open documents in Plenty Files: switched (no change shown), then back
+  - Make Plenty Files the default: opened another app or Android's own screen
+- `060.png` small-phone: Settings › Clean
+  - Clean: opened Clean
+- `061.png` small-phone: Settings › Clean › Large file size, 100 MB (over the page)
+  - Large file size, 100 MB: opened a dialog
+- `062.png` small-phone: Settings › Clean › Old screenshots after, 30 days (over the page)
+  - Old screenshots after, 30 days: opened a dialog
+- `063.png` small-phone: Settings › Clean › Old downloads after, 90 days (over the page)
+  - Old downloads after, 90 days: opened a dialog
+- `064.png` small-phone: Settings › Scanner
+  - Scanner: opened Scanner
+- `065.png` small-phone: Settings › Scanner › Take the picture by itself (switched)
+  - Take the picture by itself: switched on, then back
+- `066.png` small-phone: Settings › Scanner › Look, Auto (over the page)
+  - Look, Auto: opened a dialog
+- `067.png` small-phone: Settings › Scanner › Save as, PDF (over the page)
+  - Save as, PDF: opened a dialog
+- `068.png` small-phone: Settings › Scanner › Searchable text (switched)
+  - Searchable text: switched on, then back
+- `069.png` small-phone: Settings › Scanner › Page size, A4 (over the page)
+  - Page size, A4: opened a dialog
+- `070.png` small-phone: Settings › Scanner › Save scans to, This phone › Documents › Scans
+  - Save scans to, This phone › Documents › Scans: opened This phone
+- `071.png` small-phone: Settings › Sharing
+  - Sharing: opened Sharing
+- `072.png` small-phone: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
+  - This phone's name, Google sdk_gphone64_x86_64: opened a dialog
+- `073.png` small-phone: Settings › Sharing › Visible to phones nearby (switched)
+  - Visible to phones nearby: switched on, then back
+- `074.png` small-phone: Settings › Sharing › Work with LocalSend (switched)
+  - Work with LocalSend: switched on, then back
+- `075.png` small-phone: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+  - Save received files to, This phone › Download › Plenty Files: opened This phone
+- `076.png` small-phone: Settings › Safe folder
+  - Safe folder: opened Safe folder
+- `077.png` small-phone: Settings › Safe folder › Open the safe folder (over the page)
+  - Open the safe folder: changed the page
+- `078.png` small-phone: Settings › Notifications
+  - Notifications: opened Notifications
+- `079.png` small-phone: Settings › Notifications › Copying and moving. How a long copy or move is going (switched)
+  - Copying and moving. How a long copy or move is going: switched (no change shown), then back
+- `080.png` small-phone: Settings › Notifications › Copying and moving (switched)
+  - Copying and moving: switched (no change shown), then back
+- `081.png` small-phone: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby (switched)
+  - File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: switched (no change shown), then back
+- `082.png` small-phone: Settings › Notifications › File arrived (switched)
+  - File arrived: switched (no change shown), then back
+  - Notification settings: opened another app or Android's own screen
+- `083.png` small-phone: Settings › Permissions
+  - Permissions: opened Permissions
+  - All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.: opened another app or Android's own screen
+  - Camera, Not allowed. For the document scanner. Only used while you're scanning.: opened another app or Android's own screen
+  - Notifications, Allowed. Shows how a long copy or move is going.: opened another app or Android's own screen
+  - App permissions: did nothing on screen
+- `084.png` small-phone: Settings › Make it yours
+  - Make it yours: opened Make it yours
+- `085.png` small-phone: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `086.png` small-phone: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `087.png` small-phone: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `088.png` small-phone: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `089.png` small-phone: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+  - Corners, Round: did nothing on screen
+- `090.png` small-phone: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `091.png` small-phone: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `092.png` small-phone: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `093.png` small-phone: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `094.png` small-phone: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `095.png` small-phone: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `096.png` small-phone: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `097.png` small-phone: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `098.png` small-phone: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `099.png` small-phone: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `100.png` small-phone: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `101.png` small-phone: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `102.png` small-phone: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `103.png` small-phone: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `104.png` small-phone: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `105.png` small-phone: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `106.png` small-phone: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: opened another app or Android's own screen
+- `107.png` small-phone: Settings › Language and region
+  - Language and region: opened Language and region
+- `108.png` small-phone: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `109.png` small-phone: Settings › Language and region › Region, As the phone: Australia (a list of 9)
+  - Region, As the phone: Australia: opened a list of 9 choices
+- `110.png` small-phone: Settings › Language and region › Format
+  - Format: opened Format
+- `111.png` small-phone: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `112.png` small-phone: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `113.png` small-phone: Settings › Language and region › Format › Currency, Region default: AUD (a list of 9)
+  - Currency, Region default: AUD: opened a list of 9 choices
+- `114.png` small-phone: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `115.png` small-phone: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `116.png` small-phone: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (a list of 9)
+  - Date format, Region default: 19/12/2026: opened a list of 9 choices
+- `117.png` small-phone: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `118.png` small-phone: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `119.png` small-phone: Settings › Format
+  - Format: opened Format
+- `120.png` small-phone: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `121.png` small-phone: Settings › Privacy and security › App lock, Off (a list of 16)
+  - App lock, Off: opened a list of 16 choices
+- `122.png` small-phone: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `123.png` small-phone: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `124.png` small-phone: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `125.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `126.png` small-phone: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `127.png` small-phone: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+  - Help: did nothing on screen
+- `128.png` small-phone: Settings › About
+  - About: opened About
+- `129.png` small-phone: Settings › About › App version, 0.22.0 (over the page)
+  - App version, 0.22.0: changed the page
+- `130.png` small-phone: Settings › About › Core version, 0.33.0 (over the page)
+  - Core version, 0.33.0: changed the page
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: opened another app or Android's own screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen
