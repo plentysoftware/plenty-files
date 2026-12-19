@@ -1,133 +1,133 @@
 # screens: success
 
-- commit: 4f971bdd8419f805064cb5e4f2e9a17791710f2e
+- commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/49699451097
-- time: 2026-12-16T03:17:04Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50463161381
+- time: 2026-12-19T09:10:54Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
-
-> Task :app:mergeLibDexDebug
-> Task :app:processDebugManifest
-> Task :shell:mapDebugSourceSetPaths
-> Task :shell:compileDebugLibraryResources
-> Task :app:mergeExtDexDebug
-> Task :app:mergeDebugJniLibFolders
-> Task :shell:mergeDebugJniLibFolders
-> Task :shell:mergeDebugNativeLibs NO-SOURCE
-> Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:validateSigningDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
-> Task :app:processDebugManifestForPackage
-> Task :app:mergeDebugNativeLibs
-
-> Task :app:stripDebugDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libocrs.so, libplenty_files.so, librten.so, libsevenz_rust2.so. Run with --info option to learn more.
-
-> Task :app:processDebugResources
-> Task :app:dexBuilderDebug
-> Task :app:mergeProjectDexDebug
-> Task :app:packageDebug
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-> Task :app:checkDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797387305796.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 7m 20s
-53 actionable tasks: 53 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-Screen: normal, 1080x2400, text 1x
-
-## light
-
-- light: main screen: opened Downloads, 0 B
-- light: main screen: opened Images, 0 B
-- light: tab Clean: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Plenty Connect > Scan the QR code: opened a dialog
-- Settings > Plenty Connect > Paste a join link: changed something on the page
-- Settings > Other ways to sync: opened a new screen
-- Settings > Other ways to sync > Sync with another device, Off: opened a new screen
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Your data > Choose what to export: **nothing happened**
-- Settings > Your data > Choose what to import: **nothing happened**
-- Settings > Your data > Transfer between devices: opened a new screen
-- Settings > Your data > Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app (com.google.android.documentsui)
-- Settings > Your data > Bring in saved clouds. From a Plenty Files clouds file: opened another app (com.google.android.documentsui)
-- Settings > Your data > rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app (com.google.android.documentsui)
-- Settings > Your data > What's stored: changed something on the page
-- Settings > Recycle bin: opened a new screen
-- Settings > Recycle bin > Use the recycle bin: changed something on the page
-- Settings > Accounts and clouds: opened a new screen
-- Settings > Accounts and clouds > Add a cloud or share: opened a new screen
-- Settings > Browsing: opened a new screen
-- Settings > Browsing > Show hidden files: changed something on the page
-- Settings > Browsing > Home folder, This phone: opened a new screen
-- Settings > Browsing > Search inside documents: changed something on the page
-- Settings > Browsing > Open documents in Plenty Files: changed something on the page
-- Settings > Browsing > Make Plenty Files the default: opened another app (com.google.android.permissioncontroller)
-- Settings > Clean: opened a new screen
-- Settings > Clean > Large file size, 100 MB: opened a new screen
-- Settings > Clean > Old screenshots after, 30 days: opened a new screen
-- Settings > Clean > Old downloads after, 90 days: opened a new screen
-- Settings > Scanner: opened a new screen
-- Settings > Scanner > Take the picture by itself: changed something on the page
-- Settings > Scanner > Look, Auto: opened a new screen
-- Settings > Scanner > Save as, PDF: changed something on the page
-- Settings > Scanner > Searchable text: **nothing happened**
-- Settings > Scanner > Page size, A4: changed something on the page
-- Settings > Scanner > Save scans to, This phone › Documents › Scans: changed something on the page
-- Settings > Sharing: opened a new screen
-- Settings > Sharing > This phone's name, Google sdk_gphone64_x86_64: changed something on the page
-- Settings > Sharing > Visible to phones nearby: changed something on the page
-- Settings > Sharing > Work with LocalSend: changed something on the page
-- Settings > Sharing > Save received files to, This phone › Download › Plenty Files: changed something on the page
-- Settings > Safe folder: opened a new screen
-- Settings > Safe folder > Open the safe folder: changed something on the page
-- Settings > Notifications: opened a new screen
-- Settings > Notifications > Copying and moving. How a long copy or move is going: **nothing happened**
-- Settings > Notifications > Copying and moving: **nothing happened**
-- Settings > Notifications > File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: **nothing happened**
-- Settings > Notifications > File arrived: **nothing happened**
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Privacy and security: opened a new screen
-- Settings > Privacy and security > App lock, Off: opened a new screen
-- Settings > Privacy and security > Hide from screenshots: changed something on the page
-
-## dark (true black)
-
-- dark (true black): main screen: opened Downloads, 0 B
-- dark (true black): main screen: opened Images, 0 B
-- dark (true black): tab Clean: opened Downloads, 0 B
-- Settings > Plenty Connect: opened a new screen
-- Settings > Other ways to sync: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Recycle bin: opened a new screen
-- Settings > Accounts and clouds: opened a new screen
-- Settings > Browsing: opened a new screen
-- Settings > Clean: opened a new screen
-- Settings > Scanner: opened a new screen
-- Settings > Sharing: opened a new screen
-- Settings > Safe folder: opened a new screen
-- Settings > Notifications: opened a new screen
-- Settings > Format: opened a new screen
-
-## The icon on the home screen
-
-100 problems
+walk: normal: Settings › Accounts and clouds › Add a cloud or share
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › Seafile
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › SMB share
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › SFTP
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › FTP
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › A folder from another app
+walk: normal: Settings › Accounts and clouds › Add a cloud or share › rclone import
+walk: normal: Settings › Browsing
+walk: normal: Settings › Browsing › Show hidden files
+walk: normal: Settings › Browsing › Home folder, This phone
+walk: normal: Settings › Browsing › Home folder, This phone › Sort
+walk: normal: Settings › Browsing › Home folder, This phone › View
+walk: normal: Settings › Browsing › Home folder, This phone › More options
+walk: normal: Settings › Browsing › Home folder, This phone › This phone
+walk: normal: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Use this folder
+walk: normal: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
+walk: normal: Settings › Browsing › Search inside documents
+walk: normal: Settings › Browsing › Open documents in Plenty Files
+walk: normal: Settings › Browsing › Make Plenty Files the default
+walk: normal: Settings › Clean
+walk: normal: Settings › Clean › Large file size, 100 MB
+walk: normal: Settings › Clean › Old screenshots after, 30 days
+walk: normal: Settings › Clean › Old downloads after, 90 days
+walk: normal: Settings › Scanner
+walk: normal: Settings › Scanner › Take the picture by itself
+walk: normal: Settings › Scanner › Look, Auto
+walk: normal: Settings › Scanner › Save as, PDF
+walk: normal: Settings › Scanner › Searchable text
+walk: normal: Settings › Scanner › Page size, A4
+walk: normal: Settings › Scanner › Save scans to, This phone › Documents › Scans
+walk: normal: Settings › Sharing
+walk: normal: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64
+walk: normal: Settings › Sharing › Visible to phones nearby
+walk: normal: Settings › Sharing › Work with LocalSend
+walk: normal: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+walk: normal: Settings › Safe folder
+walk: normal: Settings › Notifications
+walk: normal: Settings › Notifications › Copying and moving. How a long copy or move is going
+walk: normal: Settings › Notifications › Copying and moving
+walk: normal: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby
+walk: normal: Settings › Notifications › File arrived
+walk: normal: Settings › Notifications › Notification settings
+walk: normal: Settings › Permissions
+walk: normal: Settings › Permissions › All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.
+walk: normal: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
+walk: normal: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
+walk: normal: Settings › Permissions › App permissions
+walk: normal: Settings › Make it yours
+walk: normal: Settings › Make it yours › Theme, Follow phone
+walk: normal: Settings › Make it yours › App colour
+walk: normal: Settings › Make it yours › Accent
+walk: normal: Settings › Make it yours › Same colours in every Plenty app
+walk: normal: Settings › Make it yours › Style, Plenty
+walk: normal: Settings › Make it yours › Corners, Round
+walk: normal: Settings › Make it yours › Spacing, Normal
+walk: normal: Settings › Make it yours › Names under the tabs, Always
+walk: normal: Settings › Accessibility
+walk: normal: Settings › Accessibility › Text size, Normal
+walk: normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: normal: Settings › Accessibility › Bold text
+walk: normal: Settings › Accessibility › High contrast
+walk: normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: normal: Settings › Accessibility › Easier reading spacing
+walk: normal: Settings › Accessibility › Show ticks on switches
+walk: normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: normal: Settings › Accessibility › Bigger buttons
+walk: normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: normal: Settings › Accessibility › No swiping
+walk: normal: Settings › Accessibility › Less motion
+walk: normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: normal: Settings › Accessibility › Messages stay longer
+walk: normal: Settings › Accessibility › Phone's accessibility settings
+walk: normal: Settings › Language and region
+walk: normal: Settings › Language and region › Language, English
+walk: normal: Settings › Language and region › Region, As the phone: Australia
+walk: normal: Settings › Language and region › Format
+walk: normal: Settings › Language and region › Format › Units, Region default: Metric
+walk: normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: normal: Settings › Language and region › Format › Currency, Region default: AUD
+walk: normal: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: normal: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: normal: Settings › Language and region › Format › First day of the week, Region default: Monday
+walk: normal: Settings › Format
+walk: normal: Settings › Privacy and security
+walk: normal: Settings › Privacy and security › App lock, Off
+walk: normal: Settings › Privacy and security › Hide from screenshots
+walk: normal: Settings › Privacy and security › Offline mode
+walk: normal: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: normal: Settings › Privacy and security › What this app sent. Nothing this month
+walk: normal: Settings › Privacy and security › Share privately
+walk: normal: Settings › Privacy and security › Plain file names
+walk: normal: Settings › Help
+walk: normal: Settings › About
+walk: normal: Settings › About › App version, 0.22.0
+walk: normal: Settings › About › Core version, 0.33.0
+walk: normal: Settings › About › Made by, Plenty Software
+walk: normal: Settings › About › What's new
+walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: normal: Settings › About › Privacy
+walk: normal: Settings › Plenty Software
+129 screenshots, 0 problems: out/report.md
 ```
