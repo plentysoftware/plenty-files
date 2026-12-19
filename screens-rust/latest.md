@@ -1,15 +1,16 @@
 # screens-rust: success
 
-- commit: 367312c2cde4226773502cbf7cebf08a305fffa5
+- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50388676054
-- time: 2026-12-18T22:40:16Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
+- time: 2026-12-19T00:39:37Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: normal: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
 walk: normal: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
 walk: normal: Settings › Your data › What's stored
 walk: normal: Settings › Recycle bin
@@ -69,7 +70,6 @@ walk: normal: Settings › Sharing › Visible to phones nearby
 walk: normal: Settings › Sharing › Work with LocalSend
 walk: normal: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
 walk: normal: Settings › Safe folder
-walk: normal: Settings › Safe folder › Open the safe folder
 walk: normal: Settings › Notifications
 walk: normal: Settings › Notifications › Copying and moving. How a long copy or move is going
 walk: normal: Settings › Notifications › Copying and moving
@@ -115,7 +115,7 @@ walk: normal: Settings › Language and region › Format › Temperature, Regio
 walk: normal: Settings › Language and region › Format › Currency, Region default: AUD
 walk: normal: Settings › Language and region › Format › Thousands marks, $1,234.00
 walk: normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: normal: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026
 walk: normal: Settings › Language and region › Format › Time format, Region default: 12-hour
 walk: normal: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Format
@@ -129,5 +129,5 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-123 screenshots, 0 problems: out/report.md
+121 screenshots, 0 problems: out/report.md
 ```
