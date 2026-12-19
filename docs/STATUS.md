@@ -1,5 +1,13 @@
 # Plenty Files: status
 
+## 0.22.0 released (19 Dec 2026)
+
+- **Released:** https://github.com/plentysoftware/plenty-files/releases/tag/v0.22.0 (pre-release, beta), from `main` fc2d9b0, Release run 50463161815. With PDF marking up (Draw, Highlight, Type text, Sign, Fill in forms, Make it smaller, Password, Save pages as pictures, Print); the release body says so.
+- **Signing:** all three APKs (arm64, armv7, x86_64) checked with `apksigner verify --print-certs`: SHA-256 `1a5e1a45d5a311f2806e65d273ced968aea737f7d70c9c5c8eb4bfe62a45d83b`, the family key.
+- **F-Droid:** plenty-fdroid repo.yml 50465678543 green; https://apps.plentysoftware.org/repo/index-v1.json lists 0.22.0.
+- **Website:** plentysoftware.org deploy.yml 50467247437 green; plentysoftware.org/apps/files/ shows 0.22.0.
+- **Old releases:** 0.20.4 deleted; 0.21.0 kept as the fallback. Tags kept.
+
 ## PDF marking up (`pdf-edit`, 19 Dec): built, merged into `rust`
 
 **Green on `pdf-edit` 8ff37a8 (19 Dec):** Build 50418466297, Screens 50421135372 (all six screens; re-run once after Maven Central's 429), Household 50421139244 (debug and release). Merged into `rust` with a merge commit; `rust`'s own checks run on the merge.
