@@ -1,20 +1,15 @@
-# screens-rust-large-text: success
+# screens-rust-large-text: failure
 
-- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
+- commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
-- time: 2026-12-19T01:00:46Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50448190181
+- time: 2026-12-19T06:29:20Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: large-text: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
-walk: large-text: Settings › Your data › What's stored
-walk: large-text: Settings › Recycle bin
-walk: large-text: Settings › Recycle bin › Use the recycle bin
-walk: large-text: Settings › Recycle bin › Cancel
 walk: large-text: Settings › Accounts and clouds
 walk: large-text: Settings › Accounts and clouds › Add a cloud or share
 walk: large-text: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
@@ -35,24 +30,27 @@ walk: large-text: Settings › Browsing › Home folder, This phone › Sort
 walk: large-text: Settings › Browsing › Home folder, This phone › View
 walk: large-text: Settings › Browsing › Home folder, This phone › More options
 walk: large-text: Settings › Browsing › Home folder, This phone › This phone
-walk: large-text: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
 walk: large-text: Settings › Browsing › Home folder, This phone › Use this folder
-walk: large-text: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
 walk: large-text: Settings › Browsing › Search inside documents
 walk: large-text: Settings › Browsing › Open documents in Plenty Files
 walk: large-text: Settings › Browsing › Make Plenty Files the default
 walk: large-text: Settings › Clean
+walk: large-text: Settings › Clean › Large file size, 100 MB
+walk: large-text: Settings › Clean › Old screenshots after, 30 days
+walk: large-text: Settings › Clean › Old downloads after, 90 days
 walk: large-text: Settings › Scanner
 walk: large-text: Settings › Scanner › Take the picture by itself
 walk: large-text: Settings › Scanner › Look, Auto
@@ -129,5 +127,7 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-125 screenshots, 0 problems: out/report.md
+129 screenshots, 1 problems: out/report.md
+Every problem found (1, each printed as PROBLEM when found):
+  1. large-text: Join Plenty Connect hasn't Scan the QR code, Paste, Join (Scan and Paste go together) (picture 004.png)
 ```

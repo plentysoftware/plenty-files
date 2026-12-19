@@ -2,7 +2,7 @@
 
 ## Problems
 
-None.
+- large-text: Join Plenty Connect hasn't Scan the QR code, Paste, Join (Scan and Paste go together) (picture 004.png)
 
 The app's language: en-AU.
 
@@ -11,24 +11,24 @@ The app's language: en-AU.
 - `001.png` large-text: first open 1
 - `002.png` large-text: first open 2
 - `003.png` large-text: Join Plenty Connect
-- `004.png` large-text: Join Plenty Connect › why the camera
-  - (Android asked for the camera: Don't allow)
-- `005.png` large-text: Join Plenty Connect, the camera refused or none
-  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
-- `006.png` large-text: first open 1
-- `007.png` large-text: first open 2
-- `008.png` large-text: main screen
-- `009.png` large-text: the Clean tab
+  - PROBLEM: large-text: Join Plenty Connect hasn't Scan the QR code, Paste, Join (Scan and Paste go together) (picture 004.png)
+  - Join Plenty Connect: Scan and Paste together; backed out to Settings
+- `005.png` large-text: first open 1
+- `006.png` large-text: first open 2
+- `007.png` large-text: main screen
+- `008.png` large-text: the Clean tab
   - Clean tab: pictured
-- `010.png` large-text: the Scan tab
+- `009.png` large-text: the Scan tab
   - Scan tab: pictured
-- `011.png` large-text: the Share tab
+- `010.png` large-text: the Share tab
   - Share tab: pictured
-- `012.png` large-text: Settings
-- `013.png` large-text: Settings › Plenty Connect
+- `011.png` large-text: Settings
+- `012.png` large-text: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `014.png` large-text: Settings › Plenty Connect › Join Plenty Connect
+- `013.png` large-text: Settings › Plenty Connect › Join Plenty Connect
   - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `014.png` large-text: Settings › Plenty Connect › Plenty Connect (over the page)
+  - Plenty Connect: changed the page
 - `015.png` large-text: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
 - `016.png` large-text: Settings › Other ways to sync › Sync with another device, Off
@@ -100,179 +100,186 @@ The app's language: en-AU.
   - More options: opened a dialog
 - `044.png` large-text: Settings › Browsing › Home folder, This phone › This phone (switched)
   - This phone: switched (no change shown), then back
-- `045.png` large-text: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-  - Alarms, 0 items · 18 December: opened Alarms
-- `046.png` large-text: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-  - Android, 3 items · 18 December: opened Android
-- `047.png` large-text: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-  - Audiobooks, 0 items · 18 December: opened Audiobooks
-- `048.png` large-text: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-  - DCIM, 0 items · 18 December: opened DCIM
-- `049.png` large-text: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-  - Documents, 0 items · 18 December: opened Documents
-  - Download, 0 items · 18 December: did nothing on screen
+- `045.png` large-text: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+  - Alarms, 0 items · 19 December: opened Alarms
+- `046.png` large-text: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+  - Android, 3 items · 19 December: opened Android
+- `047.png` large-text: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+  - Audiobooks, 0 items · 19 December: opened Audiobooks
+- `048.png` large-text: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+  - DCIM, 0 items · 19 December: opened DCIM
+- `049.png` large-text: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+  - Documents, 0 items · 19 December: opened Documents
+  - Download, 0 items · 19 December: did nothing on screen
 - `050.png` large-text: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
   - Use this folder: closed This phone, back to Browsing
   - (opened This phone again to carry on)
-- `051.png` large-text: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
-  - Movies, 1 item · 18 December: opened Movies
-- `052.png` large-text: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-  - Music, 1 item · 18 December: opened Music
-- `053.png` large-text: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-  - Notifications, 0 items · 18 December: opened Notifications
-- `054.png` large-text: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-  - Pictures, 1 item · 18 December: opened Pictures
-- `055.png` large-text: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-  - Podcasts, 0 items · 18 December: opened Podcasts
-- `056.png` large-text: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-  - Recordings, 0 items · 18 December: opened Recordings
-- `057.png` large-text: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
-  - Ringtones, 0 items · 18 December: opened Ringtones
+- `051.png` large-text: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+  - Movies, 1 item · 19 December: opened Movies
+- `052.png` large-text: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+  - Music, 1 item · 19 December: opened Music
+- `053.png` large-text: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+  - Notifications, 0 items · 19 December: opened Notifications
+- `054.png` large-text: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+  - Pictures, 1 item · 19 December: opened Pictures
+- `055.png` large-text: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+  - Podcasts, 0 items · 19 December: opened Podcasts
+- `056.png` large-text: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+  - Recordings, 0 items · 19 December: opened Recordings
+- `057.png` large-text: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
+  - Ringtones, 0 items · 19 December: opened Ringtones
 - `058.png` large-text: Settings › Browsing › Search inside documents (switched)
   - Search inside documents: switched on, then back
 - `059.png` large-text: Settings › Browsing › Open documents in Plenty Files (switched)
   - Open documents in Plenty Files: switched on, then back
   - Make Plenty Files the default: opened another app or Android's own screen
-  - Clean: did nothing on screen
-- `060.png` large-text: Settings › Scanner
+- `060.png` large-text: Settings › Clean
+  - Clean: opened Clean
+- `061.png` large-text: Settings › Clean › Large file size, 100 MB (over the page)
+  - Large file size, 100 MB: opened a dialog
+- `062.png` large-text: Settings › Clean › Old screenshots after, 30 days (over the page)
+  - Old screenshots after, 30 days: opened a dialog
+- `063.png` large-text: Settings › Clean › Old downloads after, 90 days (over the page)
+  - Old downloads after, 90 days: opened a dialog
+- `064.png` large-text: Settings › Scanner
   - Scanner: opened Scanner
-- `061.png` large-text: Settings › Scanner › Take the picture by itself (switched)
+- `065.png` large-text: Settings › Scanner › Take the picture by itself (switched)
   - Take the picture by itself: switched on, then back
-- `062.png` large-text: Settings › Scanner › Look, Auto (over the page)
+- `066.png` large-text: Settings › Scanner › Look, Auto (over the page)
   - Look, Auto: opened a dialog
-- `063.png` large-text: Settings › Scanner › Save as, PDF (over the page)
+- `067.png` large-text: Settings › Scanner › Save as, PDF (over the page)
   - Save as, PDF: opened a dialog
-- `064.png` large-text: Settings › Scanner › Searchable text (switched)
+- `068.png` large-text: Settings › Scanner › Searchable text (switched)
   - Searchable text: switched (no change shown), then back
-- `065.png` large-text: Settings › Scanner › Page size, A4 (over the page)
+- `069.png` large-text: Settings › Scanner › Page size, A4 (over the page)
   - Page size, A4: opened a dialog
-- `066.png` large-text: Settings › Scanner › Save scans to, This phone › Documents › Scans
+- `070.png` large-text: Settings › Scanner › Save scans to, This phone › Documents › Scans
   - Save scans to, This phone › Documents › Scans: opened This phone
-- `067.png` large-text: Settings › Sharing
+- `071.png` large-text: Settings › Sharing
   - Sharing: opened Sharing
-- `068.png` large-text: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
+- `072.png` large-text: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
   - This phone's name, Google sdk_gphone64_x86_64: opened a dialog
-- `069.png` large-text: Settings › Sharing › Visible to phones nearby (switched)
+- `073.png` large-text: Settings › Sharing › Visible to phones nearby (switched)
   - Visible to phones nearby: switched on, then back
-- `070.png` large-text: Settings › Sharing › Work with LocalSend (switched)
+- `074.png` large-text: Settings › Sharing › Work with LocalSend (switched)
   - Work with LocalSend: switched on, then back
-- `071.png` large-text: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+- `075.png` large-text: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
   - Save received files to, This phone › Download › Plenty Files: opened This phone
-- `072.png` large-text: Settings › Safe folder
+- `076.png` large-text: Settings › Safe folder
   - Safe folder: opened Safe folder
-- `073.png` large-text: Settings › Safe folder › Open the safe folder (over the page)
+- `077.png` large-text: Settings › Safe folder › Open the safe folder (over the page)
   - Open the safe folder: changed the page
-- `074.png` large-text: Settings › Notifications
+- `078.png` large-text: Settings › Notifications
   - Notifications: opened Notifications
-- `075.png` large-text: Settings › Notifications › Copying and moving. How a long copy or move is going (switched)
+- `079.png` large-text: Settings › Notifications › Copying and moving. How a long copy or move is going (switched)
   - Copying and moving. How a long copy or move is going: switched (no change shown), then back
-- `076.png` large-text: Settings › Notifications › Copying and moving (switched)
+- `080.png` large-text: Settings › Notifications › Copying and moving (switched)
   - Copying and moving: switched (no change shown), then back
-- `077.png` large-text: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby (switched)
+- `081.png` large-text: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby (switched)
   - File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: switched (no change shown), then back
-- `078.png` large-text: Settings › Notifications › File arrived (switched)
+- `082.png` large-text: Settings › Notifications › File arrived (switched)
   - File arrived: switched (no change shown), then back
   - Notification settings: opened another app or Android's own screen
   - Permissions: did nothing on screen
-- `079.png` large-text: Settings › Make it yours
+- `083.png` large-text: Settings › Make it yours
   - Make it yours: opened Make it yours
   - Theme, Follow phone: did nothing on screen
-- `080.png` large-text: Settings › Make it yours › App colour (a list of 10)
+- `084.png` large-text: Settings › Make it yours › App colour (a list of 10)
   - App colour: opened a list of 10 choices
-- `081.png` large-text: Settings › Make it yours › Accent (a list of 10)
+- `085.png` large-text: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `082.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched on, then back
-- `083.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
+- `086.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched (no change shown), then back
+- `087.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
-- `084.png` large-text: Settings › Make it yours › Corners, Round (over the page)
+- `088.png` large-text: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
   - Spacing, Normal: did nothing on screen
-- `085.png` large-text: Settings › Make it yours › Names under the tabs, Always (over the page)
+- `089.png` large-text: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
-- `086.png` large-text: Settings › Accessibility
+- `090.png` large-text: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `087.png` large-text: Settings › Accessibility › Text size, Normal (over the page)
+- `091.png` large-text: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `088.png` large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `092.png` large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
-- `089.png` large-text: Settings › Accessibility › Bold text (switched)
+- `093.png` large-text: Settings › Accessibility › Bold text (switched)
   - Bold text: switched on, then back
-- `090.png` large-text: Settings › Accessibility › High contrast (switched)
+- `094.png` large-text: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `091.png` large-text: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `095.png` large-text: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `092.png` large-text: Settings › Accessibility › Easier reading spacing (switched)
+- `096.png` large-text: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `093.png` large-text: Settings › Accessibility › Show ticks on switches (switched)
+- `097.png` large-text: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `094.png` large-text: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `098.png` large-text: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `095.png` large-text: Settings › Accessibility › Bigger buttons (switched)
+- `099.png` large-text: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `096.png` large-text: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `100.png` large-text: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `097.png` large-text: Settings › Accessibility › No swiping (switched)
+- `101.png` large-text: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `098.png` large-text: Settings › Accessibility › Less motion (switched)
+- `102.png` large-text: Settings › Accessibility › Less motion (switched)
   - Less motion: switched on, then back
-- `099.png` large-text: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `103.png` large-text: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `100.png` large-text: Settings › Accessibility › Messages stay longer (switched)
+- `104.png` large-text: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: opened another app or Android's own screen
-- `101.png` large-text: Settings › Language and region
+- `105.png` large-text: Settings › Language and region
   - Language and region: opened Language and region
-- `102.png` large-text: Settings › Language and region › Language, English (over the page)
+- `106.png` large-text: Settings › Language and region › Language, English (over the page)
   - Language, English: opened a dialog
-- `103.png` large-text: Settings › Language and region › Region, As the phone: Australia (a list of 9)
+- `107.png` large-text: Settings › Language and region › Region, As the phone: Australia (a list of 9)
   - Region, As the phone: Australia: opened a list of 9 choices
-- `104.png` large-text: Settings › Language and region › Format
+- `108.png` large-text: Settings › Language and region › Format
   - Format: opened Format
-- `105.png` large-text: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+- `109.png` large-text: Settings › Language and region › Format › Units, Region default: Metric (over the page)
   - Units, Region default: Metric: opened a dialog
-- `106.png` large-text: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+- `110.png` large-text: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
   - Temperature, Region default: Celsius (°C): opened a dialog
-- `107.png` large-text: Settings › Language and region › Format › Currency, Region default: AUD (a list of 9)
+- `111.png` large-text: Settings › Language and region › Format › Currency, Region default: AUD (a list of 9)
   - Currency, Region default: AUD: opened a list of 9 choices
-- `108.png` large-text: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+- `112.png` large-text: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `109.png` large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+- `113.png` large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `110.png` large-text: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (a list of 9)
+- `114.png` large-text: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (a list of 9)
   - Date format, Region default: 19/12/2026: opened a list of 9 choices
-- `111.png` large-text: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+- `115.png` large-text: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
-- `112.png` large-text: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+- `116.png` large-text: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
-- `113.png` large-text: Settings › Format
+- `117.png` large-text: Settings › Format
   - Format: opened Format
-- `114.png` large-text: Settings › Privacy and security
+- `118.png` large-text: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `115.png` large-text: Settings › Privacy and security › App lock, Off (a list of 16)
+- `119.png` large-text: Settings › Privacy and security › App lock, Off (a list of 16)
   - App lock, Off: opened a list of 16 choices
-- `116.png` large-text: Settings › Privacy and security › Hide from screenshots (switched)
+- `120.png` large-text: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `117.png` large-text: Settings › Privacy and security › Offline mode (switched)
-  - Offline mode: switched (no change shown), then back
-- `118.png` large-text: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+- `121.png` large-text: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `122.png` large-text: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
   - Use a proxy or Tor, Off: opened a dialog
-- `119.png` large-text: Settings › Privacy and security › What this app sent. Nothing this month
+- `123.png` large-text: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `120.png` large-text: Settings › Privacy and security › Share privately (switched)
+- `124.png` large-text: Settings › Privacy and security › Share privately (switched)
   - Share privately: switched on, then back
-- `121.png` large-text: Settings › Privacy and security › Plain file names (switched)
-  - Plain file names: switched (no change shown), then back
-- `122.png` large-text: Settings › Help (over the page)
-  - Help: opened a dialog
-- `123.png` large-text: Settings › About
+- `125.png` large-text: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+- `126.png` large-text: Settings › Help (a list of 10)
+  - Help: opened a list of 10 choices
+- `127.png` large-text: Settings › About
   - About: opened About
-- `124.png` large-text: Settings › About › App version, 0.22.0 (over the page)
+- `128.png` large-text: Settings › About › App version, 0.22.0 (over the page)
   - App version, 0.22.0: changed the page
-- `125.png` large-text: Settings › About › Core version, 0.33.0 (over the page)
+- `129.png` large-text: Settings › About › Core version, 0.33.0 (over the page)
   - Core version, 0.33.0: changed the page
   - Made by, Plenty Software: opened another app or Android's own screen
   - What's new: opened another app or Android's own screen
   - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
   - Privacy: opened another app or Android's own screen
-  - Plenty Software: opened another app or Android's own screen
+  - Plenty Software: did nothing on screen
