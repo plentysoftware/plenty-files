@@ -2,6 +2,8 @@
 
 ## PDF marking up (`pdf-edit`, 19 Dec): built, checks running
 
+**Paused (19 Dec, the laptop's heat).** Where it is: code done at 36a10b1, `rust` merged in (8ff37a8, with its Gradle memory and small-phone Join fixes). Build green: 50389759001 (36a10b1 + rust) and 50418466297 (8ff37a8). Screens 50396760114: five of six green, small-phone failed on Join Plenty Connect's buttons (the `rust` fix e18dbad, now merged in); Screens 50421135372 on 8ff37a8 failed before building (Slint's source and the Maven repository not reached: a runner fault, not the code), so it needs running again. Household 50396765720: debug green, release stopped at its 2-hour limit in the scenarios (emulator); Household 50421139244 on 8ff37a8 was still running. Next: read 50421139244, run Screens once on `pdf-edit`, then hand over.
+
 On branch `pdf-edit` (from `rust` 16ae641), draft pull request #1 into `rust`; the main session merges it when it's green. Everything 0.20.4's PDF screens did (`app/src/main/kotlin/…/pdf/`), with its words:
 
 | 0.20.4 | How it's built now |
