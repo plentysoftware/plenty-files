@@ -1,16 +1,15 @@
 # screens-rust-sideways: success
 
-- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
+- commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
-- time: 2026-12-19T00:47:52Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50448190181
+- time: 2026-12-19T06:15:25Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: sideways: Settings › Your data › Transfer between devices
 walk: sideways: Settings › Your data › Transfer between devices › Save to a folder
 walk: sideways: Settings › Your data › Transfer between devices › Share
 walk: sideways: Settings › Your data › Transfer between devices › Send to a device nearby
@@ -42,9 +41,6 @@ walk: sideways: Settings › Browsing › Search inside documents
 walk: sideways: Settings › Browsing › Open documents in Plenty Files
 walk: sideways: Settings › Browsing › Make Plenty Files the default
 walk: sideways: Settings › Clean
-walk: sideways: Settings › Clean › Large file size, 100 MB
-walk: sideways: Settings › Clean › Old screenshots after, 30 days
-walk: sideways: Settings › Clean › Old downloads after, 90 days
 walk: sideways: Settings › Scanner
 walk: sideways: Settings › Scanner › Take the picture by itself
 walk: sideways: Settings › Scanner › Look, Auto
@@ -77,6 +73,10 @@ walk: sideways: Settings › Notifications › File arrived. When someone sends 
 walk: sideways: Settings › Notifications › File arrived
 walk: sideways: Settings › Notifications › Notification settings
 walk: sideways: Settings › Permissions
+walk: sideways: Settings › Permissions › All files, Not allowed. To show, open, copy, move and tidy up every file on your phone, as a file manager does.
+walk: sideways: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
+walk: sideways: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
+walk: sideways: Settings › Permissions › App permissions
 walk: sideways: Settings › Make it yours
 walk: sideways: Settings › Make it yours › Theme, Follow phone
 walk: sideways: Settings › Make it yours › App colour
@@ -129,5 +129,5 @@ walk: sideways: Settings › About › What's new
 walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: sideways: Settings › About › Privacy
 walk: sideways: Settings › Plenty Software
-111 screenshots, 0 problems: out/report.md
+109 screenshots, 0 problems: out/report.md
 ```
