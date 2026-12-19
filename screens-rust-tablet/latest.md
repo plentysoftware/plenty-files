@@ -1,9 +1,9 @@
 # screens-rust-tablet: success
 
-- commit: 367312c2cde4226773502cbf7cebf08a305fffa5
+- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50388676054
-- time: 2026-12-18T22:48:31Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
+- time: 2026-12-19T00:40:40Z
 
 ## Errors
 ```
@@ -108,7 +108,7 @@ walk: tablet: Settings › Language and region › Format › Temperature, Regio
 walk: tablet: Settings › Language and region › Format › Currency, Region default: AUD
 walk: tablet: Settings › Language and region › Format › Thousands marks, $1,234.00
 walk: tablet: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: tablet: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: tablet: Settings › Language and region › Format › Date format, Region default: 19/12/2026
 walk: tablet: Settings › Language and region › Format › Time format, Region default: 12-hour
 walk: tablet: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: tablet: Settings › Format
