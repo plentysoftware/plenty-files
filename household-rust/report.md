@@ -412,10 +412,10 @@ Settings > Browsing > Home folder, This phone > Bin
 
 - Settings > Browsing > Home folder, This phone > Bin: opened a new screen
 
-![Settings > Browsing > Home folder, This phone > This phone, 5.2 GB free](shots/081-settings-browsing-home-folder-this-phone-this-phone-5-2-gb-f.png)  
-Settings > Browsing > Home folder, This phone > This phone, 5.2 GB free
+![Settings > Browsing > Home folder, This phone > This phone, 5 GB free](shots/081-settings-browsing-home-folder-this-phone-this-phone-5-gb-fre.png)  
+Settings > Browsing > Home folder, This phone > This phone, 5 GB free
 
-- Settings > Browsing > Home folder, This phone > This phone, 5.2 GB free: opened a new screen
+- Settings > Browsing > Home folder, This phone > This phone, 5 GB free: opened a new screen
 
 ![Settings > Browsing > Home folder, This phone > Add a cloud or share](shots/082-settings-browsing-home-folder-this-phone-add-a-cloud-or-shar.png)  
 Settings > Browsing > Home folder, This phone > Add a cloud or share
@@ -574,10 +574,10 @@ Settings > Clean > Settings > Bin
 
 - Settings > Clean > Settings > Bin: opened a new screen
 
-![Settings > Clean > Settings > This phone, 5.2 GB free](shots/113-settings-clean-settings-this-phone-5-2-gb-free.png)  
-Settings > Clean > Settings > This phone, 5.2 GB free
+![Settings > Clean > Settings > This phone, 5 GB free](shots/113-settings-clean-settings-this-phone-5-gb-free.png)  
+Settings > Clean > Settings > This phone, 5 GB free
 
-- Settings > Clean > Settings > This phone, 5.2 GB free: opened a new screen
+- Settings > Clean > Settings > This phone, 5 GB free: opened a new screen
 
 ![Settings > Clean > Settings > Add a cloud or share](shots/114-settings-clean-settings-add-a-cloud-or-share.png)  
 Settings > Clean > Settings > Add a cloud or share
@@ -674,10 +674,10 @@ Settings > Clean > Browse > Bin
 
 - Settings > Clean > Browse > Bin: opened a new screen
 
-![Settings > Clean > Browse > This phone, 5.2 GB free](shots/133-settings-clean-browse-this-phone-5-2-gb-free.png)  
-Settings > Clean > Browse > This phone, 5.2 GB free
+![Settings > Clean > Browse > This phone, 5 GB free](shots/133-settings-clean-browse-this-phone-5-gb-free.png)  
+Settings > Clean > Browse > This phone, 5 GB free
 
-- Settings > Clean > Browse > This phone, 5.2 GB free: opened a new screen
+- Settings > Clean > Browse > This phone, 5 GB free: opened a new screen
 
 ![Settings > Clean > Browse > Add a cloud or share](shots/134-settings-clean-browse-add-a-cloud-or-share.png)  
 Settings > Clean > Browse > Add a cloud or share
@@ -793,10 +793,10 @@ Settings > Clean > Scan > Bin
 
 - Settings > Clean > Scan > Bin: opened a new screen
 
-![Settings > Clean > Scan > This phone, 5.2 GB free](shots/156-settings-clean-scan-this-phone-5-2-gb-free.png)  
-Settings > Clean > Scan > This phone, 5.2 GB free
+![Settings > Clean > Scan > This phone, 5 GB free](shots/156-settings-clean-scan-this-phone-5-gb-free.png)  
+Settings > Clean > Scan > This phone, 5 GB free
 
-- Settings > Clean > Scan > This phone, 5.2 GB free: opened a new screen
+- Settings > Clean > Scan > This phone, 5 GB free: opened a new screen
 
 ![Settings > Clean > Scan > Add a cloud or share](shots/157-settings-clean-scan-add-a-cloud-or-share.png)  
 Settings > Clean > Scan > Add a cloud or share
@@ -923,10 +923,10 @@ Settings > Clean > Share > Bin
 
 - Settings > Clean > Share > Bin: opened a new screen
 
-![Settings > Clean > Share > This phone, 5.2 GB free](shots/182-settings-clean-share-this-phone-5-2-gb-free.png)  
-Settings > Clean > Share > This phone, 5.2 GB free
+![Settings > Clean > Share > This phone, 5 GB free](shots/182-settings-clean-share-this-phone-5-gb-free.png)  
+Settings > Clean > Share > This phone, 5 GB free
 
-- Settings > Clean > Share > This phone, 5.2 GB free: opened a new screen
+- Settings > Clean > Share > This phone, 5 GB free: opened a new screen
 
 ![Settings > Clean > Share > Add a cloud or share](shots/183-settings-clean-share-add-a-cloud-or-share.png)  
 Settings > Clean > Share > Add a cloud or share
@@ -1060,10 +1060,10 @@ Settings > Safe folder > Settings > Bin
 
 - Settings > Safe folder > Settings > Bin: opened a new screen
 
-![Settings > Safe folder > Settings > This phone, 5.2 GB free](shots/209-settings-safe-folder-settings-this-phone-5-2-gb-free.png)  
-Settings > Safe folder > Settings > This phone, 5.2 GB free
+![Settings > Safe folder > Settings > This phone, 5 GB free](shots/209-settings-safe-folder-settings-this-phone-5-gb-free.png)  
+Settings > Safe folder > Settings > This phone, 5 GB free
 
-- Settings > Safe folder > Settings > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > Settings > This phone, 5 GB free: opened a new screen
 
 ![Settings > Safe folder > Settings > Add a cloud or share](shots/210-settings-safe-folder-settings-add-a-cloud-or-share.png)  
 Settings > Safe folder > Settings > Add a cloud or share
@@ -1165,10 +1165,10 @@ Settings > Safe folder > Documents, 6.1 kB > Sort
 ![Settings > Safe folder > Documents, 6.1 kB > View (changed)](shots/229-settings-safe-folder-documents-6-1-kb-view-changed.png)  
 Settings > Safe folder > Documents, 6.1 kB > View (changed)
 
-- Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 18 December: changed something on the page
+- Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 19 December: changed something on the page
 
-![Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 18 December (changed)](shots/230-settings-safe-folder-documents-6-1-kb-ui-xml-11-2-kb-18-dece.png)  
-Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 18 December (changed)
+![Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 19 December (changed)](shots/230-settings-safe-folder-documents-6-1-kb-ui-xml-11-2-kb-19-dece.png)  
+Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 19 December (changed)
 
 ![Settings > Safe folder > Apps, 0 B](shots/231-settings-safe-folder-apps-0-b.png)  
 Settings > Safe folder > Apps, 0 B
@@ -1225,10 +1225,10 @@ Settings > Safe folder > Recent files
 
 - Settings > Safe folder > Recent files: opened a new screen
 
-![Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 18 December](shots/242-settings-safe-folder-recent-files-ui-xml-11-2-kb-18-december.png)  
-Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 18 December
+![Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 19 December](shots/242-settings-safe-folder-recent-files-ui-xml-11-2-kb-19-december.png)  
+Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 19 December
 
-- Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 18 December: opened a new screen
+- Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 19 December: opened a new screen
 
 ![Settings > Safe folder > Bin](shots/243-settings-safe-folder-bin.png)  
 Settings > Safe folder > Bin
@@ -1240,95 +1240,95 @@ Settings > Safe folder > Bin
 ![Settings > Safe folder > Bin > Use the recycle bin (changed)](shots/244-settings-safe-folder-bin-use-the-recycle-bin-changed.png)  
 Settings > Safe folder > Bin > Use the recycle bin (changed)
 
-![Settings > Safe folder > This phone, 5.2 GB free](shots/245-settings-safe-folder-this-phone-5-2-gb-free.png)  
-Settings > Safe folder > This phone, 5.2 GB free
+![Settings > Safe folder > This phone, 5 GB free](shots/245-settings-safe-folder-this-phone-5-gb-free.png)  
+Settings > Safe folder > This phone, 5 GB free
 
-- Settings > Safe folder > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
 
-- Settings > Safe folder > This phone, 5.2 GB free > Sort: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Sort: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Sort (changed)](shots/246-settings-safe-folder-this-phone-5-2-gb-free-sort-changed.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Sort (changed)
+![Settings > Safe folder > This phone, 5 GB free > Sort (changed)](shots/246-settings-safe-folder-this-phone-5-gb-free-sort-changed.png)  
+Settings > Safe folder > This phone, 5 GB free > Sort (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > View: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > View: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > View (changed)](shots/247-settings-safe-folder-this-phone-5-2-gb-free-view-changed.png)  
-Settings > Safe folder > This phone, 5.2 GB free > View (changed)
+![Settings > Safe folder > This phone, 5 GB free > View (changed)](shots/247-settings-safe-folder-this-phone-5-gb-free-view-changed.png)  
+Settings > Safe folder > This phone, 5 GB free > View (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > This phone: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > This phone: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > This phone (changed)](shots/248-settings-safe-folder-this-phone-5-2-gb-free-this-phone-chang.png)  
-Settings > Safe folder > This phone, 5.2 GB free > This phone (changed)
+![Settings > Safe folder > This phone, 5 GB free > This phone (changed)](shots/248-settings-safe-folder-this-phone-5-gb-free-this-phone-changed.png)  
+Settings > Safe folder > This phone, 5 GB free > This phone (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Alarms, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Alarms, 0 items · 18 December (changed)](shots/249-settings-safe-folder-this-phone-5-2-gb-free-alarms-0-items-1.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Alarms, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December (changed)](shots/249-settings-safe-folder-this-phone-5-gb-free-alarms-0-items-18-.png)  
+Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Android, 3 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Android, 3 items · 18 December (changed)](shots/250-settings-safe-folder-this-phone-5-2-gb-free-android-3-items-.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Android, 3 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December (changed)](shots/250-settings-safe-folder-this-phone-5-gb-free-android-3-items-18.png)  
+Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Audiobooks, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Audiobooks, 0 items · 18 December (changed)](shots/251-settings-safe-folder-this-phone-5-2-gb-free-audiobooks-0-ite.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Audiobooks, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December (changed)](shots/251-settings-safe-folder-this-phone-5-gb-free-audiobooks-0-items.png)  
+Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > DCIM, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > DCIM, 0 items · 18 December (changed)](shots/252-settings-safe-folder-this-phone-5-2-gb-free-dcim-0-items-18-.png)  
-Settings > Safe folder > This phone, 5.2 GB free > DCIM, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December (changed)](shots/252-settings-safe-folder-this-phone-5-gb-free-dcim-0-items-18-de.png)  
+Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Documents, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Documents, 0 items · 18 December (changed)](shots/253-settings-safe-folder-this-phone-5-2-gb-free-documents-0-item.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Documents, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December (changed)](shots/253-settings-safe-folder-this-phone-5-gb-free-documents-0-items-.png)  
+Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Download, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Download, 0 items · 18 December (changed)](shots/254-settings-safe-folder-this-phone-5-2-gb-free-download-0-items.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Download, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December (changed)](shots/254-settings-safe-folder-this-phone-5-gb-free-download-0-items-1.png)  
+Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Movies, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Movies, 1 item · 18 December (changed)](shots/255-settings-safe-folder-this-phone-5-2-gb-free-movies-1-item-18.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Movies, 1 item · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December (changed)](shots/255-settings-safe-folder-this-phone-5-gb-free-movies-1-item-18-d.png)  
+Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Music, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Music, 1 item · 18 December (changed)](shots/256-settings-safe-folder-this-phone-5-2-gb-free-music-1-item-18-.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Music, 1 item · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December (changed)](shots/256-settings-safe-folder-this-phone-5-gb-free-music-1-item-18-de.png)  
+Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Notifications, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Notifications, 0 items · 18 December (changed)](shots/257-settings-safe-folder-this-phone-5-2-gb-free-notifications-0-.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Notifications, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December (changed)](shots/257-settings-safe-folder-this-phone-5-gb-free-notifications-0-it.png)  
+Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Pictures, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Pictures, 1 item · 18 December (changed)](shots/258-settings-safe-folder-this-phone-5-2-gb-free-pictures-1-item-.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Pictures, 1 item · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December (changed)](shots/258-settings-safe-folder-this-phone-5-gb-free-pictures-1-item-18.png)  
+Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Podcasts, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Podcasts, 0 items · 18 December (changed)](shots/259-settings-safe-folder-this-phone-5-2-gb-free-podcasts-0-items.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Podcasts, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December (changed)](shots/259-settings-safe-folder-this-phone-5-gb-free-podcasts-0-items-1.png)  
+Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > New: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > New: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > New (changed)](shots/260-settings-safe-folder-this-phone-5-2-gb-free-new-changed.png)  
-Settings > Safe folder > This phone, 5.2 GB free > New (changed)
+![Settings > Safe folder > This phone, 5 GB free > New (changed)](shots/260-settings-safe-folder-this-phone-5-gb-free-new-changed.png)  
+Settings > Safe folder > This phone, 5 GB free > New (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Recordings, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Recordings, 0 items · 18 December (changed)](shots/261-settings-safe-folder-this-phone-5-2-gb-free-recordings-0-ite.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Recordings, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December (changed)](shots/261-settings-safe-folder-this-phone-5-gb-free-recordings-0-items.png)  
+Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December (changed)
 
-- Settings > Safe folder > This phone, 5.2 GB free > Ringtones, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5.2 GB free > Ringtones, 0 items · 18 December (changed)](shots/262-settings-safe-folder-this-phone-5-2-gb-free-ringtones-0-item.png)  
-Settings > Safe folder > This phone, 5.2 GB free > Ringtones, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December (changed)](shots/262-settings-safe-folder-this-phone-5-gb-free-ringtones-0-items-.png)  
+Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December (changed)
 
 ![Settings > Safe folder > Add a cloud or share](shots/263-settings-safe-folder-add-a-cloud-or-share.png)  
 Settings > Safe folder > Add a cloud or share
@@ -1505,10 +1505,10 @@ Settings > Safe folder > Scan > Bin
 
 - Settings > Safe folder > Scan > Bin: opened a new screen
 
-![Settings > Safe folder > Scan > This phone, 5.2 GB free](shots/296-settings-safe-folder-scan-this-phone-5-2-gb-free.png)  
-Settings > Safe folder > Scan > This phone, 5.2 GB free
+![Settings > Safe folder > Scan > This phone, 4.9 GB free](shots/296-settings-safe-folder-scan-this-phone-4-9-gb-free.png)  
+Settings > Safe folder > Scan > This phone, 4.9 GB free
 
-- Settings > Safe folder > Scan > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > Scan > This phone, 4.9 GB free: opened a new screen
 
 ![Settings > Safe folder > Scan > Add a cloud or share](shots/297-settings-safe-folder-scan-add-a-cloud-or-share.png)  
 Settings > Safe folder > Scan > Add a cloud or share
@@ -1635,10 +1635,10 @@ Settings > Safe folder > Share > Bin
 
 - Settings > Safe folder > Share > Bin: opened a new screen
 
-![Settings > Safe folder > Share > This phone, 5.2 GB free](shots/322-settings-safe-folder-share-this-phone-5-2-gb-free.png)  
-Settings > Safe folder > Share > This phone, 5.2 GB free
+![Settings > Safe folder > Share > This phone, 4.9 GB free](shots/322-settings-safe-folder-share-this-phone-4-9-gb-free.png)  
+Settings > Safe folder > Share > This phone, 4.9 GB free
 
-- Settings > Safe folder > Share > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > Share > This phone, 4.9 GB free: opened a new screen
 
 ![Settings > Safe folder > Share > Add a cloud or share](shots/323-settings-safe-folder-share-add-a-cloud-or-share.png)  
 Settings > Safe folder > Share > Add a cloud or share
@@ -1654,7 +1654,7 @@ Settings > Safe folder > Share > New (changed)
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:_apVNmOwQ8hS_3v0M3G-n1RntahYhuZIsoRAwOZ6QTS3AMD0zA", "dev_D-8bwAwE.", "removed", null], ["s1:h-VNLd85BHTJilFuh2BFtXvzr7Q6TJe7dnoADwcZABGB-bNtQZ0", "dev_K4metDyV.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:AXYbmsrASv_PGqQNvSH-c5nif-ExNt6JBGPVUje68wTs5FbDZA", "dev_DTm00KG3.", "removed", null], ["s1:BjfJ14f2TJu9PcZ0hCdoLAl4DXYwy7tUXk6tuCvjhAPFVuwB-2A", "dev_2-SLBBIr.", "on", null]], "records": {"settings": {"(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -1672,5 +1672,5 @@ Settings > Safe folder > Share > New (changed)
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.34.0 on port 8787, data in /tmp/household-AKSlnZ
+Plenty Connect 0.34.0 on port 8787, data in /tmp/household-XwGy2H
 ```

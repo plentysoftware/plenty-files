@@ -1,9 +1,9 @@
 # household-rust: success
 
-- commit: 367312c2cde4226773502cbf7cebf08a305fffa5
+- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50388677144
-- time: 2026-12-18T23:01:32Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762790
+- time: 2026-12-19T01:13:15Z
 
 ## Errors
 ```
@@ -25,7 +25,7 @@
 - Settings > Safe folder > Documents, 6.1 kB: opened a new screen
 - Settings > Safe folder > Documents, 6.1 kB > Sort: opened a new screen
 - Settings > Safe folder > Documents, 6.1 kB > View: changed something on the page
-- Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 18 December: changed something on the page
+- Settings > Safe folder > Documents, 6.1 kB > ui.xml, 11.2 kB · 19 December: changed something on the page
 - Settings > Safe folder > Apps, 0 B: opened a new screen
 - Settings > Safe folder > Apps, 0 B > Sort: opened a new screen
 - Settings > Safe folder > Apps, 0 B > View: changed something on the page
@@ -37,27 +37,27 @@
 - Settings > Safe folder > Other, 0 B > View: changed something on the page
 - Settings > Safe folder > Favourites: opened a new screen
 - Settings > Safe folder > Recent files: opened a new screen
-- Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 18 December: opened a new screen
+- Settings > Safe folder > Recent files > ui.xml, 11.2 kB · 19 December: opened a new screen
 - Settings > Safe folder > Bin: opened a new screen
 - Settings > Safe folder > Bin > Use the recycle bin: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free: opened a new screen
-- Settings > Safe folder > This phone, 5.2 GB free > Sort: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > View: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > This phone: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Alarms, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Android, 3 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Audiobooks, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > DCIM, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Documents, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Download, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Movies, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Music, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Notifications, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Pictures, 1 item · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Podcasts, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > New: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Recordings, 0 items · 18 December: changed something on the page
-- Settings > Safe folder > This phone, 5.2 GB free > Ringtones, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Sort: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > View: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > This phone: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > New: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December: changed something on the page
 - Settings > Safe folder > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
 - Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
@@ -96,7 +96,7 @@
 - Settings > Safe folder > Scan > Recent files: opened a new screen
 - Settings > Safe folder > Scan > Safe folder: changed something on the page
 - Settings > Safe folder > Scan > Bin: opened a new screen
-- Settings > Safe folder > Scan > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > Scan > This phone, 4.9 GB free: opened a new screen
 - Settings > Safe folder > Scan > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Scan > New: changed something on the page
 - Settings > Safe folder > Share: opened a new screen
@@ -122,12 +122,12 @@
 - Settings > Safe folder > Share > Recent files: opened a new screen
 - Settings > Safe folder > Share > Safe folder: changed something on the page
 - Settings > Safe folder > Share > Bin: opened a new screen
-- Settings > Safe folder > Share > This phone, 5.2 GB free: opened a new screen
+- Settings > Safe folder > Share > This phone, 4.9 GB free: opened a new screen
 - Settings > Safe folder > Share > Add a cloud or share: opened a new screen
 - Settings > Safe folder > Share > New: changed something on the page
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:_apVNmOwQ8hS_3v0M3G-n1RntahYhuZIsoRAwOZ6QTS3AMD0zA", "dev_D-8bwAwE.", "removed", null], ["s1:h-VNLd85BHTJilFuh2BFtXvzr7Q6TJe7dnoADwcZABGB-bNtQZ0", "dev_K4metDyV.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:AXYbmsrASv_PGqQNvSH-c5nif-ExNt6JBGPVUje68wTs5FbDZA", "dev_DTm00KG3.", "removed", null], ["s1:BjfJ14f2TJu9PcZ0hCdoLAl4DXYwy7tUXk6tuCvjhAPFVuwB-2A", "dev_2-SLBBIr.", "on", null]], "records": {"settings": {"(other)": 1}}}
 8 problems
 ```
