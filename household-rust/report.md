@@ -4,7 +4,7 @@
 
 - Nothing happened after tapping **Settings > Your data > Choose what to export**
 - Nothing happened after tapping **Settings > Your data > Choose what to import**
-- Nothing happened after tapping **Settings > Browsing > Home folder, This phone > Movies, 1 item · 18 December**
+- Nothing happened after tapping **Settings > Browsing > Home folder, This phone > Movies, 1 item · 19 December**
 - Nothing happened after tapping **Settings > Clean > Settings > Safe folder**
 - Nothing happened after tapping **Settings > Clean > Scan > Start scanning**
 - Nothing happened after tapping **Settings > Safe folder > Settings > Safe folder**
@@ -290,57 +290,57 @@ Settings > Browsing > Home folder, This phone > View (changed)
 ![Settings > Browsing > Home folder, This phone > This phone (changed)](shots/056-settings-browsing-home-folder-this-phone-this-phone-changed.png)  
 Settings > Browsing > Home folder, This phone > This phone (changed)
 
-- Settings > Browsing > Home folder, This phone > Alarms, 0 items · 18 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Alarms, 0 items · 19 December: changed something on the page
 
-![Settings > Browsing > Home folder, This phone > Alarms, 0 items · 18 December (changed)](shots/057-settings-browsing-home-folder-this-phone-alarms-0-items-18-d.png)  
-Settings > Browsing > Home folder, This phone > Alarms, 0 items · 18 December (changed)
+![Settings > Browsing > Home folder, This phone > Alarms, 0 items · 19 December (changed)](shots/057-settings-browsing-home-folder-this-phone-alarms-0-items-19-d.png)  
+Settings > Browsing > Home folder, This phone > Alarms, 0 items · 19 December (changed)
 
-- Settings > Browsing > Home folder, This phone > Android, 3 items · 18 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Android, 3 items · 19 December: changed something on the page
 
-![Settings > Browsing > Home folder, This phone > Android, 3 items · 18 December (changed)](shots/058-settings-browsing-home-folder-this-phone-android-3-items-18-.png)  
-Settings > Browsing > Home folder, This phone > Android, 3 items · 18 December (changed)
+![Settings > Browsing > Home folder, This phone > Android, 3 items · 19 December (changed)](shots/058-settings-browsing-home-folder-this-phone-android-3-items-19-.png)  
+Settings > Browsing > Home folder, This phone > Android, 3 items · 19 December (changed)
 
-- Settings > Browsing > Home folder, This phone > Audiobooks, 0 items · 18 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Audiobooks, 0 items · 19 December: changed something on the page
 
-![Settings > Browsing > Home folder, This phone > Audiobooks, 0 items · 18 December (changed)](shots/059-settings-browsing-home-folder-this-phone-audiobooks-0-items-.png)  
-Settings > Browsing > Home folder, This phone > Audiobooks, 0 items · 18 December (changed)
+![Settings > Browsing > Home folder, This phone > Audiobooks, 0 items · 19 December (changed)](shots/059-settings-browsing-home-folder-this-phone-audiobooks-0-items-.png)  
+Settings > Browsing > Home folder, This phone > Audiobooks, 0 items · 19 December (changed)
 
-- Settings > Browsing > Home folder, This phone > DCIM, 0 items · 18 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > DCIM, 0 items · 19 December: changed something on the page
 
-![Settings > Browsing > Home folder, This phone > DCIM, 0 items · 18 December (changed)](shots/060-settings-browsing-home-folder-this-phone-dcim-0-items-18-dec.png)  
-Settings > Browsing > Home folder, This phone > DCIM, 0 items · 18 December (changed)
+![Settings > Browsing > Home folder, This phone > DCIM, 0 items · 19 December (changed)](shots/060-settings-browsing-home-folder-this-phone-dcim-0-items-19-dec.png)  
+Settings > Browsing > Home folder, This phone > DCIM, 0 items · 19 December (changed)
 
-- Settings > Browsing > Home folder, This phone > Documents, 0 items · 18 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Documents, 0 items · 19 December: changed something on the page
 
-![Settings > Browsing > Home folder, This phone > Documents, 0 items · 18 December (changed)](shots/061-settings-browsing-home-folder-this-phone-documents-0-items-1.png)  
-Settings > Browsing > Home folder, This phone > Documents, 0 items · 18 December (changed)
+![Settings > Browsing > Home folder, This phone > Documents, 0 items · 19 December (changed)](shots/061-settings-browsing-home-folder-this-phone-documents-0-items-1.png)  
+Settings > Browsing > Home folder, This phone > Documents, 0 items · 19 December (changed)
 
-- Settings > Browsing > Home folder, This phone > Download, 0 items · 18 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Download, 0 items · 19 December: changed something on the page
 
-![Settings > Browsing > Home folder, This phone > Download, 0 items · 18 December (changed)](shots/062-settings-browsing-home-folder-this-phone-download-0-items-18.png)  
-Settings > Browsing > Home folder, This phone > Download, 0 items · 18 December (changed)
+![Settings > Browsing > Home folder, This phone > Download, 0 items · 19 December (changed)](shots/062-settings-browsing-home-folder-this-phone-download-0-items-19.png)  
+Settings > Browsing > Home folder, This phone > Download, 0 items · 19 December (changed)
 
-- Settings > Browsing > Home folder, This phone > Movies, 1 item · 18 December: **nothing happened**
+- Settings > Browsing > Home folder, This phone > Movies, 1 item · 19 December: **nothing happened**
 
-![Settings > Browsing > Home folder, This phone > Music, 1 item · 18 December](shots/063-settings-browsing-home-folder-this-phone-music-1-item-18-dec.png)  
-Settings > Browsing > Home folder, This phone > Music, 1 item · 18 December
+![Settings > Browsing > Home folder, This phone > Music, 1 item · 19 December](shots/063-settings-browsing-home-folder-this-phone-music-1-item-19-dec.png)  
+Settings > Browsing > Home folder, This phone > Music, 1 item · 19 December
 
-- Settings > Browsing > Home folder, This phone > Music, 1 item · 18 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Music, 1 item · 19 December: opened a new screen
 
-![Settings > Browsing > Home folder, This phone > Notifications, 0 items · 18 December](shots/064-settings-browsing-home-folder-this-phone-notifications-0-ite.png)  
-Settings > Browsing > Home folder, This phone > Notifications, 0 items · 18 December
+![Settings > Browsing > Home folder, This phone > Notifications, 0 items · 19 December](shots/064-settings-browsing-home-folder-this-phone-notifications-0-ite.png)  
+Settings > Browsing > Home folder, This phone > Notifications, 0 items · 19 December
 
-- Settings > Browsing > Home folder, This phone > Notifications, 0 items · 18 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Notifications, 0 items · 19 December: opened a new screen
 
-![Settings > Browsing > Home folder, This phone > Pictures, 1 item · 18 December](shots/065-settings-browsing-home-folder-this-phone-pictures-1-item-18-.png)  
-Settings > Browsing > Home folder, This phone > Pictures, 1 item · 18 December
+![Settings > Browsing > Home folder, This phone > Pictures, 1 item · 19 December](shots/065-settings-browsing-home-folder-this-phone-pictures-1-item-19-.png)  
+Settings > Browsing > Home folder, This phone > Pictures, 1 item · 19 December
 
-- Settings > Browsing > Home folder, This phone > Pictures, 1 item · 18 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Pictures, 1 item · 19 December: opened a new screen
 
-![Settings > Browsing > Home folder, This phone > Podcasts, 0 items · 18 December](shots/066-settings-browsing-home-folder-this-phone-podcasts-0-items-18.png)  
-Settings > Browsing > Home folder, This phone > Podcasts, 0 items · 18 December
+![Settings > Browsing > Home folder, This phone > Podcasts, 0 items · 19 December](shots/066-settings-browsing-home-folder-this-phone-podcasts-0-items-19.png)  
+Settings > Browsing > Home folder, This phone > Podcasts, 0 items · 19 December
 
-- Settings > Browsing > Home folder, This phone > Podcasts, 0 items · 18 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Podcasts, 0 items · 19 December: opened a new screen
 
 ![Settings > Browsing > Home folder, This phone > Use this folder](shots/067-settings-browsing-home-folder-this-phone-use-this-folder.png)  
 Settings > Browsing > Home folder, This phone > Use this folder
@@ -1260,75 +1260,75 @@ Settings > Safe folder > This phone, 5 GB free > View (changed)
 ![Settings > Safe folder > This phone, 5 GB free > This phone (changed)](shots/248-settings-safe-folder-this-phone-5-gb-free-this-phone-changed.png)  
 Settings > Safe folder > This phone, 5 GB free > This phone (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December (changed)](shots/249-settings-safe-folder-this-phone-5-gb-free-alarms-0-items-18-.png)  
-Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 19 December (changed)](shots/249-settings-safe-folder-this-phone-5-gb-free-alarms-0-items-19-.png)  
+Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December (changed)](shots/250-settings-safe-folder-this-phone-5-gb-free-android-3-items-18.png)  
-Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 19 December (changed)](shots/250-settings-safe-folder-this-phone-5-gb-free-android-3-items-19.png)  
+Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December (changed)](shots/251-settings-safe-folder-this-phone-5-gb-free-audiobooks-0-items.png)  
-Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 19 December (changed)](shots/251-settings-safe-folder-this-phone-5-gb-free-audiobooks-0-items.png)  
+Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December (changed)](shots/252-settings-safe-folder-this-phone-5-gb-free-dcim-0-items-18-de.png)  
-Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 19 December (changed)](shots/252-settings-safe-folder-this-phone-5-gb-free-dcim-0-items-19-de.png)  
+Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December (changed)](shots/253-settings-safe-folder-this-phone-5-gb-free-documents-0-items-.png)  
-Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 19 December (changed)](shots/253-settings-safe-folder-this-phone-5-gb-free-documents-0-items-.png)  
+Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December (changed)](shots/254-settings-safe-folder-this-phone-5-gb-free-download-0-items-1.png)  
-Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 19 December (changed)](shots/254-settings-safe-folder-this-phone-5-gb-free-download-0-items-1.png)  
+Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December (changed)](shots/255-settings-safe-folder-this-phone-5-gb-free-movies-1-item-18-d.png)  
-Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 19 December (changed)](shots/255-settings-safe-folder-this-phone-5-gb-free-movies-1-item-19-d.png)  
+Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December (changed)](shots/256-settings-safe-folder-this-phone-5-gb-free-music-1-item-18-de.png)  
-Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 19 December (changed)](shots/256-settings-safe-folder-this-phone-5-gb-free-music-1-item-19-de.png)  
+Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December (changed)](shots/257-settings-safe-folder-this-phone-5-gb-free-notifications-0-it.png)  
-Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 19 December (changed)](shots/257-settings-safe-folder-this-phone-5-gb-free-notifications-0-it.png)  
+Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December (changed)](shots/258-settings-safe-folder-this-phone-5-gb-free-pictures-1-item-18.png)  
-Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 19 December (changed)](shots/258-settings-safe-folder-this-phone-5-gb-free-pictures-1-item-19.png)  
+Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December (changed)](shots/259-settings-safe-folder-this-phone-5-gb-free-podcasts-0-items-1.png)  
-Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 19 December (changed)](shots/259-settings-safe-folder-this-phone-5-gb-free-podcasts-0-items-1.png)  
+Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 19 December (changed)
 
 - Settings > Safe folder > This phone, 5 GB free > New: changed something on the page
 
 ![Settings > Safe folder > This phone, 5 GB free > New (changed)](shots/260-settings-safe-folder-this-phone-5-gb-free-new-changed.png)  
 Settings > Safe folder > This phone, 5 GB free > New (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December (changed)](shots/261-settings-safe-folder-this-phone-5-gb-free-recordings-0-items.png)  
-Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 19 December (changed)](shots/261-settings-safe-folder-this-phone-5-gb-free-recordings-0-items.png)  
+Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 19 December (changed)
 
-- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 19 December: changed something on the page
 
-![Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December (changed)](shots/262-settings-safe-folder-this-phone-5-gb-free-ringtones-0-items-.png)  
-Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 18 December (changed)
+![Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 19 December (changed)](shots/262-settings-safe-folder-this-phone-5-gb-free-ringtones-0-items-.png)  
+Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 19 December (changed)
 
 ![Settings > Safe folder > Add a cloud or share](shots/263-settings-safe-folder-add-a-cloud-or-share.png)  
 Settings > Safe folder > Add a cloud or share
@@ -1654,7 +1654,7 @@ Settings > Safe folder > Share > New (changed)
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:AXYbmsrASv_PGqQNvSH-c5nif-ExNt6JBGPVUje68wTs5FbDZA", "dev_DTm00KG3.", "removed", null], ["s1:BjfJ14f2TJu9PcZ0hCdoLAl4DXYwy7tUXk6tuCvjhAPFVuwB-2A", "dev_2-SLBBIr.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["s1:vFNJxl4ip-Xo2Bu9nbeqgO8BF69PcZZaB9o3HY31q1QoDBGr4g", "dev_A3b2YvP9.", "removed", null], ["s1:pPIGhGzD9j6Ro0rRnilgXmFhYGURQ1yWfFdqBamciQrl7jrMD4Q", "dev_7Oivjjsn.", "on", null]], "records": {"settings": {"(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -1672,5 +1672,5 @@ Settings > Safe folder > Share > New (changed)
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.34.0 on port 8787, data in /tmp/household-XwGy2H
+Plenty Connect 0.34.0 on port 8787, data in /tmp/household-lpLAkJ
 ```
