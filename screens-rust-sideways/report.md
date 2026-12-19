@@ -45,201 +45,216 @@ The app's language: en-AU.
   - Your data: opened Your data
   - Choose what to export: did nothing on screen
   - Choose what to import: did nothing on screen
-  - Transfer between devices: did nothing on screen
+- `020.png` sideways: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: opened another app or Android's own screen
+  - Share: opened another app or Android's own screen
+- `021.png` sideways: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
+  - From a file: opened another app or Android's own screen
   - Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app or Android's own screen
   - Bring in saved clouds. From a Plenty Files clouds file: opened another app or Android's own screen
   - rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app or Android's own screen
-- `020.png` sideways: Settings › Your data › What's stored (over the page)
+- `022.png` sideways: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
-- `021.png` sideways: Settings › Recycle bin
+- `023.png` sideways: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `022.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
+- `024.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `023.png` sideways: Settings › Recycle bin › Cancel (over the page)
+- `025.png` sideways: Settings › Recycle bin › Cancel (over the page)
   - Cancel: changed the page
-- `024.png` sideways: Settings › Accounts and clouds
+- `026.png` sideways: Settings › Accounts and clouds
   - Accounts and clouds: opened Accounts and clouds
-- `025.png` sideways: Settings › Accounts and clouds › Add a cloud or share
+- `027.png` sideways: Settings › Accounts and clouds › Add a cloud or share
   - Add a cloud or share: opened Add a cloud or share
-- `026.png` sideways: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+- `028.png` sideways: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
   - Nextcloud: opened Nextcloud
-- `027.png` sideways: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+- `029.png` sideways: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
   - OpenCloud: opened OpenCloud
-- `028.png` sideways: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+- `030.png` sideways: Settings › Accounts and clouds › Add a cloud or share › ownCloud
   - ownCloud: opened ownCloud
-- `029.png` sideways: Settings › Accounts and clouds › Add a cloud or share › Seafile
+- `031.png` sideways: Settings › Accounts and clouds › Add a cloud or share › Seafile
   - Seafile: opened Seafile
-- `030.png` sideways: Settings › Accounts and clouds › Add a cloud or share › SMB share
+- `032.png` sideways: Settings › Accounts and clouds › Add a cloud or share › SMB share
   - SMB share: opened SMB share
-- `031.png` sideways: Settings › Accounts and clouds › Add a cloud or share › SFTP
+- `033.png` sideways: Settings › Accounts and clouds › Add a cloud or share › SFTP
   - SFTP: opened SFTP
-- `032.png` sideways: Settings › Accounts and clouds › Add a cloud or share › FTP
+- `034.png` sideways: Settings › Accounts and clouds › Add a cloud or share › FTP
   - FTP: opened FTP
-- `033.png` sideways: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+- `035.png` sideways: Settings › Accounts and clouds › Add a cloud or share › WebDAV
   - WebDAV: opened WebDAV
-- `034.png` sideways: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+- `036.png` sideways: Settings › Accounts and clouds › Add a cloud or share › S3 storage
   - S3 storage: opened S3 storage
   - A folder from another app: opened another app or Android's own screen
   - rclone import: opened another app or Android's own screen
-- `035.png` sideways: Settings › Browsing
+- `037.png` sideways: Settings › Browsing
   - Browsing: opened Browsing
-- `036.png` sideways: Settings › Browsing › Show hidden files (switched)
+- `038.png` sideways: Settings › Browsing › Show hidden files (switched)
   - Show hidden files: switched on, then back
   - Home folder, This phone: did nothing on screen
-- `037.png` sideways: Settings › Browsing › Search inside documents (switched)
+- `039.png` sideways: Settings › Browsing › Search inside documents (switched)
   - Search inside documents: switched on, then back
-- `038.png` sideways: Settings › Browsing › Open documents in Plenty Files (switched)
+- `040.png` sideways: Settings › Browsing › Open documents in Plenty Files (switched)
   - Open documents in Plenty Files: switched on, then back
   - Make Plenty Files the default: opened another app or Android's own screen
-  - Clean: did nothing on screen
-- `039.png` sideways: Settings › Scanner
+- `041.png` sideways: Settings › Clean
+  - Clean: opened Clean
+- `042.png` sideways: Settings › Clean › Large file size, 100 MB (over the page)
+  - Large file size, 100 MB: opened a dialog
+- `043.png` sideways: Settings › Clean › Old screenshots after, 30 days (over the page)
+  - Old screenshots after, 30 days: opened a dialog
+- `044.png` sideways: Settings › Clean › Old downloads after, 90 days (over the page)
+  - Old downloads after, 90 days: opened a dialog
+- `045.png` sideways: Settings › Scanner
   - Scanner: opened Scanner
-- `040.png` sideways: Settings › Scanner › Take the picture by itself (switched)
+- `046.png` sideways: Settings › Scanner › Take the picture by itself (switched)
   - Take the picture by itself: switched on, then back
   - Look, Auto: did nothing on screen
-- `041.png` sideways: Settings › Scanner › Save as, PDF (over the page)
+- `047.png` sideways: Settings › Scanner › Save as, PDF (over the page)
   - Save as, PDF: opened a dialog
-- `042.png` sideways: Settings › Scanner › Searchable text (switched)
+- `048.png` sideways: Settings › Scanner › Searchable text (switched)
   - Searchable text: switched (no change shown), then back
-- `043.png` sideways: Settings › Scanner › Page size, A4 (over the page)
+- `049.png` sideways: Settings › Scanner › Page size, A4 (over the page)
   - Page size, A4: opened a dialog
-- `044.png` sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans
+- `050.png` sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans
   - Save scans to, This phone › Documents › Scans: opened Browse
-- `045.png` sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans › Settings
+- `051.png` sideways: Settings › Scanner › Save scans to, This phone › Documents › Scans › Settings
   - Settings: opened Settings
   - (came back to Settings, not Browse)
   - (came back to Settings, not Scanner)
-- `046.png` sideways: Settings › Sharing
+- `052.png` sideways: Settings › Sharing
   - Sharing: opened Sharing
-- `047.png` sideways: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
+- `053.png` sideways: Settings › Sharing › This phone's name, Google sdk_gphone64_x86_64 (over the page)
   - This phone's name, Google sdk_gphone64_x86_64: opened a dialog
-- `048.png` sideways: Settings › Sharing › Visible to phones nearby (switched)
+- `054.png` sideways: Settings › Sharing › Visible to phones nearby (switched)
   - Visible to phones nearby: switched on, then back
-- `049.png` sideways: Settings › Sharing › Work with LocalSend (switched)
+- `055.png` sideways: Settings › Sharing › Work with LocalSend (switched)
   - Work with LocalSend: switched on, then back
-- `050.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
+- `056.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
   - Save received files to, This phone › Download › Plenty Files: opened Browse
-- `051.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Sort (over the page)
+- `057.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Sort (over the page)
   - Sort: opened a dialog
-- `052.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › View (over the page)
+- `058.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › View (over the page)
   - View: opened a dialog
-- `053.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › More options (over the page)
+- `059.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › More options (over the page)
   - More options: opened a dialog
-- `054.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › This phone (switched)
+- `060.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › This phone (switched)
   - This phone: switched (no change shown), then back
-- `055.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Downloads, (over the page)
+- `061.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Downloads, (over the page)
   - Downloads,: changed the page
-- `056.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Images, (over the page)
+- `062.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Images, (over the page)
   - Images,: changed the page
-- `057.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Videos, (over the page)
+- `063.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Videos, (over the page)
   - Videos,: changed the page
-- `058.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › New (over the page)
+- `064.png` sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › New (over the page)
   - New: opened a dialog
   - Documents,: did nothing on screen
   - Use this folder: did nothing on screen
   - (came back to Browse, not Sharing)
   - (came back to Browse, not Settings)
   - (Back brought the walk to Settings again: carrying on)
-  - Safe folder: did nothing on screen
-- `059.png` sideways: Settings › Notifications
+- `065.png` sideways: Settings › Safe folder
+  - Safe folder: opened Safe folder
+  - Open the safe folder: did nothing on screen
+- `066.png` sideways: Settings › Notifications
   - Notifications: opened Notifications
-- `060.png` sideways: Settings › Notifications › Copying and moving. How a long copy or move is going (switched)
+- `067.png` sideways: Settings › Notifications › Copying and moving. How a long copy or move is going (switched)
   - Copying and moving. How a long copy or move is going: switched (no change shown), then back
-- `061.png` sideways: Settings › Notifications › Copying and moving (switched)
+- `068.png` sideways: Settings › Notifications › Copying and moving (switched)
   - Copying and moving: switched (no change shown), then back
-- `062.png` sideways: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby (switched)
+- `069.png` sideways: Settings › Notifications › File arrived. When someone sends you files, through Plenty Connect or from a phone nearby (switched)
   - File arrived. When someone sends you files, through Plenty Connect or from a phone nearby: switched (no change shown), then back
-- `063.png` sideways: Settings › Notifications › File arrived (switched)
+- `070.png` sideways: Settings › Notifications › File arrived (switched)
   - File arrived: switched (no change shown), then back
   - Notification settings: opened another app or Android's own screen
   - Permissions: did nothing on screen
-- `064.png` sideways: Settings › Make it yours
+- `071.png` sideways: Settings › Make it yours
   - Make it yours: opened Make it yours
-- `065.png` sideways: Settings › Make it yours › Theme, Follow phone (over the page)
+- `072.png` sideways: Settings › Make it yours › Theme, Follow phone (over the page)
   - Theme, Follow phone: opened a dialog
-- `066.png` sideways: Settings › Make it yours › App colour (a list of 10)
+- `073.png` sideways: Settings › Make it yours › App colour (a list of 10)
   - App colour: opened a list of 10 choices
-- `067.png` sideways: Settings › Make it yours › Accent (a list of 10)
+- `074.png` sideways: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `068.png` sideways: Settings › Make it yours › Same colours in every Plenty app (switched)
+- `075.png` sideways: Settings › Make it yours › Same colours in every Plenty app (switched)
   - Same colours in every Plenty app: switched on, then back
-- `069.png` sideways: Settings › Make it yours › Style, Plenty (over the page)
+- `076.png` sideways: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
-- `070.png` sideways: Settings › Make it yours › Corners, Round (over the page)
+- `077.png` sideways: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
   - Spacing, Normal: did nothing on screen
-- `071.png` sideways: Settings › Make it yours › Names under the tabs, Always (over the page)
+- `078.png` sideways: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
-- `072.png` sideways: Settings › Accessibility
+- `079.png` sideways: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `073.png` sideways: Settings › Accessibility › Text size, Normal (over the page)
+- `080.png` sideways: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `074.png` sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `081.png` sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched (no change shown), then back
-- `075.png` sideways: Settings › Accessibility › Bold text (switched)
+- `082.png` sideways: Settings › Accessibility › Bold text (switched)
   - Bold text: switched (no change shown), then back
-- `076.png` sideways: Settings › Accessibility › High contrast (switched)
+- `083.png` sideways: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `077.png` sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `084.png` sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `078.png` sideways: Settings › Accessibility › Easier reading spacing (switched)
+- `085.png` sideways: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `079.png` sideways: Settings › Accessibility › Show ticks on switches (switched)
+- `086.png` sideways: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `080.png` sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `087.png` sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `081.png` sideways: Settings › Accessibility › Bigger buttons (switched)
+- `088.png` sideways: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `082.png` sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `089.png` sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `083.png` sideways: Settings › Accessibility › No swiping (switched)
+- `090.png` sideways: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `084.png` sideways: Settings › Accessibility › Less motion (switched)
-  - Less motion: switched (no change shown), then back
-- `085.png` sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `091.png` sideways: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `092.png` sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `086.png` sideways: Settings › Accessibility › Messages stay longer (switched)
+- `093.png` sideways: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: opened another app or Android's own screen
   - Language and region: did nothing on screen
-- `087.png` sideways: Settings › Format
+- `094.png` sideways: Settings › Format
   - Format: opened Format
-- `088.png` sideways: Settings › Format › Units, Region default: Metric (over the page)
+- `095.png` sideways: Settings › Format › Units, Region default: Metric (over the page)
   - Units, Region default: Metric: opened a dialog
   - Temperature, Region default: Celsius (°C): did nothing on screen
-- `089.png` sideways: Settings › Format › Currency, Region default: AUD (over the page)
+- `096.png` sideways: Settings › Format › Currency, Region default: AUD (over the page)
   - Currency, Region default: AUD: opened a dialog
-- `090.png` sideways: Settings › Format › Thousands marks, $1,234.00 (over the page)
+- `097.png` sideways: Settings › Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `091.png` sideways: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+- `098.png` sideways: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `092.png` sideways: Settings › Format › Date format, Region default: 18/12/2026 (over the page)
-  - Date format, Region default: 18/12/2026: opened a dialog
-- `093.png` sideways: Settings › Format › Time format, Region default: 12-hour (over the page)
-  - Time format, Region default: 12-hour: opened a dialog
-- `094.png` sideways: Settings › Format › First day of the week, Region default: Monday (over the page)
+- `099.png` sideways: Settings › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
+  - Time format, Region default: 12-hour: did nothing on screen
+- `100.png` sideways: Settings › Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
-- `095.png` sideways: Settings › Privacy and security
+- `101.png` sideways: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `096.png` sideways: Settings › Privacy and security › App lock, Off (a list of 12)
+- `102.png` sideways: Settings › Privacy and security › App lock, Off (a list of 12)
   - App lock, Off: opened a list of 12 choices
-- `097.png` sideways: Settings › Privacy and security › Hide from screenshots (switched)
+- `103.png` sideways: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `098.png` sideways: Settings › Privacy and security › Offline mode (switched)
+- `104.png` sideways: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
-  - Use a proxy or Tor, Off: did nothing on screen
-- `099.png` sideways: Settings › Privacy and security › What this app sent. Nothing this month
+- `105.png` sideways: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `106.png` sideways: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `100.png` sideways: Settings › Privacy and security › Share privately (switched)
+- `107.png` sideways: Settings › Privacy and security › Share privately (switched)
   - Share privately: switched on, then back
-- `101.png` sideways: Settings › Privacy and security › Plain file names (switched)
-  - Plain file names: switched on, then back
+- `108.png` sideways: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched (no change shown), then back
   - Help: did nothing on screen
-- `102.png` sideways: Settings › About
+- `109.png` sideways: Settings › About
   - About: opened About
-- `103.png` sideways: Settings › About › App version, 0.22.0 (over the page)
+- `110.png` sideways: Settings › About › App version, 0.22.0 (over the page)
   - App version, 0.22.0: changed the page
-- `104.png` sideways: Settings › About › Core version, 0.33.0 (over the page)
+- `111.png` sideways: Settings › About › Core version, 0.33.0 (over the page)
   - Core version, 0.33.0: changed the page
   - Made by, Plenty Software: opened another app or Android's own screen
   - What's new: opened another app or Android's own screen

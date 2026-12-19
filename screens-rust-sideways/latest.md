@@ -1,24 +1,20 @@
 # screens-rust-sideways: success
 
-- commit: 367312c2cde4226773502cbf7cebf08a305fffa5
+- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50388676054
-- time: 2026-12-18T22:43:24Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
+- time: 2026-12-19T00:47:52Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: sideways: Settings › Other ways to sync › Sync with another device, Off
-walk: sideways: Settings › Other ways to sync › Sync with another device, Off › Pair a device
-walk: sideways: Settings › Other ways to sync › Sync through a folder, Off
-walk: sideways: Settings › Other ways to sync › Sync through a folder, Off › Choose folder, None
-walk: sideways: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password
-walk: sideways: Settings › Your data
-walk: sideways: Settings › Your data › Choose what to export
-walk: sideways: Settings › Your data › Choose what to import
 walk: sideways: Settings › Your data › Transfer between devices
+walk: sideways: Settings › Your data › Transfer between devices › Save to a folder
+walk: sideways: Settings › Your data › Transfer between devices › Share
+walk: sideways: Settings › Your data › Transfer between devices › Send to a device nearby
+walk: sideways: Settings › Your data › Transfer between devices › From a file
 walk: sideways: Settings › Your data › Saved clouds as a file. Names, addresses and usernames, never passwords
 walk: sideways: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
 walk: sideways: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
@@ -46,6 +42,9 @@ walk: sideways: Settings › Browsing › Search inside documents
 walk: sideways: Settings › Browsing › Open documents in Plenty Files
 walk: sideways: Settings › Browsing › Make Plenty Files the default
 walk: sideways: Settings › Clean
+walk: sideways: Settings › Clean › Large file size, 100 MB
+walk: sideways: Settings › Clean › Old screenshots after, 30 days
+walk: sideways: Settings › Clean › Old downloads after, 90 days
 walk: sideways: Settings › Scanner
 walk: sideways: Settings › Scanner › Take the picture by itself
 walk: sideways: Settings › Scanner › Look, Auto
@@ -70,6 +69,7 @@ walk: sideways: Settings › Sharing › Save received files to, This phone › 
 walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Documents,
 walk: sideways: Settings › Sharing › Save received files to, This phone › Download › Plenty Files › Use this folder
 walk: sideways: Settings › Safe folder
+walk: sideways: Settings › Safe folder › Open the safe folder
 walk: sideways: Settings › Notifications
 walk: sideways: Settings › Notifications › Copying and moving. How a long copy or move is going
 walk: sideways: Settings › Notifications › Copying and moving
@@ -109,7 +109,7 @@ walk: sideways: Settings › Format › Temperature, Region default: Celsius (°
 walk: sideways: Settings › Format › Currency, Region default: AUD
 walk: sideways: Settings › Format › Thousands marks, $1,234.00
 walk: sideways: Settings › Format › Energy, Region default: Kilojoules (kJ)
-walk: sideways: Settings › Format › Date format, Region default: 18/12/2026
+walk: sideways: Settings › Format › Date format, Region default: 19/12/2026
 walk: sideways: Settings › Format › Time format, Region default: 12-hour
 walk: sideways: Settings › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Privacy and security
@@ -129,5 +129,5 @@ walk: sideways: Settings › About › What's new
 walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: sideways: Settings › About › Privacy
 walk: sideways: Settings › Plenty Software
-104 screenshots, 0 problems: out/report.md
+111 screenshots, 0 problems: out/report.md
 ```
