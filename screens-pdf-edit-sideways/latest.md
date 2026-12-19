@@ -1,19 +1,25 @@
 # screens-pdf-edit-sideways: success
 
-- commit: c6422bc161196b8a4be8195f0185d077dc0bea4c
+- commit: 8ff37a885fe391f5158b646d6730f5a48076dc40
 - ref: pdf-edit
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50396760114
-- time: 2026-12-18T23:13:50Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50421135372
+- time: 2026-12-19T05:02:16Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: sideways: Settings › Your data › Transfer between devices › Save to a folder
-walk: sideways: Settings › Your data › Transfer between devices › Share
-walk: sideways: Settings › Your data › Transfer between devices › Send to a device nearby
-walk: sideways: Settings › Your data › Transfer between devices › From a file
+walk: sideways: Settings › Other ways to sync
+walk: sideways: Settings › Other ways to sync › Sync with another device, Off
+walk: sideways: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+walk: sideways: Settings › Other ways to sync › Sync through a folder, Off
+walk: sideways: Settings › Other ways to sync › Sync through a folder, Off › Choose folder, None
+walk: sideways: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password
+walk: sideways: Settings › Your data
+walk: sideways: Settings › Your data › Choose what to export
+walk: sideways: Settings › Your data › Choose what to import
+walk: sideways: Settings › Your data › Transfer between devices
 walk: sideways: Settings › Your data › Saved clouds as a file. Names, addresses and usernames, never passwords
 walk: sideways: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
 walk: sideways: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
@@ -22,18 +28,6 @@ walk: sideways: Settings › Recycle bin
 walk: sideways: Settings › Recycle bin › Use the recycle bin
 walk: sideways: Settings › Recycle bin › Cancel
 walk: sideways: Settings › Accounts and clouds
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › ownCloud
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › Seafile
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › SMB share
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › SFTP
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › FTP
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › WebDAV
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › S3 storage
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › A folder from another app
-walk: sideways: Settings › Accounts and clouds › Add a cloud or share › rclone import
 walk: sideways: Settings › Browsing
 walk: sideways: Settings › Browsing › Show hidden files
 walk: sideways: Settings › Browsing › Home folder, This phone
@@ -41,6 +35,9 @@ walk: sideways: Settings › Browsing › Search inside documents
 walk: sideways: Settings › Browsing › Open documents in Plenty Files
 walk: sideways: Settings › Browsing › Make Plenty Files the default
 walk: sideways: Settings › Clean
+walk: sideways: Settings › Clean › Large file size, 100 MB
+walk: sideways: Settings › Clean › Old screenshots after, 30 days
+walk: sideways: Settings › Clean › Old downloads after, 90 days
 walk: sideways: Settings › Scanner
 walk: sideways: Settings › Scanner › Take the picture by itself
 walk: sideways: Settings › Scanner › Look, Auto
@@ -103,15 +100,18 @@ walk: sideways: Settings › Accessibility › Messages stay longer. Short messa
 walk: sideways: Settings › Accessibility › Messages stay longer
 walk: sideways: Settings › Accessibility › Phone's accessibility settings
 walk: sideways: Settings › Language and region
+walk: sideways: Settings › Language and region › Language, English
+walk: sideways: Settings › Language and region › Region, As the phone: Australia
+walk: sideways: Settings › Language and region › Format
+walk: sideways: Settings › Language and region › Format › Units, Region default: Metric
+walk: sideways: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: sideways: Settings › Language and region › Format › Currency, Region default: AUD
+walk: sideways: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: sideways: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: sideways: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: sideways: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: sideways: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Format
-walk: sideways: Settings › Format › Units, Region default: Metric
-walk: sideways: Settings › Format › Temperature, Region default: Celsius (°C)
-walk: sideways: Settings › Format › Currency, Region default: AUD
-walk: sideways: Settings › Format › Thousands marks, $1,234.00
-walk: sideways: Settings › Format › Energy, Region default: Kilojoules (kJ)
-walk: sideways: Settings › Format › Date format, Region default: 18/12/2026
-walk: sideways: Settings › Format › Time format, Region default: 12-hour
-walk: sideways: Settings › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Privacy and security
 walk: sideways: Settings › Privacy and security › App lock, Off
 walk: sideways: Settings › Privacy and security › Hide from screenshots
@@ -129,5 +129,5 @@ walk: sideways: Settings › About › What's new
 walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: sideways: Settings › About › Privacy
 walk: sideways: Settings › Plenty Software
-109 screenshots, 0 problems: out/report.md
+102 screenshots, 0 problems: out/report.md
 ```
