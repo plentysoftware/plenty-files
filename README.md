@@ -37,7 +37,7 @@ Plenty Files brings this phone, SD cards, USB drives and your own clouds (Nextcl
 
 > **Beta.** Plenty Files is in beta (versions 0.x; the badge above shows the newest). It works and is used every day, but expect the odd rough edge, and keep copies of anything important.
 >
-> **0.22.0 (beta), next:** a fix-up release on Plenty Core 0.33.0, the same shared code as every other Plenty app. It is built and checked on GitHub, and not released yet.
+> **0.22.0 (beta), released 19 Dec 2026:** a fix-up release on Plenty Core 0.33.0, the same shared code as every other Plenty app, with PDF marking up back.
 
 ## What it does
 
