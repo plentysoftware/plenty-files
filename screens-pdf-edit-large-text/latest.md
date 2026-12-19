@@ -1,15 +1,18 @@
 # screens-pdf-edit-large-text: success
 
-- commit: c6422bc161196b8a4be8195f0185d077dc0bea4c
+- commit: 8ff37a885fe391f5158b646d6730f5a48076dc40
 - ref: pdf-edit
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50396760114
-- time: 2026-12-18T23:55:18Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50421135372
+- time: 2026-12-19T05:18:28Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: large-text: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
+walk: large-text: Settings › Your data › What's stored
+walk: large-text: Settings › Recycle bin
 walk: large-text: Settings › Recycle bin › Use the recycle bin
 walk: large-text: Settings › Recycle bin › Cancel
 walk: large-text: Settings › Accounts and clouds
@@ -32,27 +35,24 @@ walk: large-text: Settings › Browsing › Home folder, This phone › Sort
 walk: large-text: Settings › Browsing › Home folder, This phone › View
 walk: large-text: Settings › Browsing › Home folder, This phone › More options
 walk: large-text: Settings › Browsing › Home folder, This phone › This phone
-walk: large-text: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
 walk: large-text: Settings › Browsing › Home folder, This phone › Use this folder
-walk: large-text: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-walk: large-text: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+walk: large-text: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
 walk: large-text: Settings › Browsing › Search inside documents
 walk: large-text: Settings › Browsing › Open documents in Plenty Files
 walk: large-text: Settings › Browsing › Make Plenty Files the default
 walk: large-text: Settings › Clean
-walk: large-text: Settings › Clean › Large file size, 100 MB
-walk: large-text: Settings › Clean › Old screenshots after, 30 days
-walk: large-text: Settings › Clean › Old downloads after, 90 days
 walk: large-text: Settings › Scanner
 walk: large-text: Settings › Scanner › Take the picture by itself
 walk: large-text: Settings › Scanner › Look, Auto
@@ -108,7 +108,7 @@ walk: large-text: Settings › Language and region › Format › Temperature, R
 walk: large-text: Settings › Language and region › Format › Currency, Region default: AUD
 walk: large-text: Settings › Language and region › Format › Thousands marks, $1,234.00
 walk: large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: large-text: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: large-text: Settings › Language and region › Format › Date format, Region default: 19/12/2026
 walk: large-text: Settings › Language and region › Format › Time format, Region default: 12-hour
 walk: large-text: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: large-text: Settings › Format
@@ -129,5 +129,5 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-129 screenshots, 0 problems: out/report.md
+126 screenshots, 0 problems: out/report.md
 ```
