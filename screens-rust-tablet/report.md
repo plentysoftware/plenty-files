@@ -101,35 +101,35 @@ The app's language: en-AU.
   - Add to favourites: changed the page
 - `044.png` tablet: Settings › Browsing › Home folder, This phone › This phone (switched)
   - This phone: switched (no change shown), then back
-- `045.png` tablet: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-  - Alarms, 0 items · 18 December: opened Alarms
-- `046.png` tablet: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-  - Android, 3 items · 18 December: opened Android
-- `047.png` tablet: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-  - Audiobooks, 0 items · 18 December: opened Audiobooks
-- `048.png` tablet: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-  - DCIM, 0 items · 18 December: opened DCIM
-- `049.png` tablet: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-  - Documents, 0 items · 18 December: opened Documents
-- `050.png` tablet: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
-  - Download, 0 items · 18 December: opened Download
-- `051.png` tablet: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
-  - Movies, 1 item · 18 December: opened Movies
-- `052.png` tablet: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-  - Music, 1 item · 18 December: opened Music
-- `053.png` tablet: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-  - Notifications, 0 items · 18 December: opened Notifications
-- `054.png` tablet: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-  - Pictures, 1 item · 18 December: opened Pictures
-- `055.png` tablet: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-  - Podcasts, 0 items · 18 December: opened Podcasts
-- `056.png` tablet: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-  - Recordings, 0 items · 18 December: opened Recordings
+- `045.png` tablet: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+  - Alarms, 0 items · 19 December: opened Alarms
+- `046.png` tablet: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+  - Android, 3 items · 19 December: opened Android
+- `047.png` tablet: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+  - Audiobooks, 0 items · 19 December: opened Audiobooks
+- `048.png` tablet: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+  - DCIM, 0 items · 19 December: opened DCIM
+- `049.png` tablet: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+  - Documents, 0 items · 19 December: opened Documents
+- `050.png` tablet: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+  - Download, 0 items · 19 December: opened Download
+- `051.png` tablet: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+  - Movies, 1 item · 19 December: opened Movies
+- `052.png` tablet: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+  - Music, 1 item · 19 December: opened Music
+- `053.png` tablet: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+  - Notifications, 0 items · 19 December: opened Notifications
+- `054.png` tablet: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+  - Pictures, 1 item · 19 December: opened Pictures
+- `055.png` tablet: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+  - Podcasts, 0 items · 19 December: opened Podcasts
+- `056.png` tablet: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+  - Recordings, 0 items · 19 December: opened Recordings
 - `057.png` tablet: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
   - Use this folder: closed This phone, back to Browsing
   - (opened This phone again to carry on)
-- `058.png` tablet: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
-  - Ringtones, 0 items · 18 December: opened Ringtones
+- `058.png` tablet: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
+  - Ringtones, 0 items · 19 December: opened Ringtones
 - `059.png` tablet: Settings › Browsing › Search inside documents (switched)
   - Search inside documents: switched on, then back
 - `060.png` tablet: Settings › Browsing › Open documents in Plenty Files (switched)
@@ -269,8 +269,8 @@ The app's language: en-AU.
   - Share privately: switched on, then back
 - `124.png` tablet: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
-- `125.png` tablet: Settings › Help (over the page)
-  - Help: opened a dialog
+- `125.png` tablet: Settings › Help (a list of 10)
+  - Help: opened a list of 10 choices
 - `126.png` tablet: Settings › About
   - About: opened About
 - `127.png` tablet: Settings › About › App version, 0.22.0 (over the page)
@@ -281,4 +281,4 @@ The app's language: en-AU.
   - What's new: opened another app or Android's own screen
   - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
   - Privacy: opened another app or Android's own screen
-  - Plenty Software: opened another app or Android's own screen
+  - Plenty Software: did nothing on screen
