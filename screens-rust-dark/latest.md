@@ -1,22 +1,15 @@
 # screens-rust-dark: success
 
-- commit: 367312c2cde4226773502cbf7cebf08a305fffa5
+- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50388676054
-- time: 2026-12-18T22:35:21Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
+- time: 2026-12-19T00:51:59Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: dark: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
-walk: dark: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
-walk: dark: Settings › Your data › What's stored
-walk: dark: Settings › Recycle bin
-walk: dark: Settings › Recycle bin › Use the recycle bin
-walk: dark: Settings › Recycle bin › Cancel
-walk: dark: Settings › Accounts and clouds
 walk: dark: Settings › Accounts and clouds › Add a cloud or share
 walk: dark: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
 walk: dark: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
@@ -115,11 +108,18 @@ walk: dark: Settings › Language and region › Format › Temperature, Region 
 walk: dark: Settings › Language and region › Format › Currency, Region default: AUD
 walk: dark: Settings › Language and region › Format › Thousands marks, $1,234.00
 walk: dark: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: dark: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: dark: Settings › Language and region › Format › Date format, Region default: 19/12/2026
 walk: dark: Settings › Language and region › Format › Time format, Region default: 12-hour
 walk: dark: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: dark: Settings › Format
 walk: dark: Settings › Privacy and security
+walk: dark: Settings › Privacy and security › App lock, Off
+walk: dark: Settings › Privacy and security › Hide from screenshots
+walk: dark: Settings › Privacy and security › Offline mode
+walk: dark: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: dark: Settings › Privacy and security › What this app sent. Nothing this month
+walk: dark: Settings › Privacy and security › Share privately
+walk: dark: Settings › Privacy and security › Plain file names
 walk: dark: Settings › Help
 walk: dark: Settings › About
 walk: dark: Settings › About › App version, 0.22.0
@@ -129,5 +129,5 @@ walk: dark: Settings › About › What's new
 walk: dark: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: dark: Settings › About › Privacy
 walk: dark: Settings › Plenty Software
-120 screenshots, 0 problems: out/report.md
+129 screenshots, 0 problems: out/report.md
 ```
