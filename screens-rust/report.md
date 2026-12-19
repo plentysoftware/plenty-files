@@ -54,80 +54,80 @@ The app's language: en-AU.
   - Saved clouds as a file. Names, addresses and usernames, never passwords: opened another app or Android's own screen
   - Bring in saved clouds. From a Plenty Files clouds file: opened another app or Android's own screen
   - rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).: opened another app or Android's own screen
-  - What's stored: did nothing on screen
-- `023.png` normal: Settings › Recycle bin
+- `023.png` normal: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `024.png` normal: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `024.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
+- `025.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `025.png` normal: Settings › Recycle bin › Cancel (over the page)
+- `026.png` normal: Settings › Recycle bin › Cancel (over the page)
   - Cancel: changed the page
-- `026.png` normal: Settings › Accounts and clouds
+- `027.png` normal: Settings › Accounts and clouds
   - Accounts and clouds: opened Accounts and clouds
-- `027.png` normal: Settings › Accounts and clouds › Add a cloud or share
+- `028.png` normal: Settings › Accounts and clouds › Add a cloud or share
   - Add a cloud or share: opened Add a cloud or share
-- `028.png` normal: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
+- `029.png` normal: Settings › Accounts and clouds › Add a cloud or share › Nextcloud
   - Nextcloud: opened Nextcloud
-- `029.png` normal: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
+- `030.png` normal: Settings › Accounts and clouds › Add a cloud or share › OpenCloud
   - OpenCloud: opened OpenCloud
-- `030.png` normal: Settings › Accounts and clouds › Add a cloud or share › ownCloud
+- `031.png` normal: Settings › Accounts and clouds › Add a cloud or share › ownCloud
   - ownCloud: opened ownCloud
-- `031.png` normal: Settings › Accounts and clouds › Add a cloud or share › Seafile
+- `032.png` normal: Settings › Accounts and clouds › Add a cloud or share › Seafile
   - Seafile: opened Seafile
-- `032.png` normal: Settings › Accounts and clouds › Add a cloud or share › SMB share
+- `033.png` normal: Settings › Accounts and clouds › Add a cloud or share › SMB share
   - SMB share: opened SMB share
-- `033.png` normal: Settings › Accounts and clouds › Add a cloud or share › SFTP
+- `034.png` normal: Settings › Accounts and clouds › Add a cloud or share › SFTP
   - SFTP: opened SFTP
-- `034.png` normal: Settings › Accounts and clouds › Add a cloud or share › FTP
+- `035.png` normal: Settings › Accounts and clouds › Add a cloud or share › FTP
   - FTP: opened FTP
-- `035.png` normal: Settings › Accounts and clouds › Add a cloud or share › WebDAV
+- `036.png` normal: Settings › Accounts and clouds › Add a cloud or share › WebDAV
   - WebDAV: opened WebDAV
-- `036.png` normal: Settings › Accounts and clouds › Add a cloud or share › S3 storage
+- `037.png` normal: Settings › Accounts and clouds › Add a cloud or share › S3 storage
   - S3 storage: opened S3 storage
   - A folder from another app: opened another app or Android's own screen
   - rclone import: opened another app or Android's own screen
-- `037.png` normal: Settings › Browsing
+- `038.png` normal: Settings › Browsing
   - Browsing: opened Browsing
-- `038.png` normal: Settings › Browsing › Show hidden files (switched)
+- `039.png` normal: Settings › Browsing › Show hidden files (switched)
   - Show hidden files: switched on, then back
-- `039.png` normal: Settings › Browsing › Home folder, This phone
+- `040.png` normal: Settings › Browsing › Home folder, This phone
   - Home folder, This phone: opened This phone
-- `040.png` normal: Settings › Browsing › Home folder, This phone › Sort (over the page)
+- `041.png` normal: Settings › Browsing › Home folder, This phone › Sort (over the page)
   - Sort: opened a dialog
-- `041.png` normal: Settings › Browsing › Home folder, This phone › View (over the page)
+- `042.png` normal: Settings › Browsing › Home folder, This phone › View (over the page)
   - View: opened a dialog
-- `042.png` normal: Settings › Browsing › Home folder, This phone › More options (over the page)
+- `043.png` normal: Settings › Browsing › Home folder, This phone › More options (over the page)
   - More options: opened a dialog
-- `043.png` normal: Settings › Browsing › Home folder, This phone › This phone (switched)
+- `044.png` normal: Settings › Browsing › Home folder, This phone › This phone (switched)
   - This phone: switched (no change shown), then back
-- `044.png` normal: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-  - Alarms, 0 items · 18 December: opened Alarms
-- `045.png` normal: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-  - Android, 3 items · 18 December: opened Android
-- `046.png` normal: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-  - Audiobooks, 0 items · 18 December: opened Audiobooks
-- `047.png` normal: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-  - DCIM, 0 items · 18 December: opened DCIM
-- `048.png` normal: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-  - Documents, 0 items · 18 December: opened Documents
-- `049.png` normal: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
-  - Download, 0 items · 18 December: opened Download
-- `050.png` normal: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
-  - Movies, 1 item · 18 December: opened Movies
-- `051.png` normal: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
+- `045.png` normal: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+  - Alarms, 0 items · 19 December: opened Alarms
+- `046.png` normal: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+  - Android, 3 items · 19 December: opened Android
+- `047.png` normal: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+  - Audiobooks, 0 items · 19 December: opened Audiobooks
+- `048.png` normal: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+  - DCIM, 0 items · 19 December: opened DCIM
+- `049.png` normal: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+  - Documents, 0 items · 19 December: opened Documents
+- `050.png` normal: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+  - Download, 0 items · 19 December: opened Download
+- `051.png` normal: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
+  - Movies, 1 item · 19 December: opened Movies
+- `052.png` normal: Settings › Browsing › Home folder, This phone › Use this folder (back to Browsing)
   - Use this folder: closed This phone, back to Browsing
   - (opened This phone again to carry on)
-- `052.png` normal: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-  - Music, 1 item · 18 December: opened Music
-- `053.png` normal: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-  - Notifications, 0 items · 18 December: opened Notifications
-- `054.png` normal: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-  - Pictures, 1 item · 18 December: opened Pictures
-- `055.png` normal: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-  - Podcasts, 0 items · 18 December: opened Podcasts
-- `056.png` normal: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-  - Recordings, 0 items · 18 December: opened Recordings
-- `057.png` normal: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
-  - Ringtones, 0 items · 18 December: opened Ringtones
+- `053.png` normal: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+  - Music, 1 item · 19 December: opened Music
+- `054.png` normal: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+  - Notifications, 0 items · 19 December: opened Notifications
+- `055.png` normal: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+  - Pictures, 1 item · 19 December: opened Pictures
+  - Podcasts, 0 items · 19 December: did nothing on screen
+- `056.png` normal: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+  - Recordings, 0 items · 19 December: opened Recordings
+- `057.png` normal: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
+  - Ringtones, 0 items · 19 December: opened Ringtones
 - `058.png` normal: Settings › Browsing › Search inside documents (switched)
   - Search inside documents: switched on, then back
 - `059.png` normal: Settings › Browsing › Open documents in Plenty Files (switched)
@@ -258,8 +258,8 @@ The app's language: en-AU.
 - `117.png` normal: Settings › Format
   - Format: opened Format
   - Privacy and security: did nothing on screen
-- `118.png` normal: Settings › Help (over the page)
-  - Help: opened a dialog
+- `118.png` normal: Settings › Help (a list of 10)
+  - Help: opened a list of 10 choices
 - `119.png` normal: Settings › About
   - About: opened About
 - `120.png` normal: Settings › About › App version, 0.22.0 (over the page)

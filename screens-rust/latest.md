@@ -1,9 +1,9 @@
 # screens-rust: success
 
-- commit: e18dbad0706ba2be6feabf07c8c7ecfbd1bf04ab
+- commit: fc2d9b0a63dd89b55c7f9eb4975cd2a6a698d2ca
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/50409762389
-- time: 2026-12-19T00:39:37Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/50448190181
+- time: 2026-12-19T06:19:34Z
 
 ## Errors
 ```
@@ -36,20 +36,20 @@ walk: normal: Settings › Browsing › Home folder, This phone › Sort
 walk: normal: Settings › Browsing › Home folder, This phone › View
 walk: normal: Settings › Browsing › Home folder, This phone › More options
 walk: normal: Settings › Browsing › Home folder, This phone › This phone
-walk: normal: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Android, 3 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Documents, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Download, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Movies, 1 item · 18 December
+walk: normal: Settings › Browsing › Home folder, This phone › Alarms, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Android, 3 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Audiobooks, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › DCIM, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Documents, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Download, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Movies, 1 item · 19 December
 walk: normal: Settings › Browsing › Home folder, This phone › Use this folder
-walk: normal: Settings › Browsing › Home folder, This phone › Music, 1 item · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 18 December
-walk: normal: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 18 December
+walk: normal: Settings › Browsing › Home folder, This phone › Music, 1 item · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Notifications, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Pictures, 1 item · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Podcasts, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Recordings, 0 items · 19 December
+walk: normal: Settings › Browsing › Home folder, This phone › Ringtones, 0 items · 19 December
 walk: normal: Settings › Browsing › Search inside documents
 walk: normal: Settings › Browsing › Open documents in Plenty Files
 walk: normal: Settings › Browsing › Make Plenty Files the default
