@@ -8,6 +8,10 @@
 - **Website:** plentysoftware.org deploy.yml 50467247437 green; plentysoftware.org/apps/files/ shows 0.22.0.
 - **Old releases:** 0.20.4 deleted; 0.21.0 kept as the fallback. Tags kept.
 
+## Known faults
+
+- Large text: Join Plenty Connect below the notes, out of view; put Join first as Weather a655be7 does. (Screens 50586299954 on the history check, large-text, picture 004: Settings › Plenty Connect shows the two notes and the Join button is off the bottom; found 20 Dec, not caused by the history clean-up.)
+
 ## PDF marking up (`pdf-edit`, 19 Dec): built, merged into `rust`
 
 **Green on `pdf-edit` 8ff37a8 (19 Dec):** Build 50418466297, Screens 50421135372 (all six screens; re-run once after Maven Central's 429), Household 50421139244 (debug and release). Merged into `rust` with a merge commit; `rust`'s own checks run on the merge.
