@@ -141,7 +141,7 @@ pub fn next_in(
     minutes: i64,
 ) -> Option<i64> {
     keep.is_set_up(phone.now())
-        .then(|| plenty_sync::phone::runner::delay_to_slot(phone.now(), minutes.max(15)) / 1000)
+        .then_some(plenty_sync::phone::runner::delay_to_slot(phone.now(), minutes.max(15)) / 1000)
 }
 
 #[cfg(test)]
