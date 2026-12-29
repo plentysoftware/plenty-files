@@ -1,133 +1,133 @@
-# household-release: cancelled
+# household-release: success
 
 - commit: 859be640d51c76fcbaded5a92f35009c1a52d9e2
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/52554460197
-- time: 2026-12-29T16:46:49Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/52614081427
+- time: 2026-12-29T22:47:55Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-> Task :shell:processReleaseNavigationResources
+- Settings > Safe folder > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Downloads, 0 B > View: changed something on the page
+- Settings > Safe folder > Images, 0 B: opened a new screen
+- Settings > Safe folder > Images, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Images, 0 B > View: changed something on the page
+- Settings > Safe folder > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Videos, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Videos, 0 B > View: changed something on the page
+- Settings > Safe folder > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Audio, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Audio, 0 B > View: changed something on the page
+- Settings > Safe folder > Documents, 6 kB: opened a new screen
+- Settings > Safe folder > Documents, 6 kB > Sort: opened a new screen
+- Settings > Safe folder > Documents, 6 kB > View: changed something on the page
+- Settings > Safe folder > Documents, 6 kB > ui.xml, 11 kB · 29 December: changed something on the page
+- Settings > Safe folder > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Apps, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Apps, 0 B > View: changed something on the page
+- Settings > Safe folder > Zip files, 0 B: opened a new screen
+- Settings > Safe folder > Zip files, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Zip files, 0 B > View: changed something on the page
+- Settings > Safe folder > Other, 0 B: opened a new screen
+- Settings > Safe folder > Other, 0 B > Sort: opened a new screen
+- Settings > Safe folder > Other, 0 B > View: changed something on the page
+- Settings > Safe folder > Favourites: opened a new screen
+- Settings > Safe folder > Recent files: opened a new screen
+- Settings > Safe folder > Recent files > ui.xml, 11 kB · 29 December: opened a new screen
+- Settings > Safe folder > Bin: opened a new screen
+- Settings > Safe folder > Bin > Use the recycle bin: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > This phone, 5 GB free > Sort: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > View: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > This phone: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > New: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 29 December: changed something on the page
+- Settings > Safe folder > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
+- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
+- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
+- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
+- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
+- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
+- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > Add a cloud or share > rclone import: opened another app (com.google.android.documentsui)
+- Settings > Safe folder > New: changed something on the page
+- Settings > Safe folder > Clean: opened a new screen
+- Settings > Safe folder > Clean > Settings: opened a new screen
+- Settings > Safe folder > Clean > See storage map: opened a new screen
+- Settings > Safe folder > Clean > Review: opened a new screen
+- Settings > Safe folder > Clean > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Browse: changed something on the page
+- Settings > Safe folder > Scan: opened a new screen
+- Settings > Safe folder > Scan > Settings: opened a new screen
+- Settings > Safe folder > Scan > Start scanning: **nothing happened**
+- Settings > Safe folder > Scan > From your photos: opened another app (com.google.android.providers.media.module)
+- Settings > Safe folder > Scan > Clean: opened a new screen
+- Settings > Safe folder > Scan > Browse: opened a new screen
+- Settings > Safe folder > Scan > Share: opened a new screen
+- Settings > Safe folder > Scan > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Images, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Documents, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Zip files, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Other, 0 B: opened a new screen
+- Settings > Safe folder > Scan > Favourites: opened a new screen
+- Settings > Safe folder > Scan > Recent files: opened a new screen
+- Settings > Safe folder > Scan > Safe folder: changed something on the page
+- Settings > Safe folder > Scan > Bin: opened a new screen
+- Settings > Safe folder > Scan > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > Scan > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Scan > New: changed something on the page
+- Settings > Safe folder > Share: opened a new screen
+- Settings > Safe folder > Share > Settings: opened a new screen
+- Settings > Safe folder > Share > Send: opened a new screen
+- Settings > Safe folder > Share > Receive: opened a new screen
+- Settings > Safe folder > Share > QR code,: opened a dialog
+- Settings > Safe folder > Share > Bluetooth,: opened a new screen
+- Settings > Safe folder > Share > Other apps,: opened a new screen
+- Settings > Safe folder > Share > Send through Plenty Connect,: opened a new screen
+- Settings > Safe folder > Share > Clean: opened a new screen
+- Settings > Safe folder > Share > Browse: opened a new screen
+- Settings > Safe folder > Share > Scan: opened a new screen
+- Settings > Safe folder > Share > Downloads, 0 B: opened a new screen
+- Settings > Safe folder > Share > Images, 0 B: opened a new screen
+- Settings > Safe folder > Share > Videos, 0 B: opened a new screen
+- Settings > Safe folder > Share > Audio, 0 B: opened a new screen
+- Settings > Safe folder > Share > Documents, 0 B: opened a new screen
+- Settings > Safe folder > Share > Apps, 0 B: opened a new screen
+- Settings > Safe folder > Share > Zip files, 0 B: opened a new screen
+- Settings > Safe folder > Share > Other, 0 B: opened a new screen
+- Settings > Safe folder > Share > Favourites: opened a new screen
+- Settings > Safe folder > Share > Recent files: opened a new screen
+- Settings > Safe folder > Share > Safe folder: changed something on the page
+- Settings > Safe folder > Share > Bin: opened a new screen
+- Settings > Safe folder > Share > This phone, 5 GB free: opened a new screen
+- Settings > Safe folder > Share > Add a cloud or share: opened a new screen
+- Settings > Safe folder > Share > New: changed something on the page
 
-> Task :app:stripReleaseDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libplenty_connect.so. Run with --info option to learn more.
+## Scenarios (checked on the server)
 
-> Task :app:extractReleaseNativeSymbolTables
-> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
-> Task :shell:javaPreCompileRelease
-> Task :shell:parseReleaseLocalResources
-> Task :app:checkReleaseDuplicateClasses
-> Task :app:generateReleaseResources
-> Task :app:packageReleaseResources
-> Task :shell:generateReleaseRFile
-> Task :app:processReleaseNavigationResources
-> Task :shell:compileReleaseKotlin NO-SOURCE
-
-> Task :shell:compileReleaseJavaWithJavac
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :shell:mergeReleaseGeneratedProguardFiles
-> Task :shell:exportReleaseConsumerProguardFiles
-> Task :app:parseReleaseLocalResources
-> Task :app:generateReleaseRFile
-> Task :app:javaPreCompileRelease
-> Task :shell:prepareReleaseArtProfile
-> Task :shell:bundleLibCompileToJarRelease
-> Task :app:mergeReleaseArtProfile
-> Task :app:compileReleaseKotlin NO-SOURCE
-> Task :app:compileReleaseJavaWithJavac
-> Task :shell:writeReleaseAarMetadata
-> Task :app:mapReleaseSourceSetPaths
-> Task :app:checkReleaseAarMetadata
-> Task :app:compileReleaseNavigationResources
-> Task :app:createReleaseCompatibleScreenManifests
-> Task :app:extractDeepLinksRelease
-> Task :shell:extractDeepLinksRelease
-> Task :app:mergeReleaseResources
-
-> Task :shell:processReleaseManifest
-/home/runner/work/plenty-files/plenty-files/.household/plenty-connect/app/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:139:9-140:96 Warning:
-	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:139 to replace other declarations but no other declaration present
-
-> Task :shell:mapReleaseSourceSetPaths
-
-> Task :app:processReleaseMainManifest
-/home/runner/work/plenty-files/plenty-files/.household/plenty-connect/app/android/app/src/main/AndroidManifest.xml:7:86-119 Warning:
-	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
-The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
-
-> Task :app:processReleaseManifest
-> Task :app:processReleaseManifestForPackage
-> Task :shell:compileReleaseLibraryResources
-> Task :shell:bundleLibRuntimeToJarRelease
-> Task :app:extractProguardFiles
-> Task :app:compressReleaseJavaRes NO-SOURCE
-> Task :shell:compressReleaseJavaRes NO-SOURCE
-> Task :app:mergeReleaseJavaResource
-> Task :app:mergeReleaseStartupProfile
-> Task :app:generateReleaseAssets UP-TO-DATE
-> Task :shell:generateReleaseAssets UP-TO-DATE
-> Task :shell:mergeReleaseAssets
-> Task :app:mergeReleaseAssets
-> Task :app:processReleaseResources
-> Task :app:compressReleaseAssets
-> Task :app:mergeReleaseGeneratedProguardFiles
-> Task :app:extractReleaseVersionControlInfo
-> Task :shell:createFullJarRelease
-> Task :shell:extractProguardFiles
-> Task :app:expandReleaseArtProfileWildcards
-> Task :shell:generateReleaseLintModel
-> Task :shell:prepareLintJarForPublish
-> Task :app:generateReleaseLintVitalReportModel
-> Task :shell:checkReleaseAarMetadata
-> Task :shell:extractDeepLinksForAarRelease
-> Task :shell:extractReleaseAnnotations
-> Task :shell:mergeReleaseConsumerProguardFiles
-> Task :shell:mergeReleaseJavaResource
-> Task :shell:syncReleaseLibJars
-> Task :shell:bundleReleaseLocalLintAar
-> Task :shell:lintVitalAnalyzeRelease
-> Task :shell:writeReleaseLintModelMetadata
-> Task :app:lintVitalAnalyzeRelease
-> Task :shell:generateReleaseLintVitalModel
-> Task :app:lintVitalReportRelease
-> Task :app:lintVitalRelease
-> Task :app:collectReleaseDependencies
-> Task :app:sdkReleaseDependencyData
-> Task :app:writeReleaseAppMetadata
-> Task :app:writeReleaseSigningConfigVersions
-> Task :shell:stripReleaseDebugSymbols NO-SOURCE
-> Task :shell:copyReleaseJniLibsProjectAndLocalJars
-> Task :shell:bundleReleaseAar
-> Task :shell:mergeReleaseResources
-> Task :shell:verifyReleaseResources
-> Task :shell:assembleRelease
-> Task :app:minifyReleaseWithR8
-> Task :app:convertShrunkResourcesToBinaryRelease
-> Task :app:compileReleaseArtProfile
-> Task :app:optimizeReleaseResources
-
-> Task :app:packageRelease
-There are no .so files available to package in the APK for armeabi-v7a.
-There are no .so files available to package in the APK for arm64-v8a.
-
-> Task :app:createReleaseApkListingFileRedirect
-> Task :app:assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798559567662.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/app/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 1m 10s
-83 actionable tasks: 83 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+- first install, after the Plenty Connect app: {"devices": [["s1:_NLSVhJYYBOruOnNgkC3mDL-V0rI8UteCbhqcZyfr6ensfSwZA", "dev_hfpOFeLI.", "removed", null], ["s1:y9sOz2NYAParFoD3nTjEWDioBrWlasMEZCYKPXZz_qZfo0M6TOw", "dev_xUHHkgJk.", "on", null]], "records": {"settings": {"(other)": 1}}}
+9 problems
 ```
