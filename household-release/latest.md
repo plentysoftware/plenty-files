@@ -1,9 +1,9 @@
 # household-release: cancelled
 
-- commit: c3a6b9c15892bedbb2a8818a73c12dcd3cb6bdc7
+- commit: 859be640d51c76fcbaded5a92f35009c1a52d9e2
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/52546534064
-- time: 2026-12-29T15:38:21Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/52554460197
+- time: 2026-12-29T16:46:49Z
 
 ## Errors
 ```
@@ -34,12 +34,12 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :shell:exportReleaseConsumerProguardFiles
 > Task :app:parseReleaseLocalResources
 > Task :app:generateReleaseRFile
-> Task :shell:bundleLibCompileToJarRelease
 > Task :app:javaPreCompileRelease
+> Task :shell:prepareReleaseArtProfile
+> Task :shell:bundleLibCompileToJarRelease
+> Task :app:mergeReleaseArtProfile
 > Task :app:compileReleaseKotlin NO-SOURCE
 > Task :app:compileReleaseJavaWithJavac
-> Task :shell:prepareReleaseArtProfile
-> Task :app:mergeReleaseArtProfile
 > Task :shell:writeReleaseAarMetadata
 > Task :app:mapReleaseSourceSetPaths
 > Task :app:checkReleaseAarMetadata
@@ -73,15 +73,15 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 > Task :shell:generateReleaseAssets UP-TO-DATE
 > Task :shell:mergeReleaseAssets
 > Task :app:mergeReleaseAssets
+> Task :app:processReleaseResources
 > Task :app:compressReleaseAssets
+> Task :app:mergeReleaseGeneratedProguardFiles
 > Task :app:extractReleaseVersionControlInfo
 > Task :shell:createFullJarRelease
 > Task :shell:extractProguardFiles
-> Task :app:processReleaseResources
-> Task :shell:generateReleaseLintModel
-> Task :app:mergeReleaseGeneratedProguardFiles
-> Task :shell:prepareLintJarForPublish
 > Task :app:expandReleaseArtProfileWildcards
+> Task :shell:generateReleaseLintModel
+> Task :shell:prepareLintJarForPublish
 > Task :app:generateReleaseLintVitalReportModel
 > Task :shell:checkReleaseAarMetadata
 > Task :shell:extractDeepLinksForAarRelease
@@ -117,7 +117,7 @@ There are no .so files available to package in the APK for arm64-v8a.
 
 > Task :app:createReleaseApkListingFileRedirect
 > Task :app:assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798557139966.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798559567662.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/app/android/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 13s
+BUILD SUCCESSFUL in 1m 10s
 83 actionable tasks: 83 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
