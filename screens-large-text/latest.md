@@ -1,16 +1,15 @@
-# screens-large-text: cancelled
+# screens-large-text: success
 
 - commit: 859be640d51c76fcbaded5a92f35009c1a52d9e2
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/52554459757
-- time: 2026-12-29T16:46:49Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/52614073471
+- time: 2026-12-29T22:19:31Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: large-text: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
 walk: large-text: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
 walk: large-text: Settings › Your data › What's stored
 walk: large-text: Settings › Recycle bin
@@ -130,4 +129,5 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
+125 screenshots, 0 problems: out/report.md
 ```
