@@ -1,71 +1,15 @@
-# screens-tablet: cancelled
+# screens-tablet: success
 
-- commit: c3a6b9c15892bedbb2a8818a73c12dcd3cb6bdc7
+- commit: 859be640d51c76fcbaded5a92f35009c1a52d9e2
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/52546533643
-- time: 2026-12-29T15:38:19Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/52554459757
+- time: 2026-12-29T16:31:53Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-> Task :shell-smb:stripDebugDebugSymbols NO-SOURCE
-> Task :shell-smb:checkDebugAarMetadata
-> Task :shell-smb:copyDebugJniLibsProjectAndLocalJars
-> Task :shell-smb:extractDebugAnnotations
-> Task :shell-smb:extractDeepLinksForAarDebug
-> Task :shell-smb:mergeDebugGeneratedProguardFiles
-> Task :shell-smb:mergeDebugConsumerProguardFiles
-> Task :shell-smb:prepareDebugArtProfile
-> Task :shell-smb:prepareLintJarForPublish
-> Task :shell-smb:mergeDebugJavaResource
-> Task :shell-smb:syncDebugLibJars
-> Task :shell-smb:bundleDebugAar
-> Task :shell-smb:assembleDebug
-> Task :app:mergeLibDexDebug
-> Task :app:mergeExtDexDebug
-
-> Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
-There are no .so files available to package in the APK for armeabi-v7a.
-
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798556510757.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 24s
-91 actionable tasks: 91 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-walk: tablet: Settings › Plenty Connect
-walk: tablet: Settings › Plenty Connect › Join Plenty Connect
-walk: tablet: Settings › Other ways to sync
-walk: tablet: Settings › Other ways to sync › Sync with another device, Off
-walk: tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
-walk: tablet: Settings › Other ways to sync › Sync through a folder, Off
-walk: tablet: Settings › Other ways to sync › Sync through a folder, Off › Choose folder, None
-walk: tablet: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password
-walk: tablet: Settings › Your data
-walk: tablet: Settings › Your data › Choose what to export
-walk: tablet: Settings › Your data › Choose what to import
-walk: tablet: Settings › Your data › Transfer between devices
-walk: tablet: Settings › Your data › Transfer between devices › Save to a folder
-walk: tablet: Settings › Your data › Transfer between devices › Share
-walk: tablet: Settings › Your data › Transfer between devices › Send to a device nearby
-walk: tablet: Settings › Your data › Transfer between devices › From a file
-walk: tablet: Settings › Your data › Saved clouds as a file. Names, addresses and usernames, never passwords
-walk: tablet: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
-walk: tablet: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
-walk: tablet: Settings › Your data › What's stored
-walk: tablet: Settings › Recycle bin
 walk: tablet: Settings › Recycle bin › Use the recycle bin
 walk: tablet: Settings › Recycle bin › Cancel
 walk: tablet: Settings › Accounts and clouds
@@ -130,4 +74,60 @@ walk: tablet: Settings › Permissions › All files, Not allowed. To show, open
 walk: tablet: Settings › Permissions › Camera, Not allowed. For the document scanner. Only used while you're scanning.
 walk: tablet: Settings › Permissions › Notifications, Allowed. Shows how a long copy or move is going.
 walk: tablet: Settings › Permissions › App permissions
+walk: tablet: Settings › Make it yours
+walk: tablet: Settings › Make it yours › Theme, Follow phone
+walk: tablet: Settings › Make it yours › App colour
+walk: tablet: Settings › Make it yours › Accent
+walk: tablet: Settings › Make it yours › Same colours in every Plenty app
+walk: tablet: Settings › Make it yours › Style, Plenty
+walk: tablet: Settings › Make it yours › Corners, Round
+walk: tablet: Settings › Make it yours › Spacing, Normal
+walk: tablet: Settings › Make it yours › Names under the tabs, Always
+walk: tablet: Settings › Accessibility
+walk: tablet: Settings › Accessibility › Text size, Normal
+walk: tablet: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: tablet: Settings › Accessibility › Bold text
+walk: tablet: Settings › Accessibility › High contrast
+walk: tablet: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: tablet: Settings › Accessibility › Easier reading spacing
+walk: tablet: Settings › Accessibility › Show ticks on switches
+walk: tablet: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: tablet: Settings › Accessibility › Bigger buttons
+walk: tablet: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: tablet: Settings › Accessibility › No swiping
+walk: tablet: Settings › Accessibility › Less motion
+walk: tablet: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: tablet: Settings › Accessibility › Messages stay longer
+walk: tablet: Settings › Accessibility › Phone's accessibility settings
+walk: tablet: Settings › Language and region
+walk: tablet: Settings › Language and region › Language, English
+walk: tablet: Settings › Language and region › Region, As the phone: Australia
+walk: tablet: Settings › Language and region › Format
+walk: tablet: Settings › Language and region › Format › Units, Region default: Metric
+walk: tablet: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: tablet: Settings › Language and region › Format › Currency, Region default: AUD
+walk: tablet: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: tablet: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: tablet: Settings › Language and region › Format › Date format, Region default: 29/12/2026
+walk: tablet: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: tablet: Settings › Language and region › Format › First day of the week, Region default: Monday
+walk: tablet: Settings › Format
+walk: tablet: Settings › Privacy and security
+walk: tablet: Settings › Privacy and security › App lock, Off
+walk: tablet: Settings › Privacy and security › Hide from screenshots
+walk: tablet: Settings › Privacy and security › Offline mode
+walk: tablet: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: tablet: Settings › Privacy and security › What this app sent. Nothing this month
+walk: tablet: Settings › Privacy and security › Share privately
+walk: tablet: Settings › Privacy and security › Plain file names
+walk: tablet: Settings › Help
+walk: tablet: Settings › About
+walk: tablet: Settings › About › App version, 0.22.0
+walk: tablet: Settings › About › Core version, 0.33.0
+walk: tablet: Settings › About › Made by, Plenty Software
+walk: tablet: Settings › About › What's new
+walk: tablet: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: tablet: Settings › About › Privacy
+walk: tablet: Settings › Plenty Software
+128 screenshots, 0 problems: out/report.md
 ```
