@@ -2,14 +2,15 @@
 
 - commit: 859be640d51c76fcbaded5a92f35009c1a52d9e2
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/52554459757
-- time: 2026-12-29T16:40:40Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/52614073471
+- time: 2026-12-29T22:10:31Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: normal: Settings › Your data › Bring in saved clouds. From a Plenty Files clouds file
 walk: normal: Settings › Your data › rclone import. Pick your rclone.conf: the WebDAV, SMB, SFTP, FTP and S3 remotes in it are added (you type their passwords here).
 walk: normal: Settings › Your data › What's stored
 walk: normal: Settings › Recycle bin
@@ -69,7 +70,6 @@ walk: normal: Settings › Sharing › Visible to phones nearby
 walk: normal: Settings › Sharing › Work with LocalSend
 walk: normal: Settings › Sharing › Save received files to, This phone › Download › Plenty Files
 walk: normal: Settings › Safe folder
-walk: normal: Settings › Safe folder › Open the safe folder
 walk: normal: Settings › Notifications
 walk: normal: Settings › Notifications › Copying and moving. How a long copy or move is going
 walk: normal: Settings › Notifications › Copying and moving
@@ -129,5 +129,5 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-122 screenshots, 0 problems: out/report.md
+121 screenshots, 0 problems: out/report.md
 ```
