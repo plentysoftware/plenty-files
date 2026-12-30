@@ -2,132 +2,132 @@
 
 - commit: 859be640d51c76fcbaded5a92f35009c1a52d9e2
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/52614081427
-- time: 2026-12-29T22:47:55Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/52634023714
+- time: 2026-12-30T00:14:17Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Safe folder > Downloads, 0 B: opened a new screen
-- Settings > Safe folder > Downloads, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Downloads, 0 B > View: changed something on the page
-- Settings > Safe folder > Images, 0 B: opened a new screen
-- Settings > Safe folder > Images, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Images, 0 B > View: changed something on the page
-- Settings > Safe folder > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Videos, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Videos, 0 B > View: changed something on the page
-- Settings > Safe folder > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Audio, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Audio, 0 B > View: changed something on the page
-- Settings > Safe folder > Documents, 6 kB: opened a new screen
-- Settings > Safe folder > Documents, 6 kB > Sort: opened a new screen
-- Settings > Safe folder > Documents, 6 kB > View: changed something on the page
-- Settings > Safe folder > Documents, 6 kB > ui.xml, 11 kB · 29 December: changed something on the page
-- Settings > Safe folder > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Apps, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Apps, 0 B > View: changed something on the page
-- Settings > Safe folder > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Zip files, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Zip files, 0 B > View: changed something on the page
-- Settings > Safe folder > Other, 0 B: opened a new screen
-- Settings > Safe folder > Other, 0 B > Sort: opened a new screen
-- Settings > Safe folder > Other, 0 B > View: changed something on the page
-- Settings > Safe folder > Favourites: opened a new screen
-- Settings > Safe folder > Recent files: opened a new screen
-- Settings > Safe folder > Recent files > ui.xml, 11 kB · 29 December: opened a new screen
-- Settings > Safe folder > Bin: opened a new screen
-- Settings > Safe folder > Bin > Use the recycle bin: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free: opened a new screen
-- Settings > Safe folder > This phone, 5 GB free > Sort: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > View: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > This phone: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Alarms, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Android, 3 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Audiobooks, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > DCIM, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Documents, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Download, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Movies, 1 item · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Music, 1 item · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Notifications, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Pictures, 1 item · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Podcasts, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > New: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Recordings, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > This phone, 5 GB free > Ringtones, 0 items · 29 December: changed something on the page
-- Settings > Safe folder > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Add a cloud or share > Nextcloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > OpenCloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > ownCloud: opened a new screen
-- Settings > Safe folder > Add a cloud or share > Seafile: opened a new screen
-- Settings > Safe folder > Add a cloud or share > SMB share: opened a new screen
-- Settings > Safe folder > Add a cloud or share > SFTP: opened a new screen
-- Settings > Safe folder > Add a cloud or share > FTP: opened a new screen
-- Settings > Safe folder > Add a cloud or share > WebDAV: opened a new screen
-- Settings > Safe folder > Add a cloud or share > S3 storage: opened a new screen
-- Settings > Safe folder > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
-- Settings > Safe folder > Add a cloud or share > rclone import: opened another app (com.google.android.documentsui)
-- Settings > Safe folder > New: changed something on the page
-- Settings > Safe folder > Clean: opened a new screen
-- Settings > Safe folder > Clean > Settings: opened a new screen
-- Settings > Safe folder > Clean > See storage map: opened a new screen
-- Settings > Safe folder > Clean > Review: opened a new screen
-- Settings > Safe folder > Clean > App caches, Apps rebuild these when needed. Android asks you to confirm.: opened another app (com.google.android.providers.media.module)
-- Settings > Safe folder > Browse: changed something on the page
-- Settings > Safe folder > Scan: opened a new screen
-- Settings > Safe folder > Scan > Settings: opened a new screen
-- Settings > Safe folder > Scan > Start scanning: **nothing happened**
-- Settings > Safe folder > Scan > From your photos: opened another app (com.google.android.providers.media.module)
-- Settings > Safe folder > Scan > Clean: opened a new screen
-- Settings > Safe folder > Scan > Browse: opened a new screen
-- Settings > Safe folder > Scan > Share: opened a new screen
-- Settings > Safe folder > Scan > Downloads, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Images, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Documents, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Other, 0 B: opened a new screen
-- Settings > Safe folder > Scan > Favourites: opened a new screen
-- Settings > Safe folder > Scan > Recent files: opened a new screen
-- Settings > Safe folder > Scan > Safe folder: changed something on the page
-- Settings > Safe folder > Scan > Bin: opened a new screen
-- Settings > Safe folder > Scan > This phone, 5 GB free: opened a new screen
-- Settings > Safe folder > Scan > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Scan > New: changed something on the page
-- Settings > Safe folder > Share: opened a new screen
-- Settings > Safe folder > Share > Settings: opened a new screen
-- Settings > Safe folder > Share > Send: opened a new screen
-- Settings > Safe folder > Share > Receive: opened a new screen
-- Settings > Safe folder > Share > QR code,: opened a dialog
-- Settings > Safe folder > Share > Bluetooth,: opened a new screen
-- Settings > Safe folder > Share > Other apps,: opened a new screen
-- Settings > Safe folder > Share > Send through Plenty Connect,: opened a new screen
-- Settings > Safe folder > Share > Clean: opened a new screen
-- Settings > Safe folder > Share > Browse: opened a new screen
-- Settings > Safe folder > Share > Scan: opened a new screen
-- Settings > Safe folder > Share > Downloads, 0 B: opened a new screen
-- Settings > Safe folder > Share > Images, 0 B: opened a new screen
-- Settings > Safe folder > Share > Videos, 0 B: opened a new screen
-- Settings > Safe folder > Share > Audio, 0 B: opened a new screen
-- Settings > Safe folder > Share > Documents, 0 B: opened a new screen
-- Settings > Safe folder > Share > Apps, 0 B: opened a new screen
-- Settings > Safe folder > Share > Zip files, 0 B: opened a new screen
-- Settings > Safe folder > Share > Other, 0 B: opened a new screen
-- Settings > Safe folder > Share > Favourites: opened a new screen
-- Settings > Safe folder > Share > Recent files: opened a new screen
-- Settings > Safe folder > Share > Safe folder: changed something on the page
-- Settings > Safe folder > Share > Bin: opened a new screen
-- Settings > Safe folder > Share > This phone, 5 GB free: opened a new screen
-- Settings > Safe folder > Share > Add a cloud or share: opened a new screen
-- Settings > Safe folder > Share > New: changed something on the page
+- Settings > Accounts and clouds > Add a cloud or share > Nextcloud: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > OpenCloud: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > ownCloud: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > Seafile: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > SMB share: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > SFTP: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > FTP: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > WebDAV: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > S3 storage: opened a new screen
+- Settings > Accounts and clouds > Add a cloud or share > A folder from another app: opened another app (com.google.android.documentsui)
+- Settings > Accounts and clouds > Add a cloud or share > rclone import: opened another app (com.google.android.documentsui)
+- Settings > Browsing: opened a new screen
+- Settings > Browsing > Show hidden files: changed something on the page
+- Settings > Browsing > Home folder, This phone: opened a new screen
+- Settings > Browsing > Home folder, This phone > Sort: opened a new screen
+- Settings > Browsing > Home folder, This phone > View: changed something on the page
+- Settings > Browsing > Home folder, This phone > This phone: changed something on the page
+- Settings > Browsing > Home folder, This phone > Alarms, 0 items · 29 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Android, 3 items · 29 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Audiobooks, 0 items · 29 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > DCIM, 0 items · 29 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Documents, 0 items · 29 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Download, 0 items · 29 December: changed something on the page
+- Settings > Browsing > Home folder, This phone > Movies, 1 item · 29 December: **nothing happened**
+- Settings > Browsing > Home folder, This phone > Music, 1 item · 29 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Notifications, 0 items · 29 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Pictures, 1 item · 29 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Podcasts, 0 items · 29 December: opened a new screen
+- Settings > Browsing > Home folder, This phone > Use this folder: opened a new screen
+- Settings > Browsing > Home folder, This phone > Settings: opened a new screen
+- Settings > Browsing > Home folder, This phone > Downloads, 0 B: opened a new screen
+- Settings > Browsing > Home folder, This phone > Images, 0 B: opened a new screen
+- Settings > Browsing > Home folder, This phone > Videos, 0 B: opened a new screen
+- Settings > Browsing > Home folder, This phone > Audio, 0 B: opened a new screen
+- Settings > Browsing > Home folder, This phone > Documents, 6 kB: opened a new screen
+- Settings > Browsing > Home folder, This phone > Apps, 0 B: opened a new screen
+- Settings > Browsing > Home folder, This phone > Zip files, 0 B: opened a new screen
+- Settings > Browsing > Home folder, This phone > Other, 0 B: opened a new screen
+- Settings > Browsing > Home folder, This phone > Favourites: opened a new screen
+- Settings > Browsing > Home folder, This phone > Recent files: opened a new screen
+- Settings > Browsing > Home folder, This phone > Safe folder: changed something on the page
+- Settings > Browsing > Home folder, This phone > Bin: opened a new screen
+- Settings > Browsing > Home folder, This phone > This phone, 5 GB free: opened a new screen
+- Settings > Browsing > Home folder, This phone > Add a cloud or share: opened a new screen
+- Settings > Browsing > Home folder, This phone > New: changed something on the page
+- Settings > Browsing > Home folder, This phone > Clean: opened a new screen
+- Settings > Browsing > Home folder, This phone > Browse: changed something on the page
+- Settings > Browsing > Home folder, This phone > Scan: opened a new screen
+- Settings > Browsing > Home folder, This phone > Share: opened a new screen
+- Settings > Clean: opened a new screen
+- Settings > Clean > Settings: opened a new screen
+- Settings > Clean > Settings > Plenty Connect: opened a new screen
+- Settings > Clean > Settings > Other ways to sync: opened a new screen
+- Settings > Clean > Settings > Your data: opened a new screen
+- Settings > Clean > Settings > Recycle bin: opened a new screen
+- Settings > Clean > Settings > Accounts and clouds: opened a new screen
+- Settings > Clean > Settings > Browsing: opened a new screen
+- Settings > Clean > Settings > Clean: opened a new screen
+- Settings > Clean > Settings > Scanner: opened a new screen
+- Settings > Clean > Settings > Sharing: opened a new screen
+- Settings > Clean > Settings > Safe folder: **nothing happened**
+- Settings > Clean > Settings > Notifications: opened a new screen
+- Settings > Clean > Settings > Format: opened a new screen
+- Settings > Clean > Settings > About: opened a new screen
+- Settings > Clean > Settings > Downloads, 0 B: opened a new screen
+- Settings > Clean > Settings > Images, 0 B: opened a new screen
+- Settings > Clean > Settings > Videos, 0 B: opened a new screen
+- Settings > Clean > Settings > Audio, 0 B: opened a new screen
+- Settings > Clean > Settings > Documents, 6 kB: opened a new screen
+- Settings > Clean > Settings > Apps, 0 B: opened a new screen
+- Settings > Clean > Settings > Zip files, 0 B: opened a new screen
+- Settings > Clean > Settings > Other, 0 B: opened a new screen
+- Settings > Clean > Settings > Favourites: opened a new screen
+- Settings > Clean > Settings > Recent files: opened a new screen
+- Settings > Clean > Settings > Bin: opened a new screen
+- Settings > Clean > Settings > This phone, 5 GB free: opened a new screen
+- Settings > Clean > Settings > Add a cloud or share: opened a new screen
+- Settings > Clean > Settings > New: changed something on the page
+- Settings > Clean > Settings > Browse: changed something on the page
+- Settings > Clean > Settings > Scan: opened a new screen
+- Settings > Clean > Settings > Share: opened a new screen
+- Settings > Clean > Browse: opened a new screen
+- Settings > Clean > Browse > Settings: opened a new screen
+- Settings > Clean > Browse > Downloads, 0 B: opened a new screen
+- Settings > Clean > Browse > Images, 0 B: opened a new screen
+- Settings > Clean > Browse > Videos, 0 B: opened a new screen
+- Settings > Clean > Browse > Audio, 0 B: opened a new screen
+- Settings > Clean > Browse > Documents, 6 kB: opened a new screen
+- Settings > Clean > Browse > Apps, 0 B: opened a new screen
+- Settings > Clean > Browse > Zip files, 0 B: opened a new screen
+- Settings > Clean > Browse > Other, 0 B: opened a new screen
+- Settings > Clean > Browse > Favourites: opened a new screen
+- Settings > Clean > Browse > Recent files: opened a new screen
+- Settings > Clean > Browse > Safe folder: changed something on the page
+- Settings > Clean > Browse > Bin: opened a new screen
+- Settings > Clean > Browse > This phone, 5 GB free: opened a new screen
+- Settings > Clean > Browse > Add a cloud or share: opened a new screen
+- Settings > Clean > Browse > New: changed something on the page
+- Settings > Clean > Browse > Clean: opened a new screen
+- Settings > Clean > Browse > Scan: opened a new screen
+- Settings > Clean > Browse > Share: opened a new screen
+- Settings > Clean > Scan: opened a new screen
+- Settings > Clean > Scan > Settings: opened a new screen
+- Settings > Clean > Scan > Start scanning: **nothing happened**
+- Settings > Clean > Scan > From your photos: **nothing happened**
+- Settings > Clean > Scan > Clean: **nothing happened**
+- Settings > Clean > Scan > Browse: **nothing happened**
+- Settings > Clean > Scan > Share: **nothing happened**
+- Settings > Clean > Share: opened a new screen
+- Settings > Clean > Share > Settings: **nothing happened**
+- Settings > Clean > Share > Start scanning: **nothing happened**
+- Settings > Clean > Share > From your photos: **nothing happened**
+- Settings > Clean > Share > Clean: **nothing happened**
+- Settings > Clean > Share > Browse: **nothing happened**
+- Settings > Clean > Share > Scan: **nothing happened**
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:_NLSVhJYYBOruOnNgkC3mDL-V0rI8UteCbhqcZyfr6ensfSwZA", "dev_hfpOFeLI.", "removed", null], ["s1:y9sOz2NYAParFoD3nTjEWDioBrWlasMEZCYKPXZz_qZfo0M6TOw", "dev_xUHHkgJk.", "on", null]], "records": {"settings": {"(other)": 1}}}
-9 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:NQomyALbhE2tRlk2xIYuGHjFiasn9nF8q4VYp-50mZoZkNiRGA", "dev_sWfpO-nf.", "removed", null], ["s1:dtF2bkLcTGOlWoFwkMMyK1SBefjCxRRgat5QrBxvDvdAAAkyN7o", "dev_JbxLYEDc.", "on", null]], "records": {"settings": {"(other)": 1}}}
+17 problems
 ```
